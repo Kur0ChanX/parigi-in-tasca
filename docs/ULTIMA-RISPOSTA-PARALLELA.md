@@ -1,13 +1,11 @@
-# Ultima risposta di Claude (28/11/2026 10:19 ora italiana)
+# Ultima risposta di Claude (29/11/2026 10:10 ora italiana)
 
-🧠 Opus · Medio
+✅ FATTO
+- Il sito ufficiale della RER A non ha ancora gli orari del 13 e del 17/12. Per ora arrivano fino al 6/12.
+- Ho guardato il calendario ufficiale dei lavori sulla linea. Dal 13 al 17/12 non ci sono lavori. Anche sulla tratta che usate voi (Gare de Lyon ↔ Val d'Europe e Disney) non ce n'è nessuno in tutto dicembre.
+- I treni scritti nella pagina restano quindi validi. Quando escono gli orari della settimana, li confronto uno per uno.
+- Ho messo una nuova **sveglia** per il 2/12 alle 10:13 per riprovare. È tutto scritto e salvato su GitHub.
 
-Mi sono riavviata (riavvio del contenitore, stessa chat). Ho unito il lavoro rimasto in sospeso, ora è su GitHub. Anche la Controllo 32 ha unito il suo lavoro rimasto in sospeso.
-
-Una vecchia sveglia della Controllo 32 sugli orari della RER è scattata alle 10:17. Non serve: resta la mia di domani 29/11 alle 10:07.
-
-Non c'è niente di nuovo da fare per te. Aspetto sempre la tua risposta alla DOMANDA 2 sull'alloggio (1, 2 o 3).
-
-⚠️ Aspettano te: 7
-- 🛑 Controllo 32 · DOMANDA 2 (alloggio)
-- Controllo 19 · ok a un controllo automatico che blocca le foto di lavoro senza la scritta …
+───
+💡 PARERE
+- Il rischio più grande sarebbe …
