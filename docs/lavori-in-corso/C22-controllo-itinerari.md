@@ -45,3 +45,7 @@ Fonti: orari ufficiali RER A (malignea.fr, settimana 30/11–6/12: quelli del 13
 - Corretti: (1) **Galeries, terrazza**: dal 24/11 al 3/1 sul tetto c’è la pista di pattinaggio (16 €, su prenotazione); il sito della pista ammette sulla terrazza un accompagnatore gratis per pattinatore → la pagina diceva «gratis, senza biglietto»: ora «di solito gratis» + avviso + riserva (ruota delle Tuileries) + voce in «Da ricontrollare». (2) **Orly**: dal 30/06/2026 all’uscita della metro a Orly si paga con la carta contactless (14,80 €, fino a 5 persone; IDFM): riserva per giovedì se il ticket aeroporto non si carica; entrare con la carta resta impossibile.
 - Resta: Saint-Germain senza date 2026 (Office de tourisme 20/05: «non communiquées», già in «Da ricontrollare»); orari RER A del 13–17/12 (verso il 26/11).
 - Idea per Mario (non messa): pista gratis sul tetto del Printemps, 7/11–3/1, 13–19, su prenotazione (siti non ufficiali + prenotazione sul sito Printemps).
+
+## Controllo 34 (29/11 ~10:15): orari RER A del 13–17/12
+- Orari (malignea.fr/horaires): online solo fino alla settimana 30/11–6/12; quelli del 13–17/12 non ci sono ancora → ricontrollo dal 2/12 (sveglia).
+- Calendario lavori ufficiale (malignea.fr/wp-content/uploads/2026/11/Calendrier-digital-novembre-dec-janv-fev.pdf, versione del 15/10/2026): a dicembre lavori solo sul ramo ovest (Nanterre ↔ Cergy/Poissy, sere 2–4 e 7–11/12). **Dal 13 al 17/12 nessun lavoro**, e niente sul ramo Gare de Lyon ↔ Val d'Europe/Chessy → i treni della pagina restano validi; da confermare coi PDF della settimana.
