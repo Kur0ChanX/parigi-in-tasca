@@ -1,0 +1,35 @@
+{
+"account": "cba507",
+"sessione": "6c70f1b96c2f",
+"giorno": "2026-11-28",
+"turni": 2,
+"peso": 213318,
+"uscita": 4098,
+"contesto_max": 86547,
+"anomalie": [],
+"remota": "01Rwcxc3jmdM",
+"aiutanti": 0,
+"strumenti": 12,
+"motori": {
+"opus": 213318
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+23,
+838663,
+87151,
+0,
+4098
+]
+},
+"costo": 0.947,
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"01:52 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 2 🛑** (della Controllo 32). Hai deciso l», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+]
+}
+}
