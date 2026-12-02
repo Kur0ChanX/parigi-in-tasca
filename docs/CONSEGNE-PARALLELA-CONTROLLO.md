@@ -27,7 +27,7 @@
 1. Avvio normale. In «⚠️ Aspettano te» prima la DOMANDA 2 della Controllo 32 e «guarda la v54».
 2. Mario risponde alla DOMANDA 2. Con «1»: in cima «🛏️ Dove dormite: n. 23» con la scheda completa; «Scegliete dove dormire», «Questo o quello?», «Tutti gli alloggi» e «Hotel Disney: conviene?» in un riquadro chiuso in fondo «Se dovete cambiare alloggio»; prove (molte toccano `#scegli`), foto, v55.
 3. Mario dice che vede la v54 → chiudere le voci «👁» C31 e C32 in `docs/DA-FARE.md` e la riga «guarda la v54».
-4. Orari RER A del 13 e 17/12: il 29/11 non ancora online; nessun lavoro dal 13 al 17/12 (calendario ufficiale, C22 in fondo). Sveglia 2/12: PDF della settimana e confronto con C22 righe 36–37.
+4. Orari RER A del 13 e 17/12: confermati il 2/12, uguali alla pagina (C22 in fondo). Nella prossima versione solo la scritta «da ricontrollare» → «orari ufficiali» (C22).
 5. Kit 56 se Mario dice «1».
 
 ## Blocchi e rischi
