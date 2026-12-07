@@ -15,5 +15,5 @@ Sveglia del 7/12 (voce «Ricontrollo della settimana prima» di `docs/DA-FARE.md
 | Ticket di carta | Dal 15/12 i ticket di carta non aprono più i tornelli della metro. La pagina non li usa (telefono o Navigo Easy). | Selectra 01/12; aidedomicile.paris 06/12 (non ufficiali) |
 | Prezzi 2027 | Votati il 9/12, valgono dal 1/1/2027: non toccano il viaggio | aidedomicile.paris 06/12 (non ufficiale) |
 
-## Da cambiare nella pagina (passato a Controllo 34, padrone della pagina)
+## Da cambiare nella pagina (per la catena Controllo, padrone della pagina; Controllo 34 non raggiungibile da questo account il 7/12)
 - Gio 17: avviso dello sciopero ADP a Orly. Consiglio: la sera di mer 16 guardare mail e app Volotea e il sito Paris Aéroport; se lo sciopero è confermato, uscire 30 minuti prima (7:40 invece di 8:10).
