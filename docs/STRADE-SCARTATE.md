@@ -14,3 +14,7 @@ Dalle consegne: strade già scartate, col perché. Le più nuove restano in `doc
 - Elenchi di Booking con browser automatico: pagina vuota; cambiare l'«user agent» = aggirare un blocco, vietato. Funziona `web_fetch` di Parallel Search sulle singole schede.
 - Pubblicare con la PR #2 (ramo comune): scartato, metteva sul sito anche archivio, messaggi e appunti; si pubblica con un ramo-copia da `main` coi soli file di `dicembre/` (+ `sw.js`).
 - Prova dei service worker su `127.0.0.1`: la guida di novembre si registra solo su `github.io` o `localhost`; `tools/prova-web-app.js` usa `localhost`.
+- Testata: fermare solo lo strato davanti (v9) → casette intere ma Torre Eiffel e castello dietro le casette; scartato per `data-max` + sfondo che sale.
+- Pagina per PC con solo colonna più larga: scartata per menù fisso a sinistra (Mario «ottimizza gli spazi»).
+- Adagio Val d'Europe (7,7, pulizia 4,6/10) e Adagio Serris (8,0, non sopra 8): fuori per la regola del voto. «Vicino alla RER» con `h.min`: il Disney Hotel New York (min 0) finiva primo, ma è a 10 minuti dalla stazione → `rerMin` da `DV`.
+- Airbnb con jacuzzi o sauna privata (Disney Chill 1.226 €, Marfa Suite, Casa Love 850 €): scartati, serve l'auto.
