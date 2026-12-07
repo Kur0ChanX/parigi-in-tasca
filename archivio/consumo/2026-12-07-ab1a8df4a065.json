@@ -1,0 +1,26 @@
+{
+"account": "108763",
+"sessione": "ab1a8df4a065",
+"giorno": "2026-12-07",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 242328,
+"anomalie": [],
+"blocchi": {
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 14 · Ti fermi ad aspettare Mario": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Il turno finisce con una": [
+"09:12 · Il turno finisce con una domanda o un passo a mano per Mario: il messaggio ha una domanda decisiva (🛑): metti «🛑» nella sua riga di oggi in «## 0. Aspetta Mario» («- gg/mm · 🛑 · <segno giallo> <Nome> "
+],
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"09:12 · Ti fermi ad aspettare Mario con il contesto a 242k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
+]
+},
+"remota": "01WTjqUtegBC",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
