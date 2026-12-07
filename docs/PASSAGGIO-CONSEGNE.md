@@ -55,7 +55,7 @@ Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal regist
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-11-22 00:25 · [AVVIO] Sessione #22 di Parigi in tasca (repo Kur0ChanX/parigi-in-tasca, ramo cl… → 
+- 2026-11-22 00:25 · [AVVIO] Sessione #22 di Parigi in tasca (repo Kur0ChanX/parigi-in-tasca, ramo cl… → avvio fatto; sveglia del 7/12: ricontrollo (`research_notes/…/ricontrollo_7_dicembre.md`), DOMANDA 1
 
 Ultimo, intero:
 > [AVVIO] Sessione #22 di Parigi in tasca (repo Kur0ChanX/parigi-in-tasca, ramo claude/parigi-ramo-definitivo): git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached», prima git checkout claude/parigi-ramo-definitivo).
