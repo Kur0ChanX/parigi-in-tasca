@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (28/11/2026 00:22 ora italiana)
+# Ultimo messaggio di Mario (09/12/2026 08:21 ora italiana)
 
-Dormiano nell appartamento 23 guarda tutta l'app con cura per itinerario info ecc ecc in base a dove dormiamo
+si va bene

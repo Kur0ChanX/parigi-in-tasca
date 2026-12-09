@@ -2,27 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-22 22:28 · 01QTFEqSjyGg
-passaggio account salva
-
-## 2026-11-22 23:08 · 01Rwcxc7EAGC
-No, cos'hai capito? Ti ho mandato la chat dell'altra. Ti ho mandato la chat dell'altro account. Adesso voglio continuare qua.
-
-## 2026-11-22 23:09 · 01Rwcxc7EAGC
-Se è tutto verde, pubblica.
-
-## 2026-11-22 23:14 · 01Rwcxc7EAGC
-Dopo sai che cosa devi fare? Sei già informato?
-
-## 2026-11-22 23:15 · 01Rwcxc7EAGC
-Ok, va bene. Ehm, Non solo Moxie, cioè non so se noi dobbiamo prendere quello di Hotel Moxie, più che altro gli altri due che ti avevo detto. Ehm, Te l'avevo segnati. Gli altri due appartamenti, probabilmente andremo lì. Comunque le scelte sono tre, o Moxie o quei due appartamenti che ti ho detto. Quelli con molta cura, l'itinerario e la guida che si basano molto su quelli, che probabilmente sceglieremo quelli.
-
-## 2026-11-23 01:37 · 01Rwcxc6ffPi
-Domanda 1, domanda 2, va bene. Ok, come consiglio.
-
-## 2026-11-23 02:07 · 01Rwcxc6J6cx
-@"/root/.claude/uploads/[segreto tolto dalla scorta]/8356ac8f-VID_20261123_020540.mp4" Guarda attentamente frame per frame. Dovrei aver registrato 90 frame. Guarda attentamente la torre Eiffel come flickera, e anche le renne con la slitta dovrebbero flickerare insieme.
-
 ## 2026-11-23 02:13 · 01Rwcxc6J6cx
 No, guarda, cliccherà tantissime altre volte. Come che non l'hai visto? Ed è fastidioso. Cliccherà anche la renna, nightmare, insomma tutto quello che vola.
 
@@ -127,3 +106,24 @@ e publica in priorità
 
 ## 2026-11-28 00:22 · 01Rwcxc5wytQ
 Dormiano nell appartamento 23 guarda tutta l'app con cura per itinerario info ecc ecc in base a dove dormiamo
+
+## 2026-11-28 00:31 · 01Rwcxc5wytQ
+booking 461 preso dai un check su tutto se ci aono info giuste itinerario ecc e info generali
+
+## 2026-11-28 00:32 · 01Rwcxc5wytQ
+correggi ci saranno altei errori moxy ecc noi siamo al 23
+
+## 2026-11-28 00:33 · 01Rwcxc5wytQ
+biglietti dei parchi presi a 505
+
+## 2026-12-09 02:46 · 01Rwcxc3jmdM
+Allora, puoi aggiornare che il padrone dell'appartamento dove andiamo, insomma quello che abbiamo scelto, ci dà le chiavi per lasciare la valigia adesso non ricordo, alle 10 o alle 10:30. Quindi aggiorna tutto e penso che andremo con i mezzi per risparmiare un po' di soldi. Insomma, migliora l'app, falla proprio utile come la guida. Se vuoi riprendila in mano tutta, vai avanti da solo e rendila proprio smart, rendila molto chiara per il nostro viaggio. Anche quando siamo lì sappiamo, ci può dare delle informazioni utili senza che siano difficili da capire, che ci siano 30 miliardi di informazioni. Magari fammi vedere che la fai, magari qualche animazione di strade, di tragitti, percorsi, o magari dove siamo noi, o dove dobbiamo arrivare, insomma non lo so, però cose utili. Mi raccomando, vai avanti da solo, prendi in mano tutta la guida che ci serve come guida per quando viaggiamo, e vedi dove migliorarla, dove perfezionarla.
+
+## 2026-12-09 02:48 · 01Rwcxc3jmdM
+Cioè, nel senso, appena arriviamo andiamo a lasciare subito le valigie nell'alloggio. Appena arriviamo. E poi andiamo a farci un giro a Parigi per i mercatini, eccetera. E poi il giorno dopo andiamo a Disneyland, ecco.
+
+## 2026-12-09 02:50 · 01Rwcxc3jmdM
+Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezzi degli appartamenti non servono più. Quindi anche i biglietti di Disneyland, insomma abbiamo prenotato tutto tranne i mezzi, gli spostamenti diciamo no, ristoranti no, però biglietti dei parchi e alloggio c'è già, quindi magari quella roba si potrebbe togliere per far spazio a una pagina molto più pulita, smart, che ci aiuti nel viaggio, ecco, molto chiara. Quindi se vuoi puoi rifarla completamente. Ci deve aiutare soprattutto nel primo giorno a Parigi, perché poi a Disneyland sappiamo come muoverci, ecco. Magari il ritorno ci servirà, ritorno quando andiamo via, e basta, però magari punta molto su Parigi, ecco, del giorno dei mercatini e tutto quanto, gli spostamenti eccetera. Falla proprio effetto wow, sorprendete, una guida al passo coi tempi.
+
+## 2026-12-09 08:21 · 01Rwcxc5PJdH
+si va bene
