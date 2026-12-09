@@ -25,6 +25,7 @@
 4. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
 5. Mer 16/12 sera: sciopero ADP (17–20/12) confermato o tolto? (ricontrollo 9/12 in `research_notes/…/ricontrollo_7_dicembre.md`) → avviso in «Ritorno» e carta del volo.
 6. Dopo la v56, se c'è tempo prima di sabato 12 alle 18: strade a piedi vere sulla mappa del giro (ora linee dritte). Dopo sabato solo correzioni urgenti.
+8. Mario 9/12 «tu continua a migliorarla però con ricerche ecc»: dopo la v56, migliorie con ricerca aggiornata (skill `ricerca-aggiornata`, aiutanti se fanno guadagnare tempo), una versione per gruppo di pezzi provati, foto o video a Mario prima di ognuna, ultima nuova sabato 12 alle 18. Idee: strade a piedi vere sulla mappa; orari e novità dei mercatini 2026 ricontrollati; cosa vedere/assaggiare in ogni tappa; Disney: orari spettacoli del 14–16 dal sito ufficiale; frasi utili in francese pronunciate; ricontrollo dei voti più vecchi.
 7. Kit 57 (29/11) se Mario dice «1» alla DOMANDA 1 della Controllo 31.
 
 ## Blocchi e rischi
@@ -33,9 +34,9 @@
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-> si va bene
+> tu continua a migliorarla però con ricerche ecc
 
-(9/12 ~09:30, dopo l'handoff, risposta alla 🛑 foto e video della v56 = 1 · sì, mettila online → Controllo 36: Prossimi passi 2 subito.)
+(9/12 ~09:35, dopo l'handoff, subito dopo «si va bene» alla v56 → Controllo 36: pubblicare la v56, poi continuare a migliorare la guida con ricerche (C34 continua, Prossimi passi 6 e 8).)
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
