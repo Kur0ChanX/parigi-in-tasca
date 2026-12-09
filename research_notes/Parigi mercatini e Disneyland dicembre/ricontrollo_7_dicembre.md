@@ -17,3 +17,6 @@ Sveglia del 7/12 (voce «Ricontrollo della settimana prima» di `docs/DA-FARE.md
 
 ## Da cambiare nella pagina (per la catena Controllo, padrone della pagina; Controllo 34 non raggiungibile da questo account il 7/12)
 - Gio 17: avviso dello sciopero ADP a Orly. Consiglio: la sera di mer 16 guardare mail e app Volotea e il sito Paris Aéroport; se lo sciopero è confermato, uscire 30 minuti prima (7:40 invece di 8:10).
+
+## Ricontrollo 9/12/2026 (Controllo 35) · sciopero ADP 17–20/12
+- Invariato: preavviso CGT e FO del personale ADP (Orly e Roissy) da gio 17/12 ore 5:00 a dom 20/12, mantenuto; nessun accordo, nessun volo cancellato, la DGAC non ha chiesto di ridurre i voli (al 7/12). Effetto atteso: code, non voli annullati. Avviso in «Ritorno» già giusto, niente da cambiare. Fonti (non ufficiali): airkarma.fr 7/12, air-journal.fr 29/11, France 24/AFP 28/11. Da ricontrollare mer 16/12 sera.

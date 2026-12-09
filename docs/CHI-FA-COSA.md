@@ -6,7 +6,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 34 | session_01Rwcxc3jmdMREcqhswBqX5h | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 35 | session_01Rwcxc5PJdHZ7UEmAGRrAkq | — |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
