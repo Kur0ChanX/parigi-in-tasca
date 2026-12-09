@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (09/12/2026 08:28 ora italiana)
+# Ultima risposta di Claude (09/12/2026 09:36 ora italiana)
 
-Non c'è ancora un video: le animazioni e il conto alla rovescia delle domande non esistono ancora. Te li mostro in video appena li ho fatti.
+Ho passato il messaggio alla chat nuova, Controllo 36: prima mette online la v56, poi continua a migliorare la guida con ricerche nuove. Prima di ogni versione ti manda foto o video; l'ultima versione nuova sarà sabato 12 alle 18.
