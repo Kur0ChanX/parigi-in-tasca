@@ -245,8 +245,17 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .cop .ft h2{font-size:clamp(1.75rem,8vw,2.15rem);text-shadow:0 2px 6px rgb(0 0 0 / .7),0 0 22px rgb(0 0 0 / .5)}
 .chi{position:absolute;top:10px;right:10px;max-width:calc(100% - 20px);font:700 .72rem/1.2 Figtree,sans-serif;color:#fff;background:rgb(10 18 48 / .6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgb(255 255 255 / .22);border-radius:99px;padding:.35em .7em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @keyframes kb{from{transform:scale(1.08)}to{transform:none}}
-.fotoc{padding-top:0;overflow:hidden}.fotoc>img{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:12/5;object-fit:cover;margin:0 -16px 12px}
 .neg summary{position:relative;flex-wrap:wrap}.neg .ngf{display:block;flex:none;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:11/5;object-fit:cover;margin:-16px -16px 2px;border-radius:var(--r) var(--r) 0 0}
+/* v59 abbellimenti natalizi (Mario 9/12 19:33: «abbellimenti nei contorni delle finestre, più natalizio»): neve sopra le schede, lucine sotto.
+   Solo CSS (valgono anche per le schede che la pagina crea dopo); non sulle schede dei ristoranti (sono tante) né su «Adesso» (ha la sua neve). */
+.card:not(.now):not(.rc){position:relative}
+.card:not(.now):not(.rc)::before,.card:not(.now):not(.rc)::after{content:"";position:absolute;left:12px;right:12px;pointer-events:none;background-repeat:repeat-x;-webkit-mask:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent);mask:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent)}
+.card:not(.now):not(.rc)::before{top:-7px;height:16px;z-index:2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 16' preserveAspectRatio='none'%3E%3Cpath d='M0 7C8 1 16 2 22 6S34 11 40 6 54 0 62 5 74 10 82 7 94 1 102 5 116 11 124 6 138 0 146 5 154 9 160 7V16H0Z' fill='%23fff'/%3E%3Cpath d='M0 7C8 1 16 2 22 6S34 11 40 6 54 0 62 5 74 10 82 7 94 1 102 5 116 11 124 6 138 0 146 5 154 9 160 7' fill='none' stroke='%23d9e8ff' stroke-width='1.2'/%3E%3Ccircle cx='31' cy='12' r='2' fill='%23fff'/%3E%3Ccircle cx='109' cy='12.5' r='1.6' fill='%23fff'/%3E%3C/svg%3E");background-size:160px 16px;filter:drop-shadow(0 2px 2px rgb(0 0 0 / .3))}
+.card:not(.now):not(.rc)::after{bottom:-12px;height:24px;z-index:2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 24'%3E%3Cpath d='M0 4Q16 13 32 5T64 5T96 5T128 4' fill='none' stroke='%23283a2c' stroke-width='1.4'/%3E%3Crect x='14.5' y='7.5' width='3' height='3' rx='.6' fill='%23283a2c'/%3E%3Cellipse cx='16' cy='14' rx='3.2' ry='4.6' fill='%23ff5d5d'/%3E%3Crect x='46.5' y='7.5' width='3' height='3' rx='.6' fill='%23283a2c'/%3E%3Cellipse cx='48' cy='14' rx='3.2' ry='4.6' fill='%23ffd34d'/%3E%3Crect x='78.5' y='7.5' width='3' height='3' rx='.6' fill='%23283a2c'/%3E%3Cellipse cx='80' cy='14' rx='3.2' ry='4.6' fill='%235fe08a'/%3E%3Crect x='110.5' y='7.5' width='3' height='3' rx='.6' fill='%23283a2c'/%3E%3Cellipse cx='112' cy='14' rx='3.2' ry='4.6' fill='%236ab8ff'/%3E%3C/svg%3E");background-size:128px 24px;filter:drop-shadow(0 0 4px rgb(255 214 120 / .6));animation:luci 2.4s ease-in-out infinite alternate}
+@keyframes luci{from{opacity:.72}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.card:not(.now):not(.rc)::after{animation:none}}
+.malf{position:relative;margin:0 0 14px;border-radius:22px;overflow:hidden;border:1px solid rgb(255 255 255 / .14);box-shadow:0 18px 40px -22px rgb(0 0 0 / .9)}.malf>img{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
+#neve{position:fixed;inset:0;width:100%;height:100%;z-index:800;pointer-events:none}
 /* barra in basso */
 nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:rgb(16 26 64 / .8);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
 nav.bar .wrap{display:flex;padding:0}
@@ -349,21 +358,13 @@ nav.bar a.on i{animation:pop .35s ease}
   <p>Treni da <b>Marne-la-Vallée–Chessy</b> (la stazione davanti ai parchi) a Val d'Europe, 1 fermata, 3 minuti <span class="bd ok">ufficiale</span>:</p>
   <p style="font:800 1.15rem 'Bricolage Grotesque';color:var(--gold2)">21:41 · 21:56 · 22:11 · 22:26 · 22:41 · 22:56 · 23:12 · 23:27</p>
   <p class="small muted">Poi 23:39, 0:00, 0:15; l'ultimo alle 0:22. Prendete un treno qualsiasi: tutti fermano a Val d'Europe. Poi 9 minuti a piedi fino a casa.</p>
+  <p><b>Mercoledì non fate tardi:</b> giovedì si esce alle 8:10.</p>
  </div>
  <div class="card"><h3>🛍️ Negozi Disney e Pixar</h3>
   <p>Al <b>Disney Village</b>, fra la stazione e i parchi: <b>World of Disney</b>, il negozio Disney più grande d'Europa, e <b>Disney Wonders</b>, nuovo da settembre 2026, con Disney, Pixar (zona Buzz Lightyear), Marvel e Star Wars <span class="bd nu">non ufficiale</span>.</p>
   <p class="small muted">Aperti fino a sera tardi, anche dopo i parchi: l'orario del giorno è nell'app Disneyland Paris. A Parigi un Disney Store non c'è più.</p>
  </div>
- <div class="card"><h3>🎆 Spettacoli della sera</h3>
-  <p><b>Lun 14</b> · Parco Disneyland: parata di Natale 15:55 e 17:45, albero acceso alle 19:35, <b>Disney Tales of Magic alle 22:00</b>.</p>
-  <p><b>Mar 15</b> · Adventure World: Frozen Ever After appena aprono, <b>Disney Cascade of Lights alle 21:50</b>.</p>
-  <p><b>Mer 16</b> · i preferiti; uno spettacolo solo (si sovrappongono). <b>Non fate tardi:</b> giovedì si esce alle 8:10.</p>
-  <p class="small muted">Parchi 9:00–22:00. Orari degli spettacoli dal sito Disneyland Paris; nella Guida Disneyland quelli del giorno.</p>
- </div>
- <div class="card fotoc"><img src="foto/malefica.webp" alt="Malefica con le corna e le grandi ali, dal film Maleficent" width="840" height="350" loading="lazy" decoding="async">
-  <h3>🖤 Malefica e il castello</h3>
-  <p>Il castello del Parco Disneyland è quello della <b>Bella Addormentata</b>: la storia di Malefica. Salite le scale del castello: nella <a href="https://www.disneylandparis.com/en-usd/attractions/disneyland-park/la-galerie-de-la-belle-au-bois-dormant" target="_blank" rel="noopener">Galerie de la Belle au Bois Dormant</a> la storia è raccontata con libri, arazzi e vetrate <span class="bd ok">ufficiale</span>.</p>
- </div>
+ <figure class="malf"><img src="foto/malefica.webp" alt="Malefica con le corna e le grandi ali, dal film Maleficent" width="840" height="350" loading="lazy" decoding="async"><span class="chi">🖤 Malefica</span></figure>
 </section>
 
 <!-- ═══════════ RITORNO ═══════════ -->
@@ -469,6 +470,7 @@ nav.bar a.on i{animation:pop .35s ease}
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:59,d:'9/12',n:['❄️ Più Natale: neve sopra le schede, lucine colorate e fiocchi a ricciolo che cadono, stile Nightmare Before Christmas.','🏰 Disney più corto: via gli spettacoli della sera (sono nella Guida Disneyland). Malefica resta, solo la foto.']},
  {v:58,d:'9/12',n:['🎃 Tocco Disney con foto vere: Jack in Domenica, Rémy di Ratatouille in Mangiare, la parata di Natale 2026 in Disney, la casa di Up nel Ritorno.','🖤 Disney: la scheda «Malefica e il castello». ⚡ Harry Potter sulla scheda «Per voi due».','📶 Le foto si salvano sul telefono con la guida: si vedono anche senza rete.']},
  {v:57,d:'9/12',n:['✨ Nome e icona nuovi: «Lumière», con la Torre Eiffel e un castello da fiaba nella notte.','🍴 In ogni posto la specialità da ordinare, giudizi di chi c\'è stato nel 2026, filtri «😋 Sfiziosità» e «☕ Colazione».','😋 Da assaggiare a Parigi: crêpe, falafel, croissant, vin chaud e altro. Toccate e vedete dove provarli.','🛍️ Domenica «Per voi due»: 9 negozi aperti lungo il giro (Pokémon, manga, Ghibli, Harry Potter, Super Mario).','🧳 Valigia con le scorte (in Info) e 🗣️ frasi utili in francese da ascoltare.','Mercatini con gli orari ufficiali: Notre-Dame domenica fino alle 21, Saint-Michel 11–22, Saint-Germain 11–21.']},
  {v:56,d:'9/12',n:['Grafica nuova e «Adesso» col conto alla rovescia del treno e la barra della giornata.','🍽️ Mangiare: 168 posti per tipo con voti e prezzi, «⭐ Da non perdere», dolci e cibo di strada, «📍 Dove sono».','Portafoglio coi biglietti, meteo ora per ora con consiglio, 84 bagni pubblici sulla mappa.','Mappa con le strade a piedi vere e «📥 Mappa senza rete» anche coi dati del telefono (circa 20 MB).']},
@@ -874,4 +876,31 @@ disegnaTappe();disegnaAdesso();disegnaPrima();meteo();guarda();
 mostra(location.hash.slice(1)||(()=>{try{return sessionStorage.getItem('pdn-s')}catch(e){return null}})()||'adesso');
 setInterval(()=>{disegnaAdesso();if(!$('#tlDom').querySelector('details[open]'))disegnaTappe();if(mePos)scriviDove()},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){disegnaAdesso();guarda()}});
+/* v59 fiocchi di neve a ricciolo che cadono (Mario 9/12 19:33: «fai piovere fiocchi di neve di Jack Skeleton»): bracci che finiscono a spirale,
+   come la collina di Halloween Town. Davanti alle schede ma sotto testata e barra, senza tocchi; fermi con «riduci movimento»; si fermano in sottofondo. */
+(()=>{const fermo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const c=document.createElement('canvas');c.id='neve';c.setAttribute('aria-hidden','true');document.body.prepend(c);
+const x=c.getContext('2d');let W=0,H=0;
+function misura(){const D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
+misura();addEventListener('resize',()=>{misura();if(fermo)passo(0)});
+function fiocco(r,col){const n=Math.ceil(r*2.6),s=document.createElement('canvas');s.width=s.height=n*2;const g=s.getContext('2d');
+ g.scale(2,2);g.translate(n/2,n/2);g.strokeStyle=col;g.lineWidth=Math.max(1.3,r/6);g.lineCap='round';g.lineJoin='round';g.shadowColor='rgba(14,24,64,.7)';g.shadowBlur=3;
+ for(let k=0;k<6;k++){g.save();g.rotate(k*Math.PI/3);const L=r*.64,q=r*.19;g.beginPath();g.moveTo(0,0);g.lineTo(0,-L);
+  for(let t=0;t<=1.0001;t+=.04){const a=Math.PI+t*Math.PI*3,R=q*(1-t*.78);g.lineTo(q+Math.cos(a)*R,-L+Math.sin(a)*R)}
+  g.moveTo(0,-L*.42);g.lineTo(-r*.17,-L*.66);g.moveTo(0,-L*.42);g.lineTo(r*.17,-L*.66);g.stroke();g.restore()}
+ g.beginPath();g.arc(0,0,Math.max(1,r*.1),0,7);g.fillStyle=col;g.fill();return{s,n}}
+function punto(r,col){const n=Math.ceil(r*2+2),s=document.createElement('canvas');s.width=s.height=n*2;const g=s.getContext('2d');g.scale(2,2);
+ const gr=g.createRadialGradient(n/2,n/2,0,n/2,n/2,r);gr.addColorStop(0,col);gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,n,n);return{s,n}}
+const tipi=[fiocco(21,'#ffffff'),fiocco(16,'#e4efff'),fiocco(12,'#ffffff'),punto(3,'#ffffff'),punto(2.2,'#dfeaff')];
+const N=Math.max(18,Math.min(40,Math.round(W*H/16000))),f=[];
+function nuovo(su){const t=Math.random()<.55?Math.floor(Math.random()*3):3+Math.floor(Math.random()*2),z=t<3?[1,.8,.62][t]:.5;
+ return{t,x:Math.random()*W,y:su?-30:Math.random()*H,v:14+z*30+Math.random()*10,a:10+Math.random()*24,p:Math.random()*6.3,w:.4+Math.random()*.7,
+  r:Math.random()*6.3,rv:(Math.random()-.5)*.8,o:t<3?.55+Math.random()*.35:.35+Math.random()*.4}}
+for(let i=0;i<N;i++)f.push(nuovo(false));
+function passo(dt){x.clearRect(0,0,W,H);
+ for(const k of f){k.y+=k.v*dt;k.p+=k.w*dt;k.r+=k.rv*dt;if(k.y>H+30)Object.assign(k,nuovo(true));
+  const {s,n}=tipi[k.t];x.save();x.globalAlpha=k.o;x.translate(k.x+Math.sin(k.p)*k.a,k.y);x.rotate(k.r);x.drawImage(s,-n/2,-n/2,n,n);x.restore()}}
+if(fermo){passo(0);return}
+let prima=0;function giro(ora){passo(Math.min(.05,(ora-prima)/1000||0));prima=ora;requestAnimationFrame(giro)}
+requestAnimationFrame(giro)})();
 </script>
