@@ -58,3 +58,13 @@ Scelte (Controllo 36):
 5. «🛍️ Per voi due»: negozi imperdibili aperti domenica 13 vicino al giro: videogiochi, anime/manga, Harry Potter, Disney/Pixar, Stranger Things, chitarre/rock (aiutante C, `research_notes/negozi/negozi-9-12.json`); Disney e Pixar anche al Disney Village nei giorni di Disney.
 6. Filtri: per tipo (già), più «😋 Sfiziosità» (dolci + di strada) e «☕ Colazione».
 Già deciso, non rifare: la ricerca dei 168 posti del 9/12 (C35) con aperture di domenica 13.
+
+## Parole di Mario (9/12 ~10:30, Controllo 36) — intere in `docs/MESSAGGI-MARIO-PARALLELA.md`
+> metti poi una piccola sezione, magari … in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella … Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate … almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire … 2 magliette in più per dormire, più il pigiama … magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi … i power bank … controlla nelle app Gold Standard per fare la valigia e implementiamola.
+
+## Specifica «🧳 Valigia» (v57, da fare nella Controllo 37)
+- Tasto piccolo e discreto (non in primo piano): in Info, dentro o accanto a «Prima di partire»; apre un pannello.
+- Quantità dai giorni del viaggio (13→17: 5 giorni, 4 notti) + scorta, mai contate al giusto: mutande e calze giorni + 2 (scarpe bagnate, imprevisti), magliette giorni + 1, 2 magliette per dormire + pigiama, maglioni (Mario: «forse 5»), giubbotto, berretto, sciarpa, guanti, scarpe impermeabili già usate.
+- Gruppi come le app migliori (PackPoint, Packr, PackPal: ricerca aggiornata prima): vestiti, notte, igiene (liquidi ≤100 ml in busta da 1 l in cabina), elettronica (power bank in cabina mai in stiva, caricatori, cavi; prese francesi tipo E: le spine italiane piccole entrano, la tripolare grande no), documenti (carta d'identità, carte d'imbarco Volotea, biglietti Disney sul telefono), farmaci, «zainetto per Parigi» della domenica (power bank, ombrello, guanti, acqua, fazzoletti).
+- Spunta su ogni voce, conteggio «12 su 30 pronti», «Azzera»; salvataggio solo su quel telefono (ognuno il suo, try/catch), funziona senza rete.
+- Vincolo: Volotea tariffa base = solo borsa 40×30×20 sotto il sedile; trolley 55×40×25 solo con imbarco prioritario (`research_notes/…/giovedi_17_orly_verifica.md`). DOMANDA 2 a Mario: che bagaglio avete? La lista cambia (con la sola borsa: meno maglioni, strati addosso in aereo).
