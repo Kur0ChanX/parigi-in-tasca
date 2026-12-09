@@ -36,3 +36,13 @@
 - Spostarsi e orientarsi (proposte a Mario, vado col consiglio): mappa del giro senza rete, «cosa leggere sul tabellone» per ogni treno, freccia verso la prossima tappa, bagni pubblici vicini (dati ufficiali della città), «mandami dove sei» su WhatsApp.
 
 ## Scelte in corsa
+
+## Parole di Mario (9/12, Controllo 36)
+> fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
+
+> e publica con i migliori posti food e sfiziosità
+
+Scelte (Controllo 36):
+- «pubblica» = sì alla v56 (riga 🛑 delle foto chiusa): esce con dentro anche le strade a piedi vere (`tools/fai-strade.py`, linee col bordo scuro: sulle vie gialle IGN i puntini d'oro non si vedevano) e lo scaricamento coi dati.
+- Senza rete coi dati: nel codice nulla bloccava i dati, solo le scritte «col wifi». Misurato 9/12: 322 pezzi di mappa × ~65 KB = circa 20 MB (la pagina diceva 15). Tasto anche in Info; scarica anche la libreria della mappa.
+- Cibo: la scheda «🍽️ Mangiare» (168 posti, 8 tipi, «⭐ Da non perdere», «🥐 Dolci», «🌯 Di strada») c'era già nella v56: esce così.
