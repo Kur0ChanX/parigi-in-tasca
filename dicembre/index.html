@@ -254,7 +254,8 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .rc .as{color:var(--gold2);font-weight:700}
 .rc .gd{color:var(--mut);font-size:.9rem}
 /* «😋 Da assaggiare a Parigi» (C34, v57) */
-.tt{margin:0 0 6px;font:800 .9rem Figtree;color:var(--gold2)}
+/* «asst», non «tt»: «tt» è il titolo delle tappe (Controllo 42: col nome uguale le tappe prendevano margine, oro e carattere piccolo, icona 3 px più bassa) */
+.asst{margin:0 0 6px;font:800 .9rem Figtree;color:var(--gold2)}
 .tbox{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:0 0 10px;background:rgb(255 255 255 / .04);display:flex;gap:10px;align-items:flex-start}
 .tbox p{margin:0;flex:1;font-size:.92rem}.tbox button{flex:none;min-height:38px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--tx);font:700 .82rem Figtree;padding:0 .8em;cursor:pointer}
 .fr{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid rgba(255,255,255,.08)}.fr small{display:block;color:var(--mut);font-size:.85rem;margin-top:2px}.fr .ic{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;font-size:1.05rem;cursor:pointer;display:grid;place-items:center}
@@ -839,7 +840,7 @@ const scheda=r=>{const k=CUC[r.c],m=daQui(r),piedi=m!==null?Math.max(1,Math.roun
  <details><summary>Orari, prezzi e da sapere</summary>${r.ap?`<p>🕐 ${r.ap}</p>`:''}${r.pr?`<p>💶 ${r.pr}</p>`:''}${r.fe?`<p>🚇 ${r.fe}</p>`:''}${r.ds?`<p>ℹ️ ${r.ds}</p>`:''}${r.pn&&r.pn!==r.si?`<p><a href="${r.pn}" target="_blank" rel="noopener">📅 Prenota</a></p>`:''}</details></article>`};
 const disegnaEat=()=>{if(!$('#eatList'))return;
  const base=MANGIARE.filter(r=>eat.z==='v'?r.ve:!r.ve),conta=c=>base.filter(r=>tipoOk(r,c)).length,A=ASSAGGIA[eat.a];
- $('#eatTaste').innerHTML=eat.z==='p'&&ASSAGGIA.length?`<p class="tt">😋 Da assaggiare a Parigi</p><div class="chips" role="group" aria-label="Da assaggiare">${ASSAGGIA.map((x,i)=>`<button type="button" data-a="${i}" class="${eat.a===i?'on':''}" aria-pressed="${eat.a===i}">${x.e} ${x.c}</button>`).join('')}</div>${A?`<div class="tbox"><p><b>${A.e} ${A.c}</b> · ${A.p}</p><button type="button" data-a="-1">✕ Chiudi</button></div>`:''}`:'';
+ $('#eatTaste').innerHTML=eat.z==='p'&&ASSAGGIA.length?`<p class="asst">😋 Da assaggiare a Parigi</p><div class="chips" role="group" aria-label="Da assaggiare">${ASSAGGIA.map((x,i)=>`<button type="button" data-a="${i}" class="${eat.a===i?'on':''}" aria-pressed="${eat.a===i}">${x.e} ${x.c}</button>`).join('')}</div>${A?`<div class="tbox"><p><b>${A.e} ${A.c}</b> · ${A.p}</p><button type="button" data-a="-1">✕ Chiudi</button></div>`:''}`:'';
  $('#eatCat').innerHTML=[['','🍽️','Tutti'],['sf','😋','Sfiziosità'],...Object.entries(CUC).map(([c,k])=>[c,k[0],k[1]])].filter(x=>conta(x[0])).map(x=>`<button type="button" data-c="${x[0]}" class="${eat.c===x[0]&&!A?'on':''}">${x[1]} ${x[2]}<small>${conta(x[0])}</small></button>`).join('');
  const fil=(eat.z==='v'?SERE.map(s=>[s[0],`🌙 Aperti ${s[1]}`]):[['d13','📅 Aperti dom 13']]).concat([['top','⭐ Da non perdere'],['k','☕ Colazione'],['ni','💎 Nicchia'],['eco','💶 Fino a 40 €']]);
  $('#eatFil').innerHTML=fil.map(f=>`<button type="button" data-f="${f[0]}" class="${eat.f[f[0]]?'on':''}" aria-pressed="${!!eat.f[f[0]]}">${f[1]}</button>`).join('');
