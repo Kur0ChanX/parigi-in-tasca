@@ -51,9 +51,9 @@ Testo da incollare:
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 10:20 · [AVVIO] Sei la chat parallela Controllo 37 di Parigi in tasca, linea «Controllo»… → 
-- 2026-12-09 10:37 · non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose ch… → 
-- 2026-12-09 11:04 · No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare … → 
+- 2026-12-09 10:20 · [AVVIO] Sei la chat parallela Controllo 37 di Parigi in tasca, linea «Controllo»… → avvio; v57 online (PR 59): Da assaggiare, Reddit, Per voi due, Valigia, mercatini (C34)
+- 2026-12-09 10:37 · non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose ch… → negozi senza «per lui/per lei», nome «Lumière» e icona nuova nella v57 (C34)
+- 2026-12-09 11:04 · No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare … → risposta alla DOMANDA 1 (= 2, foto Disney vere): v58 per la Controllo 38 (C34 «Specifica v58»); link ridato
 
 Ultimo, intero:
 > No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
