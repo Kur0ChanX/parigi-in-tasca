@@ -1,0 +1,22 @@
+{
+"account": "cba507",
+"sessione": "6c70f1b96c2f",
+"giorno": "2026-12-09",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 216367,
+"anomalie": [],
+"blocchi": {
+"Stop 8 · Il turno finisce con una": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Il turno finisce con una": [
+"02:51 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+]
+},
+"remota": "01Rwcxc3jmdM",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}

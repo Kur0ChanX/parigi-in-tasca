@@ -1,12 +1,9 @@
-# Ultima risposta di Claude (02/12/2026 10:17 ora italiana)
+# Ultima risposta di Claude (09/12/2026 02:51 ora italiana)
 
-✅ FATTO
-- Sono usciti gli orari ufficiali della RER A per il periodo 13–24/12. Li ho confrontati uno per uno con quelli scritti nella pagina: **sono uguali**.
-- Domenica 13, da Gare de Lyon: treni alle 21:08 e alle 21:23, a Val d'Europe alle 21:43 e alle 21:59. Se li perdete: 21:38 (arrivo 22:13), oppure 22:08 (arrivo 22:43).
-- Giovedì 17, da Val d'Europe: treno delle 8:24, a Gare de Lyon alle 8:59. Ne passa uno ogni 5–6 minuti.
-- Quei giorni non sono segnati lavori sulla linea.
-- È tutto scritto e salvato su GitHub.
+Ho capito: rifaccio la guida da zero. Niente più confronti né prezzi: una pagina pulita per il viaggio, forte soprattutto sulla domenica a Parigi e sul ritorno.
 
 ───
-💡 PARERE
-- Nella pagina resta solo la scritta «da ricontrollare» …
+✅ FATTO
+- **Domenica nuova**: Orly → metro 14 → Gare de Lyon → RER A → appartamento. Basta un solo ticket aeroporto da 14 € a testa. Ci arrivate verso le 10:00, in tempo per le chiavi alle 10–10:30. Poi mercatini senza valigie, e la sera tornate a casa quando volete.
+- Treni presi dagli orari ufficiali del 13/12: 9:13 o 9:23 all'andata, 10:37 o 10:47 per tornare a Parigi.
+- Rispetto a prima risparmiate l'armadietto (fino a 9,50 …
