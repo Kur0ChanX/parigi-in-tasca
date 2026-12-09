@@ -10,14 +10,16 @@
 "47k token scritti in un turno"
 ],
 "blocchi": {
-"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 5 · Notifica non letta (in coda": 2,
 "Stop 7 · Domanda a Mario poco chiara": 1,
 "Stop 10 · Promessa a Mario senza voce": 1,
-"Stop 8 · Il turno finisce con una": 1
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 15 · There are untracked files in": 1
 },
 "esempi_blocchi": {
 "Stop 5 · Notifica non letta (in coda": [
-"09:49 · Notifica non letta (in coda dalle 09:35: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+"09:49 · Notifica non letta (in coda dalle 09:35: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat",
+"10:17 · Notifica non letta (in coda dalle 10:09: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
 ],
 "Stop 7 · Domanda a Mario poco chiara": [
 "09:49 · Domanda a Mario poco chiara («❓ DOMANDE DOMANDA 1: correggo i minuti a piedi dei 3 tratti », C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
@@ -27,6 +29,9 @@
 ],
 "Stop 8 · Il turno finisce con una": [
 "09:58 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 15 · There are untracked files in": [
+"10:17 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
 ]
 },
 "remota": "01Rwcxc5im9Y",
