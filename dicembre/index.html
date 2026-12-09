@@ -54,7 +54,7 @@ h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.15;m
 /* testata */
 header.top{position:sticky;top:0;z-index:900;padding:max(12px,env(safe-area-inset-top)) 0 8px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
 /* C34: come le app dell'iPhone: scorrendo, la testata diventa di vetro e mostra il nome della schermata */
-header.top.sc{background:rgb(10 18 48 / .8);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--line)}
+header.top.sc{background:var(--bg);/* pieno: la neve non si vede attraverso (Mario 10/12) */backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--line)}
 .top .t2{display:none}.top.sc .t1{display:none}.top.sc .t2{display:block;font-size:1.05rem;padding:.35em 0;animation:in .25s ease}
 .top .wrap{display:flex;align-items:center;gap:10px}
 .top h1{font-size:1.15rem;font-weight:800;flex:1}.top h1 small{display:block;font:600 .78rem Figtree,sans-serif;color:var(--mut)}
@@ -239,6 +239,8 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .chips::-webkit-scrollbar{display:none}
 .chips button{flex:none;border:1px solid var(--line);background:rgb(255 255 255 / .06);color:var(--tx);border-radius:99px;padding:.45em .85em;font:700 .86rem Figtree;min-height:38px;cursor:pointer}
 .chips button.on{background:var(--gold);color:#1a1300;border-color:transparent}
+/* Tasti fuori dalle schede pieni (Mario 10/12: «anche nei tasti trasparenti non far vedere fiocchi e facce»): stesso colore di prima, bianco al 6% già fuso sul blu --bg; :where/:not tengono la forza bassa, così .btn.pri e .on restano come sono */
+:where(.btn,.pill):not(.card *),:where(.chips) button:not(.card *){background:#19203C}
 .chips button small{opacity:.7;font-weight:700;margin-left:.25em}
 .eatbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
 .eatbar select{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 .92rem Figtree;padding:0 .7em}
@@ -287,7 +289,7 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .malf{position:relative;margin:0 0 14px;border-radius:22px;overflow:hidden;border:1px solid rgb(255 255 255 / .14);box-shadow:0 18px 40px -22px rgb(0 0 0 / .9)}.malf>img{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
 #neve{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 /* barra in basso */
-nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:rgb(16 26 64 / .8);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
+nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:#0F183D;/* pieno, = rgb(16 26 64 / .8) fuso sul blu --bg (Mario 10/12: niente neve attraverso i tasti) */backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
 nav.bar .wrap{display:flex;padding:0}
 nav.bar a{flex:1;min-width:0;text-align:center;text-decoration:none;color:var(--mut);font:700 .68rem Figtree;padding:5px 0 4px;border-radius:21px;white-space:nowrap}
 nav.bar a i{display:block;font-style:normal;font-size:1.35rem;line-height:1.3}
