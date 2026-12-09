@@ -19,12 +19,13 @@
 - Foto per Mario: le prove con `?ora=` fermano il conto alla rovescia (ora finta) e la posizione finta dà «precisione 0 m»: normale nelle foto.
 
 ## Prossimi passi
-1. Avvio normale; in «⚠️ Aspettano te» prima la 🛑 foto e video della v56, poi «guarda la v55» e l'ora delle chiavi.
+1. Avvio normale; Mario ha già detto «si va bene» alle foto e al video della v56 (riga 🛑 tolta): passo 2 subito. In «⚠️ Aspettano te» poi «guarda la v55» e l'ora delle chiavi.
 2. Mario dice «1» (ok v56): scrivere `{v:56,d:'9/12',n:[…]}` in testa a `VERSIONI` (novità corte, ≤130 caratteri l'una: grafica e Adesso col conto alla rovescia; Mangiare con 168 posti e «Dove sono»; portafoglio, meteo ora per ora, bagni e mappa senza rete), `python3 -I tools/fai-dicembre.py`, prove (`fai-dicembre.py --controlla`, `fai-mangiare.py --controlla`, `node tools/prova-web-app.js`, `node tools/prova-scritte.js`, `controlla-colori.py`), skill `pr` (ramo-copia `versione-v56`, PR, squash), nastro, sito vero `versione.json` = 56.
 3. Mario chiede cambi: farli nella pagina, rifare prove, allineamenti e foto (script `foto3.js` in scratchpad, se c'è ancora: scritta verde «DOPO · NUOVA», 2x).
 4. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
 5. Mer 16/12 sera: sciopero ADP (17–20/12) confermato o tolto? (ricontrollo 9/12 in `research_notes/…/ricontrollo_7_dicembre.md`) → avviso in «Ritorno» e carta del volo.
 6. Dopo la v56, se c'è tempo prima di sabato 12 alle 18: strade a piedi vere sulla mappa del giro (ora linee dritte). Dopo sabato solo correzioni urgenti.
+8. Mario 9/12 «tu continua a migliorarla però con ricerche ecc»: dopo la v56, migliorie con ricerca aggiornata (skill `ricerca-aggiornata`, aiutanti se fanno guadagnare tempo), una versione per gruppo di pezzi provati, foto o video a Mario prima di ognuna, ultima nuova sabato 12 alle 18. Idee: strade a piedi vere sulla mappa; orari e novità dei mercatini 2026 ricontrollati; cosa vedere/assaggiare in ogni tappa; Disney: orari spettacoli del 14–16 dal sito ufficiale; frasi utili in francese pronunciate; ricontrollo dei voti più vecchi.
 7. Kit 57 (29/11) se Mario dice «1» alla DOMANDA 1 della Controllo 31.
 
 ## Blocchi e rischi
@@ -33,9 +34,9 @@
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-> con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+> tu continua a migliorarla però con ricerche ecc
 
-(9/12 08:59 → C34: tasto «📍 Dove sono» in Mangiare, distanze, «Portami» a piedi; v56 pronta, foto e video mandati, aspetta l'ok. Controllo Da fare: 2 voci aggiunte (C34 in «Claude da solo», 🛑 foto e video v56 in «Aspetta Mario»), più «guarda la v55».)
+(9/12 ~09:35, dopo l'handoff, subito dopo «si va bene» alla v56 → Controllo 36: pubblicare la v56, poi continuare a migliorare la guida con ricerche (C34 continua, Prossimi passi 6 e 8).)
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
