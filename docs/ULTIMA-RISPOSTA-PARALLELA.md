@@ -1,14 +1,12 @@
-# Ultima risposta di Claude (09/12/2026 10:53 ora italiana)
+# Ultima risposta di Claude (09/12/2026 11:07 ora italiana)
+
+Ho capito: foto Disney vere, le autorizzi tu; e vuoi di nuovo il link per ricaricare la nuova icona.
 
 ✅ FATTO
-- **La v57 è online.** Il sito vero risponde «versione 57» e il nome sul telefono è «Lumière»: l'ho controllato leggendo il sito.
-- Novità: icona e nome nuovi, «😋 Da assaggiare a Parigi», giudizi di chi c'è stato, «🛍️ Per voi due» (senza «per lui / per lei»), «🧳 Valigia» e il mercatino di Notre-Dame aperto domenica fino alle 21.
-- Le foto delle novità te le ho mandate prima.
-
-───
-💡 PARERE
-Prossimo passo, la v58: il tocco Disney con le immagini. Aspetta la tua risposta alla DOMANDA 1 (che immagini usare). Ultima versione nuova: sabato 12, entro le 18.
+- Ho segnato la tua risposta: si usano foto Disney vere prese da internet. La pagina è già nascosta ai motori di ricerca, così il rischio è più basso.
+- Le foto Disney le mette la **Controllo 38**, che ho appena aperto. Questa sessione era quasi piena: una nuova lavora meglio e costa meno. Pubblicherà la v58 direttamente e ti manderà le foto.
 
 ───
 👉 DA FARE TU
-A cosa serve: …
+A cosa serve: vedere sul telefono l'icona e il nome nuovi, «Lumière».
+1. Apri questo link in Chrome: …
