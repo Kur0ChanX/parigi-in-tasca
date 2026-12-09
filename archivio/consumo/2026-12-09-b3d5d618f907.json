@@ -2,10 +2,10 @@
 "account": "cba507",
 "sessione": "b3d5d618f907",
 "giorno": "2026-12-09",
-"turni": 3,
-"peso": 527940,
-"uscita": 19496,
-"contesto_max": 281646,
+"turni": 4,
+"peso": 1003081,
+"uscita": 21036,
+"contesto_max": 322560,
 "anomalie": [
 "5 uscite di strumento enormi (478 KB la più grande): leggere a pezzi (grep -n, sed -n)",
 "avvio pesante: 226k token dopo le letture d'avvio (tetto 130k)"
@@ -36,19 +36,29 @@
 },
 "remota": "01Rwcxc4Xtmm",
 "aiutanti": 0,
-"strumenti": 18,
+"strumenti": 20,
 "bilancia": 2,
 "motori": {
-"opus": 527940
+"opus": 1003081
 },
 "grezzi": {
 "opus": [
-34,
-3972234,
-26562,
+40,
+4614611,
+349120,
 0,
-19496
+21036
 ]
 },
-"costo": 1.397
+"costo": 4.1368,
+"costo_fredde": 2.5652,
+"memoria_scaduta": 1,
+"ricreati": 320646,
+"fredde": [
+[
+320,
+166,
+0
+]
+]
 }
