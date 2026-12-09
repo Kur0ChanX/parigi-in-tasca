@@ -5,6 +5,8 @@ Per ogni tratto a piedi (['w', [...]]) di VISTE nella pagina chiede il percorso 
 (routing.openstreetmap.de/routed-foot, dati © OpenStreetMap), passando dalle vie scritte nel testo delle tappe
 (VIA qui sotto: centro della via da Nominatim/OpenStreetMap, controllato il 9/12/2026), e lo scrive nella pagina
 fra i segni /*STRADE-INIZIO*/ e /*STRADE-FINE*/. Senza percorso la pagina disegna la linea dritta di prima.
+Metri e minuti salvati vanno da punto a punto della mappa (centro della stazione, del giardino…), non da un'uscita o un
+ingresso: per correggere un tempo scritto nelle tappe, prima misurare dall'ingresso più vicino (ERRORI 09/12).
 Uso: python3 -I tools/fai-strade.py --scarica   (chiede i percorsi e salva research_notes/strade/strade-a-piedi.json)
      python3 -I tools/fai-strade.py             (scrive la pagina dal file salvato, senza rete)
      python3 -I tools/fai-strade.py --controlla (VERO se la pagina ha i percorsi giusti e passano dalle tappe; 1 se no)
