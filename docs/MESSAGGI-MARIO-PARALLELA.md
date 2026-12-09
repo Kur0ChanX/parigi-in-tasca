@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 18:39 · 01Rwcxc2rpkc
-controllo 25 ok 14 ok
-
-## 2026-11-23 18:40 · 01Rwcxc2rpkc
-11
-
 ## 2026-11-23 18:41 · 01Rwcxc2rpkc
 Ma i voti può controllare in tempo reale senza consumare token e risorse? Se io tipo una chiamata spinta.
 
@@ -132,3 +126,9 @@ Allora, la neve deve essere collegata meglio alla cornice, che è collegata male
 
 ## 2026-12-09 23:00 · 01Rwcxc4Xtmm
 e poi publica
+
+## 2026-12-09 23:17 · 01Rwcxc2mciK
+No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
+
+## 2026-12-09 23:24 · 01Rwcxc2mciK
+Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.
