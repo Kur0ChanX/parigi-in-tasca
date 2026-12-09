@@ -1,0 +1,50 @@
+[
+ {
+  "nome": "Maison Mulot",
+  "zona": "Saint-Germain-des-Prés (rue de Seine)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie-pasticceria storica (dal 1975)",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda"
+  ],
+  "aperto": "dom 13: 7–20 · lun 14–mer 16: 7–20, tutti i giorni (sito ufficiale maison-mulot.com, visto 09/12/2026; uguale su Google, dati 05/11/2026, e uneboulangerie.fr, verificato 24/11/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "76 rue de Seine, 75006 Paris",
+  "lat": 48.8519792,
+  "lon": 2.3369355,
+  "fascia": "€",
+  "prezzo": "Croissant e viennoiserie pochi euro; due persone con croque-monsieur, croissant ed éclair 29 € (recensione Google di marzo 2026). Non ufficiale.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,0/5",
+    "recensioni": 1525,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJR8LaZ9lx5kcRRp3f9lK3OYs",
+    "nota": "non ufficiale; dati Google del 05/11/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Pasticceria classica di Saint-Germain aperta anche la domenica, proprio sul giro tra Saint-Germain e il Pont des Arts. Per una guida 2026 è «il croissant della domenica più sicuro della Rive Gauche»; a dicembre ha il catalogo di Natale con le bûche.",
+  "assaggia": "Croissant o pain au chocolat; per pranzo veloce il «sandwich parisien» (lodato a giugno 2026) o il croque-monsieur; a dicembre una bûche individuale (prezzi non letti)",
+  "da_sapere": "Pochi tavoli: meglio da asporto. Il caffè per le recensioni è nella media. A due passi da Maison Thevenin (Buci): si possono confrontare i due croissant.",
+  "fermata": "Mabillon · metro 10, ~3 min a piedi (stima); anche Odéon (4, 10)",
+  "sito": "https://www.maison-mulot.com/",
+  "menu": "https://www.maison-mulot.com/ (cataloghi PDF, compreso Noël 2026; non aperti)",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+Mulot%2C+76+rue+de+Seine%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.maison-mulot.com/ (09/12/2026, sito ufficiale: 7j/7 7h–20h, catalogo Noël 2026)",
+   "https://www.google.com/maps/place?q=place_id:ChIJR8LaZ9lx5kcRRp3f9lK3OYs (09/12/2026, non ufficiale; recensioni mar–set 2026)",
+   "https://www.paristourism.org/best-croissants-paris (22/11/2026, non ufficiale)",
+   "https://uneboulangerie.fr/75/paris/maison-mulot-xpe (verificato 24/11/2026, non ufficiale)"
+  ]
+ }
+]

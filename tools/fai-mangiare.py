@@ -3,7 +3,7 @@
 divisi per cibo… con piccola review con voti e dove si trova… mi manda a maps e the fork o tripadvisor»).
 
 Unisce le ricerche in research_notes/ristoranti/ (zona*.json del 23/11 + ricontrollo-9-12.json, cat-*.json del 9/12)
-e scrive la lista compatta nella pagina, fra i segni /*MANGIARE-INIZIO*/ e /*MANGIARE-FINE*/.
+(+ reddit-9-12.json, specialita-9-12.json) e scrive la lista compatta nella pagina, fra i segni /*MANGIARE-INIZIO*/ e /*MANGIARE-FINE*/.
 Uso: python3 -I tools/fai-mangiare.py            (scrive la pagina)
      python3 -I tools/fai-mangiare.py --controlla (VERO se la pagina ha già la lista giusta; esce con 1 se no)
 """
@@ -13,6 +13,13 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(RADICE, 'research_notes', 'ristoranti')
 PAGINA = os.path.join(RADICE, 'dicembre', 'parigi-disney-natale.html')
 INIZIO, FINE = '/*MANGIARE-INIZIO*/', '/*MANGIARE-FINE*/'
+# specialità corta sotto il nome (Mario 9/12 10:09: «nella scheda prima di entrare qual è la loro specialità»)
+_SP = os.path.join(DIR, 'specialita-9-12.json')
+SPEC = json.load(open(_SP, encoding='utf-8'))['specialita'] if os.path.exists(_SP) else {}
+# controllo su Reddit, forum e recensori 2025–2026 (Controllo 36–37, 9/12): chiusi fuori, «hype», giudizio corto, domenica incerta
+_RD = os.path.join(DIR, 'reddit-9-12.json')
+REDDIT = json.load(open(_RD, encoding='utf-8')) if os.path.exists(_RD) else {}
+RD = {x['nome']: x for x in REDDIT.get('controllo', [])}
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 
 
@@ -61,7 +68,8 @@ def leggi():
         ve_file = base in ('zona3-val-europe-cena.json', 'cat-val-europe.json')
         for x in json.load(open(f, encoding='utf-8')):
             r = ric.get((base, x.get('nome', ''))) or {}
-            if r.get('ancora_aperto') is False:
+            rd = RD.get(x.get('nome')) or {}
+            if r.get('ancora_aperto') is False or rd.get('ancora_aperto') is False:
                 continue
             chiave = re.sub(r'\W+', '', (x.get('nome') or '').lower())
             if chiave in visti:
@@ -97,12 +105,33 @@ def leggi():
                 v = r.get('aperto_' + g, x.get('aperto_' + g))
                 if v is not None:
                     rec[g] = 1 if v else 0
+            if SPEC.get(x.get('nome')):
+                rec['sp'] = corto(SPEC[x.get('nome')], 44)
+            if rd.get('ancora_aperto'):  # solo i posti ricontrollati davvero
+                if rd.get('hype'):
+                    rec['hy'] = 1
+                if rd.get('giudizio'):
+                    rec['gd'] = corto(rd['giudizio'], 170)
+                if rd.get('domenica_incerta'):
+                    rec['dq'] = 1
             out.append(rec)
     return out
 
 
+def assaggia(dati):
+    """«😋 Da assaggiare a Parigi»: cose tipiche → i posti della lista che le fanno (solo quelli che ci sono)."""
+    nomi = {d['n'] for d in dati}
+    out = []
+    for a in REDDIT.get('da_assaggiare', []):
+        n = [p for p in a.get('posti', []) if p in nomi]
+        if n:
+            out.append({'e': a.get('emoji', '😋'), 'c': a.get('cosa'), 'p': corto(a.get('perche'), 120), 'n': n})
+    return out
+
+
 def blocco(dati):
-    return INIZIO + 'const MANGIARE=' + json.dumps(dati, ensure_ascii=False, separators=(',', ':')) + ';' + FINE
+    j = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+    return INIZIO + 'const MANGIARE=' + j(dati) + ';const ASSAGGIA=' + j(assaggia(dati)) + ';' + FINE
 
 
 def main():

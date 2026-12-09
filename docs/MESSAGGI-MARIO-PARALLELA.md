@@ -2,30 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 09:06 · 01Rwcxc5Bet6
-Allora, su normale flickera, luciferme no, però non flickera, però è bruttissimo. Luci ferme, e su tela c'è lo stesso problema, flickera lo stesso su tela.
-
-## 2026-11-23 11:35 · 01Rwcxc5ahDd
-Riusciamo a portare il kit aggiornato RVC qui? Dimmi cosa me posso fare.
-
-## 2026-11-23 11:37 · 01Rwcxc5ahDd
-Poi continuo a migliorare l'applicazione con cose utili per me, per informazioni, insomma, valutiamoli insieme alle tue idee, io le approvo o no. Poi controlla se va tutto bene, se ci sono buchi, se ci sono mancanze, se è possibile migliorare alcune parti, se ci siamo dimenticati qualcosa, insomma, se vogliamo aggiungere qualcos'altro di intelligente, di smart, geniale, insomma, dammi delle idee, io vediamo un po' se funzionano o no. Però prima vediamo questa cosa del kit, risolviamola.
-
-## 2026-11-23 11:45 · 01Rwcxc5ahDd
-non riesco a mettere 2 fattori non mi arriva il codice nell app git hub vosa sbaglio?
-
-## 2026-11-23 11:49 · 01Rwcxc5ahDd
-@"/root/.claude/uploads/[segreto tolto dalla scorta]/[segreto tolto dalla scorta].mp4" cosa sbaglio?
-
-## 2026-11-23 11:53 · 01Rwcxc5ahDd
-si che ho cliccato nel video esce questo
-
-## 2026-11-23 11:54 · 01Rwcxc5ahDd
-esl se clicco mi porta qui
-
-## 2026-11-23 11:56 · 01Rwcxc5ahDd
-io ho solo l'app git hub
-
 ## 2026-11-23 12:00 · 01Rwcxc5ahDd
 metto in base all ora o contatore?
 
@@ -132,3 +108,27 @@ non ci sono funzioni piú utili per spostarsi o orientarsi?
 e soprattutto una ricerca dei migliori ristoranti di Parigi non prezzi spropositati da stellato a 200 euro a persona
 divisi per cibo esempio tradizionale francese, sushi, orientale , Carne, Pesce, aperitivo, dolci o golosità le migloori del posto assolutamente da non perdere.
 preso da recensioni siti e forum di utenti ecc ecc che cercano posto non solo blasonati  ma anche nicchie ecc ricerca approfondita accurata con piccola review con voti e dove si trova magari mi manda a maps e the fork o tripadvisor o google ecc ecc ne voglio tanti di ristoranti in ordine di filtri anche aggiungi anche bancarelle o piccoli locali food con sfiziosità da non perdere ecc ecc
+
+## 2026-12-09 08:59 · 01Rwcxc5PJdH
+con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+
+## 2026-12-09 09:35 · 01Rwcxc5PJdH
+si va bene
+
+## 2026-12-09 09:35 · 01Rwcxc5PJdH
+tu continua a migliorarla però con ricerche ecc
+
+## 2026-12-09 09:42 · 01Rwcxc5im9Y
+fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
+
+## 2026-12-09 09:43 · 01Rwcxc5im9Y
+e publica con i migliori posti food e sfiziosità
+
+## 2026-12-09 10:09 · 01Rwcxc5im9Y
+Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro specialità, ecco, almeno capisco nella scheda prima di entrare qual è la loro specialità. Sicuramente mi aiuterebbe molto nella parte delle sfiziosità, delle bancarelle dove magari fanno le cose tipiche, come ad esempio i posti che ci sono a Napoli, che ci sono delle bancarelle che fanno delle cose super buone, proprio in strada. La stessa cosa vorrei vederla anche a Parigi, insomma le cose proprio da non perdere. Come ti avevo detto, verifica i forum, Reddit, i recensori che fanno recensioni di viaggi, tutti attuali, metti anche attuali, verifica se sono ancora, magari se non sono chiusi in quei posti, se non è preso database troppo vecchio. Niente, così vedo già nella scheda qual è cioè vado lì per mangiare che cosa? Che solo da quelle icone che mi ha messo da quell'emoticon non si capisce bene, e poi me li dividi per filtri eccetera, e poi migliora un po' l'applicazione. Vedi tu, ti do carta bianca, mi deve dare proprio una mano quando sono in viaggio per non perdermi cose, per vedere cose piacevoli, non lo so. Comunque alla fine andiamo lì per i mercatini, per mangiare qualcosa, far vedere i posti belli in compagnia, sono con un'amica, quindi magari da vedere in due, magari che non impegna tutta la giornata, perché non abbiamo poco tempo, abbiamo solo un giorno per girare Parigi. Magari se c'è qualche negozio bello, imperdibile, tipo come se fosse tipo, cosa ne so, ti faccio un esempio più stupido, magari a me interessano i videogiochi, qualcosa che magari qui a Olbia non si trova, capito? Magari qualcosa che qui in Sardegna non c'è. La mia amica magari gli piace la Disney, gli piace Harry Potter, fanatica di Harry Potter, Disney, Harry Potter, Pixar, anime, manga, quello anche a me, anime, manga, io videogiochi, anime, manga, roba di chitarristi, nel senso che magari l'hard rock, forse se ne vale la pena, sono posti veramente wow, ecco. Insomma, questo è quanto. Magari mi ricordo che c'era forse un posto di Stranger Things, ma ci eravamo già andati, qualcosa del genere. La mia amica gli piace Stranger Things, Harry Potter, detto Pixar, Disney, e tanto altro. Fai tu, dato giusto una dritta ti ho dato.
+
+## 2026-12-09 10:13 · 01Rwcxc5im9Y
+metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
+
+## 2026-12-09 10:17 · 01Rwcxc5im9Y
+vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.

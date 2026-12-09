@@ -24,7 +24,7 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   // la pagina può essere già comandata da quello di novembre (scope /): si aspetta che quello di dicembre sia attivo, poi si ricarica
   await p.waitForFunction(async () => { const r = await navigator.serviceWorker.getRegistration('./'); return !!(r && r.active && r.active.state === 'activated' && r.active.scriptURL.endsWith('/dicembre/sw.js')); }, null, { timeout: 10000, polling: 200 }).catch(() => {});
   await p.reload(); await p.waitForTimeout(1200);
-  ok('dicembre: titolo giusto', (await p.title()) === 'Parigi e Disney a Natale');
+  ok('dicembre: titolo giusto', (await p.title()) === 'Lumière · Parigi e Disneyland');
   await p.waitForFunction(() => navigator.serviceWorker.controller && navigator.serviceWorker.controller.scriptURL.endsWith('/dicembre/sw.js'), null, { timeout: 8000 }).catch(() => {}); // primo avvio lento (E del 21/11)
   { const c = await p.evaluate(() => (navigator.serviceWorker.controller || {}).scriptURL || 'nessuno'); ok('dicembre: service worker suo', c.endsWith('/dicembre/sw.js')); if (!c.endsWith('/dicembre/sw.js')) console.log('  comanda:', c, '· pagina:', p.url()); }
   const cassetti = await p.evaluate(async () => {
@@ -41,14 +41,14 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   ok('cassetto di novembre ha ancora novembre', cassetti['parigi-in-tasca-v1'] === nov);
   await ctx.setOffline(true);
   await p.goto(B); ok('senza rete: novembre apre novembre', (await p.title()) === nov);
-  await p.goto(B + 'dicembre/'); ok('senza rete: dicembre apre dicembre', (await p.title()) === 'Parigi e Disney a Natale');
+  await p.goto(B + 'dicembre/'); ok('senza rete: dicembre apre dicembre', (await p.title()) === 'Lumière · Parigi e Disneyland');
   ok('senza rete: la guida nuova si apre con «Adesso»', !!(await p.$('#nowCard .lbl')));
   await ctx.close();
   // L'amico: apre solo dicembre
   const c2 = await b.newContext({ viewport: { width: 390, height: 844 } }); const q = await c2.newPage();
   q.on('pageerror', (e) => { errs.push(e.message); console.log('ERRORE NELLA PAGINA: ' + e.message); });
   await q.goto(B + 'dicembre/'); await sw(q);
-  ok('amico: manifest letto', await q.evaluate(async () => (await (await fetch('manifest.webmanifest')).json()).name === 'Parigi e Disney a Natale'));
+  ok('amico: manifest letto', await q.evaluate(async () => (await (await fetch('manifest.webmanifest')).json()).name === 'Lumière · Parigi e Disneyland'));
   ok('amico: noindex', await q.evaluate(() => document.querySelector('meta[name=robots]').content.includes('noindex')));
   // Icone e anteprima del link (WhatsApp vuole og:title, og:description, og:url non vuoti e og:image assoluta sotto 600 KB)
   const icone = await q.evaluate(async () => {
@@ -86,10 +86,10 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   ok('C33: prima del viaggio «Adesso» col conto alla rovescia, 6 cose da fare, 6 schede in basso (C34: + Mangiare)', prima.s.join() === 'adesso' && prima.cnt && prima.check === 6 && prima.nav === 6); if (!prima.cnt) console.log(prima);
   await nuova(q, '2026-12-13T12:40', '#adesso');
   const dom = await q.evaluate(() => ({ big: document.querySelector('#nowCard .big').textContent, nx: (document.querySelector('#nowCard .cd, #nowCard .next') || {}).textContent || '', go: !!document.querySelector('#nowCard a.btn.pri') }));
-  ok('C33: domenica 12:40 «Adesso» = mercatino di Notre-Dame, dopo Saint-Michel alle 13:10, «Portami lì»', /Mercatino di Notre-Dame/.test(dom.big) && /13:10/.test(dom.nx) && /Saint-Michel/.test(dom.nx) && dom.go); if (!/Notre-Dame/.test(dom.big)) console.log(dom);
+  ok('C33: domenica 12:40 «Adesso» = mercatino di Notre-Dame, dopo Saint-Michel alle 13:20 (C34: mattina +10 minuti), «Portami lì»', /Mercatino di Notre-Dame/.test(dom.big) && /13:20/.test(dom.nx) && /Saint-Michel/.test(dom.nx) && dom.go); if (!/Notre-Dame/.test(dom.big)) console.log(dom);
   // C34: conto alla rovescia (Citymapper), barra della giornata, scheda del portafoglio del momento
   const c34 = await q.evaluate(() => ({ cd: (document.querySelector('#cdN') || {}).textContent || '', dots: document.querySelectorAll('#nowCard .dbar .dot').length, cur: document.querySelectorAll('#nowCard .dbar .dot.c').length, wal: (document.querySelector('#walNow .wc') || {}).dataset || {}, top: getComputedStyle(document.querySelector('header.top')).position }));
-  ok('C34: domenica 12:40 conto alla rovescia «30 min», barra con 18 tappe e quella di adesso, scheda «Appartamento», testata che resta in alto', c34.cd === '30 min' && c34.dots === 18 && c34.cur === 1 && c34.wal.w === 'casa' && c34.top === 'sticky'); if (c34.cd !== '30 min' || c34.dots !== 18 || c34.wal.w !== 'casa') console.log(c34);
+  ok('C34: domenica 12:40 conto alla rovescia «40 min» (C34: mattina +10), barra con 18 tappe e quella di adesso, scheda «Appartamento», testata che resta in alto', c34.cd === '40 min' && c34.dots === 18 && c34.cur === 1 && c34.wal.w === 'casa' && c34.top === 'sticky'); if (c34.cd !== '30 min' || c34.dots !== 18 || c34.wal.w !== 'casa') console.log(c34);
   await nuova(q, '2026-12-17T08:07', '#adesso');
   const c34b = await q.evaluate(() => ({ cd: (document.querySelector('#cdN') || {}).textContent || '', urg: !!document.querySelector('#cd.urg'), wal: ((document.querySelector('#walNow .wc') || {}).dataset || {}).w }));
   ok('C34: giovedì 8:07 «3 min 0 s» in rosso, scheda «Volo di ritorno»', c34b.cd === '3 min 0 s' && c34b.urg && c34b.wal === 'rit'); if (!c34b.urg || c34b.wal !== 'rit') console.log(c34b);
@@ -141,6 +141,11 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.goto(B + 'dicembre/?ora=2026-12-13T12:40#mangiare'); await qe.waitForTimeout(700);
   const me1 = await qe.evaluate(() => { const tipi = new Set(MANGIARE.map((r) => r.c)); return { n: MANGIARE.length, tipi: tipi.size, sez: [...document.querySelectorAll('main>section.on')].map((x) => x.id).join(), schede: document.querySelectorAll('#eatList .rc').length, d13: document.querySelector('#eatFil button[data-f="d13"]').classList.contains('on'), chiusi: [...document.querySelectorAll('#eatList .rc')].filter((x) => /Chiuso dom 13/.test(x.textContent)).length, info: document.querySelector('#eatInfo').textContent, maps: [...document.querySelectorAll('#eatList .rc')].every((x) => x.querySelector('a[href*="google.com/maps"]')) }; });
   ok('C34: Mangiare con 150+ posti di 8 tipi, domenica 12:40 prima quelli aperti dom 13 e da pranzo, 20 schede tutte con Maps', me1.n >= 150 && me1.tipi === 8 && me1.sez === 'mangiare' && me1.schede === 20 && me1.d13 && me1.chiusi === 0 && /il pranzo/.test(me1.info) && me1.maps); if (me1.schede !== 20 || !me1.d13 || me1.tipi !== 8) console.log(me1);
+  { const sp = await qe.evaluate(async () => { const r = { sp: [...document.querySelectorAll('#eatList .rc')].every((x) => x.querySelector('.rh + .sp')), parola: /Francese|Carne|Pesce|Sushi|Orientale|Aperitivo|Dolci|Di strada/.test((document.querySelector('#eatList .rc .rn small') || {}).textContent || '') };
+      document.querySelector('#eatCat button[data-c="sf"]').click(); await new Promise((ok) => setTimeout(ok, 100)); r.sf = [...document.querySelectorAll('#eatList .rc')].every((x) => /Dolci|Di strada/.test(x.querySelector('.rn small').textContent));
+      document.querySelector('#eatCat button[data-c=""]').click(); document.querySelector('#eatFil button[data-f="k"]').click(); await new Promise((ok) => setTimeout(ok, 100)); r.k = document.querySelectorAll('#eatList .rc').length; document.querySelector('#eatFil button[data-f="k"]').click();
+      r.frasi = document.querySelectorAll('#frasiL .fr').length; return r; });
+    ok('C34 v57: specialità «🍴» sotto il nome in ogni scheda, tipo a parole, «😋 Sfiziosità» = dolci e di strada, filtro «☕ Colazione», 15 frasi utili', sp.sp && sp.parola && sp.sf && sp.k > 0 && sp.frasi === 15); if (!(sp.sp && sp.parola && sp.sf && sp.k > 0 && sp.frasi === 15)) console.log(sp); }
   await qe.click('#eatCat button[data-c="sushi"]'); await qe.waitForTimeout(200);
   const me2 = await qe.evaluate(() => [...document.querySelectorAll('#eatList .rc .ce')].every((x) => x.textContent === '🍣') && document.querySelectorAll('#eatList .rc').length > 0);
   ok('C34: filtro «Sushi» mostra solo sushi', me2);

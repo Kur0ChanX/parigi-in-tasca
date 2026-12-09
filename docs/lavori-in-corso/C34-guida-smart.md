@@ -46,3 +46,40 @@ Scelte (Controllo 36):
 - «pubblica» = sì alla v56 (riga 🛑 delle foto chiusa): esce con dentro anche le strade a piedi vere (`tools/fai-strade.py`, linee col bordo scuro: sulle vie gialle IGN i puntini d'oro non si vedevano) e lo scaricamento coi dati.
 - Senza rete coi dati: nel codice nulla bloccava i dati, solo le scritte «col wifi». Misurato 9/12: 322 pezzi di mappa × ~65 KB = circa 20 MB (la pagina diceva 15). Tasto anche in Info; scarica anche la libreria della mappa.
 - Cibo: la scheda «🍽️ Mangiare» (168 posti, 8 tipi, «⭐ Da non perdere», «🥐 Dolci», «🌯 Di strada») c'era già nella v56: esce così.
+
+## Parole di Mario (9/12 10:09, Controllo 36) — intere in `docs/MESSAGGI-MARIO-PARALLELA.md`
+> Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro specialità … nella scheda prima di entrare qual è la loro specialità … sfiziosità, delle bancarelle dove magari fanno le cose tipiche, come ad esempio i posti che ci sono a Napoli … verifica i forum, Reddit, i recensori che fanno recensioni di viaggi, tutti attuali … se non sono chiusi … me li dividi per filtri … migliora un po' l'applicazione … ti do carta bianca … abbiamo solo un giorno per girare Parigi … negozio bello, imperdibile … videogiochi … Disney, Harry Potter, Pixar, anime, manga … chitarristi, hard rock … Stranger Things …
+
+## Specifica v57 (Controllo 36, 9/12)
+1. Domenica: mattina +10 minuti dall'Hôtel de Ville (11:30) alle Galeries (15:40), sera uguale (DOMANDA 1 = 1).
+2. Mangiare: in ogni scheda, sotto il nome, «🍴 <specialità>» corta e in evidenza (campo `sp`, da `research_notes/ristoranti/specialita-9-12.json`, aiutante A) e il tipo scritto a parole, non solo l'emoji.
+3. «😋 Da assaggiare a Parigi»: le cose tipiche (come le bancarelle di Napoli) → 1–3 posti della lista, aperti domenica 13, vicini al giro; tocco → scheda.
+4. Controllo su Reddit, forum e recensori di viaggio 2025–2026 dei 55 posti «di strada» e «dolci» (ancora aperti? hype o buoni davvero?) e posti tipici che mancano (aiutante B, `research_notes/ristoranti/reddit-9-12.json`).
+5. «🛍️ Per voi due»: negozi imperdibili aperti domenica 13 vicino al giro: videogiochi, anime/manga, Harry Potter, Disney/Pixar, Stranger Things, chitarre/rock (aiutante C, `research_notes/negozi/negozi-9-12.json`); Disney e Pixar anche al Disney Village nei giorni di Disney.
+6. Filtri: per tipo (già), più «😋 Sfiziosità» (dolci + di strada) e «☕ Colazione».
+Già deciso, non rifare: la ricerca dei 168 posti del 9/12 (C35) con aperture di domenica 13.
+
+## Parole di Mario (9/12 ~10:30, Controllo 36) — intere in `docs/MESSAGGI-MARIO-PARALLELA.md`
+> metti poi una piccola sezione, magari … in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella … Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate … almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire … 2 magliette in più per dormire, più il pigiama … magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi … i power bank … controlla nelle app Gold Standard per fare la valigia e implementiamola.
+
+## Specifica «🧳 Valigia» (v57, da fare nella Controllo 37)
+- Tasto piccolo e discreto (non in primo piano): in Info, dentro o accanto a «Prima di partire»; apre un pannello.
+- Quantità dai giorni del viaggio (13→17: 5 giorni, 4 notti) + scorta, mai contate al giusto: mutande e calze giorni + 2 (scarpe bagnate, imprevisti), magliette giorni + 1, 2 magliette per dormire + pigiama, maglioni (Mario: «forse 5»), giubbotto, berretto, sciarpa, guanti, scarpe impermeabili già usate.
+- Gruppi come le app migliori (PackPoint, Packr, PackPal: ricerca aggiornata prima): vestiti, notte, igiene (liquidi ≤100 ml in busta da 1 l in cabina), elettronica (power bank in cabina mai in stiva, caricatori, cavi; prese francesi tipo E: le spine italiane piccole entrano, la tripolare grande no), documenti (carta d'identità, carte d'imbarco Volotea, biglietti Disney sul telefono), farmaci, «zainetto per Parigi» della domenica (power bank, ombrello, guanti, acqua, fazzoletti).
+- Spunta su ogni voce, conteggio «12 su 30 pronti», «Azzera»; salvataggio solo su quel telefono (ognuno il suo, try/catch), funziona senza rete.
+- Vincolo: Volotea tariffa base = solo borsa 40×30×20 sotto il sedile; trolley 55×40×25 solo con imbarco prioritario (`research_notes/…/giovedi_17_orly_verifica.md`). DOMANDA 2 a Mario: che bagaglio avete? La lista cambia (con la sola borsa: meno maglioni, strati addosso in aereo).
+
+## Parole di Mario (9/12 ~10:20, Controllo 36)
+> vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
+
+Scelte: DOMANDA 2 = consiglio (trolley da cabina + nota borsa); v57 pubblicata senza attesa delle foto; tocco Disney solo con richiami originali (niente immagini dei personaggi sul sito pubblico).
+
+## Parole di Mario (9/12 ~10:25, Controllo 36)
+> Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
+
+Nota: il sito è pubblico (GitHub Pages): prima di immagini Disney/Warner, domanda a Mario (consegne Controllo 37, passo 3b).
+
+## Parole di Mario (9/12 ~11:05, Controllo 37)
+> non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.
+
+Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata (Torre Eiffel dorata davanti, castello da fiaba dietro, luna e stelle, blu notte della guida; niente marchi Disney); nome nuovo deciso da me (Mario: «inventati qualcosa»), cambiabile in un minuto; pubblicata nella v57.
