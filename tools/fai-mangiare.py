@@ -13,6 +13,9 @@ RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(RADICE, 'research_notes', 'ristoranti')
 PAGINA = os.path.join(RADICE, 'dicembre', 'parigi-disney-natale.html')
 INIZIO, FINE = '/*MANGIARE-INIZIO*/', '/*MANGIARE-FINE*/'
+# specialità corta sotto il nome (Mario 9/12 10:09: «nella scheda prima di entrare qual è la loro specialità»)
+_SP = os.path.join(DIR, 'specialita-9-12.json')
+SPEC = json.load(open(_SP, encoding='utf-8'))['specialita'] if os.path.exists(_SP) else {}
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 
 
@@ -97,6 +100,8 @@ def leggi():
                 v = r.get('aperto_' + g, x.get('aperto_' + g))
                 if v is not None:
                     rec[g] = 1 if v else 0
+            if SPEC.get(x.get('nome')):
+                rec['sp'] = corto(SPEC[x.get('nome')], 44)
             out.append(rec)
     return out
 
