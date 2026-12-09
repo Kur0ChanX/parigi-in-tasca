@@ -1,11 +1,15 @@
-# Ultima risposta di Claude (10/12/2026 00:13 ora italiana)
+# Ultima risposta di Claude (10/12/2026 00:22 ora italiana)
 
-Ho capito: icona 1 (Lumière) e pubblica. Poi: fiocchi e facce di Jack si vedevano attraverso le schede e confondevano.
+Ho capito: rispondi «oro» alla DOMANDA 2, quindi i titoli delle tappe restano color oro.
 🧠 Opus · Medio
 
 ───
-✅ **FATTO**
-- **La v60 è online.** Il sito risponde «60» e c'è già l'icona nuova. Dentro ci sono:
-  - **Icona Lumière:** il candelabro della Bella e la Bestia, sul blu della notte. È anche nell'anteprima del link (l'immagine che appare quando mandi il link).
-  - **Tappe:** l'icona sta in riga col titolo.
-  - **Schede piene:** prima erano un po' trasparenti, adesso no. Fiocchi e facce di Jack si vedono solo negli spazi fra le schede, non più attraverso. Ho …
+✅ FATTO
+- La DOMANDA 2 è chiusa e l'ho tolta dalla lista delle cose che aspettano te. Nella v60 i titoli sono già oro, quindi non c'è niente da cambiare nella pagina.
+- Ho segnato la tua scelta fra le cose già decise, così nessuna chat te la richiede. Tutto è salvato su GitHub.
+
+───
+👉 DA FARE TU
+A cosa serve: capire se fiocchi di neve e facce di Jack restano o se li tolgo.
+1. Apri la v60 sul telefono: https://kur0chanx.github.io/parigi-in-tasca/dicembre/
+2. Scrivimi «va bene» oppure …
