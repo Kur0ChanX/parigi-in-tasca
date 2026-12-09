@@ -2,21 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 19:57 · 01Rwcxc2rpkc
-No, non voglio che li aggiorni da solo, ma anche a spinta si possono aggiornare, magari in qualche modo gratuito che si possa aggiornare, possa controllare da solo. Non lo so, valuta tu. Questa è per la domanda 2. Domanda a 3 vanno bene, vanno bene.
-
-## 2026-11-23 20:08 · 01Rwcxc2rpkc
-No, sono pochissimi tocchi al mese. Boh, non conviene, secondo me. Al massimo ti farò fare io una ricerca su Claude qualche giorno prima o il giorno stesso della partenza.
-
-## 2026-11-24 11:31 · 01Rwcxc2rpkc
-salva per passaggio account
-
-## 2026-11-27 · 01Rwcxc2rpkc (sessione già chiusa, passato alla Controllo 30)
-Fai una comparazione accurata tra il 16 e il 23 recensioni ecc ecc leggile tutte airb&b e booking
-
-## 2026-11-27 · 01Rwcxc2rpkc (sessione già chiusa, passato alla Controllo 30)
-fallo tu scusa no?
-
 ## 2026-11-27 23:35 · 01Rwcxc7G3cY
 se vuoi me le leggo io le recensioni e faccio prima.....
 
