@@ -10,7 +10,6 @@
 
 ## 0. Aspetta Mario
 - 10/12 · 🟨 Controllo 42 · guarda la v60 sul telefono (/dicembre/, numerino «v60»; se c'è ancora v59: toccalo → «Aggiorna»): fiocchi e facce di Jack ora solo negli spazi fra le schede (schede piene) vanno bene o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
-- 09/12 · 🟨 Controllo 42 · DOMANDA 2 ⏭: titoli delle tappe bianchi come prima della v57 o oro come adesso? Scelte: 1 · bianchi · 2 · oro. Consiglio: 1 (vado col 1). 📌 Di cosa parliamo: i titoli delle tappe nei giorni (es. «Valigie all'appartamento»); l'oro era arrivato per sbaglio con la v57 e spostava l'icona di 3 px. Foto: `archivio/2026-12-09-icona-lumiere/v60-tappe-confronto.png` (C34)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
