@@ -21,3 +21,5 @@ Ritagliate e compresse con `scratchpad/ritaglia.py` (Pillow, WebP ≤ 55 KB), in
 - Sito ufficiale disneylandparis.com: coda d'attesa (queue-it) per i programmi → foto ufficiali prese dal Disney Parks Blog.
 - Wikimedia Commons: 429 (troppe richieste) → wiki Fandom.
 - Grand Palais de Glace (Harry Potter): solo locandine verticali e il logo della serie HBO → foto della Sala Grande.
+
+> **v59 (9/12, Controllo 40): queste 6 foto sono state tolte dalla pagina e dal repo** (Mario 9/12 19:22: «non mi piacciono foto così grandi… non le voglio proprio»). Restano qui solo come storia; i personaggi piccoli scontornati arriveranno con fonti nuove.
