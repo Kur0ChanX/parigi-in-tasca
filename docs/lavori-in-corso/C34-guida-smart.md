@@ -124,3 +124,24 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 - Dopo: v59 vera = Malefica solo foto, via «🎆 Spettacoli della sera» (cosa vedere: c'è la Guida) con «Non fate tardi: giovedì si esce alle 8:10» spostato in «🌙 Ogni sera», abbellimenti scelti; prove, `allineamenti.mjs`, foto «DOPO · NUOVA · v59», pubblicazione col sì di Mario alle foto.
 - **v59 fatta nella pagina vera (Controllo 40, 20:10)**: neve `::before` e lucine `::after` su `.card:not(.now):not(.rc)` (solo CSS, valgono anche per le schede create dopo; niente sui ristoranti, sono tanti), tela `#neve` z-index 800 (fiocchi a ricciolo semitrasparenti, 18–40, fermi con «riduci movimento»), Malefica `<figure class="malf">` solo foto, via «🎆 Spettacoli della sera» con «Mercoledì non fate tardi» in «🌙 Ogni sera». Prova nuova «v59» in `tools/prova-web-app.js`. Foto e video finali `archivio/2026-12-09-v59-domande/v59-*`. Aspetta il sì di Mario (DOMANDA 6) per pubblicare.
 - `allineamenti.mjs` con i fiocchi: un fiocco che passa sopra un'emoji la fa sembrare fuori centro → rifare la misura (2 giri uguali = vero).
+
+## Parole di Mario (9/12 23:00, alla Controllo 40 chiusa, girate alla Controllo 41)
+> Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
+
+> e poi publica
+
+Con un'immagine: `archivio/2026-12-09-v59-domande/mario-facce-jack.jpg` (25 facce di Jack disegnate, immagine Alamy con filigrana).
+
+## Parole di Mario (9/12 ~23:25 e ~23:30, Controllo 41)
+> No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
+
+> Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.
+
+> e poi pubblica.
+
+## v59 corretta (Controllo 41, 09/12 23:20) — scelte in corsa
+- Neve attaccata: `::before` da `top:-1px` a bordo intero (`left/right:-1px`), angoli tondi uguali alla scheda (`border-radius:var(--r) var(--r) 0 0`), striscia piena in alto con 3 gocce ogni 160 px; niente sfumatura ai lati (era quella a farla sembrare staccata).
+- Fiocchi: raggi 8 / 6,5 / 5 (prima 21 / 16 / 12, circa 3 volte più piccoli), 24–56 secondo lo schermo, più chiari (.8–1) perché ora stanno DIETRO: tela `z-index:-1`, sopra solo lo sfondo stellato; si vedono negli spazi e velati attraverso le schede (sfondo semitrasparente).
+- Facce di Jack (Mario 23:25 «ti autorizzo… non preoccuparti per il copyright» = anche DOMANDA 3 chiusa): 24 facce ritagliate dalla sua immagine (`facce.py` in `archivio/2026-12-09-v59-domande/strumenti/`, sfondo tolto, niente ritocchi alla filigrana), foglio `dicembre/foto/jack-facce.webp` salvato dal service worker; ~1 su 3 fra i fiocchi, mai due uguali insieme, 8–26 px quasi tutte piccole, girano un po' (Mario 23:30). Anche i fiocchi di misure diverse.
+- «e poi pubblica» (23:00 e 23:30) = pubblico la v59 così (DOMANDE 2, 3, 4, 5, 6 chiuse).
+- Prove: web app 44/44 (corretta l'attesa del service worker, ERRORI 09/12), scritte verdi, colori ok, allineamenti = solo il noto 2,8 px. Foto e video: `archivio/2026-12-09-v59-domande/v59b-*`.

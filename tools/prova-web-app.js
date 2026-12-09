@@ -13,6 +13,9 @@ let falsi = 0;
 const ok = (n, v) => { if (!v) falsi++; console.log((v ? 'VERO  ' : 'FALSO ') + n); };
 const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 10000 }).catch(() => {});
 (async () => {
+  // ERRORI 09/12 (Controllo 41): `waitForFunction` con una funzione async non aspetta (la promessa vale «vero»)
+  { const cerca = 'waitForFunction(' + 'async'; const dove = fs.readdirSync(__dirname).filter((n) => /\.m?js$/.test(n) && fs.readFileSync(path.join(__dirname, n), 'utf8').includes(cerca));
+    ok('prove: nessuna attesa con funzione async (non aspetterebbe)', dove.length === 0); if (dove.length) console.log('  in:', dove.join(', ')); }
   await new Promise((r) => setTimeout(r, 800));
   const b = await chromium.launch({ executablePath: fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined });
   // Mario: ha già la guida di novembre, poi apre dicembre
@@ -22,7 +25,8 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   const nov = await p.title();
   await p.goto(B + 'dicembre/'); await sw(p);
   // la pagina può essere già comandata da quello di novembre (scope /): si aspetta che quello di dicembre sia attivo, poi si ricarica
-  await p.waitForFunction(async () => { const r = await navigator.serviceWorker.getRegistration('./'); return !!(r && r.active && r.active.state === 'activated' && r.active.scriptURL.endsWith('/dicembre/sw.js')); }, null, { timeout: 10000, polling: 200 }).catch(() => {});
+  // niente funzione async qui: Playwright 1.63 prende la promessa per «vero» e non aspetta (ERRORI 09/12, Controllo 41)
+  await p.waitForFunction(() => { navigator.serviceWorker.getRegistration('./').then((r) => { window.__swDic = !!(r && r.active && r.active.state === 'activated' && r.active.scriptURL.endsWith('/dicembre/sw.js')); }); return window.__swDic === true; }, null, { timeout: 10000, polling: 200 }).catch(() => {});
   await p.reload(); await p.waitForTimeout(1200);
   ok('dicembre: titolo giusto', (await p.title()) === 'Lumière · Parigi e Disneyland');
   await p.waitForFunction(() => navigator.serviceWorker.controller && navigator.serviceWorker.controller.scriptURL.endsWith('/dicembre/sw.js'), null, { timeout: 8000 }).catch(() => {}); // primo avvio lento (E del 21/11)
@@ -159,11 +163,12 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.goto(B + 'dicembre/?ora=2026-12-14T10:00#disney'); await qe.waitForTimeout(900);
   const v59a = await qe.evaluate(() => { const cv = document.getElementById('neve'); const k = document.querySelector('#disney .card'); const b = getComputedStyle(k, '::before'), a = getComputedStyle(k, '::after');
     const r = document.querySelector('.card.rc'), rb = r ? getComputedStyle(r, '::before').content : 'none'; const t = document.getElementById('disney').textContent;
-    return { cv: !!cv && cv.width > 0 && getComputedStyle(cv).pointerEvents === 'none' && +getComputedStyle(cv).zIndex < 900, img: cv ? cv.toDataURL() : '', neve: /svg/.test(b.backgroundImage) && b.top === '-7px', luci: /svg/.test(a.backgroundImage), rc: rb === 'none' || rb === 'normal',
+    return { cv: !!cv && cv.width > 0 && getComputedStyle(cv).pointerEvents === 'none' && +getComputedStyle(cv).zIndex < 0, img: cv ? cv.toDataURL() : '', neve: /svg/.test(b.backgroundImage) && b.top === '-1px' && b.left === '-1px' && b.borderTopLeftRadius === getComputedStyle(k).borderTopLeftRadius, luci: /svg/.test(a.backgroundImage), rc: rb === 'none' || rb === 'normal',
+      facce: performance.getEntriesByType('resource').some((e) => /foto\/jack-facce\.webp$/.test(e.name)) && document.getElementById('neve').width > 0,
       dis: !/Spettacoli della sera|Galerie/.test(t) && /Mercoledì non fate tardi/.test(t) && !!document.querySelector('#disney .malf img') }; });
   await qe.waitForTimeout(500);
   const v59b = await qe.evaluate(() => document.getElementById('neve').toDataURL());
-  ok('v59: neve sopra le schede e lucine sotto (non sui ristoranti), fiocchi che cadono sotto testata e barra senza bloccare i tocchi, Disney senza spettacoli né castello', v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b); if (!(v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b)) console.log({ ...v59a, img: v59a.img.length, cambia: v59a.img !== v59b });
+  ok('v59: neve attaccata al bordo delle schede e lucine sotto (non sui ristoranti), fiocchi e facce di Jack che cadono dietro le schede senza bloccare i tocchi, Disney senza spettacoli né castello', v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.facce && v59a.dis && v59a.img !== v59b); if (!(v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.facce && v59a.dis && v59a.img !== v59b)) console.log({ ...v59a, img: v59a.img.length, cambia: v59a.img !== v59b });
   await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);
