@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 11:53 · 01Rwcxc5ahDd
-si che ho cliccato nel video esce questo
-
 ## 2026-11-23 11:54 · 01Rwcxc5ahDd
 esl se clicco mi porta qui
 
@@ -132,3 +129,6 @@ metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio
 
 ## 2026-12-09 10:17 · 01Rwcxc5im9Y
 vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
+
+## 2026-12-09 10:18 · 01Rwcxc5im9Y
+Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
