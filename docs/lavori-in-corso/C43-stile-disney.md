@@ -8,5 +8,5 @@ Prima ancora: «i tasti di sotto non rispecchiano il template moderno».
 
 ## Scelte in corsa
 - Proposte 2 e 3 (icone a linea disegnate da me) scartate: Mario vuole immagini Disney vere, scontornate (come l'icona Lumière).
-- Proposta 4 «barra Disney»: Tockins (Adesso, l'orologio), Marie degli Aristogatti (Domenica, Parigi), Rémy chef (Mangiare), Topolino (Disney), Dumbo (Ritorno, si vola), Genio (Info, vi aiuta). Immagini da Disney Wiki (file in `archivio/2026-12-10-barra-in-basso/strumenti/icone.py`), orecchie d'oro di Topolino dietro la scelta. Foto: `archivio/2026-12-10-barra-in-basso/4-disney.png`. Aspetta DOMANDA 1.
+- Proposta 4 «barra Disney»: Tockins (Adesso, l'orologio), Marie degli Aristogatti (Domenica, Parigi), Rémy chef (Mangiare), Topolino (Disney), Dumbo (Ritorno, si vola), Genio (Info, vi aiuta). Immagini da Disney Wiki (file in `archivio/2026-12-10-barra-in-basso/strumenti/icone.py; icone in lavoro/icone/`), orecchie d'oro di Topolino dietro la scelta. Foto: `archivio/2026-12-10-barra-in-basso/4-disney.png`. Aspetta DOMANDA 1.
 - Copyright: già deciso da Mario (09/12 23:17, uso solo suo, pagina `noindex`).
