@@ -23,10 +23,14 @@
 > divisi per cibo esempio tradizionale francese, sushi, orientale , Carne, Pesce, aperitivo, dolci o golosità le migloori del posto assolutamente da non perdere.
 > preso da recensioni siti e forum di utenti ecc ecc che cercano posto non solo blasonati  ma anche nicchie ecc ricerca approfondita accurata con piccola review con voti e dove si trova magari mi manda a maps e the fork o tripadvisor o google ecc ecc ne voglio tanti di ristoranti in ordine di filtri anche aggiungi anche bancarelle o piccoli locali food con sfiziosità da non perdere ecc ecc
 
+> (9/12 ~09:05) con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+
 ## Specifica (9/12)
 - DOMANDA 1 = 1 (letto «11» come «1»): notte di Natale rifinita (schede di vetro, titoli grandi, piccole animazioni).
 - DOMANDA 2 = 1, 2, 3: conto alla rovescia del prossimo treno e barra della giornata in «Adesso»; schede «portafoglio» (volo, appartamento, biglietti) con copia/apri; meteo ora per ora con consiglio.
 - **Mangiare** (nuova scheda nella barra in basso): ristoranti per tipo (tradizionale francese, sushi e giapponese, orientale, carne, pesce, aperitivo, dolci e golosità, cibo di strada e bancarelle), filtri (tipo, aperto domenica 13, vicino a me, Parigi o vicino all'alloggio, nicchia), scheda corta con voti delle fonti (Google, TheFork, TripAdvisor: «non ufficiale»), perché andarci, piatto da non perdere, prezzo a testa, link a Maps/TheFork/TripAdvisor/sito. Tetto: niente stellati costosi (fino a ~70 € a testa; oltre, raro e segnato).
+- Tasto «📍 Dove sono» in Mangiare: carica la posizione, scrive la distanza (a piedi) di ogni locale, li ordina dal più vicino; ogni scheda ha «Portami» che apre Google Maps a piedi.
+- Ricerca 9/12: 5 aiutanti (orientale, aperitivo, dolci, cibo di strada, ricontrollo dei 56 + cene vicino a Val d'Europe) → `research_notes/ristoranti/cat-*.json` e `ricontrollo-9-12.json`; brief in scratchpad (fonti ufficiali per orari e prezzi, voti solo letti con link e data).
 - Base: i 56 locali già cercati il 23/11 (`research_notes/ristoranti/*.json`: tradizionale, carne, sushi, pesce): da ricontrollare prezzo e domenica; nuovi: orientale, aperitivo, dolci, cibo di strada.
 - Occhio critico: a Parigi si mangia davvero solo domenica 13 (pranzo e cena, molti locali chiusi la domenica: filtro «aperto domenica» in cima); lun–mer sera vicino all'alloggio (Val d'Europe, Montevrain). Il resto della lista serve per un altro viaggio o un cambio di piano.
 - Spostarsi e orientarsi (proposte a Mario, vado col consiglio): mappa del giro senza rete, «cosa leggere sul tabellone» per ogni treno, freccia verso la prossima tappa, bagni pubblici vicini (dati ufficiali della città), «mandami dove sei» su WhatsApp.
