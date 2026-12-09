@@ -10,10 +10,10 @@ CROP = {
     'domenica': ('30.img', (0.18, 0.0, 1.0, 0.68)),   # Marie (Gli Aristogatti): Parigi
     'mangiare': ('11.img', (0.12, 0.0, 0.60, 0.36)),  # Rémy chef (Ratatouille)
     'disney': ('9.img', (0.08, 0.0, 0.92, 0.52)),     # Topolino
-    'ritorno': ('22.img', (0.0, 0.0, 1.0, 1.0)),      # Dumbo: si vola a casa
+    'ritorno': ('40.img', (0.0, 0.0, 1.0, 1.0)),      # Dumbo: si vola a casa
     'info': ('1.img', (0.30, 0.0, 0.72, 0.62)),       # Genio (Aladdin): vi aiuta
 }
-LATO = 96
+LATO = 108
 icone = {}
 for k, (f, (a, b, c, d)) in CROP.items():
     im = Image.open(f'{SRC}/{f}').convert('RGBA')
@@ -22,9 +22,9 @@ for k, (f, (a, b, c, d)) in CROP.items():
     im = im.crop((int(x0 + a * w), int(y0 + b * h), int(x0 + c * w), int(y0 + d * h)))
     bb = im.getchannel('A').point(lambda v: 255 if v > 20 else 0).getbbox()
     im = im.crop(bb)
-    im.thumbnail((LATO, LATO), Image.LANCZOS)
-    q = Image.new('RGBA', (LATO, LATO), (0, 0, 0, 0))
-    q.paste(im, ((LATO - im.width) // 2, (LATO - im.height) // 2), im)
+    im.thumbnail((LATO * 4 // 3, LATO), Image.LANCZOS) if im.width > im.height * 1.2 else im.thumbnail((LATO, LATO), Image.LANCZOS)
+    im.thumbnail((LATO * 4 // 3, LATO), Image.LANCZOS) if im.width > im.height * 1.2 else None
+    q = im
     q.save(f'{OUT}/nav-{k}.webp', 'WEBP', quality=88, method=6)
     icone[k] = q
 if len(sys.argv) > 3:

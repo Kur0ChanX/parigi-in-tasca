@@ -4,7 +4,7 @@ const ICO = process.argv[3];
 const CSS = `nav.bar{background:linear-gradient(180deg,#1A2560,#111A44)!important;border:1px solid rgb(244 195 90 / .35)!important;border-radius:28px!important;box-shadow:0 10px 30px -8px rgb(0 0 0 / .7),0 0 0 3px rgb(244 195 90 / .07),inset 0 1px 0 rgb(255 255 255 / .08)!important;padding:5px 4px 4px!important}
 .bar a{position:relative;font:700 .66rem Figtree!important;color:#AEB6DA!important;padding:2px 0 3px!important;background:none!important}
 .bar a i{display:block;height:38px;position:relative}
-.bar a i img{position:relative;z-index:1;width:34px;height:34px;margin-top:3px;object-fit:contain;filter:drop-shadow(0 2px 2px rgb(0 0 0 / .45));opacity:.82;transition:transform .25s}
+.bar a i img{position:relative;z-index:1;width:48px;height:36px;margin-top:2px;object-fit:contain;filter:drop-shadow(0 2px 2px rgb(0 0 0 / .45));opacity:.82;transition:transform .25s}
 .bar a.on{color:var(--gold)!important}
 .bar a.on i img{opacity:1;transform:scale(1.14) translateY(-2px)}
 .bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-44%);
