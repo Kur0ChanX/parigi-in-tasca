@@ -1,4 +1,4 @@
-/* Parigi e Disney a Natale: la pagina si apre anche senza internet (metro, poco segnale, niente roaming).
+/* Lumière (Parigi e Disneyland, prima «Parigi e Disney a Natale»): la pagina si apre anche senza internet (metro, poco segnale, niente roaming).
    Prima prova la rete (pagina sempre aggiornata); se non risponde entro 4 secondi usa la copia salvata.
    Stesso metodo della guida di novembre, con un cassetto suo: le due pagine non si toccano. */
 const CASSETTO = 'parigi-natale-v1';

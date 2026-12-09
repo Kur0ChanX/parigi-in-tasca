@@ -78,3 +78,8 @@ Scelte: DOMANDA 2 = consiglio (trolley da cabina + nota borsa); v57 pubblicata s
 > Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
 
 Nota: il sito è pubblico (GitHub Pages): prima di immagini Disney/Warner, domanda a Mario (consegne Controllo 37, passo 3b).
+
+## Parole di Mario (9/12 ~11:05, Controllo 37)
+> non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.
+
+Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata (Torre Eiffel dorata davanti, castello da fiaba dietro, luna e stelle, blu notte della guida; niente marchi Disney); nome nuovo deciso da me (Mario: «inventati qualcosa»), cambiabile in un minuto; pubblicata nella v57.

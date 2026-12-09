@@ -24,7 +24,7 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   // la pagina può essere già comandata da quello di novembre (scope /): si aspetta che quello di dicembre sia attivo, poi si ricarica
   await p.waitForFunction(async () => { const r = await navigator.serviceWorker.getRegistration('./'); return !!(r && r.active && r.active.state === 'activated' && r.active.scriptURL.endsWith('/dicembre/sw.js')); }, null, { timeout: 10000, polling: 200 }).catch(() => {});
   await p.reload(); await p.waitForTimeout(1200);
-  ok('dicembre: titolo giusto', (await p.title()) === 'Parigi e Disney a Natale');
+  ok('dicembre: titolo giusto', (await p.title()) === 'Lumière · Parigi e Disneyland');
   await p.waitForFunction(() => navigator.serviceWorker.controller && navigator.serviceWorker.controller.scriptURL.endsWith('/dicembre/sw.js'), null, { timeout: 8000 }).catch(() => {}); // primo avvio lento (E del 21/11)
   { const c = await p.evaluate(() => (navigator.serviceWorker.controller || {}).scriptURL || 'nessuno'); ok('dicembre: service worker suo', c.endsWith('/dicembre/sw.js')); if (!c.endsWith('/dicembre/sw.js')) console.log('  comanda:', c, '· pagina:', p.url()); }
   const cassetti = await p.evaluate(async () => {
@@ -41,14 +41,14 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   ok('cassetto di novembre ha ancora novembre', cassetti['parigi-in-tasca-v1'] === nov);
   await ctx.setOffline(true);
   await p.goto(B); ok('senza rete: novembre apre novembre', (await p.title()) === nov);
-  await p.goto(B + 'dicembre/'); ok('senza rete: dicembre apre dicembre', (await p.title()) === 'Parigi e Disney a Natale');
+  await p.goto(B + 'dicembre/'); ok('senza rete: dicembre apre dicembre', (await p.title()) === 'Lumière · Parigi e Disneyland');
   ok('senza rete: la guida nuova si apre con «Adesso»', !!(await p.$('#nowCard .lbl')));
   await ctx.close();
   // L'amico: apre solo dicembre
   const c2 = await b.newContext({ viewport: { width: 390, height: 844 } }); const q = await c2.newPage();
   q.on('pageerror', (e) => { errs.push(e.message); console.log('ERRORE NELLA PAGINA: ' + e.message); });
   await q.goto(B + 'dicembre/'); await sw(q);
-  ok('amico: manifest letto', await q.evaluate(async () => (await (await fetch('manifest.webmanifest')).json()).name === 'Parigi e Disney a Natale'));
+  ok('amico: manifest letto', await q.evaluate(async () => (await (await fetch('manifest.webmanifest')).json()).name === 'Lumière · Parigi e Disneyland'));
   ok('amico: noindex', await q.evaluate(() => document.querySelector('meta[name=robots]').content.includes('noindex')));
   // Icone e anteprima del link (WhatsApp vuole og:title, og:description, og:url non vuoti e og:image assoluta sotto 600 KB)
   const icone = await q.evaluate(async () => {
