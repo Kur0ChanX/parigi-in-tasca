@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 09/12 · 🟨 Controllo 41 · guarda la v59 sul telefono (/dicembre/, numerino «v59»; se c'è ancora v58: toccalo → «Aggiorna»): neve sul bordo, fiocchi e facce di Jack vanno bene? (C34)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
