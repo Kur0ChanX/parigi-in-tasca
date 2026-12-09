@@ -1,14 +1,19 @@
-# Ultima risposta di Claude (09/12/2026 10:53 ora italiana)
+# Ultima risposta di Claude (09/12/2026 11:28 ora italiana)
 
-✅ FATTO
-- **La v57 è online.** Il sito vero risponde «versione 57» e il nome sul telefono è «Lumière»: l'ho controllato leggendo il sito.
-- Novità: icona e nome nuovi, «😋 Da assaggiare a Parigi», giudizi di chi c'è stato, «🛍️ Per voi due» (senza «per lui / per lei»), «🧳 Valigia» e il mercatino di Notre-Dame aperto domenica fino alle 21.
-- Le foto delle novità te le ho mandate prima.
+Ti ho mandato le 3 foto della v58. Non è ancora online: la pubblico appena le prove sulla versione finale sono verdi.
 
-───
-💡 PARERE
-Prossimo passo, la v58: il tocco Disney con le immagini. Aspetta la tua risposta alla DOMANDA 1 (che immagini usare). Ultima versione nuova: sabato 12, entro le 18.
+## Domande a Mario
 
-───
-👉 DA FARE TU
-A cosa serve: …
+❓ DOMANDE
+**DOMANDA 1**
+- 📌 **Di cosa parliamo:** le 3 foto qui sopra. Sono le copertine nuove e la scheda di Malefica.
+- **A cosa serve:** decidere se va bene la Malefica che ho messo io.
+- Scelte:
+  1. Va bene la Malefica del film, con Angelina Jolie.
+  2. Mettila del cartone, cioè dal film animato «La bella addormentata».
+- Il mio consiglio è 1. Intanto pubblico con quella; se scegli 2 la cambio in un minuto.
+
+⚠️ Aspettano te: 10
+- Controllo 38 · guarda le 3 foto della v58 e dimmi quale Malefica
+- Controllo 19 · ok a un controllo automatico che blocca le…
+- Controllo 13 · l'albero della …
