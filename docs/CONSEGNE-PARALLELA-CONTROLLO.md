@@ -1,16 +1,17 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
-## Stato (Controllo 35 `session_01Rwcxc5PJdHZ7UEmAGRrAkq`, 09/12 09:28 ora italiana, chiusa alla soglia; la apre la Controllo 35 con `create_session` (catena 2 di 8))
-- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc5PJdH/claude/parigi-ramo-definitivo.
-- **v55 online** (C33, PR 57, 09/12 08:25): verifica `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 55}`.
-- **v56 (C34) pronta nel ramo, NON online, aspetta l'ok di Mario** alle foto `archivio/2026-12-09-v56-1..4.png` e al video `archivio/2026-12-09-v56-video.mp4` (riga 🛑 in «Aspetta Mario»). Dentro `dicembre/parigi-disney-natale.html`: grafica rifinita (vetro, titoli grandi, barra che galleggia, aurora, neve), conto alla rovescia + barra della giornata in «Adesso», portafoglio (5 carte, `WAL`), meteo ora per ora Parigi/Disney con consiglio, scheda **🍽️ Mangiare** (168 posti, dati scritti da `python3 -I tools/fai-mangiare.py` fra `/*MANGIARE-INIZIO*/…/*MANGIARE-FINE*/` dalle ricerche in `research_notes/ristoranti/`), orientarsi (84 bagni ufficiali `BAGNI`, freccia/bussola, «Mandami dove sei», cartelli neri delle direzioni, «📥 Mappa senza rete»). Specifica e scelte: `docs/lavori-in-corso/C34-guida-smart.md`. **MANCA ancora la voce `{v:56,…}` in `VERSIONI`** (la pagina dice ancora v55): va scritta prima della PR, poi `fai-dicembre.py`.
-- Prove locali sull'ultimo codice: `prova-web-app.js` 45/46 (rossa solo «dicembre: service worker suo», instabile nota: rifarla da sola), `prova-scritte.js` 36/36 (6 schermate), allineamenti a posto (Adesso, Mangiare, Info a 390 px; copia di `allineamenti.mjs` in scratchpad con `node_modules` → `/opt/node-tools/node_modules`).
-- **Difetto trovato e corretto (ERRORI 09/12):** la mappa non si salvava senza rete (pezzi IGN opachi) → `crossOrigin:'anonymous'` + prova che conta i pezzi nel cassetto.
-- **Già deciso da Mario (non richiedere):** C34 DOMANDA 1 = 1 (notte di Natale rifinita), DOMANDA 2 = 1, 2, 3 (conto alla rovescia, portafoglio, meteo ora per ora); ristoranti per tipo con voti, link e «carica la posizione, distanza, Maps»; aiuti per orientarsi = col mio consiglio (nessun no).
-- **Da non rifare:** la ricerca dei ristoranti (5 file `cat-*.json` + `ricontrollo-9-12.json` del 9/12, brief in scratchpad); Marché des Enfants Rouges bruciato l'11–12/10/2026 (scartato); Context7 a quota finita questo mese (Open-Meteo provato con `curl`: più posti = lista JSON).
-- **Cosa preme a Mario adesso:** la guida nuova sul telefono prima di partire domenica 13; ultima versione nuova sabato 12 entro le 18.
+## Stato (Controllo 36 `session_01Rwcxc5im9YEjNBJDej9A8U`, 09/12 10:15 ora italiana, chiusa alla soglia; la apre la Controllo 36 con `create_session` (catena 3 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc5im9Y/claude/parigi-ramo-definitivo.
+- **v56 online** (PR 58, 09/12 09:51; Mario «si va bene», «e publica»): verifica `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 56}`. In più rispetto alle foto: strade a piedi vere (`tools/fai-strade.py`, dati `research_notes/strade/strade-a-piedi.json`, © OpenStreetMap, bordo scuro sotto i puntini) e «📥 Mappa senza rete» coi dati del telefono, anche in Info (circa 20 MB, misurati).
+- **v57 in corso nel ramo, NON online** (`VERSIONI` ancora a 56; specifica in `docs/lavori-in-corso/C34-guida-smart.md` «Specifica v57»). Già fatto e provato: mercatini Saint-Michel 11–22 e Saint-Germain 27/11–3/1 11–21 (mairie del 6°, letta con curl il 9/12); mattina di domenica +10 minuti (Mario «Ok, va bene come consiglio» = DOMANDA 1 = 1); specialità corta `sp` per tutti i 168 posti (`research_notes/ristoranti/specialita-9-12.json`, letta da `fai-mangiare.py`) in evidenza «🍴» sotto il nome, tipo scritto a parole; «😋 Sfiziosità» (dolci + di strada); filtro «☕ Colazione»; «🗣️ Frasi utili» (15, 🔊 voce del telefono) in Info. Prove: `prova-web-app.js` 42/43 (rossa solo «service worker suo», instabile nota); `prova-scritte.js` NON ancora rifatta.
+- **Aiutanti alla chiusura** (ricerche web, 9/12): B = Reddit, forum e recensori 2025–2026 sui 55 posti «di strada» e «dolci», lista «😋 Da assaggiare a Parigi», nuovi posti → `research_notes/ristoranti/reddit-9-12.json` e `cat-sfiziosita.json`; C = negozi per i loro gusti aperti domenica 13 → `research_notes/negozi/negozi-9-12.json`. Se un file manca su GitHub, la ricerca va rifatta (prompt nella sezione «Specifica v57»).
+- **Errore trovato e corretto (ERRORI 09/12):** avevo detto a Mario «3 camminate più lunghe, 13 minuti»: sbagliato (punto della mappa contro ingresso). DOMANDA 1 corretta e chiusa.
 
 ## Strade provate e scartate (perché; così la prossima non le rifà)
+- Minuti a piedi di OSRM confrontati col testo delle tappe: misurano da punto a punto della mappa, il testo da uscita o ingresso → non correggere i tempi del testo con quei numeri (ERRORI 09/12).
+- Parallel Search: limite gratuito finito il 9/12 → WebSearch/WebFetch degli aiutanti o `curl` sul sito ufficiale.
+- Nominatim (vie e punti): errore 629 con richieste ravvicinate → una ogni 2–3 secondi.
+- `allineamenti.mjs` dal repo: «Playwright non c'è» → copia in scratchpad con `node_modules` → `/opt/node-tools/node_modules` e pagina servita con `timeout 90 python3 -m http.server` (mai `kill`).
 - `delete_trigger`: fermato dal controllo dei permessi → `update_trigger enabled=false`.
 - Script Python in heredoc con `$$` dentro: fermato dal controllo della shell → script in un file (Write, scratchpad) e `python3 -I`.
 - Prova «dicembre: service worker suo»: rossa nei giri completi lunghi (4 volte su 6 il 9/12), verde rifatta da sola (ipotesi: computer carico): rifarla da sola prima di pubblicare.
@@ -19,46 +20,46 @@
 - Foto per Mario: le prove con `?ora=` fermano il conto alla rovescia (ora finta) e la posizione finta dà «precisione 0 m»: normale nelle foto.
 
 ## Prossimi passi
-1. Avvio normale; Mario ha già detto «si va bene» alle foto e al video della v56 (riga 🛑 tolta): passo 2 subito. In «⚠️ Aspettano te» poi «guarda la v55» e l'ora delle chiavi.
-2. Mario dice «1» (ok v56): scrivere `{v:56,d:'9/12',n:[…]}` in testa a `VERSIONI` (novità corte, ≤130 caratteri l'una: grafica e Adesso col conto alla rovescia; Mangiare con 168 posti e «Dove sono»; portafoglio, meteo ora per ora, bagni e mappa senza rete), `python3 -I tools/fai-dicembre.py`, prove (`fai-dicembre.py --controlla`, `fai-mangiare.py --controlla`, `node tools/prova-web-app.js`, `node tools/prova-scritte.js`, `controlla-colori.py`), skill `pr` (ramo-copia `versione-v56`, PR, squash), nastro, sito vero `versione.json` = 56.
-3. Mario chiede cambi: farli nella pagina, rifare prove, allineamenti e foto (script `foto3.js` in scratchpad, se c'è ancora: scritta verde «DOPO · NUOVA», 2x).
-4. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
-5. Mer 16/12 sera: sciopero ADP (17–20/12) confermato o tolto? (ricontrollo 9/12 in `research_notes/…/ricontrollo_7_dicembre.md`) → avviso in «Ritorno» e carta del volo.
-6. Dopo la v56, se c'è tempo prima di sabato 12 alle 18: strade a piedi vere sulla mappa del giro (ora linee dritte). Dopo sabato solo correzioni urgenti.
-8. Mario 9/12 «tu continua a migliorarla però con ricerche ecc»: dopo la v56, migliorie con ricerca aggiornata (skill `ricerca-aggiornata`, aiutanti se fanno guadagnare tempo), una versione per gruppo di pezzi provati, foto o video a Mario prima di ognuna, ultima nuova sabato 12 alle 18. Idee: strade a piedi vere sulla mappa; orari e novità dei mercatini 2026 ricontrollati; cosa vedere/assaggiare in ogni tappa; Disney: orari spettacoli del 14–16 dal sito ufficiale; frasi utili in francese pronunciate; ricontrollo dei voti più vecchi.
-7. Kit 57 (29/11) se Mario dice «1» alla DOMANDA 1 della Controllo 31.
+1. Avvio normale; in «⚠️ Aspettano te» prima la DOMANDA 2 (che bagaglio a mano hanno sul volo Volotea).
+2. Risultati degli aiutanti (file al punto «Aiutanti alla chiusura»): posti chiusi → fuori dalla lista (`ancora_aperto: false`, come fa già `ricontrollo-9-12.json` in `fai-mangiare.py`); «hype» o giudizio corto nella scheda se serve; «😋 Da assaggiare a Parigi» = riga di cose tipiche in cima a Mangiare (tocco → i posti); `cat-sfiziosita.json` entra da solo con `fai-mangiare.py`; negozi → «🛍️ Per voi due» in Domenica (scelta per interesse, orari di domenica 13, chiusi di domenica segnati, «Portami»), Disney e Pixar anche al Disney Village. Occhio critico: niente che allunghi la giornata, tutto vicino al giro.
+3. «🧳 Valigia» dietro un tasto piccolo (specifica in C34), con la risposta alla DOMANDA 2; senza risposta entro sera: lista per trolley da cabina con la nota della borsa 40×30×20.
+4. v57 finita: `{v:57,d:'…',n:[…]}` in testa a `VERSIONI` (novità ≤130 caratteri), `fai-dicembre.py`, prove complete (`fai-dicembre.py --controlla`, `fai-mangiare.py --controlla`, `fai-strade.py --controlla`, `prova-web-app.js`, `prova-scritte.js`, `controlla-colori.py`, allineamenti di Mangiare, Info e Domenica), foto con la scritta in alto a Mario (promessa «👁» in DA-FARE), poi `versione-v57` → PR → squash, nastro, notifica, sito vero = 57.
+5. Ultima versione nuova sabato 12 entro le 18; dopo solo correzioni urgenti.
+6. Mer 16/12 sera: sciopero ADP (17–20/12) confermato o tolto? (ricontrollo in `research_notes/…/ricontrollo_7_dicembre.md`) → avviso in «Ritorno» e carta del volo.
+7. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
+8. Kit 57 (29/11) se Mario dice «1» alla DOMANDA 1 della Controllo 31.
 
 ## Blocchi e rischi
 - Telefono di prova = imitazione (Playwright): bussola, condivisione e posizione vera si provano solo sul telefono di Mario. `docs/DA-FARE.md` vicino al tetto di 40 KB. Orari di spettacoli Disney, sciopero e voti dei ristoranti: fonti non ufficiali, segnate.
-- Pagina grande (~355 KB, quasi tutta la lista dei ristoranti): si salva una volta nel telefono; non scrivere a mano fra `/*MANGIARE-INIZIO*/` e `/*MANGIARE-FINE*/` (lo rifà `fai-mangiare.py`, la prova lo controlla).
+- Pagina grande (~376 KB, quasi tutta la lista dei ristoranti): si salva una volta nel telefono; non scrivere a mano fra `/*MANGIARE-INIZIO*/` e `/*MANGIARE-FINE*/` (lo rifà `fai-mangiare.py`, la prova lo controlla).
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-> tu continua a migliorarla però con ricerche ecc
+> metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
 
-(9/12 ~09:35, dopo l'handoff, subito dopo «si va bene» alla v56 → Controllo 36: pubblicare la v56, poi continuare a migliorare la guida con ricerche (C34 continua, Prossimi passi 6 e 8).)
+(9/12 ~10:30 → specifica «🧳 Valigia» in C34, DOMANDA 2 sul bagaglio in «Aspetta Mario»; da fare nella Controllo 37. Prima, 10:09: specialità, sfiziosità verificate su Reddit e forum, negozi per i loro gusti, «carta bianca» → v57 in corso. Controllo Da fare: 2 voci aggiunte o aggiornate (C34 v57 con valigia; DOMANDA 2).)
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 36
-la apre la Controllo 35 con `create_session` (catena 2 di 8). Scritto da Controllo 35 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 37
+la apre la Controllo 36 con `create_session` (catena 3 di 8). Scritto da Controllo 36 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 36 · v56 da pubblicare`
+Titolo: `🟩 🗼 Controllo 37 · v57 negozi`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 36 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 37 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 03:11 · [AVVIO] Sei la chat parallela Controllo 35 di Parigi in tasca, linea «Controllo»… → avvio; sciopero ADP ricontrollato (invariato)
-- 2026-12-09 08:21 · si va bene → ok alla foto della v55: online (PR 57)
-- 2026-12-09 08:24 · Poi falla diventare molto piú smart è utile prendi spunto da app famose gold sta… → C34 aperta (domande stile e funzioni)
-- 2026-12-09 08:56 · 11 domanda 2, 1 2 3 non ci sono funzioni piú utili per spostarsi o orientarsi? e… → C34: risposte 1 e 1-2-3, ricerca ristoranti (5 aiutanti), orientarsi
-- 2026-12-09 08:59 · con un tasto carica la posizione attuale e ti dice la distanza del posto e ti ma… → C34: «📍 Dove sono» in Mangiare
+- 2026-12-09 09:29 · [AVVIO] Sei la chat parallela Controllo 36 di Parigi in tasca, linea «Controllo»… → avvio; strade a piedi vere preparate (`tools/fai-strade.py`)
+- 2026-12-09 09:42 · fai scaricare la guida offline anche con i dati cell e fai una sezione per il fo… → v56: «📥 Mappa senza rete» coi dati, anche in Info (20 MB misurati); cibo già nella v56
+- 2026-12-09 09:43 · e publica con i migliori posti food e sfiziosità → v56 online (PR 58)
+- 2026-12-09 10:09 · Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro spe… → DOMANDA 1 = 1 (orari); v57 in corso: specialità, Sfiziosità, Colazione, frasi; aiutanti Reddit e negozi (C34 «Specifica v57»)
+- 2026-12-09 10:13 · metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio… → specifica «🧳 Valigia» in C34 e DOMANDA 2 (bagaglio): da fare nella Controllo 37
 
 Ultimo, intero:
-> con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+> metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
 
