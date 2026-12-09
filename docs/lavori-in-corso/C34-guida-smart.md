@@ -73,3 +73,8 @@ Già deciso, non rifare: la ricerca dei 168 posti del 9/12 (C35) con aperture di
 > vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
 
 Scelte: DOMANDA 2 = consiglio (trolley da cabina + nota borsa); v57 pubblicata senza attesa delle foto; tocco Disney solo con richiami originali (niente immagini dei personaggi sul sito pubblico).
+
+## Parole di Mario (9/12 ~10:25, Controllo 36)
+> Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
+
+Nota: il sito è pubblico (GitHub Pages): prima di immagini Disney/Warner, domanda a Mario (consegne Controllo 37, passo 3b).
