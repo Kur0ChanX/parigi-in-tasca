@@ -1,3 +1,5 @@
-# Ultima risposta di Claude (09/12/2026 08:28 ora italiana)
+# Ultima risposta di Claude (09/12/2026 09:35 ora italiana)
 
-Non c'è ancora un video: le animazioni e il conto alla rovescia delle domande non esistono ancora. Te li mostro in video appena li ho fatti.
+Ho passato il tuo «sì» alla chat nuova (Controllo 36): adesso mette online la v56.
+
+⚠️ **ATTENZIONE:** in questa chat 2 comandi hanno stampato testi enormi (il più grande 59 KB), e questo spreca risorse. La chat nuova legge i file a pezzi.
