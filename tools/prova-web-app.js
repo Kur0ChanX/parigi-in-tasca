@@ -173,6 +173,21 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.goto(B + 'dicembre/?ora=2026-12-13T08:00&tt=1#domenica'); await qe.waitForTimeout(700);
   const tt = await qe.evaluate(() => [...document.querySelectorAll('#domenica .tl summary')].map((s) => { const a = s.querySelector('.ic').getBoundingClientRect(), t = s.querySelector('.tt'), r = t.getBoundingClientRect(); return { d: Math.abs((a.top + a.height / 2) - (r.top + r.height / 2)), mb: getComputedStyle(t).marginBottom, h: a.height }; }).filter((x) => x.h));
   ok('tappe: icona e titolo sulla stessa riga (scarto < 1 px, titolo senza margine di «Da assaggiare»)', tt.length > 5 && tt.every((x) => x.d < 1 && x.mb === '0px')); if (!tt.every((x) => x.d < 1)) console.log(tt.slice(0, 3));
+  // v61 (Mario 10/12): niente neve attraverso tasti e barre. In ogni sezione: nessun elemento con sfondo semitrasparente che non stia su un antenato pieno (le scritte sulle foto, .chi, sono su un'immagine piena)
+  const v61 = [];
+  for (const z of ['adesso', 'domenica', 'mangiare', 'disney', 'ritorno', 'info']) {
+    await qe.goto(B + 'dicembre/?ora=2026-12-14T10:00&z=' + z + '#' + z); await qe.waitForTimeout(500);
+    v61.push(...await qe.evaluate((z) => { scrollTo(0, 300); document.querySelector('header.top').classList.add('sc');
+      const alfa = (s) => { const m = [...(s || '').matchAll(/rgba?\(([^)]*)\)/g)].map((x) => { const v = x[1].split(/[ ,\/]+/).filter(Boolean); return v.length > 3 ? parseFloat(v[3]) : 1; }); return m.length ? Math.min(...m) : -1; };
+      const pieno = (e) => { const c = getComputedStyle(e); return alfa(c.backgroundColor) >= 1 || (!c.backgroundImage.includes('url(') && alfa(c.backgroundImage) >= 1); };
+      const out = [];
+      for (const e of document.querySelectorAll('body *')) { const r = e.getBoundingClientRect(); if (r.width * r.height < 300 || e.closest('.chi,.vpan,[hidden]')) continue;
+        const sec = e.closest('section'); if (sec && sec.id !== z) continue; const c = getComputedStyle(e); if (c.display === 'none' || c.visibility === 'hidden') continue;
+        const a = Math.max(alfa(c.backgroundColor), alfa(c.backgroundImage)); if (a <= 0 || a >= 1) continue;
+        let x = e.parentElement, ok = false; while (x && x !== document.body) { if (pieno(x)) { ok = true; break; } x = x.parentElement; }
+        if (!ok) out.push(z + ': ' + e.tagName + '.' + e.className + ' «' + (e.textContent || '').trim().slice(0, 20) + '»'); }
+      return out; }, z)); }
+  ok('v61: tasti, barra in basso e barra in alto pieni (fiocchi e facce non si vedono attraverso)', v61.length === 0); if (v61.length) console.log(v61.slice(0, 8));
   await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);

@@ -6,7 +6,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 42 | session_01Rwcxc5de5SVG4bUsgXWvnY | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 43 | session_01Rwcxc5igh1UvsRPj6Hdy23 | — |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
@@ -40,3 +40,4 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 56 | Controllo 33 | v54 («📍 Più vicini», I24) da `versione-v54` (commit 2865122), unita 28/11 01:29 | — | 28/11 |
 | PR 59 | Controllo 37 | v57 «Lumière» da `versione-v57` (commit a95a1ec), unita 09/12 10:51 | — | 9/12 |
 | PR 60 | Controllo 38 | v58 «tocco Disney» da `versione-v58` (commit 3f9dbfb), unita 09/12 | — | 9/12 |
+| PR 62 | Controllo 42 | v60 (icona Lumière, tappe, schede piene) da `versione-v60` (commit 209d886), unita 10/12 | — | 10/12 |
