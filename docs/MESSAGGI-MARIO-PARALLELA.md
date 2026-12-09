@@ -115,6 +115,9 @@ E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini v
 ## 2026-12-09 19:28 · 01Rwcxc5UXeG
 mandami il link del programma
 
+## 2026-12-09 19:34 · 01Rwcxc5UXeG
+Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
+
 ## 2026-12-09 19:39 · 01Rwcxc4Xtmm
 Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
 
