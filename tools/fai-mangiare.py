@@ -83,6 +83,10 @@ def leggi():
                 'fe': corto(x.get('fermata'), 90), 'si': url(x.get('sito')), 'tf': url(x.get('thefork')),
                 'ta': url(x.get('tripadvisor')), 'mp': maps(x), 'pn': url(x.get('prenota')),
             }
+            PA = {'colazione': 'k', 'pranzo': 'p', 'merenda': 'm', 'aperitivo': 'a', 'cena': 'c'}
+            pa = ''.join(sorted({PA[x] for x in (x.get('pasti') or []) if x in PA}))
+            if pa:
+                rec['pa'] = pa
             for k, v in (('d13', d13), ('top', r.get('top', x.get('top'))), ('bb', x.get('best_buy')), ('ni', x.get('nicchia')),
                          ('o70', r.get('prezzo_oltre_70'))):
                 if v:
