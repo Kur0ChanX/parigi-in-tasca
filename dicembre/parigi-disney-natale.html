@@ -189,6 +189,25 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .ng .ngh b{display:block;font:800 1rem/1.25 "Bricolage Grotesque",sans-serif}.ng .ngh small{display:block;color:var(--mut);font-size:.84rem;margin-top:3px}
 .ng p{margin:.35em 0;font-size:.93rem}.ng .come{color:#9CCBFF;font-weight:700}.ng .btns{margin-top:6px}.ng .btn{min-height:40px;padding:.45em .8em;font-size:.88rem}
 .chi{display:inline-block;font:800 .74rem Figtree;padding:.12em .55em;border-radius:99px;background:#2B5B4E;color:#CFF5E6;margin-right:4px}.chi.lei{background:#5a2b5e;color:#F7D6FF}.chi.lui{background:#1f3b74;color:#D6E4FF}
+/* «🧳 Valigia» (C34, v57; Mario 9/12: «in un bottoncino… non la voglio in primo piano», quantità con scorta) */
+.pill{display:inline-flex;align-items:center;gap:.35em;margin-top:10px;min-height:38px;padding:0 .95em;border-radius:99px;border:1px solid var(--line);background:rgb(255 255 255 / .06);color:var(--tx);font:700 .86rem Figtree;cursor:pointer}
+.pill small{color:var(--gold2);font-weight:800}
+.vpan{position:fixed;inset:0;z-index:2000;background:rgb(5 10 30 / .74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:flex-end;justify-content:center}
+.vpan[hidden]{display:none}
+.vbox{background:var(--bg);width:100%;max-width:42rem;max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;border-radius:22px 22px 0 0;border:1px solid var(--line);border-bottom:0;padding:16px 16px calc(24px + var(--safe-b))}
+.vtop{display:flex;align-items:center;gap:10px;position:sticky;top:-16px;background:var(--bg);padding:6px 0 8px;margin-top:-6px;z-index:1}
+.vtop h2{flex:1;font-size:1.6rem;margin:0}
+.vbar{height:8px;border-radius:99px;background:rgb(255 255 255 / .1);overflow:hidden;margin:6px 0 12px}.vbar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.vnote{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:.9rem}.vnote p{margin:.3em 0}
+.vg{margin:18px 0 4px;font-size:1.05rem}
+.vi{display:flex;align-items:center;gap:6px;border-top:1px solid rgba(255,255,255,.08)}
+.vi label{flex:1;display:flex;gap:10px;align-items:flex-start;padding:9px 0;cursor:pointer;min-height:44px}
+.vi input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--gold)}
+.vi span{flex:1;font-size:.95rem}.vi small{display:block;color:var(--mut);font-size:.82rem;margin-top:1px}
+.vi.ok span{color:var(--mut);text-decoration:line-through;text-decoration-color:rgb(255 255 255 / .35)}
+.vq{display:inline-block;min-width:1.9em;color:var(--gold2)}
+.vdel{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
+.vadd{display:flex;gap:8px;margin:14px 0}.vadd input{flex:1;min-width:0;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 .95rem Figtree;padding:0 .8em}
 /* C34: MANGIARE */
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px 2px}
 .chips::-webkit-scrollbar{display:none}
@@ -250,6 +269,7 @@ nav.bar a.on i{animation:pop .35s ease}
  <div class="card" id="primaCard"><h3>✅ Prima di partire</h3>
   <ul class="check" id="prima"></ul>
   <p class="small muted">Le spunte restano su questo telefono.</p>
+  <button type="button" class="pill valApri">🧳 Cosa mettere in valigia<small class="valCnt"></small></button>
  </div>
 </section>
 
@@ -349,7 +369,7 @@ nav.bar a.on i{animation:pop .35s ease}
 
 <!-- ═══════════ INFO ═══════════ -->
 <section id="info" aria-labelledby="h-info">
- <div class="sec-h"><h2 id="h-info">Info utili</h2><p>Portafoglio, casa, biglietti, numeri.</p></div>
+ <div class="sec-h"><h2 id="h-info">Info utili</h2><p>Portafoglio, casa, biglietti, numeri.</p><button type="button" class="pill valApri">🧳 Valigia<small class="valCnt"></small></button></div>
  <div class="wal" id="wal" aria-label="Portafoglio: voli, casa, Disney, ticket"></div>
  <div class="card"><h3>🏡 La vostra casa</h3>
   <p><b>Appartamento di Philippe e Patricia</b><br>32 Rue de la Charbonnière, 77144 Montévrain</p>
@@ -404,6 +424,23 @@ nav.bar a.on i{animation:pop .35s ease}
  </div>
 </section>
 </main>
+
+<div class="vpan" id="valPan" role="dialog" aria-modal="true" aria-labelledby="valT" hidden>
+ <div class="vbox">
+  <div class="vtop"><h2 id="valT">🧳 Valigia</h2><button type="button" class="btn" id="valX">✕ Chiudi</button></div>
+  <p class="small muted" id="valCnt2" aria-live="polite"></p>
+  <div class="vbar" aria-hidden="true"><i id="valBar"></i></div>
+  <div class="vnote">
+   <p><b>5 giorni, 4 notti:</b> le quantità hanno già la scorta (un imprevisto, scarpe bagnate). In aereo indossate le cose più pesanti: giubbotto, maglione, scarpe.</p>
+   <p><b>Volotea:</b> il trolley 55×40×25 sale solo con l'imbarco prioritario; senza, solo la borsa 40×30×20 sotto il sedile, e il trolley al gate costa 65 € a testa per volo. Trolley e borsa insieme al massimo 10 kg <span class="bd ok">ufficiale</span>.</p>
+   <p class="small muted">Ognuno spunta sul suo telefono: le spunte restano qui, anche senza rete.</p>
+  </div>
+  <div id="valL"></div>
+  <form class="vadd" id="valAdd"><input id="valIn" maxlength="60" placeholder="Aggiungi una cosa vostra…" aria-label="Aggiungi una cosa alla valigia" autocomplete="off"><button type="submit" class="btn pri">➕ Aggiungi</button></form>
+  <button type="button" class="btn full" id="valReset">↺ Ricomincia: tutte da spuntare (per il ritorno)</button>
+  <p class="small muted" style="margin-top:12px">Liquidi: regola europea dell'<a href="https://www.enac.gov.it/passeggeri/cosa-portare-bordo/trasporto-di-lag-liquidi-aerosol-gel" target="_blank" rel="noopener">ENAC</a>. Bagaglio: <a href="https://www.volotea.com/it/bagaglio" target="_blank" rel="noopener">Volotea</a> (visto il 22/11/2026). Power bank: regole IATA riportate da Eurowings e Lufthansa per il 2026 <span class="bd nu">non ufficiale per Volotea</span>.</p>
+ </div>
+</div>
 
 <nav class="bar" aria-label="Schermate"><div class="wrap">
  <a href="#adesso" data-s="adesso"><i>⏱️</i>Adesso</a>
@@ -472,6 +509,16 @@ const NEG=[
  {ic:'⛸️',n:'Grand Palais de Glace · Harry Potter',chi:'lei',o:'14–19 e 20–02',u:1,q:'da fuori, o 2–3 ore',d:'Pattinaggio sotto la grande volta di vetro, quest\'anno a tema Harry Potter. 32–39 € a testa, solo online: costa e dura tanto, ma è bello anche da fuori.',a:'Grand Palais, 3 avenue du Général Eisenhower, 75008 Paris',si:'https://www.legrandpalaisdeglace.fr/'}
 ];
 const NEG_NO='<b>Non andateci:</b> Hard Rock Cafe Paris (chiuso per sempre dal 2024), Disney Store degli Champs-Élysées (chiuso dal 2023: per Disney e Pixar c\'è il Disney Village), negozi di chitarre di rue de Douai (chiusi domenica e lunedì), Retrogame Shop (chiuso la domenica). Maison Ghibli e Book-Off di Châtelet aprono alle 14 e alle 12: quando passate sono ancora chiusi. Negozi di Stranger Things: nessuno trovato a Parigi.';
+/* «🧳 Valigia»: [id, cosa, quantità, nota]. Quantità = giorni (5) + scorta, mai contate al giusto (Mario 9/12). */
+const VAL=[
+ {g:'👕 Vestiti',i:[['mut','Mutande','7','5 giorni + 2 di scorta'],['cal','Calze','7','5 + 2 di scorta; 2 paia calde per le sere a Disney'],['mag','Magliette','7','5 + 2 di scorta'],['mgl','Maglioni o felpe','4','+ quello addosso in aereo'],['pan','Pantaloni','2','+ quelli addosso'],['ter','Maglia e calzamaglia termica','2','Sere a Disney: 3–8 °C, spesso pioggia'],['giu','Giubbotto caldo e impermeabile','','Addosso in aereo'],['ber','Berretto, sciarpa e guanti','','Guanti che funzionano col telefono'],['sca','Scarpe impermeabili già usate','','Addosso: domenica sono 8–9 km a piedi'],['sc2','Secondo paio di scarpe comode','','Se le prime si bagnano']]},
+ {g:'🌙 Notte',i:[['pig','Pigiama','',''],['mgn','Magliette per dormire','2','Durano un paio di notti l\'una'],['cia','Ciabatte o calze da casa','','In casa c\'è una scala di legno']]},
+ {g:'🧴 Bagno',n:'In aereo i liquidi stanno in contenitori da 100 ml al massimo, tutti in una busta trasparente da 1 litro. In casa ci sono già shampoo, sapone, bagnoschiuma e phon.',i:[['bus','Busta trasparente da 1 litro','',''],['den','Spazzolino e dentifricio piccolo','',''],['deo','Deodorante','','Stick o spray da 100 ml al massimo'],['cre','Crema mani e burrocacao','','Col freddo servono'],['pet','Pettine, rasoio, trucchi','',''],['faz','Fazzoletti e salviette','',''],['asc','Asciugamani','2','Solo se i gestori non li danno: chiedetelo nel messaggio']]},
+ {g:'🔌 Elettronica',i:[['tel','Telefono e caricatore','',''],['pwb','Power bank carico e cavo','','Sempre nel bagaglio a mano, mai in stiva; al massimo 2 a testa fino a 100 Wh'],['ada','Adattatore per le prese','','Le spine italiane piccole entrano; la grande a tre poli no'],['cuf','Auricolari','',''],['cri','Caricatori dalle prese','','Il giorno del ritorno: ricontrollate le prese di casa']]},
+ {g:'🪪 Documenti e soldi',i:[['cid','Carta d\'identità valida per l\'estero','','O il passaporto'],['tes','Tessera sanitaria','','Vale come tessera europea'],['imb','Carte d\'imbarco Volotea sul telefono','',''],['dis','Biglietti Disney nell\'app','',''],['car','Carta di pagamento e pochi contanti','','Qualche casetta dei mercatini vuole contanti']]},
+ {g:'💊 Farmaci',i:[['far','I vostri farmaci','','Nel bagaglio a mano'],['ant','Antidolorifico e cerotti per le vesciche','',''],['sto','Qualcosa per lo stomaco','','']]},
+ {g:'🎒 Zainetto per Parigi e Disney',i:[['zai','Zainetto','','Domenica davanti a voi: borseggiatori'],['omb','Ombrello pieghevole o mantella','','Ai parchi la mantella è più comoda'],['acq','Borraccia','','Vuota ai controlli dell\'aeroporto'],['snk','Qualcosa da sgranocchiare','',''],['shp','Borsa pieghevole per gli acquisti','','']]}
+];
 /* giro corto: stanchi o pioggia */
 const DOM_CORTO=[...DOM.slice(0,6),
  {t:'11:35',ic:'⛪',ti:'Notre-Dame',s:'al coperto, 45 min',at:'nd',n:1,d:'Ingresso gratis. Presepe e albero sul sagrato.',legs:[['w','10 minuti a piedi da Châtelet; poi 4 minuti fino al mercatino.']],go:['ndm','nd','walking']},
@@ -503,7 +550,7 @@ const RIT=[
 const EAT={sg:[["L'Atelier Roulière",'carne','35–55 €','entrecôte o costata Angus per due; prima la zuppa di cipolle',[48.8516166,2.3336406]],["Brasserie des Prés",'tradizionale','25–35 €','zuppa di cipolle, salsiccia e purè, Paris-Brest',[48.852943,2.339199]],["L'Avant Comptoir de la Mer",'pesce','25–40 €','ostriche, crocchette di merluzzo; niente prenotazioni',[48.8520991,2.3387941]],["Takuto",'sushi','35–55 €','hand roll: «Kaito maki» e «Toro Taku»',[48.8541356,2.3370418]]],
  ve:[["L'Emphase",'tradizionale','circa 25 €','entrecôte al pepe; bistrot caldo',[48.858096,2.771213]],["Sushibar by Goma",'sushi','30–45 €','chirashi, sushi di toro',[48.857688,2.771704]],["Le George",'carne','circa 33 €','côte de bœuf; in hotel davanti alla stazione',[48.8555749,2.7753751]],["Brasserie Rosalie",'pesce','circa 30 €','ostriche, plateau; al Disney Village',[48.8692126,2.7861054]]]};
 const PRIMA=[['app','Scaricate l\'app Île-de-France Mobilités','Ognuno sul suo telefono: lì comprate i ticket.'],['msg','Scrivete ai gestori l\'ora delle valigie','Domenica 10:00–10:30: il messaggio pronto è in Info.'],['imb','Carte d\'imbarco Volotea sul telefono','Andata 6:05 da Olbia, ritorno 12:45 da Orly.'],['bag','Bagaglio a mano giusto','Tariffa base: solo una borsa 40×30×20. Il trolley serve l\'imbarco prioritario (al gate 65 €).'],['off','Scaricate la guida per usarla senza rete','Apritela una volta e toccate «📥 Mappa senza rete» (in Info o in Domenica): va bene il wifi o i dati del telefono, circa 20 MB.'],['scarpe','Scarpe impermeabili già usate, guanti, ombrello','Domenica sono 8–9 km a piedi.']];
-const MSG=`Bonjour Philippe et Patricia,\nNous sommes deux adultes, du 13 au 17 décembre. Comme convenu, nous arriverons le dimanche 13 décembre vers 10h00–10h30 pour déposer nos valises et récupérer les clés : merci beaucoup ! Ensuite nous passerons la journée à Paris et nous rentrerons le soir, vers 21h30.\nPourriez-vous aussi nous confirmer s'il y a un four, et si l'appartement est bien chauffé en décembre ?\nLe jeudi 17, nous partons vers 8h10 : comment vous rendre les clés ?\nMerci beaucoup et à bientôt !`;
+const MSG=`Bonjour Philippe et Patricia,\nNous sommes deux adultes, du 13 au 17 décembre. Comme convenu, nous arriverons le dimanche 13 décembre vers 10h00–10h30 pour déposer nos valises et récupérer les clés : merci beaucoup ! Ensuite nous passerons la journée à Paris et nous rentrerons le soir, vers 21h30.\nPourriez-vous aussi nous confirmer s'il y a un four, si l'appartement est bien chauffé en décembre et si les serviettes de bain sont fournies ?\nLe jeudi 17, nous partons vers 8h10 : comment vous rendre les clés ?\nMerci beaucoup et à bientôt !`;
 const GIORNI=[['2026-12-13','Dom','13','🎄','domenica'],['2026-12-14','Lun','14','🏰','disney'],['2026-12-15','Mar','15','🏰','disney'],['2026-12-16','Mer','16','🏰','disney'],['2026-12-17','Gio','17','✈️','ritorno']];
 
 /* ═══════════ ORA DI PARIGI ═══════════
@@ -764,6 +811,24 @@ $('#eatLoc').onclick=()=>{const b=$('#eatLoc');if(!('geolocation' in navigator))
  b.textContent='📡 Cerco…';navigator.geolocation.getCurrentPosition(p=>{eat.me=[p.coords.latitude,p.coords.longitude];eat.ord='d';$('#eatOrd').value='d';b.textContent='📍 Aggiorna posizione';eat.tanti=20;disegnaEat()},
   e=>{b.textContent='📍 Dove sono';$('#eatInfo').textContent=e.code===1?'Posizione non consentita: impostazioni del browser → Posizione → Consenti per questo sito.':'Posizione non trovata: riprovate all\'aperto.'},{enableHighAccuracy:true,maximumAge:60000,timeout:15000})};
 disegnaEat();
+/* «🧳 Valigia» */
+(()=>{const K='pdn-valigia',esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ let v={ok:{},mie:[]};try{const x=JSON.parse(localStorage.getItem(K)||'null');if(x&&typeof x==='object')v={ok:x.ok||{},mie:Array.isArray(x.mie)?x.mie:[]}}catch(e){}
+ const salva=()=>{try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}};
+ const ids=()=>[...VAL.flatMap(g=>g.i.map(x=>x[0])),...v.mie.map(x=>x.id)];
+ const riga=(id,t,q,n,mia)=>`<div class="vi${v.ok[id]?' ok':''}"><label><input type="checkbox" data-id="${id}"${v.ok[id]?' checked':''}><span>${q?`<b class="vq">${q}</b>`:''}${t}${n?`<small>${n}</small>`:''}</span></label>${mia?`<button type="button" class="vdel" data-del="${id}" aria-label="Togli ${t}">✕</button>`:''}</div>`;
+ const conta=()=>{const t=ids(),f=t.filter(i=>v.ok[i]).length;$$('.valCnt').forEach(e=>e.textContent=f?` ${f}/${t.length}`:'');
+  $('#valCnt2').textContent=f===t.length?`Tutto pronto: ${f} su ${t.length} ✅`:`${f} su ${t.length} pronti`;$('#valBar').style.width=(t.length?f/t.length*100:0)+'%'};
+ const disegna=()=>{$('#valL').innerHTML=VAL.map(g=>`<h3 class="vg">${g.g}</h3>${g.n?`<p class="small muted">${g.n}</p>`:''}${g.i.map(x=>riga(...x)).join('')}`).join('')+(v.mie.length?`<h3 class="vg">✍️ Le vostre</h3>${v.mie.map(x=>riga(x.id,esc(x.t),'','',1)).join('')}`:'');conta()};
+ let prima=null;const apri=()=>{prima=document.activeElement;$('#valPan').hidden=false;document.body.style.overflow='hidden';$('#valX').focus()},
+  chiudi=()=>{$('#valPan').hidden=true;document.body.style.overflow='';if(prima&&prima.focus)prima.focus()};
+ $$('.valApri').forEach(b=>b.onclick=apri);$('#valX').onclick=chiudi;
+ $('#valPan').onclick=e=>{if(e.target.id==='valPan')chiudi()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#valPan').hidden)chiudi()});
+ $('#valL').onchange=e=>{const i=e.target.dataset.id;if(!i)return;if(e.target.checked)v.ok[i]=1;else delete v.ok[i];e.target.closest('.vi').classList.toggle('ok',e.target.checked);salva();conta()};
+ $('#valL').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;const i=b.dataset.del;v.mie=v.mie.filter(x=>x.id!==i);delete v.ok[i];salva();disegna()};
+ $('#valAdd').onsubmit=e=>{e.preventDefault();const t=$('#valIn').value.trim().slice(0,60);if(!t)return;v.mie.push({id:'m'+Date.now().toString(36),t});$('#valIn').value='';salva();disegna()};
+ $('#valReset').onclick=()=>{if(!confirm('Tolgo tutte le spunte? Le cose aggiunte da voi restano nella lista.'))return;v.ok={};salva();disegna()};
+ disegna()})();
 /* «🛍️ Per voi due» */
 (()=>{const q=NEG.filter(x=>x.n);$('#negSub').textContent=`${q.length} negozi aperti domenica, lungo il giro: Pokémon, manga, Ghibli, Harry Potter, Super Mario`;
  const vai=a=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(a)+'&travelmode=walking',cerca=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a);
