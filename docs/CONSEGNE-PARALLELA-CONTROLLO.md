@@ -1,5 +1,9 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
+## Stato (Controllo 36 `session_01Rwcxc5im9YEjNBJDej9A8U`, 09/12 10:15 ora italiana, chiusa alla soglia; la apre la Controllo 36 con `create_session` (catena 3 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc5im9Y/claude/parigi-ramo-definitivo.
+- (qui le righe di giudizio della Controllo 36: fatto, provato, dove si verifica)
+
 ## Stato (Controllo 35 `session_01Rwcxc5PJdHZ7UEmAGRrAkq`, 09/12 09:28 ora italiana, chiusa alla soglia; la apre la Controllo 35 con `create_session` (catena 2 di 8))
 - Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc5PJdH/claude/parigi-ramo-definitivo.
 - **v55 online** (C33, PR 57, 09/12 08:25): verifica `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 55}`.
@@ -41,24 +45,24 @@
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 36
-la apre la Controllo 35 con `create_session` (catena 2 di 8). Scritto da Controllo 35 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 37
+la apre la Controllo 36 con `create_session` (catena 3 di 8). Scritto da Controllo 36 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 36 · v56 da pubblicare`
+Titolo: `🟩 🗼 Controllo 37 · v57 negozi e`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 36 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 37 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 03:11 · [AVVIO] Sei la chat parallela Controllo 35 di Parigi in tasca, linea «Controllo»… → avvio; sciopero ADP ricontrollato (invariato)
-- 2026-12-09 08:21 · si va bene → ok alla foto della v55: online (PR 57)
-- 2026-12-09 08:24 · Poi falla diventare molto piú smart è utile prendi spunto da app famose gold sta… → C34 aperta (domande stile e funzioni)
-- 2026-12-09 08:56 · 11 domanda 2, 1 2 3 non ci sono funzioni piú utili per spostarsi o orientarsi? e… → C34: risposte 1 e 1-2-3, ricerca ristoranti (5 aiutanti), orientarsi
-- 2026-12-09 08:59 · con un tasto carica la posizione attuale e ti dice la distanza del posto e ti ma… → C34: «📍 Dove sono» in Mangiare
+- 2026-12-09 09:29 · [AVVIO] Sei la chat parallela Controllo 36 di Parigi in tasca, linea «Controllo»… → 
+- 2026-12-09 09:42 · fai scaricare la guida offline anche con i dati cell e fai una sezione per il fo… → 
+- 2026-12-09 09:43 · e publica con i migliori posti food e sfiziosità → 
+- 2026-12-09 10:09 · Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro spe… → 
+- 2026-12-09 10:13 · metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio… → 
 
 Ultimo, intero:
-> con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+> metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
 
