@@ -8,7 +8,7 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 CROP = {
     'adesso': ('3.img', (0.05, 0.0, 0.95, 0.58)),     # Tockins (La Bella e la Bestia): l'orologio
     'domenica': ('30.img', (0.18, 0.0, 1.0, 0.68)),   # Marie (Gli Aristogatti): Parigi
-    'mangiare': ('11.img', (0.12, 0.0, 0.60, 0.36)),  # Rémy chef (Ratatouille)
+    'mangiare': ('41.img', (0.18, 0.12, 0.98, 0.58)),  # Rémy chef (Ratatouille)
     'disney': ('9.img', (0.08, 0.0, 0.92, 0.52)),     # Topolino
     'ritorno': ('40.img', (0.0, 0.0, 1.0, 1.0)),      # Dumbo: si vola a casa
     'info': ('1.img', (0.30, 0.0, 0.72, 0.62)),       # Genio (Aladdin): vi aiuta
