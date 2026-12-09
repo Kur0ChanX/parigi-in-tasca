@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 12:14 · 01Rwcxc5ahDd
-ora continua a migliorare l'applicazione con cose utili per me, per informazioni, insomma, valutiamoli insieme alle tue idee, io le approvo o no. Poi controlla se va tutto bene, se ci sono buchi, se ci sono mancanze, se è possibile migliorare alcune parti, se ci siamo dimenticati qualcosa, insomma, se vogliamo aggiungere qualcos'altro di intelligente, di smart, geniale, insomma, dammi delle idee,
-
 ## 2026-11-23 14:42 · 01Rwcxc557ju
 si applica kit
 
@@ -132,3 +129,6 @@ No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare 
 
 ## 2026-12-09 19:22 · 01Rwcxc5UXeG
 No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
+
+## 2026-12-09 19:22 · 01Rwcxc5UXeG
+Domanda 2, vai su 1, sì.
