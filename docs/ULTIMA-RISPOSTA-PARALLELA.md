@@ -1,12 +1,16 @@
-# Ultima risposta di Claude (02/12/2026 10:17 ora italiana)
+# Ultima risposta di Claude (09/12/2026 03:01 ora italiana)
 
 ✅ FATTO
-- Sono usciti gli orari ufficiali della RER A per il periodo 13–24/12. Li ho confrontati uno per uno con quelli scritti nella pagina: **sono uguali**.
-- Domenica 13, da Gare de Lyon: treni alle 21:08 e alle 21:23, a Val d'Europe alle 21:43 e alle 21:59. Se li perdete: 21:38 (arrivo 22:13), oppure 22:08 (arrivo 22:43).
-- Giovedì 17, da Val d'Europe: treno delle 8:24, a Gare de Lyon alle 8:59. Ne passa uno ogni 5–6 minuti.
-- Quei giorni non sono segnati lavori sulla linea.
-- È tutto scritto e salvato su GitHub.
+- **Guida nuova, prima stesura**: è nella foto qui sopra. È una prova di lavoro, sul telefono non c'è ancora.
+- **⏱️ Adesso**: guarda giorno e ora, poi vi dice cosa state facendo, la prossima tappa e fra quanto. Il pulsante «Portami lì» apre la strada su Google Maps.
+- **🎄 Domenica**: mappa con il giro dei mercatini che si disegna da solo, tappe numerate da 1 a 10. «▶ Guarda il giro» fa camminare un omino lungo il percorso. «📍 Dove sono» mostra il vostro punto blu e i minuti a piedi fino alla prossima tappa.
+- Sulla mappa anche la mattina (Orly → valigie → Parigi) e la sera (verso …
 
-───
-💡 PARERE
-- Nella pagina resta solo la scritta «da ricontrollare» …
+## Domande a Mario
+
+❓ DOMANDE
+**DOMANDA 1**: la guida nuova nella foto ti piace così?
+- 1 · sì, pubblicala
+- 2 · cambia qualcosa (dimmi cosa)
+
+Consiglio: **1**. Dopo la pubblicazione posso comunque continuare a migliorarla.
