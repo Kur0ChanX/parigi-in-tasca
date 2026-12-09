@@ -9,8 +9,8 @@
 ⏳ Dopo: C34 guida più smart e moderna (domande a Mario)
 
 ## 0. Aspetta Mario
-- 09/12 · ❓ · 🟩 Controllo 35 · C34 guida più smart e moderna: DOMANDA 1 stile grafico (1 · notte di Natale rifinita · 2 · chiara · 3 · segue il telefono; consiglio 1) e DOMANDA 2 cosa aggiungere (numeri 1–6; consiglio 1, 2, 3, 4). 📌 Di cosa parliamo: la guida di dicembre già online (v55); senza risposta non cambio l'aspetto.
-- 09/12 · 🟩 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
+- 09/12 · 🛑 · 🟨 Controllo 35 · C34 guida più smart e moderna: DOMANDA 1 stile grafico (1 · notte di Natale rifinita · 2 · chiara · 3 · segue il telefono; consiglio 1) e DOMANDA 2 cosa aggiungere (numeri 1–6; consiglio 1, 2, 3, 4). 📌 Di cosa parliamo: la guida di dicembre già online (v55); senza risposta non cambio l'aspetto.
+- 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
 - 28/11 · ❓ · 🟨 Controllo 31 · DOMANDA 1: applico il kit nuovo (Kit 56 del 27/11, Preferenze v40)? Scelte: 1 · sì · 2 · no. Consiglio: 1. 📌 Di cosa parliamo: è il pacchetto di regole e controlli automatici con cui lavoro, uguale in tutti i tuoi progetti; cambia 9 file di `.claude/` (avvio, controllo del kit, domande, piano, skill consegne, nuova-regola, domande, minuti) e la pulizia notturna delle scorte su GitHub; quei file si toccano solo col tuo ok scritto. L'app non cambia.
 - 28/11 · 🟨 Controllo 32 · guarda la v54 sul telefono (se c'è ancora «v53» o meno: numerino → «Aggiorna versione»): Piano, Giorni e Dormire dicono «Prenotato: n. 23»? In Giorni, Dom 13 dice «Meteo: … arrivano dal 29/11» e «Mangiare» è pieno anche dopo aver chiuso e riaperto? In «Mangiare» → «🏠 Vicino all'alloggio» c'è «dal n. 23 aggiungete circa 9 minuti»? Scrivi cosa vedi, anche «ok». 📌 Serve a chiudere le voci «👁» della v52 (C31) e della v53 e v54 (C32).
