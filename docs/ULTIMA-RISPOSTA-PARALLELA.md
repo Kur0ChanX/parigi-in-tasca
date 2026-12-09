@@ -1,11 +1,12 @@
-# Ultima risposta di Claude (29/11/2026 10:10 ora italiana)
+# Ultima risposta di Claude (02/12/2026 10:17 ora italiana)
 
 ✅ FATTO
-- Il sito ufficiale della RER A non ha ancora gli orari del 13 e del 17/12. Per ora arrivano fino al 6/12.
-- Ho guardato il calendario ufficiale dei lavori sulla linea. Dal 13 al 17/12 non ci sono lavori. Anche sulla tratta che usate voi (Gare de Lyon ↔ Val d'Europe e Disney) non ce n'è nessuno in tutto dicembre.
-- I treni scritti nella pagina restano quindi validi. Quando escono gli orari della settimana, li confronto uno per uno.
-- Ho messo una nuova **sveglia** per il 2/12 alle 10:13 per riprovare. È tutto scritto e salvato su GitHub.
+- Sono usciti gli orari ufficiali della RER A per il periodo 13–24/12. Li ho confrontati uno per uno con quelli scritti nella pagina: **sono uguali**.
+- Domenica 13, da Gare de Lyon: treni alle 21:08 e alle 21:23, a Val d'Europe alle 21:43 e alle 21:59. Se li perdete: 21:38 (arrivo 22:13), oppure 22:08 (arrivo 22:43).
+- Giovedì 17, da Val d'Europe: treno delle 8:24, a Gare de Lyon alle 8:59. Ne passa uno ogni 5–6 minuti.
+- Quei giorni non sono segnati lavori sulla linea.
+- È tutto scritto e salvato su GitHub.
 
 ───
 💡 PARERE
-- Il rischio più grande sarebbe …
+- Nella pagina resta solo la scritta «da ricontrollare» …

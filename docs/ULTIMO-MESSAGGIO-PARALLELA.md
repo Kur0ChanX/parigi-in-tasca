@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (28/11/2026 00:33 ora italiana)
+# Ultimo messaggio di Mario (09/12/2026 02:46 ora italiana)
 
-biglietti dei parchi presi a 505
+Allora, puoi aggiornare che il padrone dell'appartamento dove andiamo, insomma quello che abbiamo scelto, ci dà le chiavi per lasciare la valigia adesso non ricordo, alle 10 o alle 10:30. Quindi aggiorna tutto e penso che andremo con i mezzi per risparmiare un po' di soldi. Insomma, migliora l'app, falla proprio utile come la guida. Se vuoi riprendila in mano tutta, vai avanti da solo e rendila proprio smart, rendila molto chiara per il nostro viaggio. Anche quando siamo lì sappiamo, ci può dare delle informazioni utili senza che siano difficili da capire, che ci siano 30 miliardi di informazioni. Magari fammi vedere che la fai, magari qualche animazione di strade, di tragitti, percorsi, o magari dove siamo noi, o dove dobbiamo arrivare, insomma non lo so, però cose utili. Mi raccomando, vai avanti da solo, prendi in mano tutta la guida che ci serve come guida per quando viaggiamo, e vedi dove migliorarla, dove perfezionarla.
