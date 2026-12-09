@@ -9,8 +9,8 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
-- 09/12 · ❓ · 🟨 Controllo 39 · DOMANDA 1: guarda la v58 sul telefono (/dicembre/, numerino «v58»; foto in `archivio/2026-12-09-v58-foto/`): le foto ti piacciono? Malefica: 1 · quella del film (consiglio) · 2 · quella del cartone (C34)
-- 09/12 · ❓ · 🟨 Controllo 39 · DOMANDA 2: correggo la regola che unisce le scorte (`.claude/`, serve il tuo ok) perché non rimetta file vecchi? 1 · sì (consiglio) · 2 · no (ERRORI 09/12)
+- 09/12 · ❓ · 🟨 Controllo 39 · DOMANDA 1: 📌 Di cosa parliamo: la foto della scheda «🖤 Malefica e il castello» nella sezione Disney della guida di dicembre; va decisa entro sabato 12, ultima versione nuova. Guarda la v58 sul telefono (/dicembre/, numerino «v58»; foto in `archivio/2026-12-09-v58-foto/`): le foto ti piacciono? Malefica: 1 · quella del film (consiglio) · 2 · quella del cartone (C34)
+- 09/12 · ❓ · 🟨 Controllo 39 · DOMANDA 2: 📌 Di cosa parliamo: la regola che mette insieme le copie automatiche del lavoro; oggi ha rimesso due file vecchi. Correggo la regola che unisce le scorte (`.claude/`, serve il tuo ok) perché non rimetta file vecchi? 1 · sì (consiglio) · 2 · no (ERRORI 09/12)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
