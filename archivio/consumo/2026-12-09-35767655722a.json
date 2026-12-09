@@ -2,10 +2,10 @@
 "account": "cba507",
 "sessione": "35767655722a",
 "giorno": "2026-12-09",
-"turni": 1,
+"turni": 2,
 "peso": 168757,
 "uscita": 3715,
-"contesto_max": 98405,
+"contesto_max": 134654,
 "anomalie": [],
 "remota": "01Rwcxc5PJdH",
 "aiutanti": 0,
@@ -25,11 +25,19 @@
 },
 "costo": 0.6813,
 "blocchi": {
-"Stop 7 · Domanda a Mario poco chiara": 1
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 7 · Foto e video (E240, E247;": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": [
 "03:12 · Domanda a Mario poco chiara («❓ **DOMANDE** **DOMANDA 1** · Ti ho mandato la foto della gu», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+],
+"Stop 8 · Il turno finisce con una": [
+"08:28 · Il turno finisce con una domanda o un passo a mano per Mario: il messaggio ha una domanda decisiva (🛑): metti «🛑» nella sua riga di oggi in «## 0. Aspetta Mario» («- gg/mm · 🛑 · <segno giallo> <Nome> "
+],
+"Stop 7 · Foto e video (E240, E247;": [
+"08:28 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): la domanda parla di una cosa che si muove ma nel turno non hai mandato un video: fallo con `tests/e2e/vid"
 ]
 }
 }

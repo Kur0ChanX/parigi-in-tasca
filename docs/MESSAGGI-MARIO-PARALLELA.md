@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 02:13 · 01Rwcxc6J6cx
-No, guarda, cliccherà tantissime altre volte. Come che non l'hai visto? Ed è fastidioso. Cliccherà anche la renna, nightmare, insomma tutto quello che vola.
-
 ## 2026-11-23 08:48 · 01Rwcxc5Bet6
 11
 
@@ -127,3 +124,6 @@ Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezz
 
 ## 2026-12-09 08:21 · 01Rwcxc5PJdH
 si va bene
+
+## 2026-12-09 08:24 · 01Rwcxc5PJdH
+Poi falla diventare molto piú smart è utile prendi spunto da app famose gold standard e migliora la grafica falla moderna
