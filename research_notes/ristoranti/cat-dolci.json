@@ -1,0 +1,1668 @@
+[
+ {
+  "nome": "Angelina",
+  "zona": "Louvre / Tuileries",
+  "cucina": "dolci",
+  "sottotipo": "salon de thé storico (cioccolata calda)",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda"
+  ],
+  "aperto": "dom 13: 8–20 secondo la pagina del salone (salon-de-the.angelina-paris.fr), 8–19:30 secondo angelina-paris.fr: le due pagine ufficiali non coincidono, meglio arrivare entro le 19 · lun 14–mer 16: 8–19:30 (pagina del salone) oppure 7:30–19 (angelina-paris.fr) (visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "226 rue de Rivoli, 75001 Paris",
+  "lat": 48.8650778,
+  "lon": 2.3284104,
+  "fascia": "€€",
+  "prezzo": "15–25 € a testa per una merenda: Mont-Blanc 8,20 € (sito ufficiale); cioccolata calda «l'Africain» con panna 10,50 € (frmenus.com, 10/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 18988,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Angelina%2C+226+rue+de+Rivoli%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 11823,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d695078-Reviews-Angelina_Paris-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il salone Belle Époque del 1903 davanti alle Tuileries è famoso per la cioccolata calda densa «l'Africain» e per il Mont-Blanc ai marroni. Le recensioni lodano cioccolata e atmosfera, ma parlano di coda quasi sempre, prezzi alti e servizio a volte lento (TripAdvisor: qualità/prezzo 3,5).",
+  "assaggia": "Cioccolata calda «l'Africain» con panna + Mont-Blanc (meringa, panna, crema di marroni) 8,20 €",
+  "da_sapere": "Coda quasi sempre: meglio all'apertura o nel tardo pomeriggio. La boutique vende il Mont-Blanc da portare via. Accetta carte, ticket restaurant e contanti (pagina del salone). Sul giro: tra Louvre e Tuileries.",
+  "fermata": "Tuileries · metro 1, ~3 min a piedi (stima); anche Pyramides 7/14",
+  "sito": "https://www.angelina-paris.fr/adresses/paris-rivoli",
+  "menu": "https://www.angelina-paris.fr/nos-produits/mont-blanc",
+  "prenota": "non trovato: il sito non indica prenotazioni, si fa la coda",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Angelina%2C+226+rue+de+Rivoli%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d695078-Reviews-Angelina_Paris-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": true,
+  "fonti": [
+   "https://salon-de-the.angelina-paris.fr/fr/patisserie-salon-de-the/rue-de-rivoli-paris-1 (09/12/2026)",
+   "https://www.angelina-paris.fr/adresses/paris-rivoli (09/12/2026)",
+   "https://www.angelina-paris.fr/nos-produits/mont-blanc (09/12/2026)",
+   "https://frmenus.com/chocolat-chaud-paris-2026 (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d695078-Reviews-Angelina_Paris-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Angelina%2C+226+rue+de+Rivoli%2C+75001+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Pierre Hermé Bonaparte",
+  "zona": "Saint-Germain-des-Prés / Saint-Sulpice",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria d'autore (macaron)",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–19 · lun 14–mer 16: 10–20 (sito ufficiale pierreherme.com, visto 09/12/2026; Google uguale). Sul sito c'è ancora una nota «orari di fine anno» con date del 2025: non vale per il 2026.",
+  "aperto_dom13": true,
+  "indirizzo": "72 rue Bonaparte, 75006 Paris",
+  "lat": 48.8515389,
+  "lon": 2.332827,
+  "fascia": "€",
+  "prezzo": "5–15 € a testa: croissant Ispahan 4 € e bûche Ispahan individuale da 12 € (sito ufficiale); un macaron ~2,90 € (merveil-paris.com, 06/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 3247,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pierre+Herm%C3%A9+Bonaparte+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,4/5",
+    "recensioni": 2118,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d782873-Reviews-Pierre_Herme_Bonaparte-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "È la boutique storica di Pierre Hermé, il «Picasso della pasticceria»: i macaron e i dolci Ispahan (rosa, lampone, litchi) sono un classico mondiale. Le recensioni adorano i macaron; i difetti sono il prezzo (TripAdvisor qualità/prezzo 3,7) e la coda del sabato, fino a un'ora secondo Merveil Paris.",
+  "assaggia": "Ispahan (rosa-lampone-litchi): a dicembre la bûche Ispahan individuale da 12 €; oppure una scatola di macaron (Ispahan, Mogador)",
+  "da_sapere": "Solo da asporto, niente tavoli. Per sedersi: Café Pierre Hermé al 126 bd Saint-Germain (dom 9–19, sito ufficiale). Sul giro: 5 min a piedi dal pranzo a Saint-Germain.",
+  "fermata": "Saint-Sulpice · metro 4, ~3 min (stima); anche Mabillon 10",
+  "sito": "https://www.pierreherme.com/fr/nos-boutiques",
+  "menu": "https://www.pierreherme.com/fr/buches-noel.html",
+  "prenota": "non serve: vendita al banco (click & collect sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pierre+Herm%C3%A9+Bonaparte%2C+72+rue+Bonaparte%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d782873-Reviews-Pierre_Herme_Bonaparte-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": true,
+  "fonti": [
+   "https://www.pierreherme.com/fr/nos-boutiques (09/12/2026)",
+   "https://www.pierreherme.com/croissant-ispahan.html (09/12/2026)",
+   "https://www.pierreherme.com/fr/buches-noel/buche-ispahan-noel.html (09/12/2026)",
+   "https://www.merveil-paris.com/blog/meilleures-patisseries-paris-2026 (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d782873-Reviews-Pierre_Herme_Bonaparte-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Pierre+Herm%C3%A9+Bonaparte+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Odette",
+  "zona": "Saint-Michel / Quartiere Latino (davanti a Notre-Dame)",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria di choux (bignè alla crema)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–19:45 secondo il sito ufficiale (Google: 9–19:30) · lun 14–mer 16: stessi orari, tutti i giorni (sito ufficiale, visto 09/12/2026). Per stare tranquilli: tra le 10 e le 19:30.",
+  "aperto_dom13": true,
+  "indirizzo": "77 rue Galande, 75005 Paris",
+  "lat": 48.8520433,
+  "lon": 2.3465062,
+  "fascia": "€",
+  "prezzo": "~7,50 € a testa: scatola da 6 choux 14,90 € per 2 persone (sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 1733,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Odette%2C+77+rue+Galande%2C+75005+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 439,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4401740-Reviews-Odette_Paris-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Piccola casa del Seicento a due passi da Notre-Dame che fa solo choux alla crema, in 9 gusti. Le recensioni lodano i bignè e la vista su Notre-Dame dalla sala al primo piano; qualcuno li trova cari per quello che sono (TripAdvisor qualità/prezzo 3,9).",
+  "assaggia": "Scatola da 6 choux (vaniglia, caramello, pistacchio, praliné…) 14,90 €",
+  "da_sapere": "Tavolini fuori e sale ai piani con vista su Notre-Dame (scheda TripAdvisor gestita dal locale). Comodissima dopo il mercatino di Notre-Dame e prima di Saint-Michel. I choux si tengono 2 giorni in frigo.",
+  "fermata": "Saint-Michel · metro 4 / RER B-C, ~4 min (stima); anche Maubert-Mutualité 10",
+  "sito": "https://www.odette-paris.com/",
+  "menu": "https://www.odette-paris.com/fr/5boites-de-choux",
+  "prenota": "non serve: vendita al banco (click & collect sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Odette%2C+77+rue+Galande%2C+75005+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4401740-Reviews-Odette_Paris-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Un dolce simbolo a 30 secondi da Notre-Dame per meno di 8 € a testa, con Google 4,4 su oltre 1.700 recensioni.",
+  "top": false,
+  "fonti": [
+   "https://www.odette-paris.com/ (09/12/2026)",
+   "https://www.odette-paris.com/fr/5boites-de-choux (09/12/2026)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d4401740-Reviews-Odette_Paris-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Odette%2C+77+rue+Galande%2C+75005+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Maison Thevenin (Buci)",
+  "zona": "Saint-Germain-des-Prés (rue de Buci)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie-pasticceria (croissant premiato 2026)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 7–20 · lun 14–mer 16: 7–20 (sito ufficiale maisonthevenin.fr, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "6 rue de Buci, 75006 Paris",
+  "lat": 48.8538315,
+  "lon": 2.3378304,
+  "fascia": "€",
+  "prezzo": "prezzi non trovati su fonte ufficiale; boulangerie di quartiere, sotto 10 € a testa (stima)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,0/5",
+    "recensioni": 671,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Maison+Thevenin%2C+6+rue+de+Buci%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Terzo miglior croissant al burro del Grande Parigi 2026 (concorso del Syndicat des Boulangers, 12/05/2026) e flan nella top 10 del concorso 2025. Su Google il voto medio è 4,0: tanti citano croissant ed éclair, ma la media è più bassa delle altre boulangerie premiate.",
+  "assaggia": "Croissant au beurre (bronzo 2026) e flan pâtissier; a dicembre anche bûche (sito ufficiale, prezzi non letti)",
+  "da_sapere": "Solo asporto, qualche tavolino fuori (Google). Perfetta per la colazione sul giro di Saint-Germain; al mattino presto la scelta è migliore (stima).",
+  "fermata": "Odéon · metro 4/10 o Mabillon · metro 10, ~3 min (stazioni dal sito ufficiale; minuti stimati)",
+  "sito": "https://www.maisonthevenin.fr/nos-boutiques",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+Thevenin+%28Buci%29%2C+6+rue+de+Buci%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Croissant da podio ufficiale 2026 a prezzo da boulangerie di quartiere (prezzo esatto non letto: stima), aperta tutti i giorni dalle 7.",
+  "top": false,
+  "fonti": [
+   "https://www.maisonthevenin.fr/nos-boutiques (09/12/2026)",
+   "https://www.lebonbon.fr/paris/actu/meilleur-croissant-grand-paris-2e (09/12/2026, non ufficiale)",
+   "https://www.sortiraparis.com/actualites/a-paris/articles/275647-grand-paris-ou-se-trouve-le-meilleur-croissant-au-beurre-decouvrez-le-palmares-2026 (09/12/2026, non ufficiale)",
+   "https://www.lebonbon.fr/paris/actu/meilleurs-flans-paris-2025 (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Maison+Thevenin%2C+6+rue+de+Buci%2C+75006+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Mille et Un",
+  "zona": "Saint-Placide (6e, verso Montparnasse)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie franco-coreana (flan premiato)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: CHIUSO · lun 14–mer 16: 7:30–19:30 (non ufficiale: Google, dati al 05/11/2026, e OpenStreetMap concordano; il locale ha solo Instagram)",
+  "aperto_dom13": false,
+  "indirizzo": "32 rue Saint-Placide, 75006 Paris",
+  "lat": 48.8486637,
+  "lon": 2.3254873,
+  "fascia": "€",
+  "prezzo": "flan alla vaniglia 5,90 € a fetta (Gault&Millau, 06/2026, non ufficiale; AD Magazine 08/2025: 5,60–7,90 €)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 1517,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJCThLsChx5kcRA6nzHg4EgW0",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Il pasticcere coreano Yongsang Seo unisce tecnica francese e gusti asiatici: miglior flan di Parigi 2023 e croissant 3° al concorso del Grande Parigi 2025. Recensioni molto buone; locale piccolo, si compra e si va.",
+  "assaggia": "Flan alla vaniglia (o al sesamo nero) e il «Paris-Séoul», un Paris-Brest al sesamo",
+  "da_sapere": "CHIUSO la domenica: per questo viaggio non va bene il 13/12; resta in lista per un'altra volta. Tavolini fuori.",
+  "fermata": "Saint-Placide · metro 4, ~2 min (stima)",
+  "sito": "https://www.instagram.com/mille_et_1/ (solo Instagram)",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mille+et+Un%2C+32+rue+Saint-Placide%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Flan tra i migliori di Parigi a meno di 6 €.",
+  "top": false,
+  "fonti": [
+   "https://www.google.com/maps/place?q=place_id:ChIJCThLsChx5kcRA6nzHg4EgW0 (09/12/2026, non ufficiale)",
+   "https://www.boulangeriespatisseries.fr/mille-et-un-paris-2.html (09/12/2026, non ufficiale)",
+   "https://fr.gaultmillau.com/fr/news/ou-acheter-le-meilleur-flan-patissier-a-paris-et-proche-banlieue (09/12/2026, non ufficiale)",
+   "https://www.admagazine.fr/article/meilleurs-flans-paris-2025 (09/12/2026, non ufficiale)",
+   "https://boulangersdugrandparis.com/2025-resultats-meilleur-croissant-du-grand-paris-au-beurre-charentes-poitou-aop (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Yann Couvreur (Marais)",
+  "zona": "Marais (rue des Rosiers)",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria d'autore",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–20 · lun 14–mer 16: 10–20, tutti i giorni (sito ufficiale yanncouvreur.com, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "23 bis rue des Rosiers, 75004 Paris",
+  "lat": 48.8575174,
+  "lon": 2.3587356,
+  "fascia": "€",
+  "prezzo": "5–12 € a testa: croissant 1,90 €, Merveille da 7,90 € (prezzi dell'e-shop ufficiale riportati da frmenus.com il 28/10/2026, non ufficiale); millefeuille ~10 € (restaurantsforkings.com, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 2248,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJq6p-XgJu5kcRfKHqeCgKDek",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Pasticcere uscito dai palace che usa poco zucchero: il suo millefeuille alla vaniglia ha vinto il Dessert de l'Année 2014 (guida Lebey) e su Google il flan riceve molti elogi. Le opinioni sono però contrastanti su alcuni dolci: meglio restare sulle sue firme (millefeuille, flan, Merveille).",
+  "assaggia": "Millefeuille alla vaniglia (~10 €, non ufficiale) o il flan alla vaniglia del Madagascar; a Natale la bûche «Empreinte vanille absolue» 95 € per 6 (Marie Claire, 11/2026)",
+  "da_sapere": "Al banco, senza prenotazione; il weekend pomeriggio la fila si allunga (guide Pearl ed En Primeur, non ufficiali). Il millefeuille va mangiato subito: la sfoglia si ammorbidisce. Sul giro: 8 min a piedi da Hôtel de Ville (stima).",
+  "fermata": "Saint-Paul · metro 1, ~5 min (stima)",
+  "sito": "https://www.yanncouvreur.com/",
+  "menu": "https://www.yanncouvreur.com/",
+  "prenota": "non serve: vendita al banco (click & collect sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Yann+Couvreur+%28Marais%29%2C+23+bis+rue+des+Rosiers%2C+75004+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "http://www.yanncouvreur.com/pages/nos-boutiques?store=La%2Btour (09/12/2026)",
+   "https://www.yanncouvreur.com/ (09/12/2026)",
+   "https://frmenus.com/yann-couvreur-menu/ (09/12/2026, non ufficiale)",
+   "https://restaurantsforkings.com/city/paris/yann-couvreur-paris (09/12/2026, non ufficiale)",
+   "https://seulstwo.fr/meilleurs-patissiers-paris (09/12/2026, non ufficiale)",
+   "https://www.marieclaire.fr/buches-de-noel-2026-ces-creations-de-patissiers-a-tous-les-prix-vont-vous-faire-fondre,1523659.asp (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJq6p-XgJu5kcRfKHqeCgKDek (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Breizh Café Le Marais",
+  "zona": "Marais (Haut-Marais)",
+  "cucina": "dolci",
+  "sottotipo": "crêperie bretone",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 9–23 · lun 14–mer 16: 9–23, tutti i giorni (sito ufficiale breizhcafe.com, visto 09/12/2026; Google uguale). La chiusura annuale indicata sul sito è a febbraio.",
+  "aperto_dom13": true,
+  "indirizzo": "109 rue Vieille du Temple, 75003 Paris",
+  "lat": 48.8606169,
+  "lon": 2.3618584,
+  "fascia": "€€",
+  "prezzo": "crêpe dolce 6,20–14,50 € (caramello al burro salato 7,20 €, Suzette 14,50 €); con una galette salata (16,80–19,80 € le speciali) 25–35 € a testa (carta ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 6965,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Breizh+Caf%C3%A9%2C+109+rue+Vieille+du+Temple%2C+75003+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,0/5",
+    "recensioni": 1775,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "La crêperie bretone più citata di Parigi (Time Out, ufficio del turismo): grano saraceno bio, burro Bordier, caramello al burro salato fatto in casa. Recensioni ottime per galette e crêpe; critiche su prezzi alti per una crêperie e servizio di corsa quando è pieno (TripAdvisor qualità/prezzo 3,7).",
+  "assaggia": "Crêpe al caramello al burro salato «maison» 7,20 € o la Suzette flambé 14,50 €",
+  "da_sapere": "Prenota online (Zenchef): senza prenotazione la fila è lunga, soprattutto nel weekend (dicaparis.com, non ufficiale). Altra sede sul giro: Breizh Café Odéon (orari non verificati). Scale ripide (TripAdvisor).",
+  "fermata": "Filles du Calvaire · metro 8, ~6 min (stima); anche Saint-Sébastien–Froissart 8",
+  "sito": "https://www.breizhcafe.com/le-marais",
+  "menu": "https://medias.breizhcafe.com/Menus_FR/MenuMarais_FR.pdf",
+  "prenota": "https://bookings.zenchef.com/results?pid=1001&rid=349932",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Breizh+Caf%C3%A9+Le+Marais%2C+109+rue+Vieille+du+Temple%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Crêpe al caramello di alta qualità a 7,20 € in pieno Marais, aperto tutti i giorni fino alle 23.",
+  "top": true,
+  "fonti": [
+   "https://www.breizhcafe.com/le-marais (09/12/2026)",
+   "https://medias.breizhcafe.com/Menus_FR/MenuMarais_FR.pdf (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/creperie (09/12/2026, non ufficiale)",
+   "https://dicaparis.com/paris/onde-comer-crepe-paris (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d968731-Reviews-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Breizh+Caf%C3%A9%2C+109+rue+Vieille+du+Temple%2C+75003+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Berthillon",
+  "zona": "Île Saint-Louis (dietro Notre-Dame)",
+  "cucina": "dolci",
+  "sottotipo": "gelateria storica aperta d'inverno",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–20 · lun 14 e mar 15: CHIUSO · mer 16: 10–20 (sito ufficiale berthillon.fr, visto 09/12/2026: «mercredi–dimanche 10h–20h»). Il sito dice che chiude nelle vacanze scolastiche tranne Natale: il 13/12 non è vacanza.",
+  "aperto_dom13": true,
+  "indirizzo": "29-31 rue Saint-Louis-en-l'Île, 75004 Paris",
+  "lat": 48.8517135,
+  "lon": 2.3567206,
+  "fascia": "€",
+  "prezzo": "prezzo non trovato su fonte ufficiale (stima: sotto 10 € a testa per una coppetta da asporto)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 4773,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Berthillon+glacier+Ile+Saint-Louis+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,4/5",
+    "recensioni": 2828,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1013459-Reviews-Berthillon-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Dal 1954 la gelateria più famosa di Parigi, con gelati e sorbetti fatti sull'isola (Travellers' Choice 2026). Le recensioni lodano i gusti; voti più bassi su servizio e qualità/prezzo (TripAdvisor 3,9 e 3,8).",
+  "assaggia": "Un sorbetto di frutta e il gianduja-arancia o il latte di mandorla, citati come «signature» nelle recensioni",
+  "da_sapere": "Sala da tè e asporto. Se c'è coda, tanti caffè dell'isola vendono gelato Berthillon (recensioni TripAdvisor). Dal mercatino di Notre-Dame ~8 min a piedi (stima).",
+  "fermata": "Pont Marie · metro 7, ~5 min (stima)",
+  "sito": "https://berthillon.fr/",
+  "menu": "non trovato",
+  "prenota": "non serve",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Berthillon%2C+29-31+rue+Saint-Louis-en-l%27%C3%8Ele%2C+75004+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1013459-Reviews-Berthillon-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": true,
+  "fonti": [
+   "https://berthillon.fr/ (09/12/2026)",
+   "https://www.ilesaintlouis-paris.com/berthillon (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d1013459-Reviews-Berthillon-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Berthillon+glacier+Ile+Saint-Louis+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Stohrer",
+  "zona": "Montorgueil / Les Halles",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria storica (dal 1730)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 8–20 · lun 14–mer 16: 8–20:30 (sito ufficiale stohrer.fr, visto 09/12/2026; TripAdvisor uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "51 rue Montorgueil, 75002 Paris",
+  "lat": 48.8652096,
+  "lon": 2.3468181,
+  "fascia": "€",
+  "prezzo": "6–10 € a testa: baba au rhum 6,50 € (pagina prodotto ufficiale; un altro elenco del sito dice 6,10 €), Paris-Brest 6,90 €, éclair 5,80 €, flan 4,90 € (sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 4765,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Stohrer%2C+51+rue+Montorgueil%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 726,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1893254-Reviews-Patisserie_Stohrer-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "La pasticceria più antica di Parigi (1730), fondata dal pasticcere di Luigi XV: qui è nato il baba au rhum e l'arredo è monumento storico. Le recensioni amano storia e baba, ma alcuni la trovano più bella che buona (TripAdvisor qualità/prezzo 3,7).",
+  "assaggia": "Baba au rhum 6,50 € (o il puits d'amour); a Natale la bûche-corona al baba 75 € per 8 (Grazia, 12/2026)",
+  "da_sapere": "Solo asporto. Rue Montorgueil è una via pedonale di negozi di cibo; c'è anche un negozio Odette al n. 18. A 10 min dalla Boulangerie du Sentier (stima).",
+  "fermata": "Sentier · metro 3, ~5 min (stima); anche Étienne Marcel 4",
+  "sito": "https://stohrer.fr/en/our-shops",
+  "menu": "https://stohrer.fr/boutique/patisseries/",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Stohrer%2C+51+rue+Montorgueil%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1893254-Reviews-Patisserie_Stohrer-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Il baba nel posto dove è nato, in un negozio monumento storico, a 6,50 €.",
+  "top": false,
+  "fonti": [
+   "https://stohrer.fr/en/our-shops (09/12/2026)",
+   "https://stohrer.fr/produit/baba-au-rhum-individuel (09/12/2026)",
+   "https://stohrer.fr/boutique/patisseries/ (09/12/2026)",
+   "https://stohrer.fr/boutique (09/12/2026)",
+   "https://www.grazia.fr/lifestyle/cuisine/actualite-food/noel-2026-toutes-les-buches-qui-font-levenement-cette-saison-1295191.html (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1893254-Reviews-Patisserie_Stohrer-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Stohrer%2C+51+rue+Montorgueil%2C+75002+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Jacques Genin (Marais)",
+  "zona": "Haut-Marais",
+  "cucina": "dolci",
+  "sottotipo": "cioccolateria e caramelli",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 11–19 · lun 14: CHIUSO · mar 15 e mer 16: 11–19 (sito ufficiale jacquesgenin.fr, visto 09/12/2026; Google uguale). Il sito parla di aperture straordinarie «lunedì 15 e 22 dicembre»: sono date dell'anno scorso (nel 2026 il 15/12 è martedì), quindi lunedì 14 resta chiuso salvo conferma.",
+  "aperto_dom13": true,
+  "indirizzo": "133 rue de Turenne, 75003 Paris",
+  "lat": 48.8644465,
+  "lon": 2.3645636,
+  "fascia": "€€",
+  "prezzo": "caramelli 300 g 44 € (sito ufficiale); Le Fooding (08/2026) indica una spesa di 36–50 €; dolci freschi solo nel weekend o su ordinazione",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 1291,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJvXFJSgZu5kcRx2g72xwIHjg",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Laboratorio-negozio in pietra e legno dove tutto si fa al piano di sopra: i caramelli al burro salato (mango-passion, pistacchio, vaniglia…) sono tra i migliori di Parigi. Recensioni entusiaste per caramelli e cioccolato; prezzi alti e dolci freschi non sempre disponibili.",
+  "assaggia": "Caramelli al burro salato (scatola 300 g 44 €) e pâtes de fruits; nel weekend la tartelette lime-basilico (Le Fooding)",
+  "da_sapere": "Il sito scrive «pâtisseries sur commande»: per un dolce fresco meglio chiamare prima (01 45 77 29 01). I caramelli vanno in frigo e si mangiano entro 2 settimane (sito ufficiale): bene come regalo da portare a casa.",
+  "fermata": "Filles du Calvaire · metro 8, ~4 min (Le Fooding; minuti stimati)",
+  "sito": "https://jacquesgenin.fr/magasins",
+  "menu": "https://jacquesgenin.fr/product/caramel-300",
+  "prenota": "non serve; dolci su ordinazione al telefono",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Jacques+Genin+%28Marais%29%2C+133+rue+de+Turenne%2C+75003+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": true,
+  "fonti": [
+   "https://jacquesgenin.fr/magasins (09/12/2026)",
+   "https://jacquesgenin.fr/product/caramel-300 (09/12/2026)",
+   "https://lefooding.com/commerces/jacques-genin (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJvXFJSgZu5kcRx2g72xwIHjg (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Sébastien Gaudard – Pâtisserie des Tuileries",
+  "zona": "Louvre / Tuileries (place des Pyramides)",
+  "cucina": "dolci",
+  "sottotipo": "salon de thé, pasticceria classica",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–19 · lun 14: chiuso secondo PagesJaunes, 10–19 secondo Google · mar 15–mer 16: 10–19 (non ufficiale: il sito ufficiale mostra solo gli orari della sede di rue des Martyrs; visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "3 place des Pyramides (angolo rue de Rivoli), 75001 Paris",
+  "lat": 48.8640737,
+  "lon": 2.3321012,
+  "fascia": "€€",
+  "prezzo": "éclair ~6 € (merveil-paris.com, 06/2026, non ufficiale); prezzi del salone non trovati su fonte ufficiale",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,6/5",
+    "recensioni": 1437,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=S%C3%A9bastien+Gaudard+P%C3%A2tisserie+des+Tuileries%2C+1+rue+des+Pyramides%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Pasticceria dei classici francesi fatti bene (Saint-Honoré, Paris-Brest, Mont-Blanc in stagione) con un salone al primo piano davanti alle Tuileries. Il voto Google è basso (3,6 su oltre 1.400 recensioni): non ho letto le singole critiche, meglio puntare sui dolci da asporto.",
+  "assaggia": "Mont-Blanc (in stagione) o Saint-Honoré",
+  "da_sapere": "Boutique al piano terra, salone sopra. A 5 min da Angelina: alternativa se lì la coda è troppo lunga.",
+  "fermata": "Pyramides · metro 7/14, ~3 min (stima); anche Tuileries 1",
+  "sito": "https://sebastiengaudard.com/nos-boutiques/le-salon-de-the-patisserie-des-tuileries",
+  "menu": "non trovato",
+  "prenota": "non trovato",
+  "maps": "https://www.google.com/maps/search/?api=1&query=S%C3%A9bastien+Gaudard+%E2%80%93+P%C3%A2tisserie+des+Tuileries%2C+3+place+des+Pyramides+%28angolo+rue+de+Rivoli%29%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://sebastiengaudard.com/nos-boutiques/le-salon-de-the-patisserie-des-tuileries (09/12/2026)",
+   "https://www.pagesjaunes.fr/pros/55743628 (09/12/2026, non ufficiale)",
+   "https://www.merveil-paris.com/blog/meilleures-patisseries-paris-2026 (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=S%C3%A9bastien+Gaudard+P%C3%A2tisserie+des+Tuileries%2C+1+rue+des+Pyramides%2C+75001+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Cédric Grolet Opéra",
+  "zona": "Opéra",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria d'autore (frutti trompe-l'œil)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: boutique 9–18, salone al primo piano 9–16 solo con prenotazione · lun 14 e mar 15: CHIUSO · mer 16: 9–18 (pagina ufficiale support.cedric-grolet.com, aggiornata 07/2025, vista 09/12/2026; Google segna aperto anche lun-mar, TripAdvisor chiuso: vale la pagina ufficiale)",
+  "aperto_dom13": true,
+  "indirizzo": "35 avenue de l'Opéra, 75002 Paris",
+  "lat": 48.8679572,
+  "lon": 2.3331957,
+  "fascia": "€€",
+  "prezzo": "croissant ~4–4,50 €, frutto scolpito 18–25 €, dolci 13–20 € (lafineequipe.fr 08/2026 e seulstwo.fr 06/2026, non ufficiali)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,5/5",
+    "recensioni": 9450,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Cedric+Grolet+Op%C3%A9ra%2C+35+avenue+de+l+Op%C3%A9ra%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "2,6/5",
+    "recensioni": 749,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d19488076-Reviews-Cedric_Grolet_Opera-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il pasticcere più famoso dei social, «miglior pasticcere del mondo» 2018, noto per i frutti trompe-l'œil di cioccolato. Le recensioni sono divise: opere bellissime ma care e spesso deludenti (TripAdvisor 2,6, qualità/prezzo 2,2), con code fino a 2 ore nel weekend.",
+  "assaggia": "Croissant o pain au chocolat (lodati anche da chi critica il resto); il frutto scolpito solo se volete l'esperienza e la foto",
+  "da_sapere": "Coda lunga: meglio all'apertura (9) o verso le 17 (guide non ufficiali). Salone solo con prenotazione online. Sconsigliato se avete poco tempo. Sul giro: 10 min a piedi dal Louvre (stima).",
+  "fermata": "Pyramides · metro 7/14, ~3 min (stima); anche Opéra 3/7/8",
+  "sito": "https://support.cedric-grolet.com/hc/fr/articles/14563738532124-Heures-d-ouverture-des-boutiques-Cedric-Grolet",
+  "menu": "non trovato",
+  "prenota": "https://support.cedric-grolet.com/hc/fr/articles/14613693022492-Heures-d-ouverture-des-Salons-de-Th%C3%A9-Cedric-Grolet (solo per il salone; la boutique è senza prenotazione)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=C%C3%A9dric+Grolet+Op%C3%A9ra%2C+35+avenue+de+l%27Op%C3%A9ra%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d19488076-Reviews-Cedric_Grolet_Opera-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://support.cedric-grolet.com/hc/fr/articles/14563738532124-Heures-d-ouverture-des-boutiques-Cedric-Grolet (09/12/2026)",
+   "https://support.cedric-grolet.com/hc/fr/articles/14613693022492-Heures-d-ouverture-des-Salons-de-Th%C3%A9-Cedric-Grolet (09/12/2026)",
+   "https://lafineequipe.fr/cedric-grolet-opera-guide-patisserie-avenue-opera (09/12/2026, non ufficiale)",
+   "https://seulstwo.fr/meilleurs-patissiers-paris (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d19488076-Reviews-Cedric_Grolet_Opera-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Cedric+Grolet+Op%C3%A9ra%2C+35+avenue+de+l+Op%C3%A9ra%2C+75002+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Carette (Place des Vosges)",
+  "zona": "Marais (place des Vosges)",
+  "cucina": "dolci",
+  "sottotipo": "salon de thé storico (dal 1927)",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 7:30–23:30 · lun 14–mer 16: 7:30–23:30, tutti i giorni (sito ufficiale caretteparis.com, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "25 place des Vosges, 75003 Paris",
+  "lat": 48.8563302,
+  "lon": 2.3655661,
+  "fascia": "€€",
+  "prezzo": "dolci 5–8 € al pezzo, macaron 8 € l'etto (carta ufficiale); prezzo della cioccolata calda non trovato (stima 15–20 € a testa con un dolce)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,9/5",
+    "recensioni": 3543,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJRxF0GABu5kcR-uoWlZrLDN4",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Salone del 1927 sotto i portici della piazza più bella del Marais: cioccolata calda densa con panna e «Paris-Carette» alle nocciole. Su Google piacciono posto, cioccolata e dolci; difetti: molto affollato e prezzi alti.",
+  "assaggia": "Cioccolata calda con chantilly + Paris-Carette (crema leggera alle nocciole, praliné)",
+  "da_sapere": "Non prende prenotazioni (sito ufficiale). Aperto fino alle 23:30: va bene anche dopo cena. Da Hôtel de Ville ~12 min a piedi (stima).",
+  "fermata": "Saint-Paul · metro 1, ~7 min (stima); anche Bastille 1/5/8 (sito ufficiale)",
+  "sito": "https://caretteparis.com/en/visit-us",
+  "menu": "https://caretteparis.com/en/sweet-menu",
+  "prenota": "non si prenota (sito ufficiale)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Carette+%28Place+des+Vosges%29%2C+25+place+des+Vosges%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://caretteparis.com/en/visit-us (09/12/2026)",
+   "https://caretteparis.com/en/sweet-menu (09/12/2026)",
+   "https://www.vogue.fr/lifestyle/article/ou-trouver-les-meilleurs-chocolats-chauds-a-paris (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJRxF0GABu5kcR-uoWlZrLDN4 (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Ritz Paris Le Comptoir",
+  "zona": "Place Vendôme / rue Cambon",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria del Ritz",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 9–19 · lun 14–mer 16: 8–20 (sito ufficiale ritzparislecomptoir.com e brochure Noël 2026, visti 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "38 rue Cambon, 75001 Paris",
+  "lat": 48.8688064,
+  "lon": 2.3276304,
+  "fascia": "€",
+  "prezzo": "5–20 € a testa: madeleine 4,55 € + IVA e croissant 3,79 € + IVA (listino aziende ufficiale Noël 2026: in negozio il prezzo con IVA è un po' più alto); bûchette individuale «Grand Jardin» 18 € (Sortiraparis, 12/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,0/5",
+    "recensioni": 3615,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ritz+Paris+Le+Comptoir%2C+38+rue+Cambon%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,4/5",
+    "recensioni": 199,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d23380994-Reviews-Ritz_Paris_Le_Comptoir-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il modo più economico di assaggiare la pasticceria del Ritz, a due passi da place Vendôme: la madeleine è la firma della casa. Recensioni miste (TripAdvisor 3,4): bei dolci ma prezzi da palazzo e qualche delusione.",
+  "assaggia": "Madeleine (4,55 € + IVA) o, a dicembre, la bûchette «Proust» marroni e clementina (18 €)",
+  "da_sapere": "Si mangia anche sul posto in rue Cambon (sito ufficiale). Senza prenotazione. Le bûche grandi solo su ordinazione 48 ore prima. Sul giro tra Vendôme e Tuileries.",
+  "fermata": "Concorde · metro 1/8/12, ~6 min (stima); anche Madeleine 8/12/14",
+  "sito": "https://www.ritzparislecomptoir.com/fr/faq",
+  "menu": "https://www.ritzparislecomptoir.com/sites/default/files/2026-11/brochure-btob-2026_noel_v3.pdf",
+  "prenota": "non serve (click & collect sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ritz+Paris+Le+Comptoir%2C+38+rue+Cambon%2C+75001+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d23380994-Reviews-Ritz_Paris_Le_Comptoir-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.ritzparislecomptoir.com/fr/faq (09/12/2026)",
+   "https://www.ritzparislecomptoir.com/sites/default/files/2026-11/brochure-btob-2026_noel_v3.pdf (09/12/2026)",
+   "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/155693-buches-de-noel-2026-du-ritz-paris-le-comptoir-le-carrousel-et-les-ecrins (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d23380994-Reviews-Ritz_Paris_Le_Comptoir-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Ritz+Paris+Le+Comptoir%2C+38+rue+Cambon%2C+75001+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Boulangerie du Sentier",
+  "zona": "Sentier (2e, tra Montorgueil e Grands Boulevards)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie (miglior croissant del Grande Parigi 2026)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 7:30–20 · lun 14–mer 16: 7:30–20 · sabato chiuso (sito ufficiale boulangeriedusentier, visto 09/12/2026; Google: 7–20)",
+  "aperto_dom13": true,
+  "indirizzo": "47 rue du Caire, 75002 Paris",
+  "lat": 48.8679043,
+  "lon": 2.3489955,
+  "fascia": "€",
+  "prezzo": "viennoiserie 2–3 € (Time Out, citato da gointernationaltravel.com 10/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 644,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJ-RAq4qlv5kcRn1044z82OMU",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Ha vinto il concorso ufficiale del miglior croissant al burro del Grande Parigi 2026 (Syndicat des Boulangers, 12/05/2026). Le recensioni Google descrivono un croissant che si sbriciola «come pasta fillo» e ottimi pain au chocolat; spesso finiscono tra un'infornata e l'altra.",
+  "assaggia": "Croissant au beurre (oro 2026) e pain au chocolat; anche babka e challah",
+  "da_sapere": "Locale piccolo, solo asporto. Vai al mattino: tra un'infornata e l'altra i croissant possono finire (recensioni Google). Chiuso il sabato. A 3 min c'è Plaq per la cioccolata calda.",
+  "fermata": "Sentier · metro 3, ~2 min (stima)",
+  "sito": "https://boulangeriedusentier.myshopify.com/",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Boulangerie+du+Sentier%2C+47+rue+du+Caire%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Il miglior croissant ufficiale 2026 a prezzo da boulangerie (2–3 €, non ufficiale), aperto la domenica.",
+  "top": true,
+  "fonti": [
+   "https://boulangeriedusentier.myshopify.com/ (09/12/2026)",
+   "https://www.lebonbon.fr/paris/actu/meilleur-croissant-grand-paris-2e (09/12/2026, non ufficiale)",
+   "https://www.latoque.fr/boulangerie/article/899616/le-meilleur-croissant-du-grand-paris-est-dans-le-2e-arrondissement (09/12/2026, non ufficiale)",
+   "https://gointernationaltravel.com/best-croissant-in-paris (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJ-RAq4qlv5kcRn1044z82OMU (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "La Parisienne (Faubourg Poissonnière)",
+  "zona": "Grands Boulevards (10e)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie (miglior baguette di Parigi 2025)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 7–14:30 · lun 14–mer 16: 7–20 (Paris je t'aime, ufficio del turismo, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "12 rue du Faubourg Poissonnière, 75010 Paris",
+  "lat": 48.8716066,
+  "lon": 2.3479981,
+  "fascia": "€",
+  "prezzo": "prezzi non trovati (stima: sotto 10 € a testa)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 460,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJwxfX0BVu5kcR8hSQk5TFCnA",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Miglior baguette di Parigi 2025 (Grand Prix della Città), 2° croissant del Grande Parigi 2025 e premio per la pasticceria: un forno di quartiere pluripremiato. Su Google piacciono éclair, pain au chocolat alle mandorle e torta di mele; qualcuno lamenta attese e servizio distratto.",
+  "assaggia": "Croissant (argento 2025), baguette tradition (oro 2025) ed éclair",
+  "da_sapere": "La domenica chiude alle 14:30! Ha altre 7 boutique a Parigi, anche a Saint-Germain (indirizzi e orari non verificati).",
+  "fermata": "Grands Boulevards · metro 8/9, ~3 min (stima); anche Bonne Nouvelle 8/9",
+  "sito": "https://boulangerielaparisienne.com/",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Parisienne+%28Faubourg+Poissonni%C3%A8re%29%2C+12+rue+du+Faubourg+Poissonni%C3%A8re%2C+75010+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Doppio podio ufficiale (baguette e croissant 2025) a prezzi da boulangerie di quartiere (stima).",
+  "top": false,
+  "fonti": [
+   "https://parisjetaime.com/shopping/boulangerie-la-parisienne-p4550 (09/12/2026)",
+   "https://www.paris.fr/pages/la-meilleure-baguette-de-paris-2025-se-deguste-dans-le-10e-arrondissement-30669 (09/12/2026)",
+   "https://boulangersdugrandparis.com/2025-resultats-meilleur-croissant-du-grand-paris-au-beurre-charentes-poitou-aop (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJwxfX0BVu5kcR8hSQk5TFCnA (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Mori Yoshida",
+  "zona": "Invalides / avenue de Breteuil (7e)",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria franco-giapponese",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 11–19 · lun 14 e mar 15: CHIUSO · mer 16: 11–19 (sito ufficiale moriyoshida.fr, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "65 avenue de Breteuil, 75007 Paris",
+  "lat": 48.847995,
+  "lon": 2.3121939,
+  "fascia": "€",
+  "prezzo": "flan 7 € a fetta (Gault&Millau, 06/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1809,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Mori+Yoshida%2C+65+avenue+de+Breteuil%2C+75007+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Pasticcere giapponese che fa i classici francesi con precisione e poco zucchero: il suo flan è primo nella classifica di AD Magazine e citato da Gault&Millau. Voto Google molto alto; l'unico difetto è che è fuori dal giro (7e, dietro gli Invalides).",
+  "assaggia": "Flan alla vaniglia (7 €) e i cake",
+  "da_sapere": "Solo asporto. Da Saint-Germain ~25 min a piedi o metro 10 (stima).",
+  "fermata": "Duroc · metro 10/13 o Sèvres-Lecourbe · metro 6, ~5 min (stazioni dal sito ufficiale; minuti stimati)",
+  "sito": "http://moriyoshida.fr/",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mori+Yoshida%2C+65+avenue+de+Breteuil%2C+75007+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "http://moriyoshida.fr/ (09/12/2026)",
+   "http://moriyoshida.fr/boutique (09/12/2026)",
+   "https://fr.gaultmillau.com/fr/news/ou-acheter-le-meilleur-flan-patissier-a-paris-et-proche-banlieue (09/12/2026, non ufficiale)",
+   "https://www.admagazine.fr/article/meilleurs-flans-paris-2025 (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Mori+Yoshida%2C+65+avenue+de+Breteuil%2C+75007+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Pleincœur",
+  "zona": "Batignolles (17e)",
+  "cucina": "dolci",
+  "sottotipo": "boulangerie-pasticceria di Maxime Frédéric",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 8–20 · lun 14–mer 16: 8–20 (sito ufficiale pleincoeur.com: «aperti 7 giorni su 7, 8–20» nel periodo delle feste; visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "64 rue des Batignolles, 75017 Paris",
+  "lat": 48.8864345,
+  "lon": 2.3186593,
+  "fascia": "€",
+  "prezzo": "dolci ~9,50 €, pain au chocolat 1,90 € (Time Out, 01/2025, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1439,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Pleincoeur%2C+64+rue+des+Batignolles%2C+75017+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 22,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d33101468-Reviews-Pleincoeur-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": true,
+  "perche": "È il negozio del pasticcere del palace Cheval Blanc: la Guida Michelin (06/2026) chiama il suo Paris-Brest «il campione della città» e Time Out gli dà 5 stelle. Il difetto è la coda fino sul marciapiede.",
+  "assaggia": "Paris-Brest alle nocciole caramellate; a Natale panettone e bûche (sito ufficiale, prezzi non letti)",
+  "da_sapere": "Fuori dal giro (17e): ~15 min di metro 14 da Madeleine (stima). Le bûche solo in click & collect dal 19/12 all'atelier.",
+  "fermata": "Pont Cardinet · metro 14, ~6 min (Time Out; minuti stimati); anche Rome 2",
+  "sito": "https://pleincoeur.com/",
+  "menu": "non trovato",
+  "prenota": "non serve: vendita al banco",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pleinc%C5%93ur%2C+64+rue+des+Batignolles%2C+75017+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d33101468-Reviews-Pleincoeur-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://pleincoeur.com/ (09/12/2026)",
+   "https://pleincoeur.com/contact (09/12/2026)",
+   "https://guide.michelin.com/en/article/travel/best-pastries-in-paris (09/12/2026, non ufficiale)",
+   "https://www.timeout.fr/paris/shopping/pleincoeur (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d33101468-Reviews-Pleincoeur-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Pleincoeur%2C+64+rue+des+Batignolles%2C+75017+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Tapisserie",
+  "zona": "Bastille / Charonne (11e)",
+  "cucina": "dolci",
+  "sottotipo": "pasticceria del gruppo Septime",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 9:30–17 · lun 14–mer 16: 8:30–19 (sito ufficiale tapisserie-patisserie.fr, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "65 rue de Charonne, 75011 Paris",
+  "lat": 48.8535421,
+  "lon": 2.3799766,
+  "fascia": "€",
+  "prezzo": "flan 5,50 € a fetta, tarte al sciroppo d'acero 8 € (pagina d'ordine ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 559,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJE9Axxg9z5kcRzsIjvp-FpPQ",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,8/5",
+    "recensioni": 12,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d25174846-Reviews-Tapisserie_Charonne-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": true,
+  "perche": "La pasticceria della squadra di Septime (prima nella lista Time Out 2026): farine bio macinate a pietra e frutta di stagione. Su Google amano flan, choux alla flouve e tarte all'acero; quasi niente posti e prezzi un po' alti.",
+  "assaggia": "Flan alla vaniglia (5,50 €) e «Clamatarte» al sciroppo d'acero (8 €)",
+  "da_sapere": "Niente posti a sedere (recensioni). La domenica chiude alle 17. Alcuni dolci escono a infornate nel pomeriggio (recensione TripAdvisor).",
+  "fermata": "Ledru-Rollin · metro 8 o Charonne · metro 9, ~6 min (stima)",
+  "sito": "https://www.tapisserie-patisserie.fr/horaires-o-sommes-nous",
+  "menu": "https://tapisserie.belorder.com/order/pickUp/6662c5bfdeb38b00124abcaa",
+  "prenota": "non serve (ordine online per asporto)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Tapisserie%2C+65+rue+de+Charonne%2C+75011+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d25174846-Reviews-Tapisserie_Charonne-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Pasticceria del gruppo di un ristorante stellato con flan a 5,50 €.",
+  "top": false,
+  "fonti": [
+   "https://www.tapisserie-patisserie.fr/horaires-o-sommes-nous (09/12/2026)",
+   "https://tapisserie.belorder.com/order/pickUp/6662c5bfdeb38b00124abcaa (09/12/2026)",
+   "https://www.timeout.com/paris/en/shopping/the-best-patisseries-in-paris (09/12/2026, non ufficiale)",
+   "https://lefooding.com/nos-meilleures-adresses/les-meilleures-adresses-de-patisseries-a-paris (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d25174846-Reviews-Tapisserie_Charonne-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJE9Axxg9z5kcRzsIjvp-FpPQ (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Plaq",
+  "zona": "Sentier (rue du Nil)",
+  "cucina": "dolci",
+  "sottotipo": "cioccolateria bean-to-bar (cioccolata calda)",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–18:30 · lun 14: 11–19:30 · mar 15: 11:30–18:30 (PagesJaunes) o 11–19:30 (Google) · mer 16: 11–19:30 (non ufficiale: Google e PagesJaunes, visti 09/12/2026; sito ufficiale non letto)",
+  "aperto_dom13": true,
+  "indirizzo": "4 rue du Nil, 75002 Paris",
+  "lat": 48.8678425,
+  "lon": 2.3480821,
+  "fascia": "€",
+  "prezzo": "cioccolata calda 5–8,50 € secondo la taglia (Gault&Millau, 11/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 779,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Plaq%2C+4+rue+du+Nil%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Fanno il cioccolato dalla fava alla tavoletta, tostando il cacao sul posto: la cioccolata calda (al latte o all'acqua) è nelle liste di Time Out e Gault&Millau. È poco zuccherata: piace a chi ama il cacao intenso, meno a chi la vuole dolce e cremosa come da Angelina.",
+  "assaggia": "Cioccolata calda al latte (o all'acqua, più intensa)",
+  "da_sapere": "Piccola terrazza. A 3 min dalla Boulangerie du Sentier: si fanno insieme.",
+  "fermata": "Sentier · metro 3, ~3 min (stima)",
+  "sito": "https://plaqchocolat.com/",
+  "menu": "non trovato",
+  "prenota": "non serve",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Plaq%2C+4+rue+du+Nil%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Una delle cioccolate calde più lodate dalle guide parigine da 5 €.",
+  "top": false,
+  "fonti": [
+   "https://www.pagesjaunes.fr/pros/61062076 (09/12/2026, non ufficiale)",
+   "https://fr.gaultmillau.com/fr/news/chocolat-chaud-a-paris-les-nouveautes-de-l-hiver-2026 (09/12/2026, non ufficiale)",
+   "https://www.timeout.fr/paris/restaurant/chocolat-chaud (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Plaq%2C+4+rue+du+Nil%2C+75002+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "À la Mère de Famille (boutique storica)",
+  "zona": "Grands Boulevards / Faubourg Montmartre (9e)",
+  "cucina": "dolci",
+  "sottotipo": "cioccolateria-confetteria storica (marrons glacés)",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 10–19:30 · lun 14–mer 16: 9:30–20 (sito ufficiale lameredefamille.com, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "35 rue du Faubourg Montmartre, 75009 Paris",
+  "lat": 48.8739603,
+  "lon": 2.3423409,
+  "fascia": "€",
+  "prezzo": "marrons glacés: scatolina da 3 a 13 €, da 6 a 24 €, da 10 a 36,50 € (sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1681,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%80+la+M%C3%A8re+de+Famille%2C+35+rue+du+Faubourg+Montmartre%2C+75009+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "La cioccolateria più antica di Parigi (1761), in un negozio monumento storico: l'ufficio del turismo chiama i suoi marrons glacés «i migliori della capitale». Su Google voto 4,6; i marrons glacés costano parecchio.",
+  "assaggia": "Marrons glacés «signature» (più sodi e meno dolci): scatolina da 3 a 13 €",
+  "da_sapere": "Ottima per un regalo di Natale da portare a casa. Ha altre boutique a Parigi; quella di rue Bonaparte (Saint-Germain) è chiusa la domenica (sito ufficiale).",
+  "fermata": "Grands Boulevards · metro 8/9, ~3 min (sito ufficiale; minuti stimati)",
+  "sito": "https://www.lameredefamille.com/pages/store/la-boutique-historique",
+  "menu": "https://www.lameredefamille.com/collections/marrons-glaces",
+  "prenota": "non serve",
+  "maps": "https://www.google.com/maps/search/?api=1&query=%C3%80+la+M%C3%A8re+de+Famille+%28boutique+storica%29%2C+35+rue+du+Faubourg+Montmartre%2C+75009+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.lameredefamille.com/pages/store/la-boutique-historique (09/12/2026)",
+   "https://www.lameredefamille.com/pages/nos-adresses (09/12/2026)",
+   "https://www.lameredefamille.com/collections/marrons-glaces (09/12/2026)",
+   "https://parisjetaime.com/shopping/a-la-mere-de-famille-p2372 (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=%C3%80+la+M%C3%A8re+de+Famille%2C+35+rue+du+Faubourg+Montmartre%2C+75009+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Maison Boissier (Galerie Vivienne)",
+  "zona": "Palais-Royal / Galerie Vivienne",
+  "cucina": "dolci",
+  "sottotipo": "confetteria storica (marrons glacés)",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: APERTURA STRAORDINARIA 11–13:30 e 14–18:30 · lun 14–mer 16: 11–13:30 e 14–19 (sito ufficiale maison-boissier.com, visto 09/12/2026; Google segna la domenica chiusa perché di solito lo è)",
+  "aperto_dom13": true,
+  "indirizzo": "64 Galerie Vivienne (ingresso 6 rue Vivienne), 75002 Paris",
+  "lat": 48.8671465,
+  "lon": 2.3396142,
+  "fascia": "€€",
+  "prezzo": "marrons glacés da 25 € la confezione da 5, scatole da 12 pezzi da 60 € (Yonder, 11/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 52,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJA3WMKMlv5kcR8uklA4SNvxU",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "La casa attribuisce al suo fondatore (1827) l'invenzione del marron glacé; in questa boutique c'è una «cantina dei marroni» divisa per origine (Yonder). Poche recensioni Google ma ottime; qualcuno trova le caramelle care per il gusto.",
+  "assaggia": "Il «Marron Classé» (marrone del Piemonte di grosso calibro) o la confezione da viaggio sottovuoto",
+  "da_sapere": "Il 13/12 è aperta solo grazie all'apertura straordinaria di dicembre, con pausa 13:30–14. La Galerie Vivienne è un bel passage coperto: 5 min dal Palais-Royal, comoda tra Louvre e Opéra.",
+  "fermata": "Bourse · metro 3, ~4 min (stima); anche Pyramides 7/14",
+  "sito": "https://maison-boissier.com/pages/nous-trouver",
+  "menu": "https://maison-boissier.com/",
+  "prenota": "non serve",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maison+Boissier+%28Galerie+Vivienne%29%2C+64+Galerie+Vivienne+%28ingresso+6+rue+Vivienne%29%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://maison-boissier.com/pages/nous-trouver (09/12/2026)",
+   "http://www.yonder.fr/les-tops/restaurants/meilleurs-marrons-glaces-paris (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/place?q=place_id:ChIJA3WMKMlv5kcR8uklA4SNvxU (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Christophe Louie",
+  "zona": "Haut-Marais (Enfants-Rouges)",
+  "cucina": "dolci",
+  "sottotipo": "panettone al lievito madre (specialità di Natale)",
+  "pasti": [
+   "colazione",
+   "merenda"
+  ],
+  "aperto": "dom 13: 9:30–18 · lun 14: CHIUSO · mar 15–mer 16: 9:30–19:30 (sito ufficiale christophelouie.com, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "12 rue Dupetit-Thouars, 75003 Paris",
+  "lat": 48.8653737,
+  "lon": 2.3620669,
+  "fascia": "€",
+  "prezzo": "assaggio sotto 10 € (flan ~6 € a fetta, recensione Google, non ufficiale); panettone da 1 kg da portare via: Classico 45 €, Gianduja 55 €, Marron-Cassis 60 € (sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 480,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/christophe+louie+pastries+paris+in+France?gl=FR&hl=en",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Panettone al lievito madre con lunga fermentazione, citato da Michelin, Gault&Millau e La Liste; a Natale c'è l'edizione marrons glacés e ribes nero. Su Google piacciono anche flan e madeleine; c'è chi trova cara la fetta di flan.",
+  "assaggia": "Panettone Marron-Cassis (60 € al kg, edizione di Natale) o una fetta di flan con una madeleine",
+  "da_sapere": "Il negozio ha panettoni ogni giorno, separati dagli ordini online (sito ufficiale). Si conserva fino al 10 gennaio: si può portare a casa in valigia.",
+  "fermata": "Temple · metro 3, ~4 min (stima); anche République",
+  "sito": "https://christophelouie.com/",
+  "menu": "https://christophelouie.com/en",
+  "prenota": "non serve (click & collect sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Christophe+Louie%2C+12+rue+Dupetit-Thouars%2C+75003+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://christophelouie.com/ (09/12/2026)",
+   "https://christophelouie.com/en (09/12/2026)",
+   "https://christophelouie.com/contactez-nous/ (09/12/2026)",
+   "https://fr.gaultmillau.com/fr/news/notre-selection-des-meilleurs-panettones-en-france (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/christophe+louie+pastries+paris+in+France?gl=FR&hl=en (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Ladurée Champs-Élysées",
+  "zona": "Champs-Élysées",
+  "cucina": "dolci",
+  "sottotipo": "salon de thé storico (macaron)",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 8–21:30 (boutique dalle 7:30) · lun 14–mer 16: 8–21:30 (sito ufficiale laduree.com, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "75 avenue des Champs-Élysées, 75008 Paris",
+  "lat": 48.8708948,
+  "lon": 2.3030028,
+  "fascia": "€€",
+  "prezzo": "dolce al tavolo ~15 € (carta Ladurée Galeries Lafayette 12/2026: Ispahan 15 €; la carta degli Champs-Élysées non l'ho letta); café viennois 10 € (menu su TripAdvisor, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,2/5",
+    "recensioni": 17002,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ladur%C3%A9e%2C+75+avenue+des+Champs-%C3%89lys%C3%A9es%2C+75008+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "4,8/5",
+    "recensioni": 2507,
+    "visto": "09/12/2026",
+    "url": "https://www.pagesjaunes.fr/pros/00281518",
+    "nota": "non ufficiale; voto TheFork letto sulla scheda PagesJaunes, scheda TheFork non trovata"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,8/5",
+    "recensioni": 4551,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4786908-Reviews-Laduree_Paris_Champs_Elysees-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il salone più grande di Ladurée, la casa del macaron parigino, con giardino d'inverno e banco dei dolci. Recensioni: macaron e atmosfera piacciono, ma prezzi alti e servizio altalenante (TripAdvisor qualità/prezzo 3,4).",
+  "assaggia": "Macaron (rosa, pistacchio, caramello) e l'Ispahan",
+  "da_sapere": "Il banco macaron da asporto evita l'attesa del salone. Per il salone c'è la prenotazione online dalla pagina ufficiale. Sul giro, alla fine degli Champs-Élysées.",
+  "fermata": "George V · metro 1, ~2 min (stima)",
+  "sito": "https://laduree.com/pages/store/laduree-paris-champs-elysees",
+  "menu": "https://menuonline.fr/ladureegalerieslafayette/carte-galeries-au-octobre-2026.pdf (carta della sede Galeries Lafayette, non ufficiale)",
+  "prenota": "https://laduree.com/pages/store/laduree-paris-champs-elysees (bottone «Réservation en ligne»)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ladur%C3%A9e+Champs-%C3%89lys%C3%A9es%2C+75+avenue+des+Champs-%C3%89lys%C3%A9es%2C+75008+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4786908-Reviews-Laduree_Paris_Champs_Elysees-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://laduree.com/pages/store/laduree-paris-champs-elysees (09/12/2026)",
+   "https://www.laduree.fr/laduree-paris-champs-elysees.html (09/12/2026)",
+   "https://menuonline.fr/ladureegalerieslafayette/carte-galeries-au-octobre-2026.pdf (09/12/2026, non ufficiale)",
+   "https://www.pagesjaunes.fr/pros/00281518 (09/12/2026, non ufficiale)",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d4786908-Reviews-Laduree_Paris_Champs_Elysees-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Ladur%C3%A9e%2C+75+avenue+des+Champs-%C3%89lys%C3%A9es%2C+75008+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "Une Glace à Paris",
+  "zona": "Marais (vicino a Hôtel de Ville)",
+  "cucina": "dolci",
+  "sottotipo": "gelateria d'autore aperta tutto l'anno + cioccolate calde",
+  "pasti": [
+   "merenda"
+  ],
+  "aperto": "dom 13: 13–18:30 · lun 14 e mar 15: CHIUSO · mer 16: 13–19 (sito ufficiale uneglaceaparis.fr, visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "15 rue Sainte-Croix de la Bretonnerie, 75004 Paris",
+  "lat": 48.8581216,
+  "lon": 2.3563572,
+  "fascia": "€",
+  "prezzo": "una pallina 3,80 €, due 5,20 € (ParisBouge, data non indicata, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 1070,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Une+Glace+%C3%A0+Paris%2C+15+rue+Sainte-Croix+de+la+Bretonnerie%2C+75004+Paris",
+    "nota": "non ufficiale; letto sulla pagina Google Maps"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non c'è",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "negozio da asporto, non prenota su TheFork"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Gelateria di Emmanuel Ryon, Meilleur Ouvrier de France gelatiere, con gelati e dolci gelati tutto l'anno; d'inverno propone 7 cioccolate calde (frmenus.com, 10/2026). Recensioni Google buone; apre solo il pomeriggio.",
+  "assaggia": "Una cioccolata calda della casa o un vacherin gelato",
+  "da_sapere": "Apre alle 13. A 4 min da Hôtel de Ville: comoda all'inizio o alla fine del giro.",
+  "fermata": "Hôtel de Ville · metro 1/11, ~4 min (stima)",
+  "sito": "http://uneglaceaparis.fr/",
+  "menu": "non trovato",
+  "prenota": "non serve",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Une+Glace+%C3%A0+Paris%2C+15+rue+Sainte-Croix+de+la+Bretonnerie%2C+75004+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "http://uneglaceaparis.fr/ (09/12/2026)",
+   "https://www.parisbouge.com/places/3782 (09/12/2026, non ufficiale)",
+   "https://frmenus.com/chocolat-chaud-paris-2026 (09/12/2026, non ufficiale)",
+   "https://www.google.com/maps/search/?api=1&query=Une+Glace+%C3%A0+Paris%2C+15+rue+Sainte-Croix+de+la+Bretonnerie%2C+75004+Paris (09/12/2026, non ufficiale)"
+  ]
+ },
+ {
+  "nome": "La Crêperie de Josselin",
+  "zona": "Montparnasse (rue du Montparnasse)",
+  "cucina": "dolci",
+  "sottotipo": "crêperie bretone storica",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 11:30–22:30 · lun 14: CHIUSO · mar 15: 17:30–23 · mer 16: 11:30–23 (non ufficiale: Google, dati al 05/11/2026, e Petit Futé 05/2026 concordano; nessun sito ufficiale)",
+  "aperto_dom13": true,
+  "indirizzo": "67 rue du Montparnasse, 75014 Paris",
+  "lat": 48.8416679,
+  "lon": 2.3254674,
+  "fascia": "€€",
+  "prezzo": "galette 8,50–12,50 €, crêpe dolci ~7,50 € (Petit Futé, 05/2026, non ufficiale); par.is (11/2026): galette ~10–13 €, crêpe 5–8 €",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 5585,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJNZKKCsxx5kcRKI18uxbygPI",
+    "nota": "non ufficiale; pagina Google Maps con dati al 05/11/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html",
+    "nota": "link della scheda preso da par.is; voto non letto"
+   }
+  ],
+  "nicchia": false,
+  "perche": "In rue du Montparnasse, la via delle crêperie, è quella che consigliano i bretoni stessi (CityTaste): galette enormi e croccanti, sidro in tazza. Recensioni: buonissima e veloce; rumorosa, coda frequente e prezzi un po' sopra la media.",
+  "assaggia": "Crêpe al caramello al burro salato dopo una galette complète (prosciutto, uovo, formaggio)",
+  "da_sapere": "Niente prenotazioni: arriva verso le 12 o prima delle 19. Pagamento: Petit Futé scrive «carta non accettata», altre guide dicono di sì: porta contanti. Fuori dal giro (14e).",
+  "fermata": "Edgar Quinet · metro 6, ~3 min (par.is); anche Montparnasse-Bienvenüe",
+  "sito": "non c'è (nessun sito ufficiale trovato)",
+  "menu": "non trovato",
+  "prenota": "non si prenota (par.is, CityTaste)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Cr%C3%AAperie+de+Josselin%2C+67+rue+du+Montparnasse%2C+75014+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Galette e crêpe da crêperie di riferimento a 15–20 € a testa, Google 4,5 su oltre 5.500 recensioni.",
+  "top": false,
+  "fonti": [
+   "https://www.google.com/maps/place?q=place_id:ChIJNZKKCsxx5kcRKI18uxbygPI (09/12/2026, non ufficiale)",
+   "https://www.petitfute.com/v17231-17288-paris-75014/c1165-restaurants/c4-cuisine-francaise/692584-creperie-de-josselin.html (09/12/2026, non ufficiale)",
+   "https://par.is/p/la-creperie-de-josselin (09/12/2026, non ufficiale)",
+   "https://www.citytaste.co/blog/creperies-paris (09/12/2026, non ufficiale)",
+   "https://dicaparis.com/paris/onde-comer-crepe-paris (09/12/2026, non ufficiale)"
+  ]
+ }
+]

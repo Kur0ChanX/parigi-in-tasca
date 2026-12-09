@@ -1,0 +1,512 @@
+{
+"fonte": "Ville de Paris, Open Data «Sanisettes et toilettes publiques» (ufficiale)",
+"url": "https://opendata.paris.fr/explore/dataset/sanisettesparis/",
+"visto": "09/12/2026",
+"filtro": "in servizio, entro 800 m dalle tappe di domenica",
+"bagni": [
+[
+48.868936,
+2.340639,
+"23 pl de la bourse",
+"06–22"
+],
+[
+48.870154,
+2.310204,
+"4 av franklin d. roosevelt",
+"06–22"
+],
+[
+48.878587,
+2.336728,
+"31 rue notre dame de lorette",
+"orari del parco"
+],
+[
+48.854459,
+2.33099,
+"184b bd saint-germain",
+"sempre aperto"
+],
+[
+48.862507,
+2.3109,
+"41b qu d'orsay",
+"sempre aperto"
+],
+[
+48.84888,
+2.367619,
+"11 boulevard de la bastille",
+"orari del parco"
+],
+[
+48.850022,
+2.376966,
+"6 rue antoine vallon",
+"orari del parco"
+],
+[
+48.864852,
+2.351623,
+"85 bd de sebastopol",
+"06–22"
+],
+[
+48.854157,
+2.356032,
+"28 rue de l'hotel de ville",
+"sempre aperto"
+],
+[
+48.856502,
+2.349805,
+"6 qu de gesvres",
+"sempre aperto"
+],
+[
+48.865163,
+2.318051,
+"2 crs la reine",
+"sempre aperto"
+],
+[
+48.847117,
+2.384212,
+"57 bd diderot",
+"06–22"
+],
+[
+48.866836,
+2.352739,
+"109 bd de sebastopol",
+"06–22"
+],
+[
+48.872543,
+2.326521,
+"38 rue vignon",
+"sempre aperto"
+],
+[
+48.876843,
+2.331289,
+"1 place d' estienne d orves",
+"orari del parco"
+],
+[
+48.846122,
+2.376562,
+"32 bd diderot",
+"23h58–23h59"
+],
+[
+48.85355,
+2.353902,
+"6v quai de bourbon",
+"10–22"
+],
+[
+48.860221,
+2.350381,
+"6 rue aubry le boucher",
+"sempre aperto"
+],
+[
+48.848155,
+2.349373,
+"20 rue monge",
+"orari del parco"
+],
+[
+48.859172,
+2.319583,
+"28 rue las cases",
+"orari del parco"
+],
+[
+48.846014,
+2.367059,
+"98 v qu de la rapee",
+"sempre aperto"
+],
+[
+48.844465,
+2.377441,
+"8 rue roland barthes",
+"sempre aperto"
+],
+[
+48.862354,
+2.342209,
+"44 rue berger",
+"06–23h59"
+],
+[
+48.863346,
+2.343452,
+"8 rue coquilliere",
+"00h01–00h03"
+],
+[
+48.862117,
+2.343749,
+"37 rue berger",
+"06–22"
+],
+[
+48.866805,
+2.34958,
+"73 rue reaumur",
+"06–22"
+],
+[
+48.853119,
+2.348548,
+"6 pl du parvis notre-dame - place jean-paul ii",
+"10-20"
+],
+[
+48.854025,
+2.349397,
+"8 rue d'arcole",
+"06–22"
+],
+[
+48.858208,
+2.349798,
+"14 rue saint-martin",
+"sempre aperto"
+],
+[
+48.849386,
+2.354806,
+"9 bd saint-germain",
+"06–22"
+],
+[
+48.870583,
+2.32313,
+"4 bd malesherbes",
+"06–22"
+],
+[
+48.869455,
+2.312787,
+"41 av gabriel",
+"sempre aperto"
+],
+[
+48.870064,
+2.32937,
+"37 bd des capucines",
+"06–22"
+],
+[
+48.860068,
+2.360703,
+"2 rue des quatre fils",
+"06–22"
+],
+[
+48.857787,
+2.349321,
+"1 rue saint martin",
+"orari del parco"
+],
+[
+48.84925,
+2.371151,
+"2 v av daumesnil",
+"sempre aperto"
+],
+[
+48.857839,
+2.355823,
+"10b rue de moussy",
+"sempre aperto"
+],
+[
+48.86053,
+2.351171,
+"118 rue saint-martin",
+"sempre aperto"
+],
+[
+48.868823,
+2.301194,
+"32t av george v",
+"06–22"
+],
+[
+48.863668,
+2.350962,
+"69 bd de sebastopol",
+"06–22"
+],
+[
+48.851628,
+2.325178,
+"1 rue velpeau",
+"sempre aperto"
+],
+[
+48.863165,
+2.341832,
+"39 rue jean-jacques rousseau",
+"sempre aperto"
+],
+[
+48.868155,
+2.348404,
+"91 rue d'aboukir",
+"06–22"
+],
+[
+48.861558,
+2.350036,
+"36 bd de sebastopol",
+"sempre aperto"
+],
+[
+48.860797,
+2.351315,
+"130 rue saint-martin",
+"sempre aperto"
+],
+[
+48.851397,
+2.342812,
+"75 bd saint-germain",
+"sempre aperto"
+],
+[
+48.852409,
+2.324503,
+"105 rue du bac",
+"orari del parco"
+],
+[
+48.845601,
+2.384913,
+"18 rue erard",
+"06–22"
+],
+[
+48.86225,
+2.346361,
+"32 rue berger",
+"orari del parco"
+],
+[
+48.857978,
+2.346546,
+"19 av victoria",
+"06–22"
+],
+[
+48.868761,
+2.343227,
+"117 rue montmartre",
+"06–22"
+],
+[
+48.852741,
+2.3346,
+"17 rue du four",
+"sempre aperto"
+],
+[
+48.874336,
+2.320433,
+"44 bd malesherbes",
+"06–22"
+],
+[
+48.847456,
+2.371803,
+"12 rue de lyon",
+"06–23h59"
+],
+[
+48.844984,
+2.380364,
+"111 av daumesnil",
+"sempre aperto"
+],
+[
+48.844357,
+2.381997,
+"113 avenue daumesnil",
+"orari del parco"
+],
+[
+48.854278,
+2.35458,
+"100 voie georges pompidou",
+"10–22"
+],
+[
+48.851119,
+2.325646,
+"1 rue de babylone",
+"orari del parco"
+],
+[
+48.84309,
+2.364351,
+"3 bd de l'hopital",
+"sempre aperto"
+],
+[
+48.857975,
+2.343958,
+"144 voie georges pompidou",
+"10–22"
+],
+[
+48.8631,
+2.352738,
+"34 rue du grenier saint-lazare",
+"06–22"
+],
+[
+48.853816,
+2.349242,
+"10 rue d'arcole",
+"00h01–00h02"
+],
+[
+48.847822,
+2.343992,
+"123 rue saint-jacques",
+"06–23h59"
+],
+[
+48.862758,
+2.346046,
+"107 rue rambuteau",
+"00h06–22"
+],
+[
+48.85988,
+2.348837,
+"23 bd de sebastopol",
+"sempre aperto"
+],
+[
+48.866035,
+2.35255,
+"90 bd de sebastopol",
+"06–22"
+],
+[
+48.8614,
+2.354529,
+"14 impasse berthaud",
+"orari del parco"
+],
+[
+48.850811,
+2.344087,
+"73 boulevard saint germain",
+"orari del parco"
+],
+[
+48.839616,
+2.378221,
+"12 bd de bercy",
+"sempre aperto"
+],
+[
+48.863566,
+2.342476,
+"9 rue coquilliere",
+"06–23h59"
+],
+[
+48.853218,
+2.359601,
+"17 rue de l'ave maria",
+"06–22"
+],
+[
+48.86958,
+2.312434,
+"",
+"orari del parco"
+],
+[
+48.877616,
+2.327035,
+"21 rue d'amsterdam",
+"sempre aperto"
+],
+[
+48.862317,
+2.350206,
+"55 bd de sebastopol",
+"06–22"
+],
+[
+48.857426,
+2.345928,
+"136 voie georges pompidou",
+"10–22"
+],
+[
+48.856798,
+2.354192,
+"50 rue de rivoli",
+"sempre aperto"
+],
+[
+48.862612,
+2.319649,
+"6v quai anatole france",
+"10–22"
+],
+[
+48.84871,
+2.38019,
+"50 rue crozatier",
+"06–01"
+],
+[
+48.867448,
+2.34381,
+"83 rue montmartre",
+"06–22"
+],
+[
+48.869503,
+2.324805,
+"12 v pl de la madeleine",
+"11-17"
+],
+[
+48.860271,
+2.346481,
+"1 rue de la lingerie",
+"sempre aperto"
+],
+[
+48.865525,
+2.35225,
+"82 bd de sebastopol",
+"06–22"
+],
+[
+48.867263,
+2.31709,
+"9 av gabriel",
+"11-19"
+],
+[
+48.845289,
+2.369256,
+"4 bd diderot",
+"06–22"
+]
+]
+}

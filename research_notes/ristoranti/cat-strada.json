@@ -1,0 +1,1342 @@
+[
+  {
+    "nome": "L'As du Fallafel",
+    "zona": "Marais (rue des Rosiers)",
+    "cucina": "strada",
+    "sottotipo": "falafel israeliano (casher)",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: 11–23:30 continuato · lun 14–mer 16: 11–23:30 · ven 11–15:30, sabato chiuso (Google, visto 09/12/2026 (dati Google del 05/11/2026, letti via Parallel Search); l'ufficio del turismo Paris je t'aime dice dom–gio 11–23:30, ven 11–17)",
+    "aperto_dom13": true,
+    "indirizzo": "34 rue des Rosiers, 75004 Paris",
+    "lat": 48.8574067,
+    "lon": 2.3591962,
+    "fascia": "€",
+    "prezzo": "10–20 € a testa (Paris je t'aime: «meno di 20 €»; «Falafel Special» in pita circa 10 € secondo una recensione Google di agosto 2026; seduti costa un po' di più che da asporto). Non ufficiale.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 14766,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJL5QZXQJu5kcRwsTfM6YEA3E",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,2/5",
+        "recensioni": 5126,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "La pita di falafel più famosa di Parigi: croccanti, con melanzane, peperoni e tahina, porzione enorme. Le recensioni di novembre 2026 però si dividono: per molti vale la coda, per altri è una «trappola per turisti» con camerieri bruschi e falafel un po' secchi.",
+    "assaggia": "Falafel Special in pita (con melanzane grigliate); in alternativa lo shawarma",
+    "da_sapere": "Coda lunga la domenica (il giorno più pieno): conviene arrivare verso le 11:30 o a metà pomeriggio. Finestra per l'asporto più veloce della sala. Sabato chiuso (shabbat). A 100 m c'è Miznon, alternativa con meno coda.",
+    "fermata": "Saint-Paul · metro 1, ~5 min a piedi (stima); anche Hôtel de Ville (1, 11)",
+    "sito": "https://asdufallafel.com/ (indicato sul profilo Google, non aperto)",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=L%27As+du+Fallafel%2C+34+rue+des+Rosiers%2C+75004+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Pasto completo e abbondante sui 10 € in pieno Marais, aperto tutta la domenica fino a tardi.",
+    "top": true,
+    "fonti": [
+      "https://www.google.com/maps/place?q=place_id:ChIJL5QZXQJu5kcRwsTfM6YEA3E (09/12/2026, non ufficiale)",
+      "https://parisjetaime.com/eng/restaurant/l-as-du-fallafel-p455 (09/12/2026, ufficio del turismo)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://wanderlog.com/place/details/24172 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Miznon Marais",
+    "zona": "Marais (rue des Écouffes)",
+    "cucina": "strada",
+    "sottotipo": "street food israeliano (pita)",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–23 · lun 14–mer 16: 12–23 · ven 12–16, sabato chiuso (sito ufficiale miznonparis.com, visto 09/12/2026; Google uguale)",
+    "aperto_dom13": true,
+    "indirizzo": "22 rue des Écouffes, 75004 Paris",
+    "lat": 48.8571597,
+    "lon": 2.3589814,
+    "fascia": "€",
+    "prezzo": "6,50–12 € a testa senza bevande (Gault&Millau 2025; patata dolce e «albero di broccoli bruciato» 5,50 €). Time Out: «€».",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 3239,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJo4T2XQJu5kcRLl_6yt91wOw",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,0/5",
+        "recensioni": 861,
+        "visto": "09/12/2026",
+        "url": "https://wanderlog.com/place/details/377532/miznon",
+        "nota": "letto su Wanderlog, non ufficiale (Apple Maps mostra 4,2 su 876)"
+      },
+      {
+        "fonte": "Gault&Millau 2025",
+        "valore": "11/20",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://fr.gaultmillau.com/fr/restaurants/miznon",
+        "nota": "guida"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Pita soffici e ripiene dello chef israeliano Eyal Shani, a due passi da rue des Rosiers: The Infatuation lo preferisce all'As du Fallafel. Ambiente rumoroso e caotico, servizio un po' sbrigativo, ma si mangia seduti e con meno coda.",
+    "assaggia": "Pita al chou farci (cavolo ripieno) o all'agnello; cavolfiore intero arrosto da dividere",
+    "da_sapere": "Niente prenotazione: si ordina al banco e si cerca posto ai tavoli in comune. Sabato chiuso, venerdì solo fino alle 16.",
+    "fermata": "Saint-Paul · metro 1, ~4 min a piedi (stima)",
+    "sito": "https://www.miznonparis.com/fr/adresses",
+    "menu": "non trovato",
+    "prenota": "niente prenotazioni (sito ufficiale)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Miznon+Marais%2C+22+rue+des+%C3%89couffes%2C+75004+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato (voto letto su Wanderlog)",
+    "best_buy": true,
+    "perche_best_buy": "Pita ricca da 6,50–12 € firmata da uno chef noto, aperto domenica tutto il giorno.",
+    "top": false,
+    "fonti": [
+      "https://www.miznonparis.com/fr/adresses (09/12/2026, ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJo4T2XQJu5kcRLl_6yt91wOw (09/12/2026, non ufficiale)",
+      "https://fr.gaultmillau.com/fr/restaurants/miznon (09/12/2026)",
+      "https://maps.apple.com/place?place-id=IB789E3E6A07119A9 (09/12/2026, testo The Infatuation, non ufficiale)",
+      "https://hotels-marais-paris.com/best-restaurants-le-marais (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Homer Lobster (Marais)",
+    "zona": "Marais / Beaubourg",
+    "cucina": "strada",
+    "sottotipo": "lobster roll (panino all'astice)",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–22 · lun 14–mer 16: 12–22, tutti i giorni (sito ufficiale homerfoodgroup.com, visto 09/12/2026; Google uguale)",
+    "aperto_dom13": true,
+    "indirizzo": "21 rue Rambuteau, 75004 Paris",
+    "lat": 48.8607329,
+    "lon": 2.3547084,
+    "fascia": "€€",
+    "prezzo": "20–26 € a testa: lobster roll 20 € secondo il fondatore (Europe 1, 12/11/2026), 22 € su Uber Eats; menu roll + contorno + bibita 26 €.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 3685,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJCw0hohxu5kcRYZzwR4XWZ-w",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,5/5",
+        "recensioni": 351,
+        "visto": "09/12/2026",
+        "url": "http://wanderlog.com/place/details/115351",
+        "nota": "letto su Wanderlog, non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il primo lobster roll di Parigi: brioche tostata al burro e polpa d'astice, premiato a Portland nel 2018. Buono ma caro: molte recensioni 2026 dicono che il ripieno è poco per il prezzo, che la carne è fredda e mista a gamberi di fiume.",
+    "assaggia": "Lobster roll «Connecticut» (burro caldo al limone), il più venduto",
+    "da_sapere": "Pochi posti, è quasi solo da asporto. Seconda sede a Saint-Germain: 15 rue de l'Ancienne-Comédie (Odéon), stessi orari.",
+    "fermata": "Rambuteau · metro 11, ~2 min a piedi (stima)",
+    "sito": "https://homerfoodgroup.com/homer-lobster",
+    "menu": "https://www.ubereats.com/fr-en/store/homer-lobster-marais/5CVnjAcYXfqt7ThusQoePA (prezzi Uber Eats, non ufficiale)",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Homer+Lobster+%28Marais%29%2C+21+rue+Rambuteau%2C+75004+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato (voto letto su Wanderlog)",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://homerfoodgroup.com/homer-lobster (09/12/2026, ufficiale)",
+      "https://www.europe1.fr/economie/le-produit-de-luxe-le-plus-accessible-de-paris-moise-sfez-fondateur-de-lenseigne-homer-lobster-explique-son-succes-par-une-independance-1228382 (09/12/2026)",
+      "https://www.google.com/maps/place?q=place_id:ChIJCw0hohxu5kcRYZzwR4XWZ-w (09/12/2026, non ufficiale)",
+      "https://www.ubereats.com/fr-en/store/homer-lobster-marais/5CVnjAcYXfqt7ThusQoePA (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Banh Mi Angela",
+    "zona": "Haut-Marais (Temple)",
+    "cucina": "strada",
+    "sottotipo": "bánh mì vietnamita",
+    "pasti": [
+      "pranzo"
+    ],
+    "aperto": "dom 13: chiuso · lun 14–mer 16: 12–15:30 (Le Fooding, aggiornato 27/07/2026, visto 09/12/2026; Google uguale: lun–sab 12–15:30)",
+    "aperto_dom13": false,
+    "indirizzo": "81 rue de Turbigo, 75003 Paris",
+    "lat": 48.8666672,
+    "lon": 2.3606804,
+    "fascia": "€",
+    "prezzo": "bánh mì 9,50–10,50 €, piatti 15–16 €, bubble tea 7–8,50 € (Le Fooding 2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 393,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJGTlqaA9u5kcR6U_Ya-aVpnQ",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Bottega minuscola dove Angela farcisce al momento la baguette croccante con pâté, maionese, sauce Maggi, carote in salamoia e tanto coriandolo: per Le Fooding è tra i migliori bánh mì tradizionali. Difetti: locale piccolo, servizio lento nelle ore di punta e peperoncino molto forte.",
+    "assaggia": "Bánh mì al porc caramel (maiale caramellato), peperoncino a parte",
+    "da_sapere": "Solo a pranzo e chiuso la domenica: utile solo dopo il viaggio a Disney, o in un altro viaggio. Coda a mezzogiorno; meglio da asporto.",
+    "fermata": "Temple · metro 3, ~1 min a piedi (RATP)",
+    "sito": "non c'è",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Banh+Mi+Angela%2C+81+rue+de+Turbigo%2C+75003+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Panino fatto a mano sui 10 € con voti Google 4,5 e citato da Le Fooding.",
+    "top": false,
+    "fonti": [
+      "https://lefooding.com/restaurants/restaurant-banh-mi-paris-5 (09/12/2026)",
+      "https://lefooding.com/en/la-creme-de-la-creme/a-la-recherche-des-meilleurs-banh-mi-tradis-de-paris (09/12/2026, articolo 2022)",
+      "https://www.google.com/maps/place?q=place_id:ChIJGTlqaA9u5kcR6U_Ya-aVpnQ (09/12/2026, non ufficiale)",
+      "https://www.bonjour-ratp.fr/en/poi/4d6c3b1ffc692507b6210ed7 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Chez Alain Miam Miam",
+    "zona": "Haut-Marais (rue Charlot)",
+    "cucina": "strada",
+    "sottotipo": "sandwich XXL e crêpes (prosciutto e Comté)",
+    "pasti": [
+      "colazione",
+      "pranzo",
+      "merenda"
+    ],
+    "aperto": "dom 13: 9–17 · lun 14 e mar 15: chiuso · mer 16: 9–17 (sito ufficiale chezalainmiammiam.com, visto 09/12/2026; Google uguale)",
+    "aperto_dom13": true,
+    "indirizzo": "26 rue Charlot, 75003 Paris",
+    "lat": 48.8622392,
+    "lon": 2.3619245,
+    "fascia": "€",
+    "prezzo": "sandwich al prosciutto cotto 13,50 € da asporto / 15 € seduti; prosciutto crudo spagnolo 14 / 15,50 €; crêpes dolci 3–5,50 € (menu del sito ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,1/5",
+        "recensioni": 3234,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJq5Q-nQZu5kcRR3WcrGGBKlg",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,1/5",
+        "recensioni": 398,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8641494-Reviews-Chez_Alain_Miam_Miam-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il re del sandwich del Marais: baguette tostata piena di Comté o Cantal, salumi e verdure, si assaggiano i formaggi prima di scegliere. Famoso su TikTok: coda di 30–40 minuti e per The Infatuation è caro e poco saporito; il pastrami finisce spesso entro le 14.",
+    "assaggia": "Sandwich alla cecina (manzo affumicato) con Cantal, tutte le verdure, tostato",
+    "da_sapere": "Il suo storico banco al Marché des Enfants Rouges non esiste più: il mercato è bruciato l'11–12/10/2026. A 40 m c'è «Sandwich by Chez Alain Miam Miam», 3 rue Pastourelle (mer–dom 9–17, jambon-beurre 9,50 €, prosciutto-Comté 11,50 €; Google 3,6 su 65): di solito meno coda. Pochi posti; +1,50 € per mangiare dentro.",
+    "fermata": "Filles du Calvaire · metro 8, ~5 min a piedi (stima); anche Saint-Sébastien-Froissart",
+    "sito": "https://chezalainmiammiam.com/",
+    "menu": "https://chezalainmiammiam.com/ (prezzi sul sito; menu della sede Pastourelle: https://chezalainmiammiam.com/en/sandwich/)",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Alain+Miam+Miam%2C+26+rue+Charlot%2C+75003+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8641494-Reviews-Chez_Alain_Miam_Miam-Paris_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://chezalainmiammiam.com/ (09/12/2026, ufficiale)",
+      "https://chezalainmiammiam.com/en/sandwich/ (09/12/2026, ufficiale, sede rue Pastourelle)",
+      "https://www.google.com/maps/place?q=place_id:ChIJq5Q-nQZu5kcRR3WcrGGBKlg (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJTeMXOwBv5kcRN3YPzqfNzcc (09/12/2026, non ufficiale, sede Pastourelle)",
+      "https://www.timeout.fr/paris/restaurants/sandwich-dalain-miam-miam (09/12/2026)",
+      "https://maps.apple.com/place?place-id=I28AA98F5E97898F5 (09/12/2026, testo The Infatuation, non ufficiale)",
+      "https://www.lemonde.fr/societe/article/2026/10/12/le-marche-des-enfants-rouges-a-paris-ravage-par-les-flammes-annonce-le-maire-d-arrondissement_6792525_3224.html (09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Qasti Shawarma & Grill",
+    "zona": "Beaubourg / Haut-Marais",
+    "cucina": "strada",
+    "sottotipo": "shawarma libanese",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–22 (Google: 11–22) · lun 14–mer 16: 12–22 · ven–sab 12–23 (sito ufficiale qastishawarmagrill.fr, visto 09/12/2026)",
+    "aperto_dom13": true,
+    "indirizzo": "214 rue Saint-Martin, 75003 Paris",
+    "lat": 48.8637364,
+    "lon": 2.3528592,
+    "fascia": "€",
+    "prezzo": "sandwich shawarma pollo o manzo 7,50 €, taouk 8 €, falafel 6 €; piatto shawarma 14 €; baklava 4,50 € (menu del sito ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,0/5",
+        "recensioni": 2714,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJs0kKO-Bv5kcRb2TMYMb2tzc",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "Gault&Millau 2026",
+        "valore": "Sélectionné",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://fr.gaultmillau.com/fr/restaurants/qasti-shawarma-%26-grill",
+        "nota": "guida"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Lo street food libanese dello chef stellato Alan Geaam: shawarma tagliato dallo spiedo, toum all'aglio, sottaceti e pane fresco. Prezzi bassi per la qualità; difetti: cardamomo forte nel pollo per alcuni e patatine a volte surgelate.",
+    "assaggia": "Sandwich shawarma di manzo o al soujouk (salsiccia piccante, solo nel weekend)",
+    "da_sapere": "Il soujouk c'è solo sabato e domenica: buona scusa per andarci il 13. Di fronte c'è il bistrot Qasti (seduti, più caro). A 5 minuti dal Centre Pompidou.",
+    "fermata": "Rambuteau · metro 11, ~4 min a piedi (stima); anche Arts et Métiers (3, 11)",
+    "sito": "https://qastishawarmagrill.fr/",
+    "menu": "https://qastishawarmagrill.fr/",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Qasti+Shawarma+%26+Grill%2C+214+rue+Saint-Martin%2C+75003+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Shawarma da chef stellato a 7,50 €, aperto la domenica tutto il giorno.",
+    "top": false,
+    "fonti": [
+      "https://qastishawarmagrill.fr/ (09/12/2026, ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJs0kKO-Bv5kcRb2TMYMb2tzc (09/12/2026, non ufficiale)",
+      "https://fr.gaultmillau.com/fr/restaurants/qasti-shawarma-%26-grill (09/12/2026)",
+      "https://wanderlog.com/place/details/2346205/qasti-shawarma-grill (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Village de Noël de l'Hôtel de Ville",
+    "zona": "Hôtel de Ville",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale (3 chalet gastronomici)",
+    "pasti": [
+      "merenda",
+      "aperitivo"
+    ],
+    "aperto": "dom 13: 11–21 · lun 14–mer 16: 11–21 (aperto dal 4/12/2026 al 3/1/2027; 24 e 31/12 fino alle 19) (Ville de Paris, aggiornato 03/12/2026, visto 09/12/2026)",
+    "aperto_dom13": true,
+    "indirizzo": "Parvis de l'Hôtel de Ville, 75004 Paris",
+    "lat": 48.8564459,
+    "lon": 2.3508981,
+    "fascia": "€",
+    "prezzo": "prezzi 2026 non pubblicati, non trovati; ingresso gratuito",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "evento temporaneo: voto non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Primo stop del giro di domenica: piccolo villaggio con abete gigante di 9 m e fiocchi di neve proiettati sulla facciata dalle 18. Solo 3 chalet di cibo (crêpes, gaufres, bretzel, vin chaud, raclette, birre di Natale, ostriche): utile per uno spuntino, non per un pasto.",
+    "assaggia": "Raclette o vin chaud davanti alla facciata illuminata (dopo le 18)",
+    "da_sapere": "Giostra a cavalli di legno gratuita. Ci sono anche 6 chalet di artigiani «Fabriqué à Paris». Il venerdì e sabato si lasciano regali per il Secours populaire.",
+    "fermata": "Hôtel de Ville · metro 1 e 11, ~1 min a piedi",
+    "sito": "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Village+de+No%C3%ABl+de+l%27H%C3%B4tel+de+Ville%2C+Parvis+de+l%27H%C3%B4tel+de+Ville%2C+75004+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485 (09/12/2026, ufficiale)",
+      "https://presse.paris.fr/communiques/paris-brille-pour-les-fetes-de-fin-d-annee-la-ville-de-paris-inaugure-son-village-de-noel-avec-le-secours-populaire-et-met-la-solidarite-a-l-honneur (09/12/2026, ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate della piazza, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Marché de Noël Paris Notre-Dame (square René-Viviani)",
+    "zona": "Quartiere Latino, davanti a Notre-Dame",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale (specialità regionali francesi)",
+    "pasti": [
+      "merenda",
+      "aperitivo"
+    ],
+    "aperto": "dom 13: 10–20 · lun 14–mer 16: 10–20 · ven–sab 10–21 (dal 26/11 al 27/12/2026) (Ville de Paris, visto 09/12/2026; l'organizzatore indica fino alle 21 anche la domenica secondo evous.fr: meglio arrivare prima delle 20)",
+    "aperto_dom13": true,
+    "indirizzo": "Square René-Viviani, 2 rue du Fouarre, quai de Montebello, 75005 Paris",
+    "lat": 48.8521218,
+    "lon": 2.3475389,
+    "fascia": "€€",
+    "prezzo": "prezzi 2026 non trovati (stima €–€€ per uno spuntino); ingresso gratuito",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "evento temporaneo: voto non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Una quarantina di chalet di produttori e artigiani solo francesi, con vista sulla cattedrale e musica dal vivo dalle 16. Il cibo è da assaggio e da portare via: specialità del Sud-Ovest (foie gras, salumi, formaggi), torrone, pain d'épices e caldarroste.",
+    "assaggia": "Caldarroste (marrons chauds) e un assaggio di foie gras o torrone del Sud-Ovest",
+    "da_sapere": "È più un mercato di artigianato che un food court: per un pasto vero meglio Saint-Germain. Accanto c'è Shakespeare and Company. Il sito dell'organizzatore (marche-de-noel-paris-notredame.fr) non era raggiungibile il 09/12/2026.",
+    "fermata": "Saint-Michel · metro 4 / RER B e C Saint-Michel–Notre-Dame, ~3 min a piedi (stima); anche Maubert-Mutualité (10)",
+    "sito": "https://www.paris.fr/evenements/marche-de-noel-notre-dame-124520",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+de+No%C3%ABl+Paris+Notre-Dame+%28square+Ren%C3%A9-Viviani%29%2C+Square+Ren%C3%A9-Viviani%2C+2+rue+du+Fouarre%2C+quai+de+Montebello%2C+75005+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.paris.fr/evenements/marche-de-noel-notre-dame-124520 (09/12/2026, ufficiale)",
+      "https://parisauthority.com/fr/articles/marches-de-noel-paris (09/12/2026, non ufficiale, aggiornato 04/12/2026)",
+      "https://paris.evous.fr/fetes/plus-beaux-marches-de-noel (09/12/2026, non ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate del giardino, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Marché de Noël de la place Saint-Michel",
+    "zona": "Saint-Michel",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale (made in France, ristoro al volo)",
+    "pasti": [
+      "merenda",
+      "aperitivo"
+    ],
+    "aperto": "dom 13: 11–22 · lun 14–mer 16: 11–22 (dal 4/12/2026 al 4/1/2027) (mairie du 6e, aggiornato 25/11/2026, visto 09/12/2026; l'Officiel des spectacles indica invece 10–20: orari in disaccordo)",
+    "aperto_dom13": true,
+    "indirizzo": "Place Saint-Michel, 75006 Paris",
+    "lat": 48.8533212,
+    "lon": 2.3437596,
+    "fascia": "€",
+    "prezzo": "prezzi 2026 non trovati; ingresso gratuito",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "evento temporaneo: voto non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Una trentina di espositori «made in France» intorno alla fontana Saint-Michel, a pochi minuti a piedi dal mercatino di Notre-Dame: si fanno tutti e due nella stessa passeggiata. Per mangiare c'è solo ristoro al volo (crêpes, gaufres, vin chaud, cioccolata calda, fondue, raclette, secondo la mairie).",
+    "assaggia": "Una crêpe o una gaufre calda con vin chaud",
+    "da_sapere": "Piazza molto affollata e zona da borseggiatori: zaino davanti.",
+    "fermata": "Saint-Michel · metro 4 / RER B e C, ~1 min a piedi",
+    "sito": "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+de+No%C3%ABl+de+la+place+Saint-Michel%2C+Place+Saint-Michel%2C+75006+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246 (09/12/2026, ufficiale)",
+      "https://www.offi.fr/a-travers-paris/marches-de-noel.html (09/12/2026, non ufficiale)",
+      "https://expo.paris/marches-de-noel-paris (09/12/2026, non ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate della piazza, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Fromagerie Laurent Dubois (Maubert)",
+    "zona": "Quartiere Latino (place Maubert)",
+    "cucina": "strada",
+    "sottotipo": "fromagerie di un Meilleur Ouvrier de France, con assaggi",
+    "pasti": [
+      "colazione",
+      "merenda"
+    ],
+    "aperto": "dom 13: 8–13 · lun 14: chiuso · mar 15–mer 16: 8–20 (sito ufficiale fromageslaurentdubois.fr, visto 09/12/2026; Google dice mar–sab 8–19:30)",
+    "aperto_dom13": true,
+    "indirizzo": "47 ter boulevard Saint-Germain, 75005 Paris",
+    "lat": 48.8498024,
+    "lon": 2.3485006,
+    "fascia": "€€",
+    "prezzo": "formaggi a peso, prezzi non pubblicati; «non economico ma si paga la qualità» (recensioni Google 2026). Stima 10–25 € per un assortimento da picnic per due.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 512,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJ4fRivuZx5kcR_nMndA0Lv24",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Uno dei migliori affinatori di Parigi (titolo MOF), a 5 minuti da Notre-Dame; una recensione di gennaio 2026 racconta assaggi al banco la domenica mattina. Caro, ma i formaggi sono stagionati alla perfezione e li mettono sottovuoto per il viaggio.",
+    "assaggia": "Comté «grand affinage» oltre 24 mesi e Saint-Félicien al tartufo fresco",
+    "da_sapere": "Domenica chiude alle 13: andarci a metà mattina tra Notre-Dame e Saint-Germain. Chiedere «sous vide» per portarli a casa. Seconda bottega nel Marais, 97-99 rue Saint-Antoine (metro Saint-Paul), aperta la domenica 10–18:30.",
+    "fermata": "Maubert-Mutualité · metro 10, ~1 min a piedi",
+    "sito": "https://fromageslaurentdubois.fr/fr/fromageries.html",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Fromagerie+Laurent+Dubois+%28Maubert%29%2C+47+ter+boulevard+Saint-Germain%2C+75005+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": true,
+    "fonti": [
+      "https://fromageslaurentdubois.fr/fr/fromageries.html (09/12/2026, ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJ4fRivuZx5kcR_nMndA0Lv24 (09/12/2026, non ufficiale)",
+      "https://bonfromager.fr/75/paris/fromagerie-dubois-gourmet-op (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Chez Copain (Casse-Croûte Grec)",
+    "zona": "Quartiere Latino (Panthéon)",
+    "cucina": "strada",
+    "sottotipo": "kebab (grec) artigianale",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: incerto · lun 14–mer 16: 11–01:30 (kebab-frites.com: lun–sab 11–01:30, domenica chiuso; OpenStreetMap: dom 17–01:30; Google senza orari) — fonti in disaccordo, nessuna fonte ufficiale (visto 09/12/2026)",
+    "aperto_dom13": null,
+    "indirizzo": "4 rue de l'École-Polytechnique, 75005 Paris",
+    "lat": 48.8475725,
+    "lon": 2.3481119,
+    "fascia": "€",
+    "prezzo": "kebab con patatine circa 10 € (recensione Mapstr); kebab-frites.com indica 5 €, dato probabilmente vecchio. Non ufficiale.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 99,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJlY5BQQBx5kcRpaSt3zke_tU",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "kebab-frites.com",
+        "valore": "5,3/6",
+        "recensioni": 106,
+        "visto": "09/12/2026",
+        "url": "https://www.kebab-frites.com/kebab/casse-croute-grec-paris-05.html",
+        "nota": "classifica 2026: 3° a Parigi, 10°–11° in Francia, non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Piccolo «grec» del Quartiere Latino, entrato nella top 10 dei kebab di Francia 2026 (Le Bonbon, actu.fr): pane grigliato alla plancha, carne preparata ogni mattina e harissa fatta in casa. Locale spartano, frequentato da studenti; qualche vecchia recensione critica la pulizia.",
+    "assaggia": "Kebab con harissa della casa e patatine fatte al momento",
+    "da_sapere": "Orari della domenica non sicuri: per il 13 tenerlo come piano B dopo le 17. Solo un banco, pochi posti.",
+    "fermata": "Maubert-Mutualité · metro 10, ~6 min a piedi (stima); anche Cardinal Lemoine",
+    "sito": "non c'è",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Copain+%28Casse-Cro%C3%BBte+Grec%29%2C+4+rue+de+l%27%C3%89cole-Polytechnique%2C+75005+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Uno dei kebab meglio votati di Francia a circa 10 €.",
+    "top": false,
+    "fonti": [
+      "https://www.google.com/maps/place?q=place_id:ChIJlY5BQQBx5kcRpaSt3zke_tU (09/12/2026, non ufficiale)",
+      "https://www.kebab-frites.com/kebab/casse-croute-grec-paris-05.html (09/12/2026, non ufficiale)",
+      "https://www.lebonbon.fr/paris/actu/kebab-20e-meilleur-kebab-france/ (09/12/2026)",
+      "https://actu.fr/societe/carte-decouvrez-ou-se-trouvent-les-dix-meilleurs-kebabs-de-france-en-2026-selon-ce-classement-tres-attendu_63681214.html (09/12/2026)",
+      "https://www.fooderise.com/fr/restaurants/75/paris/chez-copain-n10125185441 (09/12/2026, dati OpenStreetMap, non ufficiale)",
+      "https://mapstr.com/place/hTVOHP8uTF (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Au P'tit Grec",
+    "zona": "Quartiere Latino (rue Mouffetard)",
+    "cucina": "strada",
+    "sottotipo": "crêpes e galettes da passeggio",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "cena"
+    ],
+    "aperto": "dom 13: 10:30–02 · lun 14–mer 16: 10:30–02, tutti i giorni (Google, visto 09/12/2026 (dati Google del 05/11/2026, letti via Parallel Search); TripAdvisor indica 11–00:30) — sito ufficiale non letto",
+    "aperto_dom13": true,
+    "indirizzo": "68 rue Mouffetard, 75005 Paris",
+    "lat": 48.8427933,
+    "lon": 2.3495547,
+    "fascia": "€",
+    "prezzo": "crêpe Nutella 3,50 € (recensione Google, agosto 2026); galette salata con bacon, formaggio, uovo e patate + bibita 8,50 € (TripAdvisor); quasi tutto sotto i 10 €. Non ufficiale.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 8331,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJj4GAxe5x5kcRE9ZfRR8xoY8",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,4/5",
+        "recensioni": 1422,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2317535-Reviews-Au_P_tit_Grec-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Finestrella dal 1981 che sforna crêpes enormi e ripiene come un kebab, citata anche dall'ufficio del turismo di Parigi. Ottimo rapporto qualità-prezzo; difetti: coda la sera, pochissimi posti, le dolci possono essere troppo cariche di Nutella.",
+    "assaggia": "Galette «complète» (prosciutto, uovo, formaggio) o quella con feta e insalata",
+    "da_sapere": "Portare contanti (alcuni dicono solo contanti, altri hanno pagato con carta). Una crêpe salata è un pasto intero. Seconda sede vicino alla Sorbona: 9 rue Victor-Cousin (Google 4,7 su 1.454, domenica 10–18).",
+    "fermata": "Place Monge · metro 7, ~4 min a piedi (par.is)",
+    "sito": "https://auptitgrec.com/ (indicato sul profilo Google, non aperto)",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Au+P%27tit+Grec%2C+68+rue+Mouffetard%2C+75005+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2317535-Reviews-Au_P_tit_Grec-Paris_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Crêpe-pasto sotto i 10 € con 4,5 su oltre 8.000 recensioni Google, aperto fino alle 2 anche di domenica.",
+    "top": true,
+    "fonti": [
+      "https://www.google.com/maps/place?q=place_id:ChIJj4GAxe5x5kcRE9ZfRR8xoY8 (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d2317535-Reviews-Au_P_tit_Grec-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://parisjetaime.com/eng/article/where-to-eat-crepes-in-paris-a456 (09/12/2026, ufficio del turismo)",
+      "https://par.is/p/au-ptit-grec (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Marché biologique Raspail (banco delle galettes di patate)",
+    "zona": "Saint-Germain / Sèvres-Babylone",
+    "cucina": "strada",
+    "sottotipo": "mercato bio della domenica",
+    "pasti": [
+      "colazione",
+      "pranzo"
+    ],
+    "aperto": "dom 13: 7–14:30 (solo la domenica è il mercato bio; mar e ven c'è il mercato normale 7–13:30) (Ville de Paris, tabella orari con la data «dim. 13/12», vista 09/12/2026; Paris je t'aime e Paris Authority dicono 9–15)",
+    "aperto_dom13": true,
+    "indirizzo": "Boulevard Raspail, tra rue du Cherche-Midi e rue de Rennes, 75006 Paris",
+    "lat": 48.8480967,
+    "lon": 2.3279345,
+    "fascia": "€",
+    "prezzo": "galette di patate prezzo non trovato (stima sotto i 10 €); mercato bio caro: miele monofloreale circa 12 € il vasetto, tomme di Salers circa 30 €/kg (Merveil, 2026, non ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,4/5",
+        "recensioni": 236,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJk46sndFx5kcR4L_BdLegyq0",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Il più famoso mercato bio di Parigi, una cinquantina di banchi tra Saint-Germain e il Bon Marché. All'ingresso di rue du Cherche-Midi c'è il banco delle galettes di patate e formaggio fatte sulla piastra, con la coda fissa (Culinary Backstreets, giugno 2026); prezzi alti e affollato dalle 11:30.",
+    "assaggia": "Galette di patate, cipolla e formaggio calda, appena tolta dalla piastra",
+    "da_sapere": "Il banco delle galettes è all'estremità di rue du Cherche-Midi; il nome riportato varia (Monocle 2019: «Les Gustalins»). Ci sono anche crêpes fatte al momento, polli allo spiedo e tavolini per le ostriche. Arrivare verso le 10; alcuni banchi chiudono già alle 13:30. Contanti utili.",
+    "fermata": "Rennes · metro 12, ~2 min a piedi (stima); anche Sèvres-Babylone (10, 12) e Saint-Placide (4)",
+    "sito": "https://www.paris.fr/lieux/marches-alimentaires/tous-les-horaires",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+biologique+Raspail+%28banco+delle+galettes+di+patate%29%2C+Boulevard+Raspail%2C+tra+rue+du+Cherche-Midi+e+rue+de+Rennes%2C+75006+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": true,
+    "fonti": [
+      "https://www.paris.fr/lieux/marches-alimentaires/tous-les-horaires (09/12/2026, ufficiale)",
+      "https://www.paris.fr/pages/les-marches-parisiens-2428 (09/12/2026, ufficiale)",
+      "https://culinarybackstreets.com/stories/round-ups/paris/the-ultimate-guide-to-markets-in-paris-arrondissement-by-arrondissement (09/12/2026)",
+      "https://monocle.com/culture/boulevard-raspail-organic-market-paris (09/12/2026, articolo 2019)",
+      "https://www.google.com/maps/place?q=place_id:ChIJk46sndFx5kcR4L_BdLegyq0 (09/12/2026, non ufficiale)",
+      "https://parisauthority.com/fr/attractions/marche-raspail-bio (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "L'Avant Comptoir du Marché",
+    "zona": "Saint-Germain (Marché Saint-Germain)",
+    "cucina": "strada",
+    "sottotipo": "bancone di tapas in piedi (maiale e vino)",
+    "pasti": [
+      "pranzo",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–23 continuato · lun 14–mer 16: 12–23, tutti i giorni (sito ufficiale camdeborde.com, visto 09/12/2026; Le Fooding uguale)",
+    "aperto_dom13": true,
+    "indirizzo": "14 rue Lobineau, 75006 Paris",
+    "lat": 48.8517684,
+    "lon": 2.3354537,
+    "fascia": "€€",
+    "prezzo": "20–35 € a testa: piattini 4,50–17 €, «poêlée du jour» 12 € (12–15), côte de bœuf da dividere 69 €, dolci 3–8 €, vino al bicchiere da 3,50 € (sito ufficiale e Le Fooding, aggiornato 09/09/2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,4/5",
+        "recensioni": 1262,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJQZrietlx5kcRuJV3PWGPG14",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "3,9/5",
+        "recensioni": 156,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d12321915-Reviews-L_Avant_Comptoir_du_Marche-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "Gault&Millau 2026",
+        "valore": "12/20",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://fr.gaultmillau.com/fr/restaurants/l-avant-comptoir-du-marche",
+        "nota": "guida"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Bancone di zinco sotto le arcate del mercato coperto di Saint-Germain, con un maiale rosso gigante appeso al soffitto: piattini di salumi e cucina del Sud-Ovest dello chef Camdeborde da mangiare in piedi. Clima allegro e vini naturali; difetti: trovare posto è una lotta e il servizio a volte è brusco.",
+    "assaggia": "Pancetta di maiale caramellata al miele corso e crocchette di merluzzo; tarama al basilico",
+    "da_sapere": "Niente prenotazioni né telefono. Prima si prende posto (sgabelli alti o terrazza), poi si ordina al bancone. Il Marché Saint-Germain (4/6 rue Lobineau) la domenica 13 è aperto 8–13:30 (Ville de Paris). Diverso da «L'Avant Comptoir de la Mer» (già in zona1).",
+    "fermata": "Mabillon · metro 10, ~2 min a piedi (stima)",
+    "sito": "https://camdeborde.com/les-restaurants/avant-comptoir-du-marche",
+    "menu": "https://lefooding.com/restaurants/restaurant-l-avant-comptoir-du-marche-paris-1 (prezzi Le Fooding)",
+    "prenota": "niente prenotazioni (sito ufficiale)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=L%27Avant+Comptoir+du+March%C3%A9%2C+14+rue+Lobineau%2C+75006+Paris",
+    "thefork": "non c'è (niente prenotazioni)",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d12321915-Reviews-L_Avant_Comptoir_du_Marche-Paris_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://camdeborde.com/les-restaurants/avant-comptoir-du-marche (09/12/2026, ufficiale)",
+      "https://lefooding.com/restaurants/restaurant-l-avant-comptoir-du-marche-paris-1 (09/12/2026)",
+      "https://fr.gaultmillau.com/fr/restaurants/l-avant-comptoir-du-marche (09/12/2026)",
+      "https://www.google.com/maps/place?q=place_id:ChIJQZrietlx5kcRuJV3PWGPG14 (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d12321915-Reviews-L_Avant_Comptoir_du_Marche-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://www.paris.fr/lieux/marches-alimentaires/tous-les-horaires (09/12/2026, ufficiale, orari Marché Saint-Germain)"
+    ]
+  },
+  {
+    "nome": "Marché de Noël de Saint-Germain-des-Prés",
+    "zona": "Saint-Germain-des-Prés",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale gastronomico",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "aperitivo"
+    ],
+    "aperto": "dom 13: 11–21 · lun 14–mer 16: 11–21 (dal 27/11/2026 al 3/1/2027) (mairie du 6e, aggiornato 25/11/2026, visto 09/12/2026; l'Officiel des spectacles indica 10–20 fino al 6/1: orari in disaccordo)",
+    "aperto_dom13": true,
+    "indirizzo": "Place Saint-Germain-des-Prés (lungo la chiesa, boulevard Saint-Germain), 75006 Paris",
+    "lat": 48.8541447,
+    "lon": 2.3334921,
+    "fascia": "€€",
+    "prezzo": "prezzi 2026 non trovati; ingresso gratuito",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "evento temporaneo: voto non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Una ventina di chalet ai piedi di una delle chiese più antiche di Parigi, proprio sul giro del pranzo di domenica: puntano sul gastronomico più che sui souvenir. La mairie cita crêpes, gaufres, vin chaud, cioccolata calda, fondue e raclette; l'Officiel des spectacles anche ostriche, formaggi e prodotti italiani.",
+    "assaggia": "Ostriche con un bicchiere di bianco, oppure raclette",
+    "da_sapere": "Piccolo e chic, prezzi da Saint-Germain. Buono come aperitivo prima o dopo il pranzo in zona.",
+    "fermata": "Saint-Germain-des-Prés · metro 4, ~1 min a piedi",
+    "sito": "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+de+No%C3%ABl+de+Saint-Germain-des-Pr%C3%A9s%2C+Place+Saint-Germain-des-Pr%C3%A9s+%28lungo+la+chiesa%2C+boulevard+Saint-Germain%29%2C+75006+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246 (09/12/2026, ufficiale)",
+      "https://www.offi.fr/a-travers-paris/marche-de-noel-saint-germain-7508.html (09/12/2026, non ufficiale)",
+      "https://expo.paris/marches-de-noel-paris (09/12/2026, non ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate della piazza, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Nino Sandwichs & Caffè",
+    "zona": "Saint-Germain / Odéon",
+    "cucina": "strada",
+    "sottotipo": "panini pugliesi (puccia salentina)",
+    "pasti": [
+      "colazione",
+      "pranzo",
+      "merenda"
+    ],
+    "aperto": "dom 13: aperto, orari in disaccordo: 10–17 (Télérama, 31/10/2026), 10–18 (LesRestos, 29/10/2026), 11–19 (Google) · lun 14 e mar 15: chiuso secondo Télérama e LesRestos (mer–dom), aperto secondo Google · mer 16: aperto (visto 09/12/2026)",
+    "aperto_dom13": true,
+    "indirizzo": "11 rue de l'Odéon, 75006 Paris",
+    "lat": 48.8509098,
+    "lon": 2.3387852,
+    "fascia": "€",
+    "prezzo": "sandwich 9,50–11,50 €, formula +4 € con bibita e dolce; tiramisù e dolci 3–4,50 €; espresso 2,80 € (Sortiraparis 27/11/2026, Télérama 31/10/2026; su Deliveroo prezzi più alti, 11–13,50 €)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,8/5",
+        "recensioni": 67,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/Nino%20Sandwichs%26Caff%C3%A8%2C%2011%20Rue%20de%20l'Od%C3%A9on%20%2C%20Paris?hl=en",
+        "nota": "non ufficiale; poche recensioni, locale aperto nell'autunno 2026"
+      },
+      {
+        "fonte": "Télérama",
+        "valore": "Bien",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "http://www.telerama.fr/restos-loisirs/chez-nino-a-odeon-des-sandwichs-avec-du-bon-pain-typique-des-pouilles_cri-7046617.php",
+        "nota": "critica"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Bottega nuova (autunno 2026) che farcisce la puccia salentina, pane morbido e croccante, con mozzarella di bufala, salumi o verdure grigliate e una salsa al basilico. Télérama e Sortiraparis lodano il pane e il tiramisù; difetti: pochi sgabelli e come contorno solo patatine in busta.",
+    "assaggia": "Puccia «Nino» con mortadella o crudo, zucchine grigliate e bufala; poi il tiramisù",
+    "da_sapere": "A 5 minuti dal mercatino di Saint-Germain e dal Jardin du Luxembourg: ottimo per un pranzo veloce la domenica. Soprattutto da asporto.",
+    "fermata": "Odéon · metro 4 e 10, ~2 min a piedi (stima)",
+    "sito": "non c'è (solo Instagram)",
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-6eme-quartier-odeon/nino-sandwichs-caffe (prezzi Deliveroo, non ufficiale)",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Nino+Sandwichs+%26+Caff%C3%A8%2C+11+rue+de+l%27Od%C3%A9on%2C+75006+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "http://www.telerama.fr/restos-loisirs/chez-nino-a-odeon-des-sandwichs-avec-du-bon-pain-typique-des-pouilles_cri-7046617.php (09/12/2026)",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/356919-nino-sandwich-les-sandwichs-des-pouilles-et-cafes-italiens-a-saint-germain-des-pres (09/12/2026)",
+      "https://www.lesrestos.com/decouvrir/info-du-jour/le-sandwich-italien-nino-s-installe-a-saint-germain-des-pres (09/12/2026)",
+      "https://www.google.com/maps/search/Nino%20Sandwichs%26Caff%C3%A8%2C%2011%20Rue%20de%20l'Od%C3%A9on%20%2C%20Paris?hl=en (09/12/2026, non ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate dell'indirizzo, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Le Petit Vendôme",
+    "zona": "Opéra / Place Vendôme",
+    "cucina": "strada",
+    "sottotipo": "jambon-beurre (bistrot con banco sandwich)",
+    "pasti": [
+      "colazione",
+      "pranzo"
+    ],
+    "aperto": "dom 13: chiuso · lun 14: 9–16 · mar 15–mer 16: 9–01; sandwich dalle 9:30 (sito ufficiale lepetitvendome.fr, visto 09/12/2026; Google e Time Out uguali)",
+    "aperto_dom13": false,
+    "indirizzo": "8 rue des Capucines, 75002 Paris",
+    "lat": 48.8688059,
+    "lon": 2.3298044,
+    "fascia": "€",
+    "prezzo": "jambon-beurre 6 €, «Spécial» (crudo, chèvre fresco, olio) 8,50 € (The Infatuation, ottobre 2025); sandwich 6–8,50 € (Petit Futé 2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 3145,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJPW-rnjFu5kcRp_F3bCVvBnU",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,1/5",
+        "recensioni": 634,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il jambon-beurre n. 1 di Parigi per Time Out (maggio 2026): baguette generosa di prosciutto e burro, preparata a velocità al banco da camerieri di una volta. È diventato virale: coda di circa 20 minuti e per alcuni il pane è troppo duro.",
+    "assaggia": "Jambon-beurre con Cantal (e cetriolini da chiedere), oppure il «Spécial» al chèvre",
+    "da_sapere": "Chiuso la domenica: sul giro del 13 si passa davanti ma non serve. Per i sandwich niente prenotazione; i tavoli sono per chi ordina piatti. Da portare ai Tuileries a 10 minuti.",
+    "fermata": "Opéra · metro 3, 7, 8, ~4 min a piedi (stima); anche Madeleine",
+    "sito": "https://lepetitvendome.fr/",
+    "menu": "https://lepetitvendome.fr/fr/services",
+    "prenota": "https://lepetitvendome.fr/fr/booking (solo tavoli, non per i sandwich)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Vend%C3%B4me%2C+8+rue+des+Capucines%2C+75002+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Il jambon-beurre più premiato di Parigi a 6 €, accanto a Place Vendôme.",
+    "top": true,
+    "fonti": [
+      "https://lepetitvendome.fr/ (09/12/2026, ufficiale)",
+      "https://www.timeout.com/paris/en/restaurants/the-ten-best-jambon-beurre-in-paris (09/12/2026)",
+      "https://www.theinfatuation.com/paris/reviews/le-petit-vendome (09/12/2026)",
+      "https://www.google.com/maps/place?q=place_id:ChIJPW-rnjFu5kcRp_F3bCVvBnU (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d1146488-Reviews-Le_Petit_Vendome-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://www.petitfute.com/v17231-17297-paris-75002/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/1194979-le-petit-vendome.html (09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Galeries Lafayette Le Gourmet",
+    "zona": "Opéra / Grands Magasins",
+    "cucina": "strada",
+    "sottotipo": "food hall con banchi di chef",
+    "pasti": [
+      "pranzo",
+      "merenda"
+    ],
+    "aperto": "dom 13: 11–20 · lun 14–mer 16: 9:30–21:30 (sito ufficiale gourmet.galerieslafayette.com, visto 09/12/2026; Google indica mercoledì 11–20)",
+    "aperto_dom13": true,
+    "indirizzo": "35 boulevard Haussmann, 75009 Paris",
+    "lat": 48.8731537,
+    "lon": 2.3304052,
+    "fascia": "€€",
+    "prezzo": "prezzi dei singoli banchi non pubblicati; «tariffa da centro di Parigi» (recensioni Google 2026). Stima 15–30 € a testa per un pasto al food court.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 8486,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJn6zfJqFv5kcRgvo4Z2qb2Jg",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,0/5",
+        "recensioni": 953,
+        "visto": "09/12/2026",
+        "url": "https://maps.apple.com/place?_provider=9902&address=35%20Boulevard%20Haussmann%2C%2075009%20Paris%2C%20France&coordinate=48.873067%2C2.3306519&name=Galeries%20Lafayette%20Gourmet&place-id=IE7FD2592781B7F6E",
+        "nota": "letto su Apple Maps, non ufficiale"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il food hall dei grandi magazzini, utile la domenica pomeriggio quando i mercati sono chiusi: al primo piano street food di chef stellati (Mosugo di Mory Sacko, Starving Club di Thibaut Spiwack, Rice Street di Quan Bai), sotto salumi Maison Vérot, foie gras e gelato libanese Bachir. Caro e molto affollato dopo mezzogiorno nel weekend.",
+    "assaggia": "Un panino di Mosugo (Mory Sacko) al food court e un gelato achta di Bachir",
+    "da_sapere": "Il Gourmet è nell'edificio al 35, di fronte al magazzino principale. A dicembre c'è l'albero sotto la cupola del magazzino al 40: andarci presto. Detassazione al 3° piano.",
+    "fermata": "Chaussée d'Antin–La Fayette · metro 7 e 9, ~2 min a piedi (stima); RER A Auber",
+    "sito": "https://gourmet.galerieslafayette.com/magasin",
+    "menu": "https://www.galerieslafayette.com/m/magasin-haussmann/le-gourmet-et-les-restaurants",
+    "prenota": "non serve per i banchi",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Galeries+Lafayette+Le+Gourmet%2C+35+boulevard+Haussmann%2C+75009+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://gourmet.galerieslafayette.com/magasin (09/12/2026, ufficiale)",
+      "https://www.galerieslafayette.com/m/magasin-haussmann/le-gourmet-et-les-restaurants (09/12/2026, ufficiale)",
+      "https://haussmann.galerieslafayette.com/en/the-gourmet-market (09/12/2026, ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJn6zfJqFv5kcRgvo4Z2qb2Jg (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "La Magie de Noël des Tuileries (mercatino di Natale)",
+    "zona": "Tuileries / Concorde",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale con luna park",
+    "pasti": [
+      "merenda",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "dom 13: 11–23:45 · lun 14–mer 16: 11–23:45 (dal 14/11/2026 al 3/1/2027; 24 e 31/12 fino alle 19:30) (Ville de Paris, visto 09/12/2026; l'organizzatore indica 11–23:30)",
+    "aperto_dom13": true,
+    "indirizzo": "Jardin des Tuileries, lato place de la Concorde / rue de Rivoli, 75001 Paris",
+    "lat": 48.8635662,
+    "lon": 2.3269552,
+    "fascia": "€€",
+    "prezzo": "cibo da zona turistica: recensioni TripAdvisor di novembre 2026 parlano di cioccolata calda a 17 € e lecca-lecca a 12 €; zucchero filato 8 € (city-paris.fr). Non ufficiale; ingresso gratuito.",
+    "voti": [
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non letto",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Attraction_Review-g187147-d34097253-Reviews-Marche_de_Noel_des_Tuileries-Paris_Ile_de_France.html",
+        "nota": "pagina attrazione con poche recensioni; quelle di novembre 2026 sono negative sui prezzi"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il mercatino più grande del centro: 95 chalet e attrazioni, ruota panoramica e pista di pattinaggio, con un viale gastronomico di una ventina di specialità regionali (Ville de Paris). Visto a novembre 2026: chalet alsaziano con l'orologio e le cicogne (choucroute, vin chaud, birra), raclette, tartiflette, salsicce; prezzi molto alti e cibo ripetitivo secondo molti.",
+    "assaggia": "Raclette o tartiflette e un vin chaud allo chalet alsaziano; saltare i churros",
+    "da_sapere": "Venerdì–domenica dopo le 18 è affollatissimo: meglio a fine pomeriggio. Confrontare i prezzi di 2–3 chalet prima di ordinare e chiedere la misura del bicchiere (cauzione sul bicchiere).",
+    "fermata": "Tuileries · metro 1 / Concorde · metro 1, 8, 12, ~2 min a piedi",
+    "sito": "https://www.paris.fr/evenements/edition-2026-de-la-magie-de-noel-des-tuileries-127134",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+Magie+de+No%C3%ABl+des+Tuileries+%28mercatino+di+Natale%29%2C+Jardin+des+Tuileries%2C+lato+place+de+la+Concorde+%2F+rue+de+Rivoli%2C+75001+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g187147-d34097253-Reviews-Marche_de_Noel_des_Tuileries-Paris_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.paris.fr/evenements/edition-2026-de-la-magie-de-noel-des-tuileries-127134 (09/12/2026, ufficiale)",
+      "https://parismood.com/blog/tuileries-christmas-market/ (09/12/2026, non ufficiale, visita di novembre 2026)",
+      "https://www.tripadvisor.com/Attraction_Review-g187147-d34097253-Reviews-Marche_de_Noel_des_Tuileries-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://www.city-paris.fr/en/19-euro-mulled-wine-champs-elysees-christmas-market/ (09/12/2026, non ufficiale)",
+      "https://www.tickyourlist.com/blog/christmas-in-paris-2026-markets-lights-things-to-do (09/12/2026, non ufficiale)",
+      "https://paris.evous.fr/fetes/plus-beaux-marches-de-noel (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Marché de Noël des Champs-Élysées",
+    "zona": "Champs-Élysées (bassa avenue, Concorde–Rond-Point)",
+    "cucina": "strada",
+    "sottotipo": "mercatino di Natale (~200 chalet)",
+    "pasti": [
+      "merenda",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "dom 13: 10–23 · lun 14–mer 16: 10–22 (dal 22/11/2026 al 4/1/2027; 24/12 fino alle 20, 31/12 chiuso) (sito ufficiale xmaschampselysees.com, visto 09/12/2026)",
+    "aperto_dom13": true,
+    "indirizzo": "Jardins des Champs-Élysées, avenue des Champs-Élysées (tra place de la Concorde e il Rond-Point), 75008 Paris",
+    "lat": 48.8668388,
+    "lon": 2.3149325,
+    "fascia": "€€",
+    "prezzo": "vin chaud 7 € (25 cl) + 1 € di cauzione (Marie France, 04/12/2026); cono di churros 15 € (medio) o 20 € (grande) (Reporting from Paris, 08/12/2026); choucroute 25 €, burger con patatine 20 € (city-paris.fr, non ufficiale). Ingresso gratuito.",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "evento temporaneo: voto non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Torna dopo dieci anni sotto le luci della «più bella avenue del mondo»: circa 200 chalet, l'80% con prodotti francesi, pista di pattinaggio e parate. Si mangia di tutto (tartiflette, aligot, ostriche, bretzel), ma la stampa di dicembre 2026 lo descrive come caro e non sempre buono («c'est cher et ce n'est même pas bon»).",
+    "assaggia": "Ostriche e un bicchiere allo chalet di Roby Graupner «Chez Karl» (accanto, il suo chalet di vin chaud, sidro e bretzel)",
+    "da_sapere": "Leggere il cartello prezzi e la misura del bicchiere prima di ordinare. Per un pasto vero conviene una brasserie fuori dal mercato; qui meglio un assaggio sotto le luci.",
+    "fermata": "Champs-Élysées–Clemenceau · metro 1 e 13, ~2 min a piedi; anche Concorde (1, 8, 12)",
+    "sito": "https://xmaschampselysees.com/",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+de+No%C3%ABl+des+Champs-%C3%89lys%C3%A9es%2C+Jardins+des+Champs-%C3%89lys%C3%A9es%2C+avenue+des+Champs-%C3%89lys%C3%A9es+%28tra+place+de+la+Concorde+e+il+Rond-Point%29%2C+75008+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://xmaschampselysees.com/ (09/12/2026, ufficiale)",
+      "https://www.mariefrance.fr/actualite/societe/cher-pas-bon-prix-delirants-marche-noel-champs-elysees-choquent-touristes-hors-prix-1319028.html (09/12/2026)",
+      "https://www.reportingfromparis.fr/p/this-year-christmas-is-under-wraps (09/12/2026)",
+      "https://www.city-paris.fr/en/19-euro-mulled-wine-champs-elysees-christmas-market/ (09/12/2026, non ufficiale)",
+      "https://www.offi.fr/a-travers-paris/marches-de-noel.html (09/12/2026, non ufficiale)",
+      "https://nominatim.openstreetmap.org (coordinate dei giardini, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Marché Bastille (banco bretone di galettes e banco delle ostriche)",
+    "zona": "Bastille (boulevard Richard-Lenoir)",
+    "cucina": "strada",
+    "sottotipo": "mercato all'aperto della domenica",
+    "pasti": [
+      "colazione",
+      "pranzo"
+    ],
+    "aperto": "dom 13: 7–14:30 · giovedì 7–13:30; lun–mer chiuso (Ville de Paris, pagina «Les marchés de Paris» aggiornata 23/09/2026, visto 09/12/2026)",
+    "aperto_dom13": true,
+    "indirizzo": "Boulevard Richard-Lenoir, tra rue Amelot e rue Saint-Sabin, 75011 Paris",
+    "lat": 48.8548372,
+    "lon": 2.3698924,
+    "fascia": "€",
+    "prezzo": "prezzi del banco bretone e delle ostriche non trovati (stima: galette 5–8 €, una dozzina di ostriche sui 15 €)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "voto del mercato non trovato"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il più grande mercato all'aperto del centro, oltre cento banchi: la domenica mattina è un rito parigino. Da mangiare in piedi: galette-saucisse o kouign-amann al banco dei prodotti bretoni (Time Out), ostriche aperte al momento con un bicchiere di bianco intorno ai barili; la qualità però varia da banco a banco.",
+    "assaggia": "Galette con uovo, formaggio e salsiccia al banco bretone; ostriche con un bicchiere di bianco",
+    "da_sapere": "Il banco bretone è circa a metà mercato; per le ostriche le fonti non concordano: estremità nord-ovest secondo Paris in my Pocket (luglio 2026), pescivendolo in fondo verso la colonna della Bastiglia secondo Vingt Paris (2017); un banco libanese verso sud, lato est. Andare prima di mezzogiorno: dopo le 12–13 i banchi chiudono. Portare contanti.",
+    "fermata": "Bastille · metro 1, 5, 8, ~2 min a piedi; anche Bréguet-Sabin (5)",
+    "sito": "https://www.paris.fr/pages/les-marches-parisiens-2428",
+    "menu": "non trovato",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=March%C3%A9+Bastille+%28banco+bretone+di+galettes+e+banco+delle+ostriche%29%2C+Boulevard+Richard-Lenoir%2C+tra+rue+Amelot+e+rue+Saint-Sabin%2C+75011+Paris",
+    "thefork": "non c'è",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.paris.fr/pages/les-marches-parisiens-2428 (09/12/2026, ufficiale)",
+      "https://www.timeout.fr/paris/shopping/marche-bastille (09/12/2026, articolo 2024)",
+      "https://parisinmypocket.com/blog/marche-bastille-market (09/12/2026, non ufficiale)",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/food-events/articles/347084-the-bastille-market-the-immense-food-market-that-animates-eastern-paris (09/12/2026)",
+      "https://parisplusplus.com/paris/paris-city-food/le-marche-bastille-richard-lenoir-a-guaranteed-culinary-adventure (09/12/2026, non ufficiale, 2022)",
+      "https://vingtparis.com/shop-eat-drink-shop/marche-bastille (09/12/2026, non ufficiale, 2017)",
+      "https://nominatim.openstreetmap.org (coordinate del mercato, 09/12/2026)"
+    ]
+  },
+  {
+    "nome": "Urfa Dürüm",
+    "zona": "Faubourg Saint-Denis (10e)",
+    "cucina": "strada",
+    "sottotipo": "dürüm curdo alla brace",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: 11:30–23 · lun 14–mer 16: 11:30–24 (Le Fooding, aggiornato 09/09/2026, visto 09/12/2026; Google e TripAdvisor uguali; il Petit Futé lo dà chiuso la domenica: fonte in disaccordo)",
+    "aperto_dom13": true,
+    "indirizzo": "58 rue du Faubourg-Saint-Denis, 75010 Paris",
+    "lat": 48.872382,
+    "lon": 2.3542836,
+    "fascia": "€",
+    "prezzo": "dürüm 9–10,50 €, lahmacun 4 €, ayran fatto in casa 3 €, birra 4 € (Le Fooding 2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 3802,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJY-1XtRNu5kcR6cJga57p0dg",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,4/5",
+        "recensioni": 319,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4590249-Reviews-Urfa_Durum-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Da oltre trent'anni la galletta viene stesa a mano nel forno all'ingresso e farcita con carne cotta sulla brace di carbone di legna in fondo al locale: niente patatine, per principio. Difetti: sgabelli minuscoli e scomodi, poco spazio e, per qualcuno, agnello a volte asciutto.",
+    "assaggia": "Dürüm di agnello e un lahmacun arrotolato, con ayran",
+    "da_sapere": "Una seconda sede all'inizio della stessa via (10 rue du Faubourg-Saint-Denis, più posti a sedere; Google 4,3 su 129). Zona vivace ma un po' caotica la sera. Accanto c'è La Droguerie per una crêpe dopo.",
+    "fermata": "Château d'Eau · metro 4, ~2 min a piedi (stima); anche Strasbourg-Saint-Denis (4, 8, 9)",
+    "sito": "non c'è (solo pagina Facebook)",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Urfa+D%C3%BCr%C3%BCm%2C+58+rue+du+Faubourg-Saint-Denis%2C+75010+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d4590249-Reviews-Urfa_Durum-Paris_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Dürüm alla brace di legna a 9–10,50 € con 4,5 su quasi 4.000 recensioni Google.",
+    "top": true,
+    "fonti": [
+      "https://lefooding.com/restaurants/restaurant-urfa-durum-paris-3 (09/12/2026)",
+      "https://www.google.com/maps/place?q=place_id:ChIJY-1XtRNu5kcR6cJga57p0dg (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d4590249-Reviews-Urfa_Durum-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://www.petitfute.com/v17231-17284-paris-75010/c1165-restaurants/c1031-cuisines-du-monde/c1037-cuisine-du-proche-et-moyen-orient/c101-restaurant-turc/639442-urfa-durum.html (09/12/2026)"
+    ]
+  },
+  {
+    "nome": "La Droguerie",
+    "zona": "Faubourg Saint-Denis (10e)",
+    "cucina": "strada",
+    "sottotipo": "crêpes e galettes da asporto",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–24 · lun 14–mer 16: 11:30–24 (Google, visto 09/12/2026 (dati Google del 05/11/2026, letti via Parallel Search)) — nessun sito ufficiale trovato",
+    "aperto_dom13": true,
+    "indirizzo": "47 rue du Faubourg-Saint-Denis, 75010 Paris",
+    "lat": 48.8716907,
+    "lon": 2.353598,
+    "fascia": "€",
+    "prezzo": "galette prosciutto, formaggio e uovo 7 €, «La Reine» 7 € (recensioni Yelp 2025–2026, non ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,6/5",
+        "recensioni": 1101,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJg32f-gJu5kcRmjM2Jt0WLOg",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "La celebre crêperie dalla facciata blu, consigliata anche dall'ufficio del turismo per le crêpes da asporto: galettes di grano saraceno enormi e ben farcite a prezzi bassi, con un proprietario molto simpatico. Le recensioni 2026 preferiscono le salate alle dolci.",
+    "assaggia": "Galette «La Reine» o prosciutto-formaggio-uovo; poi una crêpe banana e Nutella",
+    "da_sapere": "Attenzione: la vecchia sede del Marais (56 rue des Rosiers) è chiusa definitivamente (Google); molte guide la citano ancora. Pochi posti dentro.",
+    "fermata": "Château d'Eau · metro 4, ~3 min a piedi (stima); anche Strasbourg-Saint-Denis",
+    "sito": "non trovato",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+Droguerie%2C+47+rue+du+Faubourg-Saint-Denis%2C+75010+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Galette-pasto a 7 € con 4,6 su oltre mille recensioni Google.",
+    "top": false,
+    "fonti": [
+      "https://www.google.com/maps/place?q=place_id:ChIJg32f-gJu5kcRmjM2Jt0WLOg (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJMd3_aRdv5kcRel-jOa4QGcQ (09/12/2026, non ufficiale: sede del Marais chiusa definitivamente)",
+      "https://parisjetaime.com/eng/article/where-to-eat-crepes-in-paris-a456 (09/12/2026, ufficio del turismo)",
+      "https://www.yelp.com/biz/la-droguerie-du-marais-paris (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Saigon Sandwich",
+    "zona": "Belleville (11e)",
+    "cucina": "strada",
+    "sottotipo": "bánh mì vietnamita",
+    "pasti": [
+      "colazione",
+      "pranzo"
+    ],
+    "aperto": "dom 13: chiuso · lun 14–mer 16: 10–17 (Google, visto 09/12/2026 (dati Google del 05/11/2026, letti via Parallel Search); TripAdvisor, Paris Eater e PagesJaunes uguali) — nessun sito ufficiale",
+    "aperto_dom13": false,
+    "indirizzo": "8 rue de la Présentation, 75011 Paris",
+    "lat": 48.8714321,
+    "lon": 2.376381,
+    "fascia": "€",
+    "prezzo": "bánh mì «normale» (mezza baguette) 5 €, «mega» (tre quarti) 7 € (recensione TripAdvisor, giugno 2025); Paris Eater (2026) indica 4,50 €",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,7/5",
+        "recensioni": 523,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJK7Afj-Zt5kcRtexAnd9H1ys",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,5/5",
+        "recensioni": 30,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d3380472-Reviews-Saigon_Sandwich-Paris_Ile_de_France.html",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Buco familiare con le piastrelle e i neon di Belleville, aperto da oltre 30 anni: per Le Fooding è il bánh mì più autentico di Parigi, baguette croccante, pâté, maiale arrosto e carote marinate. Qualche blogger lo trova poco carico di carne e non così speciale.",
+    "assaggia": "Bánh mì «spécial maison» con siu mai (polpette di maiale al vapore), o al manzo satay",
+    "da_sapere": "Solo da asporto, chiuso la domenica. Utile solo dopo Disney o in un altro viaggio. Si paga anche con carta.",
+    "fermata": "Belleville · metro 2 e 11, ~1 min a piedi (RATP)",
+    "sito": "non c'è (Instagram @saigonsandwich_)",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Saigon+Sandwich%2C+8+rue+de+la+Pr%C3%A9sentation%2C+75011+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d3380472-Reviews-Saigon_Sandwich-Paris_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Il bánh mì meglio votato di Parigi (Google 4,7) a circa 5 €.",
+    "top": false,
+    "fonti": [
+      "https://www.google.com/maps/place?q=place_id:ChIJK7Afj-Zt5kcRtexAnd9H1ys (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g187147-d3380472-Reviews-Saigon_Sandwich-Paris_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://lefooding.com/en/la-creme-de-la-creme/a-la-recherche-des-meilleurs-banh-mi-tradis-de-paris (09/12/2026, articolo 2022)",
+      "https://www.pariseater.com/restaurants/where-to-find-the-best-bahn-mi-in-paris (09/12/2026, non ufficiale)",
+      "https://716lavie.com/food/les-banh-mi-de-saigon-sandwich-paris-75011 (09/12/2026, non ufficiale, 2021)",
+      "https://www.bonjour-ratp.fr/poi/695de8b380aa8723fd5b5992 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Miett",
+    "zona": "Belleville (20e)",
+    "cucina": "strada",
+    "sottotipo": "sandwicherie (jambon-beurre d'autore)",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: 12–16 · lun 14–mer 16: 12–15 · gio–sab anche 19–23 (Télérama, 07/09/2026, visto 09/12/2026; Google: dom 12–16, sere fino alle 22)",
+    "aperto_dom13": true,
+    "indirizzo": "68 rue de Belleville, 75020 Paris",
+    "lat": 48.8734268,
+    "lon": 2.3835182,
+    "fascia": "€",
+    "prezzo": "sandwich 5–9 €, dolce 4 € (Télérama 2026); «Parisien complet» con Comté 9,50 € (Time Out, giugno 2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,9/5",
+        "recensioni": 239,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/place?q=place_id:ChIJo9LEHopt5kcRmPGCveZnwvk",
+        "nota": "non ufficiale; dati Google del 05/11/2026"
+      },
+      {
+        "fonte": "Télérama",
+        "valore": "Très Bien",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "http://www.telerama.fr/restos-loisirs/miett-une-sandwicherie-dans-les-hauteurs-de-belleville-qui-eleve-le-casse-croute-au-sommet_cri-7045727.php",
+        "nota": "critica"
+      },
+      {
+        "fonte": "Time Out Paris",
+        "valore": "4/5",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://www.timeout.fr/paris/restaurants/miett",
+        "nota": "critica"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Due amici (un ex pilone di rugby e un giovane chef) fanno tutto in casa tranne il pane di Mamiche: il loro jambon-beurre col maiale cotto in un brodo alle erbe, burro nocciola e cetriolini è «divino» per Télérama. Unico difetto citato da tutti: porzioni un po' leggere, senza contorni.",
+    "assaggia": "Jambon-beurre (il «Parisien», con Comté 18 mesi) e il financier al grano saraceno",
+    "da_sapere": "A 20 m dalla casa natale di Édith Piaf; poi si scende al parco di Belleville per la vista. Si può fare metà-metà: un quarto di baguette per ricetta.",
+    "fermata": "Pyrénées · metro 11, ~3 min a piedi (stima); anche Belleville (2, 11)",
+    "sito": "https://www.instagram.com/miett_sandwicherie",
+    "menu": "non trovato",
+    "prenota": "non si prenota",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Miett%2C+68+rue+de+Belleville%2C+75020+Paris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Panino da chef a 5–9 €, Google 4,9, aperto anche la domenica a pranzo.",
+    "top": false,
+    "fonti": [
+      "http://www.telerama.fr/restos-loisirs/miett-une-sandwicherie-dans-les-hauteurs-de-belleville-qui-eleve-le-casse-croute-au-sommet_cri-7045727.php (09/12/2026)",
+      "https://www.timeout.fr/paris/restaurants/miett (09/12/2026)",
+      "https://monpetit20e.com/miett-des-sandwichs-a-nul-autre-pareil-a-deguster-rue-de-belleville (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/place?q=place_id:ChIJo9LEHopt5kcRmPGCveZnwvk (09/12/2026, non ufficiale)"
+    ]
+  }
+]
