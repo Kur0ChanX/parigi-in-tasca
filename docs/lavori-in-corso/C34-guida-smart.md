@@ -109,11 +109,15 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 - Icona dell'app in stile Disney da immagini vere (niente disegni nostri), nome «Lumière» resta.
 - WebP con trasparenza, leggeri, nel service worker con nomi NUOVI; fonti in `research_notes/foto/` e nelle Fonti della pagina; foto a Mario prima di dire «fatto».
 
+## Parole di Mario (9/12 ~19:33, dopo l'handoff della Controllo 39) — CAMBIA la specifica v59
+> Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
+
+**Specifica v59 aggiornata (vale questa):** le 6 foto della v58 RESTANO (si possono migliorare). In più abbellimenti natalizi: bordi delle «finestre» (schede, riquadri) decorati, fiocchi di neve che cadono in stile Jack Skellington (Nightmare Before Christmas), pagina più natalizia e «Disney pixariana». Via i consigli su cosa vedere a Disneyland (c'è già la Guida Disneyland, altro programma, col link nella pagina): scheda «🖤 Malefica e il castello» compresa. Personaggi piccoli scontornati e Malefica del cartone: idea della 19:22, da rivedere con questa (Mario non li ha più chiesti). Icona Disney da immagini vere: resta (19:23).
+
 ## Parole di Mario (9/12 ~19:40, Controllo 40) — guardando la v58 online
 > Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
 
 ## v59 (Controllo 40, 09/12) — scelte in corsa
-- Preparata e provata (prove verdi, «service worker suo» rossa a caso come sempre) una v59 «via tutte e 6 le foto»; **NON pubblicata e tolta** dopo il messaggio sopra: Rémy e Malefica gli piacciono.
-- Correzione ovvia (la faccio comunque): via il testo «Salite le scale del castello… Galerie» (conoscono Disney, c'è già la Guida Disneyland).
-- Domande a Mario: DOMANDA 1 🛑 quali foto restano (consiglio: Rémy e Malefica), DOMANDA 2 dove va Malefica (consiglio: in cima a Disney, sotto il titolo, foto 12:5 con «🖤 Malefica»). Prove delle scelte: `archivio/2026-12-09-v59-domande/`; script delle anteprime (`varianti.py`, `foto_v59.js`, `scritta.py`, `foglio.py`) nella scratchpad, persi col contenitore.
-- Personaggi piccoli e icona: dopo il «1» alla DOMANDA 3 della Controllo 39 (scaricare immagini).
+- Una v59 «via tutte e 6 le foto» era pronta e provata: **NON pubblicata, tolta** (messaggi delle 19:33 e 19:40: le foto restano).
+- Malefica: la foto resta, il testo sul castello va via (19:33 e 19:40); dove metterla → DOMANDA 2 della Controllo 40 (⏭ consiglio: dov'è adesso, solo la foto con «🖤 Malefica»; prove in `archivio/2026-12-09-v59-domande/`).
+- Abbellimenti natalizi (bordi delle schede, fiocchi stile Jack): prima le prove a Mario, poi il codice.
