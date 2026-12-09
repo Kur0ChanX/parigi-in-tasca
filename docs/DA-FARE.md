@@ -5,7 +5,7 @@
 
 ## Nastro delle versioni
 🚀 Online: v54 · 🟩 Controllo 33 · 28/11 01:29 · distanze e n. 23 (PR 56; v53 alle 01:17, PR 55, urgenza meteo; prove locali verdi: web app 88/88, scritte 20/20)
-🧪 In prova: nessuna
+🧪 In prova: v55 · 🟩 Controllo 35 · guida nuova del viaggio
 ⏳ Dopo: orari RER A del 13–17/12 (sveglia 28/11 10:17)
 
 ## 0. Aspetta Mario
