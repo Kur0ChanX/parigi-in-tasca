@@ -117,6 +117,8 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   const mp = await q.evaluate(() => ({ t: document.querySelectorAll('#map .leaflet-tile-loaded').length, pins: document.querySelectorAll('#map .pin').length, linee: document.querySelectorAll('#map path.leaflet-interactive').length }));
   ok('C33: mappa della domenica con pezzi IGN, 10 tappe numerate e le linee del giro', mp.t > 3 && mp.pins === 10 && mp.linee >= 4); if (mp.pins !== 10 || mp.t <= 3) console.log(mp);
   await q.click('.tabs button[data-v="mattina"]'); await q.waitForTimeout(400);
+  { const cas = await q.evaluate(async () => { await new Promise((r) => setTimeout(r, 1500)); const c = await caches.open('mappa-natale-v1'); const k = await c.keys(); return { salvati: k.filter((x) => /geopf/.test(x.url)).length, lista: pezzi().length, bagni: BAGNI.length }; });
+    ok('C34: i pezzi della mappa guardati si salvano nel telefono (senza rete), «Mappa senza rete» ne scarica 150–400, 84 bagni ufficiali', cas.salvati > 0 && cas.lista >= 150 && cas.lista <= 400 && cas.bagni === 84); if (!cas.salvati || cas.lista < 150 || cas.lista > 400) console.log(cas); }
   ok('C33: vista «Mattina» con Orly, Gare de Lyon, Val d\'Europe, casa e Châtelet', (await q.$$('#map .pin')).length === 5);
   await nuova(q, '2026-12-17T08:20', '#ritorno');
   const rit = await q.evaluate(() => ({ cur: (document.querySelector('#tlRit li.cur .tt') || {}).textContent || '', sc: /Sciopero/.test(document.querySelector('#ritorno').textContent) }));

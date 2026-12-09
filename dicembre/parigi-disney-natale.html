@@ -127,6 +127,10 @@ main>section.on>:nth-child(2){animation-delay:.04s}main>section.on>:nth-child(3)
 .tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:99px;padding:.5em .9em;font:700 .9rem Figtree;min-height:40px}
 .tabs button.on{background:var(--gold);color:#1a1300;border-color:transparent}
 .maptools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.cart{display:inline-block;background:#0B0B0B;color:#fff;border-radius:6px;padding:.05em .45em;font-weight:800;white-space:nowrap;box-shadow:inset 0 0 0 1px #ffffff40}
+.frec{display:flex;align-items:center;gap:14px;margin:10px 0 4px}
+.frec .ar{width:64px;height:64px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgb(0 0 0 / .3);border:2px solid var(--gold);font-size:2rem;transition:transform .25s ease-out}
+.wc-b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#fff;color:#0A1230;font-size:.9rem;border:2px solid #5AB0FF;box-shadow:0 1px 4px #0008}
 .where{display:none;margin:0 0 12px}.where.on{display:block}
 .where .card{border-color:rgb(90 176 255 / .5)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.78rem;color:var(--mut);margin:0 0 12px}
@@ -223,6 +227,8 @@ nav.bar a.on i{animation:pop .35s ease}
  <div class="maptools">
   <button class="btn pri" type="button" id="play">▶ Guarda il giro</button>
   <button class="btn" type="button" id="locate">📍 Dove sono</button>
+  <button class="btn" type="button" id="wcBtn" aria-pressed="false">🚻 Bagni</button>
+  <button class="btn" type="button" id="salvaMappa">📥 Mappa senza rete</button>
  </div>
  <div class="where" id="where"><div class="card" id="whereCard"></div></div>
  <div class="seg" role="group" aria-label="Quale giro">
@@ -310,7 +316,7 @@ nav.bar a.on i{animation:pop .35s ease}
   <p class="small muted">Treni dal vivo: app Île-de-France Mobilités o Bonjour RATP. Senza rete guardate i tabelloni in stazione.</p>
  </div>
  <div class="card"><h3>📶 Senza internet</h3>
-  <p>La guida si salva sul telefono la prima volta che la aprite: funziona anche in metro. La mappa tiene i pezzi già guardati: guardatela tutta una volta col wifi.</p>
+  <p>La guida si salva sul telefono la prima volta che la aprite: funziona anche in metro. <b>La mappa:</b> in «Domenica» toccate una volta «📥 Mappa senza rete» col wifi (circa 15 MB): poi funziona anche senza internet.</p>
   <p><b>Sul telefono come un'app:</b> menu del browser → «Aggiungi a schermata Home».</p>
  </div>
  <div class="card"><h3>📚 Fonti</h3>
@@ -348,7 +354,8 @@ const P={
  chat:[48.862442,2.344138],hdv:[48.856426,2.352528],nd:[48.852968,2.349902],ndm:[48.852122,2.347539],sm:[48.853391,2.343462],sg:[48.854148,2.333399],
  lv:[48.86101,2.335857],pr:[48.862409,2.336643],cda:[48.872919,2.332776],gl:[48.873486,2.330296],pv:[48.867527,2.329528],tu:[48.8655,2.3245],ce:[48.8681,2.3157],fdr:[48.868886,2.309768],monop:[48.856188,2.773138]};
 const gm=(to,from,mode)=>`https://www.google.com/maps/dir/?api=1${from?`&origin=${from[0]},${from[1]}`:''}&destination=${to[0]},${to[1]}&travelmode=${mode||'transit'}`;
-const L1=(c,t)=>`<div class="leg"><span class="ln ${c}">${{m14:'M 14',A:'RER A',m1:'M 1',m7:'M 7',w:'🚶',p:'📍'}[c]}</span><span>${t}</span></div>`;
+const cartelli=t=>t.replace(/([Dd]irezione) ((?:[A-ZÀ-Ý][^,.()]*?)(?:, [A-ZÀ-Ý][^,.()]*?)*(?: o [A-ZÀ-Ý][^,.()]*?)?)(?=[,.]| fino| \(|$)/g,'$1 <span class="cart">➜ $2</span>').replace(/(con scritto) ([A-ZÀ-Ý][^,.]*?)(?=[,.]|$)/g,'$1 <span class="cart">➜ $2</span>');
+const L1=(c,t)=>`<div class="leg"><span class="ln ${c}">${{m14:'M 14',A:'RER A',m1:'M 1',m7:'M 7',w:'🚶',p:'📍'}[c]}</span><span>${['m14','A','m1','m7'].includes(c)?cartelli(t):t}</span></div>`;
 /* Domenica: ogni tappa ha ora, icona, titolo, dove (per mappa e «Dove sono»), cosa, come arrivare alla prossima */
 const DOM=[
  {t:'04:00',ic:'⏰',ti:'Sveglia',s:'Olbia',d:'Volo alle 6:05: il banco Volotea chiude alle 5:25. Carte d\'imbarco già sul telefono.'},
@@ -430,6 +437,9 @@ let walK;/* si ridisegna solo se cambia (sennò ogni minuto chiuderebbe la sched
 const disegnaWal=()=>{if(!$('#wal').children.length)$('#wal').innerHTML=WAL.map(w=>walCard(w,false)).join('');const k=walMomento();if(k===walK)return;walK=k;const w=WAL.find(x=>x.k===k);$('#walNow').innerHTML=w?walCard(w,false):'';$('#walNow').hidden=!w};
 document.addEventListener('click',e=>{const h=e.target.closest('.wc>button');if(h){const c=h.parentElement,op=!c.classList.contains('op');c.parentElement.querySelectorAll('.wc').forEach(x=>{x.classList.remove('op');x.firstElementChild.setAttribute('aria-expanded','false')});if(op){c.classList.add('op');h.setAttribute('aria-expanded','true')}return}
  const cp=e.target.closest('[data-copy]');if(cp){const t=cp.dataset.copy,fatto=()=>{cp.textContent='Copiato ✓'};if(navigator.clipboard)navigator.clipboard.writeText(t).then(fatto,()=>{cp.textContent=t});else cp.textContent=t}});
+
+/* Bagni pubblici entro 800 m dalle tappe di domenica: Open Data Ville de Paris, «Sanisettes et toilettes publiques», visto il 09/12/2026 (lat, lon, indirizzo, orario) */
+const BAGNI=[[48.868936,2.340639,"23 pl de la bourse","06–22"],[48.870154,2.310204,"4 av franklin d. roosevelt","06–22"],[48.878587,2.336728,"31 rue notre dame de lorette","orari del parco"],[48.854459,2.33099,"184b bd saint-germain","sempre aperto"],[48.862507,2.3109,"41b qu d'orsay","sempre aperto"],[48.84888,2.367619,"11 boulevard de la bastille","orari del parco"],[48.850022,2.376966,"6 rue antoine vallon","orari del parco"],[48.864852,2.351623,"85 bd de sebastopol","06–22"],[48.854157,2.356032,"28 rue de l'hotel de ville","sempre aperto"],[48.856502,2.349805,"6 qu de gesvres","sempre aperto"],[48.865163,2.318051,"2 crs la reine","sempre aperto"],[48.847117,2.384212,"57 bd diderot","06–22"],[48.866836,2.352739,"109 bd de sebastopol","06–22"],[48.872543,2.326521,"38 rue vignon","sempre aperto"],[48.876843,2.331289,"1 place d' estienne d orves","orari del parco"],[48.846122,2.376562,"32 bd diderot","23h58–23h59"],[48.85355,2.353902,"6v quai de bourbon","10–22"],[48.860221,2.350381,"6 rue aubry le boucher","sempre aperto"],[48.848155,2.349373,"20 rue monge","orari del parco"],[48.859172,2.319583,"28 rue las cases","orari del parco"],[48.846014,2.367059,"98 v qu de la rapee","sempre aperto"],[48.844465,2.377441,"8 rue roland barthes","sempre aperto"],[48.862354,2.342209,"44 rue berger","06–23h59"],[48.863346,2.343452,"8 rue coquilliere","00h01–00h03"],[48.862117,2.343749,"37 rue berger","06–22"],[48.866805,2.34958,"73 rue reaumur","06–22"],[48.853119,2.348548,"6 pl du parvis notre-dame - place jean-paul ii","10-20"],[48.854025,2.349397,"8 rue d'arcole","06–22"],[48.858208,2.349798,"14 rue saint-martin","sempre aperto"],[48.849386,2.354806,"9 bd saint-germain","06–22"],[48.870583,2.32313,"4 bd malesherbes","06–22"],[48.869455,2.312787,"41 av gabriel","sempre aperto"],[48.870064,2.32937,"37 bd des capucines","06–22"],[48.860068,2.360703,"2 rue des quatre fils","06–22"],[48.857787,2.349321,"1 rue saint martin","orari del parco"],[48.84925,2.371151,"2 v av daumesnil","sempre aperto"],[48.857839,2.355823,"10b rue de moussy","sempre aperto"],[48.86053,2.351171,"118 rue saint-martin","sempre aperto"],[48.868823,2.301194,"32t av george v","06–22"],[48.863668,2.350962,"69 bd de sebastopol","06–22"],[48.851628,2.325178,"1 rue velpeau","sempre aperto"],[48.863165,2.341832,"39 rue jean-jacques rousseau","sempre aperto"],[48.868155,2.348404,"91 rue d'aboukir","06–22"],[48.861558,2.350036,"36 bd de sebastopol","sempre aperto"],[48.860797,2.351315,"130 rue saint-martin","sempre aperto"],[48.851397,2.342812,"75 bd saint-germain","sempre aperto"],[48.852409,2.324503,"105 rue du bac","orari del parco"],[48.845601,2.384913,"18 rue erard","06–22"],[48.86225,2.346361,"32 rue berger","orari del parco"],[48.857978,2.346546,"19 av victoria","06–22"],[48.868761,2.343227,"117 rue montmartre","06–22"],[48.852741,2.3346,"17 rue du four","sempre aperto"],[48.874336,2.320433,"44 bd malesherbes","06–22"],[48.847456,2.371803,"12 rue de lyon","06–23h59"],[48.844984,2.380364,"111 av daumesnil","sempre aperto"],[48.844357,2.381997,"113 avenue daumesnil","orari del parco"],[48.854278,2.35458,"100 voie georges pompidou","10–22"],[48.851119,2.325646,"1 rue de babylone","orari del parco"],[48.84309,2.364351,"3 bd de l'hopital","sempre aperto"],[48.857975,2.343958,"144 voie georges pompidou","10–22"],[48.8631,2.352738,"34 rue du grenier saint-lazare","06–22"],[48.853816,2.349242,"10 rue d'arcole","00h01–00h02"],[48.847822,2.343992,"123 rue saint-jacques","06–23h59"],[48.862758,2.346046,"107 rue rambuteau","00h06–22"],[48.85988,2.348837,"23 bd de sebastopol","sempre aperto"],[48.866035,2.35255,"90 bd de sebastopol","06–22"],[48.8614,2.354529,"14 impasse berthaud","orari del parco"],[48.850811,2.344087,"73 boulevard saint germain","orari del parco"],[48.839616,2.378221,"12 bd de bercy","sempre aperto"],[48.863566,2.342476,"9 rue coquilliere","06–23h59"],[48.853218,2.359601,"17 rue de l'ave maria","06–22"],[48.86958,2.312434,"","orari del parco"],[48.877616,2.327035,"21 rue d'amsterdam","sempre aperto"],[48.862317,2.350206,"55 bd de sebastopol","06–22"],[48.857426,2.345928,"136 voie georges pompidou","10–22"],[48.856798,2.354192,"50 rue de rivoli","sempre aperto"],[48.862612,2.319649,"6v quai anatole france","10–22"],[48.84871,2.38019,"50 rue crozatier","06–01"],[48.867448,2.34381,"83 rue montmartre","06–22"],[48.869503,2.324805,"12 v pl de la madeleine","11-17"],[48.860271,2.346481,"1 rue de la lingerie","sempre aperto"],[48.865525,2.35225,"82 bd de sebastopol","06–22"],[48.867263,2.31709,"9 av gabriel","11-19"],[48.845289,2.369256,"4 bd diderot","06–22"]];
 
 /* ═══════════ SCHERMATE ═══════════ */
 const SCH=['adesso','domenica','disney','ritorno','info'];
@@ -525,7 +535,7 @@ const pt=p=>typeof p==='string'?P[p]:p;
 const mappa=()=>{if(mm){mm.invalidateSize();return}
  carica().then(()=>{if(mm)return;$('#mapWait').remove();
   mm=L.map('map',{zoomControl:true,attributionControl:false,maxBounds:[[48.5,1.9],[49.1,3.2]],minZoom:9,maxZoom:18});
-  L.tileLayer('https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png',{maxZoom:18,maxNativeZoom:18}).addTo(mm);
+  L.tileLayer('https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png',{crossOrigin:'anonymous',maxZoom:18,maxNativeZoom:18}).addTo(mm);
   L.control.attribution({prefix:false}).addAttribution('© IGN Plan · Leaflet').addTo(mm);
   vista(vistaOra)}).catch(()=>{const w=$('#mapWait');if(w)w.textContent='Mappa non disponibile senza rete: usate la lista qui sotto.'})};
 const ico=(cls,html)=>L.divIcon({className:'',html:`<div class="pin ${cls}">${html}</div>`,iconSize:[30,30],iconAnchor:[15,15]});
@@ -564,15 +574,42 @@ const mostraMe=()=>{if(!mm||!mePos)return;const ll=[mePos.lat,mePos.lon];
  else{meMk.setLatLng(ll);meAcc.setLatLng(ll).setRadius(mePos.acc)}};
 const prossima=()=>{const n=adesso(),a=domLista().filter(x=>x.at&&/^\d\d:\d\d$/.test(x.t));if(n.d!=='2026-12-13')return a.find(x=>x.n===2);return a.find(x=>min(x.t)>n.m)||a[a.length-1]};
 const dist=(a,b)=>{const R=6371e3,r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+let rotta=null,bussolaOn=false;
+const angolo=(a,b)=>{const r=Math.PI/180,y=Math.sin((b[1]-a[1])*r)*Math.cos(b[0]*r),x=Math.cos(a[0]*r)*Math.sin(b[0]*r)-Math.sin(a[0]*r)*Math.cos(b[0]*r)*Math.cos((b[1]-a[1])*r);return(Math.atan2(y,x)/r+360)%360};
+const giraFreccia=()=>{const f=$('#frecAr');if(!f||!mePos)return;const x=prossima(),b=angolo([mePos.lat,mePos.lon],P[x.at]);f.style.transform=`rotate(${rotta===null?b:b-rotta}deg)`;$('#frecTx').textContent=rotta===null?'Freccia come sulla mappa (nord in alto). Toccate «🧭 Bussola» per farla girare col telefono.':'Tenete il telefono in piano: la freccia indica la tappa.'};
+const suBussola=e=>{const h=e.webkitCompassHeading!=null?e.webkitCompassHeading:(e.absolute&&e.alpha!=null?360-e.alpha:null);if(h==null)return;rotta=h;giraFreccia()};
+const accendiBussola=()=>{const via=()=>{bussolaOn=true;addEventListener('deviceorientationabsolute',suBussola);addEventListener('deviceorientation',suBussola);setTimeout(()=>{if(rotta===null)$('#frecTx').textContent='Questo telefono non dà la direzione: la freccia resta col nord in alto.'},2500)};
+ if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function')DeviceOrientationEvent.requestPermission().then(r=>{if(r==='granted')via();else $('#frecTx').textContent='Bussola non consentita: la freccia resta col nord in alto.'}).catch(()=>{});else via()};
+const bagnoVicino=me=>{let m=1e9,b=null;BAGNI.forEach(x=>{const d=dist(me,[x[0],x[1]]);if(d<m){m=d;b=x}});return b?{b,m}:null};
+const mandaDove=()=>{if(!mePos)return;const u=`https://maps.google.com/?q=${mePos.lat.toFixed(5)},${mePos.lon.toFixed(5)}`,t='📍 Sono qui:';
+ if(navigator.share)navigator.share({title:'Sono qui',text:t,url:u}).catch(()=>{});else open('https://wa.me/?text='+encodeURIComponent(t+' '+u),'_blank','noopener')};
 const scriviDove=()=>{const c=$('#whereCard');if(!mePos){return}const me=[mePos.lat,mePos.lon],x=prossima(),dst=P[x.at],m=dist(me,dst),piedi=Math.max(1,Math.round(m*1.3/75));
  const lontano=m>4000;c.innerHTML=`<h3>📍 Siete qui</h3><p>Prossima tappa: <b>${x.ic} ${x.ti}</b> alle ${hhmm(x.t)}.</p><p style="font:800 1.4rem 'Bricolage Grotesque';color:var(--gold2);margin:.2em 0">${m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km'} · ${lontano?'coi mezzi':piedi+' min a piedi'}</p>
- <div class="btns"><a class="btn pri" target="_blank" rel="noopener" href="${gm(dst,me,lontano?'transit':'walking')}">🧭 Portami lì</a><button class="btn" type="button" id="centra">🎯 Centra la mappa su di me</button></div><p class="small muted">Precisione circa ${Math.round(mePos.acc)} m. La posizione resta sul telefono: non va da nessuna parte.</p>`;
- $('#centra').onclick=()=>mm&&mm.flyTo(me,16)};
+ <div class="btns"><a class="btn pri" target="_blank" rel="noopener" href="${gm(dst,me,lontano?'transit':'walking')}">🧭 Portami lì</a><button class="btn" type="button" id="centra">🎯 Centra su di me</button></div>
+ ${lontano?'':`<div class="frec"><div class="ar" id="frecAr" aria-hidden="true">⬆️</div><div><b>Di là, ${m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km'}</b><br><span class="small muted" id="frecTx"></span></div></div>`}
+ ${(()=>{const v=bagnoVicino(me);return v&&v.m<1500?`<p>🚻 <b>Bagno pubblico più vicino:</b> ${Math.round(v.m/10)*10} m, ${v.b[2]} (${v.b[3]}) <span class="bd ok">ufficiale</span></p>`:''})()}
+ <div class="btns">${lontano?'':'<button class="btn" type="button" id="bussola">🧭 Bussola</button>'}${(()=>{const v=bagnoVicino(me);return v&&v.m<1500?`<a class="btn" target="_blank" rel="noopener" href="${gm([v.b[0],v.b[1]],me,'walking')}">🚻 Portami al bagno</a>`:''})()}<button class="btn" type="button" id="manda">📤 Mandami dove sei</button></div>
+ <p class="small muted">Precisione circa ${Math.round(mePos.acc)} m. La posizione resta sul telefono; «Mandami dove sei» la manda solo a chi scegliete voi.</p>`;
+ $('#centra').onclick=()=>mm&&mm.flyTo(me,16);$('#manda').onclick=mandaDove;const bs=$('#bussola');if(bs){bs.onclick=accendiBussola;if(bussolaOn)bs.hidden=true}giraFreccia()};
 $('#locate').onclick=()=>{const w=$('#where');w.classList.add('on');if(!('geolocation' in navigator)){$('#whereCard').innerHTML='<p>Questo telefono non dà la posizione.</p>';return}
  if(watch!==null){if(mePos&&mm)mm.flyTo([mePos.lat,mePos.lon],16);return}
  $('#whereCard').innerHTML='<p>📡 Cerco la vostra posizione… Se il telefono chiede il permesso, toccate «Consenti».</p>';
  watch=navigator.geolocation.watchPosition(p=>{const primo=!mePos;mePos={lat:p.coords.latitude,lon:p.coords.longitude,acc:p.coords.accuracy};if(!mm)mappa();const f=()=>{if(!mm)return setTimeout(f,300);mostraMe();if(primo)mm.flyTo([mePos.lat,mePos.lon],15)};f();scriviDove()},
   e=>{$('#whereCard').innerHTML=`<p>${e.code===1?'Posizione non consentita. Per usarla: impostazioni del browser → Posizione → Consenti per questo sito.':'Posizione non trovata: riprovate all\'aperto.'}</p>`;navigator.geolocation.clearWatch(watch);watch=null},{enableHighAccuracy:true,maximumAge:15000,timeout:20000})};
+
+/* 🚻 bagni sulla mappa (si accendono e spengono) */
+let wcLayer=null;
+$('#wcBtn').onclick=()=>{const b=$('#wcBtn'),on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.classList.toggle('pri',on);
+ const f=()=>{if(!mm)return setTimeout(f,200);if(!wcLayer)wcLayer=L.layerGroup(BAGNI.map(x=>L.marker([x[0],x[1]],{icon:L.divIcon({className:'',html:'<span class="wc-b">🚻</span>',iconSize:[26,26],iconAnchor:[13,13]})}).bindPopup(`<b>🚻 ${x[2]}</b><br>${x[3]}<br><a href="${gm([x[0],x[1]],null,'walking')}" target="_blank" rel="noopener">Portami</a>`)));
+  if(on){wcLayer.addTo(mm);if(mm.getZoom()<14)mm.setZoom(14)}else mm.removeLayer(wcLayer)};f()};
+/* 📥 mappa senza rete: scarica i pezzi IGN della zona del giro (zoom 12–16) e di Val d'Europe (13–16); li salva il service worker */
+const pezzi=()=>{const t=(la,lo,z)=>{const n=2**z,r=la*Math.PI/180;return[Math.floor((lo+180)/360*n),Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n)]},out=[];
+ [[[48.842,2.300],[48.878,2.382],12],[[48.848,2.760],[48.874,2.790],13]].forEach(([sw,ne,z0])=>{for(let z=z0;z<=16;z++){const a=t(ne[0],sw[1],z),b=t(sw[0],ne[1],z);for(let x=a[0];x<=b[0];x++)for(let y=a[1];y<=b[1];y++)out.push(`https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/png`)}});return out};
+$('#salvaMappa').onclick=async()=>{const b=$('#salvaMappa');if(b.disabled)return;if(!navigator.onLine){b.textContent='📥 Serve internet (meglio il wifi)';return}
+ if(!navigator.serviceWorker||!navigator.serviceWorker.controller){b.textContent='📥 Riaprite la guida e riprovate';return}
+ const u=pezzi();let f=0,ko=0;b.disabled=true;const giro=async()=>{while(u.length){const x=u.shift();try{const r=await fetch(x,{mode:'cors'});if(!r.ok)ko++}catch(e){ko++}f++;b.textContent=`📥 Salvo la mappa… ${Math.round(f/(f+u.length)*100)}%`}};
+ await Promise.all([giro(),giro(),giro(),giro()]);b.disabled=false;b.textContent=ko?`📥 Salvati ${f-ko} pezzi su ${f}: riprovate col wifi`:`✅ Mappa salvata (${f} pezzi)`;if(!ko)try{localStorage.setItem('pdn-mappa',new Date().toISOString())}catch(e){}};
+try{if(localStorage.getItem('pdn-mappa'))$('#salvaMappa').textContent='✅ Mappa salvata · aggiorna'}catch(e){}
 
 /* ═══════════ INFO ═══════════ */
 $('#eatSG').innerHTML=eatList('sg');$('#eatVE').innerHTML=eatList('ve');
