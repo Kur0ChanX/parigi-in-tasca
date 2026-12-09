@@ -4,9 +4,9 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v57 · 🟩 Controllo 37 · 09/12 10:51 · Lumière, negozi, valigia (PR 59; prove locali tutte verdi + 36/36)
+🚀 Online: v58 · 🟩 Controllo 38 · 09/12 11:32 · foto Disney vere (PR 60; prove locali 43 VERO + 36/36)
 🧪 In prova: nessuna
-⏳ Dopo: v58 · 🟩 Controllo 38 · foto Disney vere
+⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
 - 09/12 · 🟩 Controllo 38 · guarda le 3 foto della v58 (`archivio/2026-12-09-v58-foto/`: Jack, Rémy, parata di Natale, Up, Malefica, Harry Potter) e poi sul telefono /dicembre/ col numerino «v58»: le foto ti piacciono? Malefica va bene quella del film o la vuoi del cartone? (C34)
@@ -21,7 +21,7 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
-- C34 · Controllo 38 · v58 «tocco Disney» con foto Disney vere (Mario 9/12 11:04, DOMANDA 1 = 2), pubblicata direttamente, poi le foto a Mario; specifica in `docs/lavori-in-corso/C34-guida-smart.md` «Specifica v58». 👁 Lo vedi: sul telefono /dicembre/ col numerino «v58», foto Disney nelle schermate · prova: foto a Mario e lettura del sito vero (`versione.json` = 58)
+- C34 · Controllo 38 · v58 «tocco Disney» online 09/12 11:32 (PR 60): copertine con foto vere (Jack, Rémy, parata di Natale 2026, Up), scheda «Malefica e il castello», Harry Potter in «Per voi due» (Mario 9/12 11:04, DOMANDA 1 = 2); foto mandate a Mario (`archivio/2026-12-09-v58-foto/`); resta: la scelta della Malefica (film o cartone). 👁 Lo vedi: sul telefono /dicembre/ col numerino «v58», foto Disney nelle schermate · prova: foto a Mario e lettura del sito vero (`versione.json` = 58)
 - C34 · Controllo 37 · v57 online 09/12 10:51 (PR 59): «Lumière» con icona nuova, «😋 Da assaggiare», giudizi da Reddit e forum, «🛍️ Per voi due», «🧳 Valigia», frasi utili, orari ufficiali dei mercatini; resta il tocco Disney per la v58 con foto Disney vere prese da internet (Mario 9/12 11:04: «ti do l'autorizzazione io», DOMANDA 1 = 2); specifica in `docs/lavori-in-corso/C34-guida-smart.md`. 👁 Lo vedi: sul telefono /dicembre/ col numerino «v57», icona e nome «Lumière» (Info › 🧳 Valigia; Domenica › 🛍️ Per voi due; Mangiare › 😋 Da assaggiare) · prova: foto approvate da Mario e lettura del sito vero (`versione.json` = 57)
 - C33 · Controllo 35 · v55 online 09/12 (PR 57) · guida di dicembre rifatta da zero per il viaggio (Adesso, domenica con mappa animata e «Dove sono», Disney corto, ritorno, info utili), specifica in `docs/lavori-in-corso/C33-guida-viaggio.md`. 👁 Lo vedi: sul telefono, /dicembre/ col numerino «v55» (toccalo → «Aggiorna») e la schermata «Adesso» · prova: foto approvate da Mario e lettura del sito vero (`versione.json` = 55)
 - C34 · Controllo 36 · v56 online 09/12 09:51 (PR 58): grafica nuova, «Adesso», «🍽️ Mangiare», strade a piedi vere, «📥 Mappa senza rete»; dettagli in `docs/lavori-in-corso/C34-guida-smart.md`. 👁 Lo vedi: sul telefono, /dicembre/ con la versione nuova (v56 o dopo), tasto in basso «🍽️ Mangiare» e schermata «Adesso» · prova: lettura del sito vero (`versione.json` = 56) e foto o parola di Mario dal telefono

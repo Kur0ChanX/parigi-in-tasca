@@ -87,6 +87,10 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 ## Parole di Mario (9/12 11:04, Controllo 37) = DOMANDA 1 → 2
 > No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
 
+## v58 online (Controllo 38, 09/12 11:32, PR 60)
+- Copertine 16:10 con solo il titolo sulla foto (sfumatura blu notte, contrasto misurato ≥ 8:1 sul 5% più chiaro), frase sotto; Malefica in una scheda di Disney; Harry Potter sulla scheda «Per voi due». Foto e fonti: `research_notes/foto/foto-disney-v58.md`. Precaricate dal service worker.
+- Scelta mia, da confermare: Malefica del film (Angelina Jolie); scartato «il drago della Tanière è Malefica» (fonti in disaccordo).
+
 ## Specifica v58 «tocco Disney» (per la Controllo 38)
 - Foto Disney vere da internet (autorizzate da Mario; la pagina ha già `noindex`): Nightmare Before Christmas (Jack, gusto suo), Malefica (lei), Up (la casa coi palloncini), Harry Potter, Pixar. Piccole e curate, SENZA rovinare la grafica (Mario: «bellissima, molto moderna»): es. una striscia o una testata per schermata (Domenica, Disney, Valigia, Mangiare), mai disegni vettoriali fatti da noi.
 - Immagini salvate nel repo (vanno anche senza rete), leggere (WebP, ≤60 KB l'una), fonte e data in `research_notes/` e nelle Fonti della pagina.
