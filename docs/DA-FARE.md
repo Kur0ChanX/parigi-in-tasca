@@ -4,9 +4,9 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v55 · 🟩 Controllo 35 · 09/12 08:25 · guida nuova viaggio (PR 57; prove locali 63/63)
-🧪 In prova: v56 · 🟩 Controllo 36 · guida smart, strade
-⏳ Dopo: nessuna
+🚀 Online: v56 · 🟩 Controllo 36 · 09/12 09:51 · guida smart, mangiare (PR 58; prove locali 42/42 + 36/36)
+🧪 In prova: nessuna
+⏳ Dopo: v57 · 🟩 Controllo 36 · minuti a piedi, ricerche
 
 ## 0. Aspetta Mario
 - 09/12 · ❓ · 🟩 Controllo 36 · DOMANDA 1: correggo i minuti a piedi di 3 tratti della domenica e sposto gli orari? Scelte: 1 · sì · 2 · lascia così. Consiglio: 1 (se non dici altro, entra nella versione dopo la v56). 📌 Di cosa parliamo: nella scheda «Domenica» della guida, 3 camminate (Châtelet → Hôtel de Ville, Place Vendôme → Tuileries, Tuileries → Champs-Élysées) sono scritte più corte della strada vera, circa 13 minuti in tutto; serve adesso perché il giro è domenica 13 e con gli orari giusti non arrivate tardi alle tappe della sera.
@@ -21,7 +21,7 @@
 
 ## 1. Claude da solo
 - C33 · Controllo 35 · v55 online 09/12 (PR 57) · guida di dicembre rifatta da zero per il viaggio (Adesso, domenica con mappa animata e «Dove sono», Disney corto, ritorno, info utili), specifica in `docs/lavori-in-corso/C33-guida-viaggio.md`. 👁 Lo vedi: sul telefono, /dicembre/ col numerino «v55» (toccalo → «Aggiorna») e la schermata «Adesso» · prova: foto approvate da Mario e lettura del sito vero (`versione.json` = 55)
-- C34 · Controllo 36 · v56 da pubblicare (Mario 9/12: «si va bene», «e publica»; poi «continua a migliorarla però con ricerche», consegne passo 8), con dentro anche strade a piedi vere e «📥 Mappa senza rete» coi dati del telefono (anche in Info) · guida più smart e moderna: grafica «notte di Natale» rifinita, conto alla rovescia del treno, schede portafoglio, meteo ora per ora, scheda «🍽️ Mangiare» (ristoranti per tipo con voti, filtri, «📍 Dove sono» con distanze e «Portami» su Maps), aiuti per orientarsi; scheda `docs/lavori-in-corso/C34-guida-smart.md`. 👁 Lo vedi: sul telefono, /dicembre/ con la versione nuova (v56 o dopo), tasto in basso «🍽️ Mangiare» e schermata «Adesso» · prova: lettura del sito vero (`versione.json` = 56) e foto o parola di Mario dal telefono
+- C34 · Controllo 36 · v56 online 09/12 09:51 (PR 58), prossimo: minuti a piedi (DOMANDA 1) e migliorie con ricerche (Mario 9/12: «si va bene», «e publica»; poi «continua a migliorarla però con ricerche», consegne passo 8), con dentro anche strade a piedi vere e «📥 Mappa senza rete» coi dati del telefono (anche in Info) · guida più smart e moderna: grafica «notte di Natale» rifinita, conto alla rovescia del treno, schede portafoglio, meteo ora per ora, scheda «🍽️ Mangiare» (ristoranti per tipo con voti, filtri, «📍 Dove sono» con distanze e «Portami» su Maps), aiuti per orientarsi; scheda `docs/lavori-in-corso/C34-guida-smart.md`. 👁 Lo vedi: sul telefono, /dicembre/ con la versione nuova (v56 o dopo), tasto in basso «🍽️ Mangiare» e schermata «Adesso» · prova: lettura del sito vero (`versione.json` = 56) e foto o parola di Mario dal telefono
 - 🟩 Controllo 33 · C32 · URGENZA: dalla v52, da oggi (primo giorno con le previsioni) alla seconda apertura spariscono meteo e «Mangiare»; il 13/12 vuoto di Open-Meteo sarebbe diventato «0°–0°» → v53 online 28/11 01:17 (PR 55; `docs/lavori-in-corso/C32-meteo.md`) · 👁 Lo vedi: in Giorni, Dom 13 «Meteo: … arrivano dal 29/11» (da domani il tempo vero) e «Mangiare» pieno anche riaprendo l'app; v54: in «Mangiare» «📍 Più vicini» scrive le distanze e «🏠 Vicino all'alloggio» dice «dal n. 23 aggiungete circa 9 minuti»
 - 🟩 Controllo 32 · C31 · guida di dicembre sul n. 23 prenotato (Booking 461 €) e biglietti 505 €: v52 (`docs/lavori-in-corso/C31-pagina-n23.md`) · 👁 Lo vedi: nell'app «Prenotato: n. 23» in Piano, Giorni e Dormire, niente Moxy come consiglio · prova: foto di Mario dal sito vero
 - 🟩 Controllo 31 · C30 · v50 con i fatti nuovi delle recensioni (Mario 27/11 23:40 «publica» = DOMANDA 2 → 1): schede «📋 Tutto sul n.» 16 e 23 (n. 16: acqua calda a serbatoio + riga sul boiler nel messaggio al gestore, uscita 1 della RER; n. 23: Booking 8,8, letto in soppalco, età minima 18 su Booking), online 27/11 23:54 (PR 52) · 👁 Lo vedi: nella guida di dicembre, «📋 Tutto sul n. 16» e «n. 23», versione 50 (foto `archivio/2026-11-27-v50/`) · prova: sito vero con `{"v": 50}`
