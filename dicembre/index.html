@@ -38,7 +38,10 @@
  --m14:#8C4FD6;--rerA:#E8322A;--m1:#FFCD00;--m7:#FA9ABA;--walk:#F4C35A;--r:18px;--safe-b:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.5 Figtree,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(84px + var(--safe-b))}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.5 Figtree,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(100px + var(--safe-b))}
+/* C34: aurora che si muove piano dietro a tutto (oro e blu) */
+body::after{content:"";position:fixed;left:-20%;right:-20%;top:-15%;height:75vh;z-index:-1;pointer-events:none;background:radial-gradient(40% 50% at 30% 40%,rgb(244 195 90 / .10),transparent 70%),radial-gradient(45% 55% at 75% 30%,rgb(90 120 255 / .17),transparent 70%);animation:aur 18s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate3d(6%,5%,0) scale(1.1)}}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:
  radial-gradient(1.2px 1.2px at 12% 8%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 78% 14%,#fff7 50%,transparent 51%),radial-gradient(1.4px 1.4px at 40% 22%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 90% 40%,#fff5 50%,transparent 51%),radial-gradient(1.2px 1.2px at 22% 55%,#fff4 50%,transparent 51%),radial-gradient(1px 1px at 63% 70%,#fff4 50%,transparent 51%),
  radial-gradient(120% 60% at 50% -10%,#24336f 0%,transparent 60%),var(--bg)}
@@ -49,7 +52,10 @@ h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.15;m
 .bd{display:inline-block;font:700 .68rem/1 Figtree,sans-serif;letter-spacing:.02em;padding:.28em .5em;border-radius:99px;vertical-align:.12em;white-space:nowrap}
 .bd.ok{background:#1E5B3E;color:#C9F7DC}.bd.nu{background:#5B3B16;color:#FFE1B5}.bd.es{background:#2B3B78;color:#D5DDFF}
 /* testata */
-header.top{padding:max(14px,env(safe-area-inset-top)) 0 6px}
+header.top{position:sticky;top:0;z-index:900;padding:max(12px,env(safe-area-inset-top)) 0 8px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
+/* C34: come le app dell'iPhone: scorrendo, la testata diventa di vetro e mostra il nome della schermata */
+header.top.sc{background:rgb(10 18 48 / .8);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--line)}
+.top .t2{display:none}.top.sc .t1{display:none}.top.sc .t2{display:block;font-size:1.05rem;padding:.35em 0;animation:in .25s ease}
 .top .wrap{display:flex;align-items:center;gap:10px}
 .top h1{font-size:1.15rem;font-weight:800;flex:1}.top h1 small{display:block;font:600 .78rem Figtree,sans-serif;color:var(--mut)}
 .ver{font:700 .75rem Figtree,sans-serif;color:var(--bg);background:var(--gold);border:0;border-radius:99px;padding:.35em .7em}
@@ -62,12 +68,19 @@ header.top{padding:max(14px,env(safe-area-inset-top)) 0 6px}
 main>section{display:none;animation:in .35s ease}
 main>section.on{display:block}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.sec-h{padding:14px 0 10px}.sec-h h2{font-size:1.6rem}.sec-h p{margin:.3em 0 0;color:var(--mut)}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:0 0 14px}
+.sec-h{padding:10px 0 12px}.sec-h h2{font-size:2.15rem;font-weight:800;letter-spacing:-.02em}.sec-h p{margin:.3em 0 0;color:var(--mut)}
+.card{background:linear-gradient(180deg,rgb(46 64 140 / .55),rgb(22 34 79 / .74));border:1px solid rgb(255 255 255 / .13);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .14),0 14px 34px -18px rgb(0 0 0 / .8)}
+/* C34: le schede entrano una dopo l'altra */
+main>section.on>*{animation:up .45s cubic-bezier(.2,.8,.2,1) both}
+main>section.on>:nth-child(2){animation-delay:.04s}main>section.on>:nth-child(3){animation-delay:.08s}main>section.on>:nth-child(4){animation-delay:.12s}main>section.on>:nth-child(5){animation-delay:.16s}main>section.on>:nth-child(n+6){animation-delay:.2s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .card h3{font-size:1.1rem;margin-bottom:6px}
 .card p{margin:.4em 0}
 /* ADESSO */
 .now{position:relative;overflow:hidden;padding:18px 16px 16px}
+.now>*{position:relative}
+.now::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff9 50%,transparent 51%),radial-gradient(1.5px 1.5px at 80px 10px,#fff8 50%,transparent 51%),radial-gradient(2px 2px at 140px 60px,#fff7 50%,transparent 51%),radial-gradient(1.5px 1.5px at 50px 95px,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 115px 120px,#fff9 50%,transparent 51%);background-size:160px 140px;animation:neve 10s linear infinite}
+@keyframes neve{to{background-position:30px 140px}}
 .now::after{content:"";position:absolute;inset:auto -30% -60% auto;width:70%;aspect-ratio:1;background:radial-gradient(closest-side,rgb(244 195 90 / .22),transparent);pointer-events:none}
 .now .lbl{font:800 .74rem Figtree;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 .now .big{font:800 2.1rem/1.05 "Bricolage Grotesque",sans-serif;margin:.15em 0 .1em}
@@ -81,13 +94,51 @@ main>section.on{display:block}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;min-height:44px;padding:.55em .95em;border-radius:12px;border:1px solid var(--line);background:rgb(255 255 255 / .06);color:var(--tx);font:700 .95rem Figtree;text-decoration:none;cursor:pointer}
 .btn.pri{background:var(--gold);color:#1a1300;border-color:transparent}
 .btn.full{flex:1 1 100%}
+.btn,.days a,.tabs button,.seg button,nav.bar a,.meteo button{transition:transform .12s,background .2s,color .2s}
+.btn:active,.days a:active,.tabs button:active,.seg button:active,nav.bar a:active,.meteo button:active{transform:scale(.96)}
+/* C34: conto alla rovescia (come Citymapper) e barra della giornata */
+.cd{display:flex;align-items:center;gap:12px;margin:12px 0 2px;padding:12px 14px;border-radius:16px;background:rgb(0 0 0 / .3);border:1px solid rgb(244 195 90 / .4)}
+.cd .n{font:800 2.5rem/1 "Bricolage Grotesque";font-variant-numeric:tabular-nums;color:var(--gold2);letter-spacing:-.02em;flex:none}
+.cd .t{font-weight:700;line-height:1.25}.cd .t small{display:block;color:var(--mut);font-weight:600;font-size:.82rem}
+.cd .n small{font-size:.42em;font-weight:700;color:var(--mut);letter-spacing:0}
+.cd.urg{border-color:rgb(255 107 107 / .75)}.cd.urg .n{color:#FFC2C2}
+.dbar{margin:14px 0 0}
+.dbar .trk{position:relative;height:6px;border-radius:3px;background:rgb(255 255 255 / .13);margin:0 8px}
+.dbar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,var(--gold),#FFE9B8)}
+.dbar .dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#2B3B78;border:2px solid rgb(255 255 255 / .5)}
+.dbar .dot.p{background:var(--gold);border-color:var(--gold)}
+.dbar .dot.c{width:16px;height:16px;margin:-8px 0 0 -8px;background:var(--gold);border-color:#fff;box-shadow:0 0 0 5px rgb(244 195 90 / .3)}
+.dbar .lb{display:flex;justify-content:space-between;gap:8px;font-size:.76rem;color:var(--mut);margin-top:8px}
+/* C34: portafoglio (come il Wallet dell'iPhone): schede impilate, se ne apre una */
+.wal{display:flex;flex-direction:column;margin:0 0 14px}
+.wc{position:relative;border-radius:20px;color:#fff;margin-top:-16px;overflow:hidden;box-shadow:0 -8px 20px -10px rgb(0 0 0 / .75),inset 0 1px 0 rgb(255 255 255 / .28)}
+.wc:first-child{margin-top:0}
+.wc>button{all:unset;box-sizing:border-box;display:flex;width:100%;align-items:center;gap:12px;padding:14px 16px 28px;cursor:pointer}
+.wc:last-child>button,.wc.op>button{padding-bottom:14px}
+.wc>button:focus-visible{outline:2px solid #fff;outline-offset:-4px;border-radius:20px}
+.wc .wi{font-size:1.6rem;flex:none}
+.wc .wt{flex:1;min-width:0;font:800 1.05rem/1.2 "Bricolage Grotesque",sans-serif}.wc .wt small{display:block;font:600 .8rem/1.3 Figtree,sans-serif;opacity:.9}
+.wc .wd{font:800 .8rem/1.2 Figtree,sans-serif;text-align:right;flex:none;max-width:7.5em}
+.wc .wb{display:none;padding:0 16px 16px}.wc.op .wb{display:block;animation:in .3s ease}
+.wc .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgb(255 255 255 / .2);font-size:.92rem}.wc .row b{text-align:right}
+.wc .btn{background:rgb(255 255 255 / .16);border-color:rgb(255 255 255 / .28);color:#fff}
+.wc .btn.pri{background:#fff;color:#141414}
+.wc.v-and{background:linear-gradient(135deg,#2E4FC7,#1B2C80)}.wc.v-casa{background:linear-gradient(135deg,#17784F,#0D4F33)}.wc.v-dis{background:linear-gradient(135deg,#6A34B8,#3F1A80)}.wc.v-rit{background:linear-gradient(135deg,#B4501C,#7A3010)}.wc.v-mez{background:linear-gradient(135deg,#B52A26,#701412)}
 .days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 14px}
 .days a{display:block;text-align:center;text-decoration:none;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 2px}
 .days a b{display:block;font:800 1.25rem "Bricolage Grotesque"}.days a span{font-size:.72rem;color:var(--mut)}.days a i{font-style:normal;display:block;font-size:1.1rem}
 .days a.today{border-color:var(--gold);box-shadow:0 0 0 2px rgb(244 195 90 / .35)}
 .meteo{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
-.meteo div{text-align:center;background:rgb(0 0 0 / .2);border-radius:12px;padding:8px 2px;font-size:.8rem}
+.meteo button{text-align:center;background:rgb(0 0 0 / .2);border:1px solid transparent;border-radius:12px;padding:8px 2px;font:500 .8rem/1.4 Figtree,sans-serif;color:var(--tx);cursor:pointer}
+.meteo button.on{border-color:var(--gold);background:rgb(244 195 90 / .12)}
 .meteo b{display:block;font-size:1.4rem;line-height:1.2}
+/* C34: ora per ora */
+.ore{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:12px -16px 0;padding:0 16px 4px;scroll-snap-type:x proximity}
+.ore::-webkit-scrollbar{display:none}
+.ore div{flex:none;width:52px;text-align:center;background:rgb(0 0 0 / .2);border-radius:12px;padding:6px 0;font-size:.8rem;scroll-snap-align:start}
+.ore div.now{background:rgb(244 195 90 / .16);outline:1px solid var(--gold)}
+.ore b{display:block;font-size:1.25rem;line-height:1.3}.ore span{color:var(--mut)}.ore i{display:block;font-style:normal;font-size:.72rem;color:#9CCBFF}
+.tip{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgb(90 176 255 / .1);border:1px solid rgb(90 176 255 / .3);font-size:.92rem}
 .meteo p{grid-column:1/-1;margin:0}
 .check{list-style:none;margin:0;padding:0}
 .check li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
@@ -95,7 +146,7 @@ main>section.on{display:block}
 .check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--gold);flex:none}
 .check label{flex:1}.check small{display:block;color:var(--mut)}
 /* MAPPA */
-.mapbox{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#1b2550;margin:0 0 10px}
+.mapbox{position:relative;isolation:isolate;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#1b2550;margin:0 0 10px}
 #map{height:min(62vh,460px);width:100%}
 .map-wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-weight:700;pointer-events:none}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 10px;padding-bottom:2px}
@@ -152,17 +203,19 @@ table.tr td{padding:7px 4px;border-top:1px solid var(--line);vertical-align:top}
 table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .fonti{font-size:.85rem;color:var(--mut)}.fonti li{margin:.35em 0}
 /* barra in basso */
-nav.bar{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:rgb(10 18 48 / .92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + var(--safe-b))}
+nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:rgb(16 26 64 / .8);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
 nav.bar .wrap{display:flex;padding:0}
-nav.bar a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font:700 .7rem Figtree;padding:4px 0;border-radius:12px}
+nav.bar a{flex:1;min-width:0;text-align:center;text-decoration:none;color:var(--mut);font:700 .68rem Figtree;padding:5px 0 4px;border-radius:21px;white-space:nowrap}
 nav.bar a i{display:block;font-style:normal;font-size:1.35rem;line-height:1.3}
-nav.bar a.on{color:var(--gold);background:rgb(244 195 90 / .1)}
+nav.bar a.on{color:var(--gold);background:rgb(244 195 90 / .13)}
+nav.bar a.on i{animation:pop .35s ease}
+@keyframes pop{40%{transform:scale(1.22)}}
 @media (min-width:900px){body{font-size:17px}#map{height:520px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}path.drawn{stroke-dashoffset:0}}
 </style>
 
 <header class="top"><div class="wrap">
- <h1>🎄 Parigi e Disney<small>13–17 dicembre · in due, coi mezzi</small></h1>
+ <h1><span class="t1">🎄 Parigi e Disney<small>13–17 dicembre · in due, coi mezzi</small></span><span class="t2" id="topSec"></span></h1>
  <button class="ver" id="ver" type="button" aria-label="Versione e novità"></button>
 </div></header>
 <div id="nuova"><button type="button" id="aggiorna">✨ C'è una versione nuova: tocca per aggiornare</button></div>
@@ -173,8 +226,11 @@ nav.bar a.on{color:var(--gold);background:rgb(244 195 90 / .1)}
 <section id="adesso" aria-labelledby="h-adesso">
  <div class="sec-h"><h2 id="h-adesso">Adesso</h2><p id="oggiTxt">Cosa fare adesso, secondo il giorno e l'ora.</p></div>
  <div class="card now" id="nowCard" aria-live="polite"></div>
+ <div class="wal" id="walNow"></div>
  <div class="days" id="days"></div>
- <div class="card" id="meteoCard"><h3>🌦️ Meteo a Parigi</h3><div class="meteo" id="meteo"><p class="muted small">Previsioni in arrivo…</p></div><p class="small muted" id="meteoNota">Previsioni Open-Meteo per Parigi.</p></div>
+ <div class="card" id="meteoCard"><h3>🌦️ Meteo</h3><div class="meteo" id="meteo"><p class="muted small">Previsioni in arrivo…</p></div>
+  <div id="oreBox" hidden><p class="small muted" id="oreTit" style="margin:12px 0 0"></p><div class="ore" id="ore"></div><p class="tip" id="tip"></p></div>
+  <p class="small muted" id="meteoNota">Previsioni Open-Meteo: Parigi la domenica, Disney gli altri giorni. Toccate un giorno per vederlo ora per ora.</p></div>
  <div class="card" id="primaCard"><h3>✅ Prima di partire</h3>
   <ul class="check" id="prima"></ul>
   <p class="small muted">Le spunte restano su questo telefono.</p>
@@ -247,7 +303,8 @@ nav.bar a.on{color:var(--gold);background:rgb(244 195 90 / .1)}
 
 <!-- ═══════════ INFO ═══════════ -->
 <section id="info" aria-labelledby="h-info">
- <div class="sec-h"><h2 id="h-info">Info utili</h2><p>Casa, biglietti, cibo, numeri.</p></div>
+ <div class="sec-h"><h2 id="h-info">Info utili</h2><p>Portafoglio, casa, biglietti, numeri.</p></div>
+ <div class="wal" id="wal" aria-label="Portafoglio: voli, casa, Disney, ticket"></div>
  <div class="card"><h3>🏡 La vostra casa</h3>
   <p><b>Appartamento di Philippe e Patricia</b><br>32 Rue de la Charbonnière, 77144 Montévrain</p>
   <p>9 minuti a piedi (700 m) dalla stazione RER <b>Val d'Europe</b>. Prenotato su Booking, 4 notti 13→17.</p>
@@ -382,11 +439,32 @@ const min=t=>+t.slice(0,2)*60+ +t.slice(3,5);
 const hhmm=t=>t.replace(/^0/,'');
 const tra=m=>m<60?`fra ${m} min`:`fra ${Math.floor(m/60)} h ${m%60?String(m%60).padStart(2,'0'):''}`.trim();
 
+/* secondi del giorno a Parigi (per il conto alla rovescia); con ?ora= l'ora finta è ferma */
+const secParigi=()=>{if(oraFinta)return adesso().m*60;const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),g=k=>+f.find(x=>x.type===k).value;return g('hour')*3600+g('minute')*60+g('second')};
+
+/* ═══════════ PORTAFOGLIO (C34, come il Wallet dell'iPhone) ═══════════ */
+const WAL=[
+ {k:'and',i:'✈️',t:'Volo di andata',s:'Volotea · Olbia → Parigi Orly 1',d:'dom 13 · 6:05',rows:[['Partenza','Olbia, 6:05'],['Arrivo','Parigi Orly 1, 8:05'],['Banco bagagli','chiude alle 5:25'],["Carta d'imbarco",'nel telefono (app Volotea)']],btns:[['https://www.volotea.com/it/','✈️ Apri Volotea']]},
+ {k:'casa',i:'🏡',t:'Appartamento',s:'32 Rue de la Charbonnière, Montévrain',d:'13 → 17',rows:[['Chiavi','dom 13, 10:00–10:30'],['Uscita','gio 17 entro le 10:00'],['Silenzio','dalle 20:00 alle 8:00'],['Stazione',"Val d'Europe, 9 min a piedi"]],btns:[['casa','🧭 Portami a casa','pri'],['copy:32 Rue de la Charbonnière, 77144 Montévrain','📋 Copia indirizzo'],['https://www.booking.com/','💬 Booking']]},
+ {k:'dis',i:'🏰',t:'Disneyland Paris',s:'3 giorni, biglietti già presi',d:'lun 14 – mer 16',rows:[['Parchi','9:00–22:00'],['Biglietti',"QR nella mail dell'acquisto o nell'app Disneyland Paris"],['Treno',"RER A Val d'Europe → Chessy, 3 min"]],btns:[['https://guida-disneyland-ynoy.pages.dev/?d=2026-12-14&n=3&a=2&p=t.t.t&prova=idee','🏰 Guida Disneyland','pri']]},
+ {k:'rit',i:'🛫',t:'Volo di ritorno',s:'Volotea · Parigi Orly 1 → Olbia',d:'gio 17 · 12:45',rows:[['Uscite di casa',"8:10 (7:40 se c'è sciopero)"],['Banco bagagli','chiude alle 12:10'],['Imbarco','dalle 12:05, gate chiuso alle 12:25'],['Partenza','Orly 1, 12:45']],btns:[['#ritorno','📋 Passo per passo','pri'],['https://www.volotea.com/it/','✈️ Apri Volotea']]},
+ {k:'mez',i:'🎫',t:'Ticket dei mezzi',s:'app Île-de-France Mobilités',d:'circa 51 € a testa',rows:[['Aeroporto ↔ Parigi','14,00 €, andata e ritorno'],['Metro e RER','2,55 € a corsa, cambi compresi'],['Primo acquisto','il ticket aeroporto']],btns:[['https://www.iledefrance-mobilites.fr/titres-et-tarifs','🎫 Prezzi ufficiali']]}];
+const walCard=(w,op)=>`<div class="wc v-${w.k}${op?' op':''}" data-w="${w.k}"><button type="button" aria-expanded="${op?'true':'false'}"><span class="wi">${w.i}</span><span class="wt">${w.t}<small>${w.s}</small></span><span class="wd">${w.d}</span></button>
+ <div class="wb">${w.rows.map(r=>`<div class="row"><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}
+ <div class="btns">${w.btns.map(b=>b[0].startsWith('copy:')?`<button class="btn" type="button" data-copy="${b[0].slice(5)}">${b[1]}</button>`:`<a class="btn${b[2]?' pri':''}" href="${b[0]==='casa'?gm(P.casa,null,'transit'):b[0]}"${b[0].startsWith('#')?'':' target="_blank" rel="noopener"'}>${b[1]}</a>`).join('')}</div></div></div>`;
+const walMomento=()=>{const n=adesso();if(n.d<'2026-12-13'||(n.d==='2026-12-13'&&n.m<8*60+5))return'and';if(n.d==='2026-12-13')return'casa';if(n.d<'2026-12-17')return'dis';if(n.d==='2026-12-17'&&n.m<13*60)return'rit';return null};
+let walK;/* si ridisegna solo se cambia (sennò ogni minuto chiuderebbe la scheda aperta) */
+const disegnaWal=()=>{if(!$('#wal').children.length)$('#wal').innerHTML=WAL.map(w=>walCard(w,false)).join('');const k=walMomento();if(k===walK)return;walK=k;const w=WAL.find(x=>x.k===k);$('#walNow').innerHTML=w?walCard(w,false):'';$('#walNow').hidden=!w};
+document.addEventListener('click',e=>{const h=e.target.closest('.wc>button');if(h){const c=h.parentElement,op=!c.classList.contains('op');c.parentElement.querySelectorAll('.wc').forEach(x=>{x.classList.remove('op');x.firstElementChild.setAttribute('aria-expanded','false')});if(op){c.classList.add('op');h.setAttribute('aria-expanded','true')}return}
+ const cp=e.target.closest('[data-copy]');if(cp){const t=cp.dataset.copy,fatto=()=>{cp.textContent='Copiato ✓'};if(navigator.clipboard)navigator.clipboard.writeText(t).then(fatto,()=>{cp.textContent=t});else cp.textContent=t}});
+
 /* ═══════════ SCHERMATE ═══════════ */
 const SCH=['adesso','domenica','disney','ritorno','info'];
-const mostra=id=>{if(!SCH.includes(id))id='adesso';$$('main>section').forEach(s=>s.classList.toggle('on',s.id===id));$$('nav.bar a').forEach(a=>a.classList.toggle('on',a.dataset.s===id));
+const NOMI={adesso:'Adesso',domenica:'Domenica 13',disney:'Disney',ritorno:'Ritorno',info:'Info utili'};
+const mostra=id=>{if(!SCH.includes(id))id='adesso';$('#topSec').textContent=NOMI[id]||'';$$('main>section').forEach(s=>s.classList.toggle('on',s.id===id));$$('nav.bar a').forEach(a=>a.classList.toggle('on',a.dataset.s===id));
  if(id==='domenica')setTimeout(mappa,60);try{sessionStorage.setItem('pdn-s',id)}catch(e){}};
 addEventListener('hashchange',()=>{mostra(location.hash.slice(1));scrollTo(0,0)});
+addEventListener('scroll',()=>{$('header.top').classList.toggle('sc',scrollY>70)},{passive:true});
 
 /* ═══════════ TAPPE ═══════════ */
 const tappa=(x,i,cls)=>`<li class="${cls||''}" data-i="${i}"><time>${hhmm(x.t)}</time><details${cls==='cur'?' open':''}><summary><span class="ic">${x.ic}</span><span class="tt">${x.ti}${x.s?`<small>${x.s}</small>`:''}</span></summary><div class="in">
@@ -412,7 +490,7 @@ const programma=()=>{/* tutte le cose con data e ora, in ordine */
   r.push({g:d,t:'09:00',ic:'🏰',ti:['Parco Disneyland','Disney Adventure World','I vostri preferiti'][k],s:'la Guida Disneyland vi dice cosa fare',sch:'disney',dis:1});
   r.push({g:d,t:'21:40',ic:'🚆',ti:'Treni per tornare a casa',s:'da Chessy: 21:41, 21:56, 22:11, 22:26… ultimo 0:22',sch:'disney',go:['casa','chessy']})});
  RIT.forEach(x=>r.push({...x,g:'2026-12-17',sch:'ritorno'}));return r};
-const disegnaAdesso=()=>{const n=adesso(),pr=programma(),c=$('#nowCard');
+const disegnaAdesso=()=>{const n=adesso(),pr=programma(),c=$('#nowCard');disegnaWal();
  $$('#days a').forEach(a=>a.classList.toggle('today',a.dataset.d===n.d));
  const inizio='2026-12-13',fine='2026-12-17';
  if(n.d<inizio){const t0=Date.UTC(2026,11,13,3,0)-Date.now(),gg=Math.max(0,Math.floor(t0/864e5)),hh=Math.max(0,Math.floor(t0%864e5/36e5)),mi=Math.max(0,Math.floor(t0%36e5/6e4));
@@ -425,10 +503,18 @@ const disegnaAdesso=()=>{const n=adesso(),pr=programma(),c=$('#nowCard');
  const go=x=>x&&x.go?`<a class="btn pri" target="_blank" rel="noopener" href="${gm(P[x.go[0]],P[x.go[1]],x.go[2])}">🧭 Portami lì</a>`:'';
  c.innerHTML=`<div class="lbl">Adesso · ${hhmm(String(Math.floor(n.m/60)).padStart(2,'0')+':'+String(n.m%60).padStart(2,'0'))}</div>
   <div class="big">${cur?cur.ic+' '+cur.ti:'☕ Buongiorno'}</div><p class="what">${cur?(cur.s||''):'La giornata comincia fra poco.'}</p>
-  ${nx?`<div class="next"><time>${hhmm(nx.t)}</time><div><b>${nx.ic} ${nx.ti}</b><br><span class="small muted">${nx.g===n.d?tra(min(nx.t)-n.m):'domani'}${nx.s?' · '+nx.s:''}</span></div></div>`:''}
+  ${nx&&nx.g===n.d&&min(nx.t)-n.m<=90?`<div class="cd" id="cd" data-t="${min(nx.t)*60}"><span class="n" id="cdN"></span><span class="t">${/✈️|🛫/.test(nx.ic)?'Il volo parte':/🚆|🚇|🔁/.test(nx.ic)?'Il treno parte':'Prossima tappa'} alle ${hhmm(nx.t)}<small>${nx.ic} ${nx.ti}${nx.s?' · '+nx.s:''}</small></span></div>`:''}
+  ${nx&&!(nx.g===n.d&&min(nx.t)-n.m<=90)?`<div class="next"><time>${hhmm(nx.t)}</time><div><b>${nx.ic} ${nx.ti}</b><br><span class="small muted">${nx.g===n.d?tra(min(nx.t)-n.m):'domani'}${nx.s?' · '+nx.s:''}</span></div></div>`:''}
   <div class="btns">${go(cur&&cur.go?cur:nx)}<a class="btn" href="#${(cur||nx||{}).sch||'domenica'}">📋 Tutta la giornata</a>${n.d==='2026-12-13'?'<button class="btn" type="button" id="nowLoc">📍 Dove sono</button>':''}</div>`;
+ if(oggi.length>1){const a=min(oggi[0].t),z=min(oggi[oggi.length-1].t),pc=t=>Math.max(0,Math.min(100,(t-a)/(z-a)*100));
+  c.insertAdjacentHTML('beforeend',`<div class="dbar" aria-label="La giornata: ${i+1} tappe su ${oggi.length}"><div class="trk"><div class="fill" style="width:${pc(n.m)}%"></div>${oggi.map((x,k)=>`<span class="dot${k<i?' p':k===i?' c':''}" style="left:${pc(min(x.t))}%" title="${hhmm(x.t)} ${x.ti.replace(/"/g,'')}"></span>`).join('')}</div><div class="lb"><span>${hhmm(oggi[0].t)} ${oggi[0].ic}</span><span>${Math.max(0,i+1)} di ${oggi.length} tappe</span><span>${oggi[oggi.length-1].ic} ${hhmm(oggi[oggi.length-1].t)}</span></div></div>`)}
+ tic();
  const nl=$('#nowLoc');if(nl)nl.onclick=()=>{location.hash='#domenica';setTimeout(()=>$('#locate').click(),400)};
  $('#oggiTxt').textContent={'2026-12-13':'Domenica a Parigi.','2026-12-17':'Giorno del ritorno.'}[n.d]||'Giorno di Disney.'};
+/* conto alla rovescia: si aggiorna ogni secondo; a zero si ridisegna «Adesso» */
+const tic=()=>{const c=$('#cd');if(!c)return;const r=+c.dataset.t-secParigi();if(r<=0&&!oraFinta){disegnaAdesso();return}
+ const v=Math.max(0,r),h=Math.floor(v/3600),m=Math.floor(v%3600/60),x=v%60;$('#cdN').innerHTML=h?`${h}<small> h </small>${String(m).padStart(2,'0')}`:v>=300?`${m}<small> min</small>`:`${m}<small> min </small>${x}<small> s</small>`;c.classList.toggle('urg',v<300)};
+setInterval(tic,1000);
 $('#days').innerHTML=GIORNI.map(g=>`<a href="#${g[4]}" data-d="${g[0]}"><span>${g[1]}</span><b>${g[2]}</b><i>${g[3]}</i></a>`).join('');
 const disegnaPrima=()=>{let fatto={};try{fatto=JSON.parse(localStorage.getItem('pdn-prima')||'{}')}catch(e){}
  $('#prima').innerHTML=PRIMA.map(p=>`<li><input type="checkbox" id="c-${p[0]}" ${fatto[p[0]]?'checked':''}><label for="c-${p[0]}"><b>${p[1]}</b><small>${p[2]}</small></label></li>`).join('');
@@ -437,11 +523,26 @@ const disegnaPrima=()=>{let fatto={};try{fatto=JSON.parse(localStorage.getItem('
 
 /* ═══════════ METEO (Open-Meteo, Parigi) ═══════════ */
 const WMO=c=>c===0?'☀️':c<=2?'🌤️':c===3?'☁️':c<=48?'🌫️':c<=57?'🌦️':c<=67?'🌧️':c<=77?'🌨️':c<=82?'🌧️':c<=86?'🌨️':'⛈️';
-const meteo=()=>{const mostraM=j=>{const D=j.daily,out=[];GIORNI.forEach(g=>{const k=D.time.indexOf(g[0]);if(k<0)return;out.push(`<div><span>${g[1]} ${g[2]}</span><b>${WMO(D.weather_code[k])}</b>${Math.round(D.temperature_2m_max[k])}° / ${Math.round(D.temperature_2m_min[k])}°<br><span class="muted">💧${D.precipitation_probability_max[k]??'–'}%</span></div>`)});
-  if(out.length){$('#meteo').innerHTML=out.join('');$('#meteoNota').textContent='Previsioni Open-Meteo per Parigi, aggiornate quando c\'è rete.'}else $('#meteo').innerHTML='<p class="muted small">Le previsioni per i giorni del viaggio arrivano circa 2 settimane prima.</p>'};
- try{const s=JSON.parse(localStorage.getItem('pdn-meteo')||'null');if(s)mostraM(s)}catch(e){}
+const LUOGO=d=>d==='2026-12-13'?0:1;/* 0 = Parigi, 1 = Disney (Chessy) */
+let meteoJ=null,meteoG=null;
+const consiglio=(H,day)=>{const idx=H.time.map((t,i)=>t.startsWith(day)&&+t.slice(11,13)>=9&&+t.slice(11,13)<=22?i:-1).filter(i=>i>=0);if(!idx.length)return'';
+ const pi=idx.filter(i=>(H.precipitation_probability[i]??0)>=50),pe=Math.min(...idx.map(i=>H.apparent_temperature[i])),ve=Math.max(...idx.map(i=>H.wind_speed_10m[i])),out=[];
+ out.push(pi.length?`☂️ <b>Ombrello</b>: pioggia probabile dalle ${+H.time[pi[0]].slice(11,13)} (${H.precipitation_probability[pi[0]]}%).`:'🌂 Pioggia poco probabile fra le 9 e le 22.');
+ if(pe<=3)out.push(`🧤 Percepiti fino a ${Math.round(pe)}°: guanti, cappello e sciarpa.`);
+ if(ve>=35)out.push(`🌬️ Vento forte, fino a ${Math.round(ve)} km/h.`);
+ return out.join(' ')};
+const mostraOre=g=>{meteoG=g;if(!meteoJ)return;const H=meteoJ[LUOGO(g)].hourly,n=adesso(),idx=H.time.map((t,i)=>t.startsWith(g)&&+t.slice(11,13)>=7?i:-1).filter(i=>i>=0);
+ $$('#meteo button').forEach(b=>b.classList.toggle('on',b.dataset.md===g));
+ if(!idx.length){$('#oreBox').hidden=true;return}$('#oreBox').hidden=false;
+ const G=GIORNI.find(x=>x[0]===g);$('#oreTit').textContent=`Ora per ora · ${G[1]} ${G[2]} · 📍 ${LUOGO(g)?'Disney':'Parigi'}`;
+ $('#ore').innerHTML=idx.map(i=>{const h=+H.time[i].slice(11,13),qui=g===n.d&&h===Math.floor(n.m/60);return`<div${qui?' class="now"':''}><span>${qui?'ora':h}</span><b>${WMO(H.weather_code[i])}</b>${Math.round(H.temperature_2m[i])}°<i>💧${H.precipitation_probability[i]??'–'}%</i></div>`}).join('');
+ $('#tip').innerHTML=consiglio(H,g);const q=$('#ore .now');if(q)$('#ore').scrollLeft=q.offsetLeft-$('#ore').offsetLeft-60};
+const meteo=()=>{const mostraM=j=>{if(!Array.isArray(j)||j.length<2)return;meteoJ=j;const out=[];GIORNI.forEach(g=>{const D=j[LUOGO(g[0])].daily,k=D.time.indexOf(g[0]);if(k<0)return;out.push(`<button type="button" data-md="${g[0]}"><span>${g[1]} ${g[2]}</span><b>${WMO(D.weather_code[k])}</b>${Math.round(D.temperature_2m_max[k])}° / ${Math.round(D.temperature_2m_min[k])}°<br><span class="muted">💧${D.precipitation_probability_max[k]??'–'}%</span></button>`)});
+  if(out.length){$('#meteo').innerHTML=out.join('');const n=adesso();mostraOre(meteoG||(n.d>='2026-12-13'&&n.d<='2026-12-17'?n.d:'2026-12-13'))}else $('#meteo').innerHTML='<p class="muted small">Le previsioni per i giorni del viaggio arrivano circa 2 settimane prima.</p>'};
+ $('#meteo').onclick=e=>{const b=e.target.closest('button[data-md]');if(b)mostraOre(b.dataset.md)};
+ try{const s=JSON.parse(localStorage.getItem('pdn-meteo2')||'null');if(s)mostraM(s)}catch(e){}
  if(!navigator.onLine||!/^https?:/.test(location.protocol))return;
- fetch('https://api.open-meteo.com/v1/forecast?latitude=48.8566&longitude=2.3522&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FParis&forecast_days=16').then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.daily)return;mostraM(j);try{localStorage.setItem('pdn-meteo',JSON.stringify(j))}catch(e){}}).catch(()=>{})};
+ fetch('https://api.open-meteo.com/v1/forecast?latitude=48.8566,48.8676&longitude=2.3522,2.7831&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=temperature_2m,apparent_temperature,precipitation_probability,weather_code,wind_speed_10m&timezone=Europe%2FParis&forecast_days=16').then(r=>r.ok?r.json():null).then(j=>{if(!Array.isArray(j))return;mostraM(j);try{localStorage.setItem('pdn-meteo2',JSON.stringify(j))}catch(e){}}).catch(()=>{})};
 
 /* ═══════════ MAPPA (Leaflet 1.9.4 su Plan IGN, come la guida di prima; si carica solo aprendo Domenica) ═══════════ */
 const TM_LIB='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.',TM_SRI={js:'sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO',css:'sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb'};
