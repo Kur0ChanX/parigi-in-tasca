@@ -11,7 +11,7 @@ CROP = {
     'mangiare': ('41.img', (0.18, 0.12, 0.98, 0.58)),  # Rémy chef (Ratatouille)
     'disney': ('9.img', (0.08, 0.0, 0.92, 0.52)),     # Topolino
     'ritorno': ('40.img', (0.0, 0.0, 1.0, 1.0)),      # Dumbo: si vola a casa
-    'info': ('1.img', (0.30, 0.0, 0.72, 0.62)),       # Genio (Aladdin): vi aiuta
+    'info': ('42.img', (0.52, 0.0, 0.97, 0.44)),       # Genio (Aladdin): vi aiuta
 }
 LATO = 108
 icone = {}
