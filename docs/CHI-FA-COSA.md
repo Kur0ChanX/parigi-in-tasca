@@ -6,22 +6,11 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 35 | session_01Rwcxc5PJdHZ7UEmAGRrAkq | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 36 | session_01Rwcxc5im9YEjNBJDej9A8U | — |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
 |---|---|---|---|---|
-| C4 | Principale 10 | Icona coi mercatini e luna a forma di Topolino, anteprima del link (WhatsApp, Telegram), pubblicazione | `tools/fai-dicembre.py`, `dicembre/`, `docs/lavori-in-corso/C4-icona-anteprima-21-11.md` | 21/11 |
-| C5 | Principale 12 | Distanze (mercatini, Disney, aeroporto) e mappa in ogni scheda degli alloggi | `dicembre/parigi-disney-natale.html`, `tools/`, `dicembre/mappe/`, `docs/lavori-in-corso/C5-mappe-hotel.md` | 21/11 |
-| C6 | Controllo 3 (da Principale 12) | Pagina di dicembre più ordinata, senza togliere niente (aspetta la DOMANDA 3) | `dicembre/parigi-disney-natale.html`, `docs/lavori-in-corso/C6-pagina-ordinata.md` | 21/11 |
-| C7 | Principale 12 | Luna a forma di Topolino con la trama della luna, in icona e anteprima | `tools/fai-icone-dicembre.js`, `dicembre/`, `docs/lavori-in-corso/C7-luna-topolino.md` | 21/11 |
-| C8 | Principale 14 | Sezione «Mercatini» col giro, dove andare e dove no, bottone in alto | `dicembre/parigi-disney-natale.html`, `docs/lavori-in-corso/C8-mercatini.md` | 21/11 |
-| C9 | Principale 15 | Testata: casette intere e Torre Eiffel visibile scorrendo; scritte sovrapposte nei costi e barra in alto (v10), prove automatiche | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js` | 21/11 |
-| C11 | Principale 16 | La pagina fa scegliere dove dormire (domenica a Parigi o no + hotel vicino a Disney) e cambia giorni, costi e tutto | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C11-scelta-alloggio-pagina.md` | 21/11 |
-| C12 | Controllo 3 (da Controllo 1) | Ricerca profonda alloggi 13→17 e 14→17, poi v18 (consiglio 13→17, n. 31–35, camera di Bussy) | `research_notes/…/alloggi_ricerca_profonda_*.md`, `docs/lavori-in-corso/C12-ricerca-profonda-alloggi.md` | 22/11 |
-| C13 | Controllo 6 (da Controllo 5) | Grafica della pagina di dicembre rifatta a pezzi (DOMANDA 1 = «a pezzi»), primo la scheda Dormire, foto prima/dopo | `dicembre/parigi-disney-natale.html`, `docs/lavori-in-corso/C13-aspetto-pagina.md` | 22/11 |
-| C14 | Controllo 4 (da Controllo 3) | Alloggi su siti diretti e privati, giro 2 (3 aiutanti con browser) | `research_notes/…/alloggi_siti_diretti_2_*.md`, `docs/lavori-in-corso/C14-siti-diretti-giro-2.md` | 22/11 |
-| C15 | Controllo 6 | Mappa di Parigi coi mercatini e il giro (fase 1); poi itinerario secondo l'alloggio | `dicembre/parigi-disney-natale.html`, `tools/fai-mappe-dicembre.py` o script nuovo, `dicembre/mappe/`, `docs/lavori-in-corso/C15-mappa-mercatini.md` | 22/11 |
 | C17 | Controllo 10 (da Controllo 9) | Numero di versione in alto con novità e «Aggiorna», indice coi tasti in alto, ultimo giorno con orari per Orly | `dicembre/parigi-disney-natale.html`, `tools/fai-dicembre.py`, `dicembre/sw.js`, `docs/lavori-in-corso/C17-indice-versione-giorni.md` | 22/11 |
 | C18 | Controllo 21 (da Controllo 20) | Testata: ora ALBERO dal disegno di Mario (colorato e addobbato) e Torre Eiffel più bella, poi v34; dopo pagina più natalizia | `dicembre/parigi-disney-natale.html` (testata), `docs/lavori-in-corso/C18-slitta-e-luci.md` | 22/11 |
 | C19 | Controllo 12 | Guida Disneyland di Mario nella schermata principale e nei giorni Disney (link coi giorni del viaggio) | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C19-guida-disneyland.md` | 22/11 |
@@ -43,6 +32,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 50 | Controllo 29 | v48 da `versione-v48` (commit 76550db), unita 23/11 | — | 23/11 |
 | PR 51 | Controllo 29 | v49 da `versione-v49` (commit c2dd9ee), unita 23/11 | — | 23/11 |
 | C33 | Controllo 35 (da Controllo 34) | Guida di dicembre pronta per il viaggio: domenica con valigie al n. 23 alle 10, scheda «Adesso», mappa «dove siamo», pulizia | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C33-guida-viaggio.md` | 9/12 |
+| C34 | Controllo 36 (da Controllo 35) | Guida di dicembre più smart e moderna: v56 pronta, aspetta l’ok di Mario, poi online; intanto preparo a parte le strade a piedi vere | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
 | PR 52 | Controllo 31 | v50 da `versione-v50` (commit 561718c), unita 27/11 | — | 27/11 |
 | PR 53 | Controllo 31 | v51 da `versione-v51` (commit 9ffe0ab), unita 28/11 | — | 28/11 |
 | PR 54 | Controllo 32 | v52 da `versione-v52`, unita 28/11 | — | 28/11 |

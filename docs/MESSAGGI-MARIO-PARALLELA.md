@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 02:13 · 01Rwcxc6J6cx
-No, guarda, cliccherà tantissime altre volte. Come che non l'hai visto? Ed è fastidioso. Cliccherà anche la renna, nightmare, insomma tutto quello che vola.
-
-## 2026-11-23 08:48 · 01Rwcxc5Bet6
-11
-
 ## 2026-11-23 09:06 · 01Rwcxc5Bet6
 Allora, su normale flickera, luciferme no, però non flickera, però è bruttissimo. Luci ferme, e su tela c'è lo stesso problema, flickera lo stesso su tela.
 
@@ -127,3 +121,14 @@ Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezz
 
 ## 2026-12-09 08:21 · 01Rwcxc5PJdH
 si va bene
+
+## 2026-12-09 08:24 · 01Rwcxc5PJdH
+Poi falla diventare molto piú smart è utile prendi spunto da app famose gold standard e migliora la grafica falla moderna
+
+## 2026-12-09 08:56 · 01Rwcxc5PJdH
+11    domanda 2, 1 2 3
+
+non ci sono funzioni piú utili per spostarsi o orientarsi?
+e soprattutto una ricerca dei migliori ristoranti di Parigi non prezzi spropositati da stellato a 200 euro a persona
+divisi per cibo esempio tradizionale francese, sushi, orientale , Carne, Pesce, aperitivo, dolci o golosità le migloori del posto assolutamente da non perdere.
+preso da recensioni siti e forum di utenti ecc ecc che cercano posto non solo blasonati  ma anche nicchie ecc ricerca approfondita accurata con piccola review con voti e dove si trova magari mi manda a maps e the fork o tripadvisor o google ecc ecc ne voglio tanti di ristoranti in ordine di filtri anche aggiungi anche bancarelle o piccoli locali food con sfiziosità da non perdere ecc ecc

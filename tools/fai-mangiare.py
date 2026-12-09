@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Scheda «🍽️ Mangiare» della guida di dicembre (C34, Mario 9/12/2026: «una ricerca dei migliori ristoranti di Parigi…
+divisi per cibo… con piccola review con voti e dove si trova… mi manda a maps e the fork o tripadvisor»).
+
+Unisce le ricerche in research_notes/ristoranti/ (zona*.json del 23/11 + ricontrollo-9-12.json, cat-*.json del 9/12)
+e scrive la lista compatta nella pagina, fra i segni /*MANGIARE-INIZIO*/ e /*MANGIARE-FINE*/.
+Uso: python3 -I tools/fai-mangiare.py            (scrive la pagina)
+     python3 -I tools/fai-mangiare.py --controlla (VERO se la pagina ha già la lista giusta; esce con 1 se no)
+"""
+import glob, json, os, re, sys, urllib.parse
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIR = os.path.join(RADICE, 'research_notes', 'ristoranti')
+PAGINA = os.path.join(RADICE, 'dicembre', 'parigi-disney-natale.html')
+INIZIO, FINE = '/*MANGIARE-INIZIO*/', '/*MANGIARE-FINE*/'
+CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
+
+
+def corto(t, n):
+    t = re.sub(r'\s+', ' ', str(t or '')).strip()
+    return t if len(t) <= n else t[:n - 1].rsplit(' ', 1)[0] + '…'
+
+
+def voti(lista):
+    out = []
+    for v in lista or []:
+        val = str(v.get('valore') or '')
+        m = re.search(r'(\d+(?:[.,]\d+)?)\s*/\s*(\d+)', val)
+        if not m:
+            continue
+        fonte = str(v.get('fonte') or '')
+        nome = next((k for k in ('Google', 'TripAdvisor', 'TheFork', 'OpenTable') if k.lower() in fonte.lower()), None)
+        if not nome:
+            continue
+        out.append([nome, m.group(1).replace('.', ','), m.group(2), v.get('recensioni') or 0, v.get('url') or ''])
+    return out
+
+
+def url(u):
+    u = str(u or '')
+    return u if u.startswith('http') else ''
+
+
+def maps(x):
+    u = url(x.get('maps'))
+    if u:
+        return u
+    q = f"{x.get('nome', '')}, {x.get('indirizzo', '')}"
+    return 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(q)
+
+
+def leggi():
+    ric = {}
+    p = os.path.join(DIR, 'ricontrollo-9-12.json')
+    if os.path.exists(p):
+        for r in json.load(open(p, encoding='utf-8')):
+            ric[(r.get('file', ''), r.get('nome', ''))] = r
+    out, visti = [], set()
+    for f in sorted(glob.glob(os.path.join(DIR, 'zona*.json'))) + sorted(glob.glob(os.path.join(DIR, 'cat-*.json'))):
+        base = os.path.basename(f)
+        ve_file = base in ('zona3-val-europe-cena.json', 'cat-val-europe.json')
+        for x in json.load(open(f, encoding='utf-8')):
+            r = ric.get((base, x.get('nome', ''))) or {}
+            if r.get('ancora_aperto') is False:
+                continue
+            chiave = re.sub(r'\W+', '', (x.get('nome') or '').lower())
+            if chiave in visti:
+                continue
+            visti.add(chiave)
+            c = x.get('cucina')
+            if c not in CUCINE or x.get('lat') is None or x.get('lon') is None:
+                continue
+            d13 = r.get('aperto_dom13', x.get('aperto_dom13'))
+            if d13 is None and not r:
+                d13 = bool(re.search(r'\bdom[^:]*:?\s*\d', str(x.get('aperto', '')).lower())) or None
+            rec = {
+                'n': x.get('nome'), 'c': c, 'st': corto(r.get('sottotipo') or x.get('sottotipo') or '', 40),
+                'z': corto(re.sub(r'\s*·.*$', '', str(x.get('zona') or '')), 40), 've': 1 if ve_file else 0,
+                'la': round(float(x['lat']), 6), 'lo': round(float(x['lon']), 6), 'f': x.get('fascia') or '',
+                'pr': corto(x.get('prezzo'), 170), 'v': voti(x.get('voti')),
+                'pe': corto(x.get('perche'), 260), 'as': corto(r.get('assaggia') or x.get('assaggia'), 140),
+                'ds': corto(x.get('da_sapere'), 220), 'ap': corto(r.get('aperto') or x.get('aperto'), 240),
+                'fe': corto(x.get('fermata'), 90), 'si': url(x.get('sito')), 'tf': url(x.get('thefork')),
+                'ta': url(x.get('tripadvisor')), 'mp': maps(x), 'pn': url(x.get('prenota')),
+            }
+            PA = {'colazione': 'k', 'pranzo': 'p', 'merenda': 'm', 'aperitivo': 'a', 'cena': 'c'}
+            pa = ''.join(sorted({PA[x] for x in (x.get('pasti') or []) if x in PA}))
+            if pa:
+                rec['pa'] = pa
+            for k, v in (('d13', d13), ('top', r.get('top', x.get('top'))), ('bb', x.get('best_buy')), ('ni', x.get('nicchia')),
+                         ('o70', r.get('prezzo_oltre_70'))):
+                if v:
+                    rec[k] = 1
+            if d13 is False:
+                rec['d13'] = 0
+            for g in ('lun14', 'mar15', 'mer16'):
+                v = r.get('aperto_' + g, x.get('aperto_' + g))
+                if v is not None:
+                    rec[g] = 1 if v else 0
+            out.append(rec)
+    return out
+
+
+def blocco(dati):
+    return INIZIO + 'const MANGIARE=' + json.dumps(dati, ensure_ascii=False, separators=(',', ':')) + ';' + FINE
+
+
+def main():
+    dati = leggi()
+    s = open(PAGINA, encoding='utf-8').read()
+    i, j = s.find(INIZIO), s.find(FINE)
+    if i < 0 or j < 0:
+        sys.exit('Nella pagina mancano i segni ' + INIZIO + ' … ' + FINE)
+    nuovo = s[:i] + blocco(dati) + s[j + len(FINE):]
+    if '--controlla' in sys.argv:
+        ok = nuovo == s
+        print(('VERO' if ok else 'FALSO') + f'  lista dei ristoranti nella pagina aggiornata ({len(dati)} posti)')
+        sys.exit(0 if ok else 1)
+    open(PAGINA, 'w', encoding='utf-8').write(nuovo)
+    from collections import Counter
+    print(f'{len(dati)} posti scritti nella pagina:', dict(Counter(d["c"] for d in dati)), '· vicino a casa:', sum(d['ve'] for d in dati))
+
+
+if __name__ == '__main__':
+    main()

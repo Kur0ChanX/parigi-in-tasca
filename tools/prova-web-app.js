@@ -83,10 +83,29 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   const nuova = async (q0, ora, hash) => { await q0.goto(B + 'dicembre/' + (ora ? '?ora=' + ora : '') + (hash || '')); await q0.waitForTimeout(500); };
   await nuova(q, '2026-12-10T21:00', '#adesso');
   const prima = await q.evaluate(() => ({ s: [...document.querySelectorAll('main>section')].filter((s) => s.classList.contains('on')).map((s) => s.id), cnt: !!document.querySelector('#nowCard .cnt'), check: document.querySelectorAll('#prima li').length, nav: document.querySelectorAll('nav.bar a').length }));
-  ok('C33: prima del viaggio «Adesso» col conto alla rovescia, 6 cose da fare, 5 schede in basso', prima.s.join() === 'adesso' && prima.cnt && prima.check === 6 && prima.nav === 5); if (!prima.cnt) console.log(prima);
+  ok('C33: prima del viaggio «Adesso» col conto alla rovescia, 6 cose da fare, 6 schede in basso (C34: + Mangiare)', prima.s.join() === 'adesso' && prima.cnt && prima.check === 6 && prima.nav === 6); if (!prima.cnt) console.log(prima);
   await nuova(q, '2026-12-13T12:40', '#adesso');
-  const dom = await q.evaluate(() => ({ big: document.querySelector('#nowCard .big').textContent, nx: (document.querySelector('#nowCard .next') || {}).textContent || '', go: !!document.querySelector('#nowCard a.btn.pri') }));
+  const dom = await q.evaluate(() => ({ big: document.querySelector('#nowCard .big').textContent, nx: (document.querySelector('#nowCard .cd, #nowCard .next') || {}).textContent || '', go: !!document.querySelector('#nowCard a.btn.pri') }));
   ok('C33: domenica 12:40 «Adesso» = mercatino di Notre-Dame, dopo Saint-Michel alle 13:10, «Portami lì»', /Mercatino di Notre-Dame/.test(dom.big) && /13:10/.test(dom.nx) && /Saint-Michel/.test(dom.nx) && dom.go); if (!/Notre-Dame/.test(dom.big)) console.log(dom);
+  // C34: conto alla rovescia (Citymapper), barra della giornata, scheda del portafoglio del momento
+  const c34 = await q.evaluate(() => ({ cd: (document.querySelector('#cdN') || {}).textContent || '', dots: document.querySelectorAll('#nowCard .dbar .dot').length, cur: document.querySelectorAll('#nowCard .dbar .dot.c').length, wal: (document.querySelector('#walNow .wc') || {}).dataset || {}, top: getComputedStyle(document.querySelector('header.top')).position }));
+  ok('C34: domenica 12:40 conto alla rovescia «30 min», barra con 18 tappe e quella di adesso, scheda «Appartamento», testata che resta in alto', c34.cd === '30 min' && c34.dots === 18 && c34.cur === 1 && c34.wal.w === 'casa' && c34.top === 'sticky'); if (c34.cd !== '30 min' || c34.dots !== 18 || c34.wal.w !== 'casa') console.log(c34);
+  await nuova(q, '2026-12-17T08:07', '#adesso');
+  const c34b = await q.evaluate(() => ({ cd: (document.querySelector('#cdN') || {}).textContent || '', urg: !!document.querySelector('#cd.urg'), wal: ((document.querySelector('#walNow .wc') || {}).dataset || {}).w }));
+  ok('C34: giovedì 8:07 «3 min 0 s» in rosso, scheda «Volo di ritorno»', c34b.cd === '3 min 0 s' && c34b.urg && c34b.wal === 'rit'); if (!c34b.urg || c34b.wal !== 'rit') console.log(c34b);
+  await nuova(q, '2026-12-13T12:40', '#info');
+  const c34c = await q.evaluate(async () => { const n = document.querySelectorAll('#wal .wc').length; document.querySelector('#wal .wc[data-w="casa"]>button').click(); await new Promise((r) => setTimeout(r, 300)); const a = document.querySelector('#wal .wc.op'); const casa = a && a.dataset.w === 'casa' && /Charbonni/.test(a.textContent) && !!a.querySelector('a[href*="google.com/maps"]') && !!a.querySelector('[data-copy]'); document.querySelector('#wal .wc[data-w="rit"]>button').click(); await new Promise((r) => setTimeout(r, 300)); return { n, casa, una: document.querySelectorAll('#wal .wc.op').length, rit: (document.querySelector('#wal .wc.op') || {}).dataset.w }; });
+  ok('C34: portafoglio con 5 schede; se ne apre una alla volta (casa con Maps e «Copia», poi ritorno)', c34c.n === 5 && c34c.casa && c34c.una === 1 && c34c.rit === 'rit'); if (!c34c.casa || c34c.una !== 1) console.log(c34c);
+  { // meteo ora per ora con dati finti (Open-Meteo, due posti): la domenica pioggia dalle 15, freddo
+    const H = (d0) => { const t = [], te = [], ap = [], pp = [], wc = [], ws = []; for (let d = 0; d < 6; d++) for (let h = 0; h < 24; h++) { const day = '2026-12-1' + (2 + d); t.push(day + 'T' + String(h).padStart(2, '0') + ':00'); te.push(5); ap.push(d0 && day === '2026-12-13' ? 1 : 4); pp.push(day === '2026-12-13' && h >= 15 ? 70 : 10); wc.push(3); ws.push(10); } return { time: t, temperature_2m: te, apparent_temperature: ap, precipitation_probability: pp, weather_code: wc, wind_speed_10m: ws }; };
+    const D = { time: ['2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17'], weather_code: [3, 61, 3, 3, 3, 3], temperature_2m_max: [8, 8, 8, 8, 8, 8], temperature_2m_min: [2, 2, 2, 2, 2, 2], precipitation_probability_max: [10, 70, 10, 10, 10, 10] };
+    const finto = JSON.stringify([{ daily: D, hourly: H(true) }, { daily: D, hourly: H(false) }]);
+    const qm = await c2.newPage(); await qm.route('https://api.open-meteo.com/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: finto }));
+    await qm.goto(B + 'dicembre/?ora=2026-12-13T12:40#adesso'); await qm.waitForTimeout(900);
+    const mt = await qm.evaluate(async () => { const r = { giorni: document.querySelectorAll('#meteo button').length, ore: document.querySelectorAll('#ore div').length, ora: (document.querySelector('#ore .now') || {}).textContent || '', tip: document.querySelector('#tip').textContent, tit: document.querySelector('#oreTit').textContent }; document.querySelector('#meteo button[data-md="2026-12-15"]').click(); await new Promise((x) => setTimeout(x, 200)); r.tit2 = document.querySelector('#oreTit').textContent; r.tip2 = document.querySelector('#tip').textContent; return r; });
+    ok('C34: meteo ora per ora (domenica a Parigi dalle 7: ombrello dalle 15, guanti; martedì a Disney senza pioggia)', mt.giorni === 5 && mt.ore === 17 && /^ora/.test(mt.ora) && /Ombrello.*dalle 15/.test(mt.tip) && /guanti/.test(mt.tip) && /Parigi/.test(mt.tit) && /Mar 15.*Disney/.test(mt.tit2) && /poco probabile/.test(mt.tip2)); if (!/dalle 15/.test(mt.tip) || mt.ore !== 17) console.log(mt);
+    await qm.close();
+  }
   await nuova(q, '2026-12-13T09:00', '#domenica');
   const dl = await q.evaluate(() => ({ n: document.querySelectorAll('#tlDom>li').length, cur: (document.querySelector('#tlDom li.cur .tt') || {}).textContent || '', val: [...document.querySelectorAll('#tlDom .tt')].some((t) => /Valigie all'appartamento/.test(t.textContent)), arm: /armadiett/i.test(document.querySelector('#domenica').textContent) }));
   ok('C33: domenica 18 tappe, alle 9:00 si è sulla metro 14, valigie all\'appartamento, niente armadietti', dl.n === 18 && /Metro 14/.test(dl.cur) && dl.val && !dl.arm); if (dl.n !== 18 || dl.arm) console.log(dl);
@@ -97,17 +116,41 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await q.waitForFunction(() => document.querySelectorAll('#map .leaflet-tile-loaded').length > 3, null, { timeout: 15000 }).catch(() => {});
   const mp = await q.evaluate(() => ({ t: document.querySelectorAll('#map .leaflet-tile-loaded').length, pins: document.querySelectorAll('#map .pin').length, linee: document.querySelectorAll('#map path.leaflet-interactive').length }));
   ok('C33: mappa della domenica con pezzi IGN, 10 tappe numerate e le linee del giro', mp.t > 3 && mp.pins === 10 && mp.linee >= 4); if (mp.pins !== 10 || mp.t <= 3) console.log(mp);
+  { let v = ''; try { v = require('child_process').execSync('python3 -I ' + path.join(__dirname, 'fai-strade.py') + ' --controlla').toString(); } catch (e) { v = String(e.stdout || e); }
+    const st = await q.evaluate(() => VISTE.giro.segs.filter((s) => s[0] === 'w').map(([m, pp]) => linea(m, pp).length));
+    ok('C34: strade a piedi vere sulla mappa del giro (fai-strade.py --controlla; le linee seguono le vie, non dritte)', /VERO/.test(v) && st.length === 3 && st.every((n) => n > 15)); if (!/VERO/.test(v) || !st.every((n) => n > 15)) console.log(v, st); }
   await q.click('.tabs button[data-v="mattina"]'); await q.waitForTimeout(400);
+  { const cas = await q.evaluate(async () => { await new Promise((r) => setTimeout(r, 1500)); const c = await caches.open('mappa-natale-v1'); const k = await c.keys(); return { salvati: k.filter((x) => /geopf/.test(x.url)).length, lista: pezzi().length, bagni: BAGNI.length }; });
+    ok('C34: i pezzi della mappa guardati si salvano nel telefono (senza rete), «Mappa senza rete» ne scarica 150–400, 84 bagni ufficiali', cas.salvati > 0 && cas.lista >= 150 && cas.lista <= 400 && cas.bagni === 84); if (!cas.salvati || cas.lista < 150 || cas.lista > 400) console.log(cas); }
+  { const sv = await q.evaluate(() => ({ tasti: document.querySelectorAll('.salvaMappa').length, info: !!document.querySelector('#info .salvaMappa'), wifi: /col wifi/.test(document.body.textContent), dati: /dati del telefono/.test(document.querySelector('#info').textContent) }));
+    ok('C34: «📥 Mappa senza rete» anche in Info, con wifi o dati del telefono (niente più «col wifi»)', sv.tasti === 2 && sv.info && !sv.wifi && sv.dati); if (sv.tasti !== 2 || !sv.info || sv.wifi || !sv.dati) console.log(sv); }
   ok('C33: vista «Mattina» con Orly, Gare de Lyon, Val d\'Europe, casa e Châtelet', (await q.$$('#map .pin')).length === 5);
   await nuova(q, '2026-12-17T08:20', '#ritorno');
   const rit = await q.evaluate(() => ({ cur: (document.querySelector('#tlRit li.cur .tt') || {}).textContent || '', sc: /Sciopero/.test(document.querySelector('#ritorno').textContent) }));
   ok('C33: giovedì 8:20 si sta uscendo di casa, avviso dello sciopero', /Uscite di casa/.test(rit.cur) && rit.sc); if (!rit.sc || !rit.cur) console.log(rit);
   await nuova(q, '2026-12-14T08:10', '#adesso');
-  ok('C33: lunedì 8:10 «Adesso» = uscita per Disney, poi il treno delle 8:16', await q.evaluate(() => /Uscite di casa/.test(document.querySelector('#nowCard .big').textContent) && /8:16/.test(document.querySelector('#nowCard .next').textContent)));
+  ok('C33: lunedì 8:10 «Adesso» = uscita per Disney, poi il treno delle 8:16', await q.evaluate(() => /Uscite di casa/.test(document.querySelector('#nowCard .big').textContent) && /8:16/.test(document.querySelector('#nowCard .cd, #nowCard .next').textContent)));
   await nuova(q, null, '#info');
   ok('C33: Info con indirizzo, messaggio in francese e 8 ristoranti', await q.evaluate(() => /Charbonnière/.test(document.querySelector('#info').textContent) && /10h00–10h30/.test(document.getElementById('msgFr').textContent) && document.querySelectorAll('#info .eat li').length === 8));
-  ok('C33: niente prezzi né confronti degli alloggi', await q.evaluate(() => !/Moxy|35 alloggi|Questo o quello|Hotel Disney: conviene/.test(document.body.textContent)));
+  ok('C33: niente prezzi né confronti degli alloggi (Mangiare a parte: un bistrot è nell\'hotel Moxy)', await q.evaluate(() => !/Moxy|35 alloggi|Questo o quello|Hotel Disney: conviene/.test([...document.querySelectorAll('header, main>section:not(#mangiare)')].map((x) => x.textContent).join(' '))));
   ok('C33: link alla guida di prima e file presente', await q.evaluate(() => !!document.querySelector('a[href="completa.html"]')) && fs.existsSync(path.join(__dirname, '..', 'dicembre', 'completa.html')));
+  // C34: Mangiare (Mario 9/12: ristoranti per tipo, voti, «carica la posizione… la distanza… ti manda a maps»)
+  { const { execSync } = require('child_process'); let v = ''; try { v = execSync('python3 -I ' + path.join(__dirname, 'fai-mangiare.py') + ' --controlla').toString(); } catch (e) { v = String(e.stdout || e); }
+    ok('C34: lista dei ristoranti nella pagina uguale alle ricerche (fai-mangiare.py --controlla)', /^VERO/.test(v)); if (!/^VERO/.test(v)) console.log(v); }
+  const qe = await c2.newPage(); await c2.grantPermissions(['geolocation']); await c2.setGeolocation({ latitude: 48.8546, longitude: 2.3477 });
+  await qe.goto(B + 'dicembre/?ora=2026-12-13T12:40#mangiare'); await qe.waitForTimeout(700);
+  const me1 = await qe.evaluate(() => { const tipi = new Set(MANGIARE.map((r) => r.c)); return { n: MANGIARE.length, tipi: tipi.size, sez: [...document.querySelectorAll('main>section.on')].map((x) => x.id).join(), schede: document.querySelectorAll('#eatList .rc').length, d13: document.querySelector('#eatFil button[data-f="d13"]').classList.contains('on'), chiusi: [...document.querySelectorAll('#eatList .rc')].filter((x) => /Chiuso dom 13/.test(x.textContent)).length, info: document.querySelector('#eatInfo').textContent, maps: [...document.querySelectorAll('#eatList .rc')].every((x) => x.querySelector('a[href*="google.com/maps"]')) }; });
+  ok('C34: Mangiare con 150+ posti di 8 tipi, domenica 12:40 prima quelli aperti dom 13 e da pranzo, 20 schede tutte con Maps', me1.n >= 150 && me1.tipi === 8 && me1.sez === 'mangiare' && me1.schede === 20 && me1.d13 && me1.chiusi === 0 && /il pranzo/.test(me1.info) && me1.maps); if (me1.schede !== 20 || !me1.d13 || me1.tipi !== 8) console.log(me1);
+  await qe.click('#eatCat button[data-c="sushi"]'); await qe.waitForTimeout(200);
+  const me2 = await qe.evaluate(() => [...document.querySelectorAll('#eatList .rc .ce')].every((x) => x.textContent === '🍣') && document.querySelectorAll('#eatList .rc').length > 0);
+  ok('C34: filtro «Sushi» mostra solo sushi', me2);
+  await qe.click('#eatCat button[data-c=""]'); await qe.click('#eatLoc'); await qe.waitForTimeout(800);
+  const me3 = await qe.evaluate(() => { const km = [...document.querySelectorAll('#eatList .rc .km')].map((x) => { const m = x.textContent.match(/([\d,]+) (m|km)/); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] === 'km' ? 1000 : 1) : -1; }); return { km: km.slice(0, 5), ord: document.querySelector('#eatOrd').value, ok: km.length === 20 && km.every((v, i) => v >= 0 && (i === 0 || v >= km[i - 1] - 10)), porta: (document.querySelector('#eatList .rc a.btn.pri') || {}).href || '' }; });
+  ok('C34: «📍 Dove sono» → posti dal più vicino con i metri, «Portami» a piedi da dove siete', me3.ok && me3.ord === 'd' && /origin=48\.8546,2\.3477/.test(me3.porta) && /walking/.test(me3.porta)); if (!me3.ok) console.log(me3);
+  await qe.goto(B + 'dicembre/?ora=2026-12-15T19:30#mangiare'); await qe.waitForTimeout(700);
+  const me4 = await qe.evaluate(() => ({ z: document.querySelector('#mangiare .seg button.on').dataset.z, sera: (document.querySelector('#eatFil button.on') || {}).dataset || {}, n: document.querySelectorAll('#eatList .rc').length, casa: /da casa/.test(document.querySelector('#eatInfo').textContent) }));
+  ok('C34: martedì sera Mangiare parte da «Vicino a casa», aperti mar 15, distanze da casa', me4.z === 'v' && me4.sera.f === 'mar15' && me4.n > 5 && me4.casa); if (me4.z !== 'v' || me4.n <= 5) console.log(me4);
+  await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);
   process.exit(falsi ? 1 : 0);
