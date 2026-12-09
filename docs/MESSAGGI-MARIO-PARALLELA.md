@@ -135,3 +135,9 @@ Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si m
 
 ## 2026-12-09 23:24 · 01Rwcxc2mciK
 e poi pubblica.
+
+## 2026-12-09 23:56 · 01Rwcxc5de5S
+1 poi publica
+
+## 2026-12-10 00:03 · 01Rwcxc5de5S
+Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
