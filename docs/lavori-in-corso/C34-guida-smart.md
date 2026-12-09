@@ -108,3 +108,6 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 - Al loro posto personaggi PICCOLI e SCONTORNATI (immagini vere, sfondo trasparente), di contorno: affacciati al bordo dei titoli o delle schede, senza coprire testo. Malefica del CARTONE («La bella addormentata»), non del film. Gusti: Jack (Nightmare Before Christmas), Malefica, Up, Rémy, Topolino, Harry Potter.
 - Icona dell'app in stile Disney da immagini vere (niente disegni nostri), nome «Lumière» resta.
 - WebP con trasparenza, leggeri, nel service worker con nomi NUOVI; fonti in `research_notes/foto/` e nelle Fonti della pagina; foto a Mario prima di dire «fatto».
+
+## v59 e v60 (Controllo 40, 09/12)
+- Scelta mia (non decisiva): **v59 = solo via le 6 foto grandi** (pagina come la v57 + scheda «🖤 Malefica e il castello» senza foto, file `dicembre/foto/*.webp` tolti e fuori dal service worker), pubblicata subito: Mario «non le voglio proprio» e il lavoro non dipende dalla DOMANDA 3. Personaggi piccoli e icona → **v60**, dopo il «1» alla DOMANDA 3 e le foto approvate.
