@@ -1,15 +1,19 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
-## Stato (Controllo 37 `session_01Rwcxc7M2WV2CsUjmv9Lf9j`, 09/12 11:05 ora italiana, chiusa alla soglia; la apre la Controllo 37 con `create_session` (catena 4 di 8))
-- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb.
-- **v57 online** (PR 59, 09/12 10:51; verifica `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 57}`, manifest `short_name` «Lumière»): nome «Lumière» e icona nuova (Torre Eiffel dorata, castello da fiaba generico, luna e stelle: `tools/fai-icone-dicembre.js`, icone `?v=7`, anteprima `?v=6`); Mangiare con «😋 Da assaggiare a Parigi» (`ASSAGGIA` scritto da `fai-mangiare.py` da `reddit-9-12.json`), giudizi «🗣️ Chi c'è stato», avvisi «🤔 Più fama che gusto» e «❓ Dom 13 incerto» (Chez Copain, Urfa Dürüm, Crêperie de Josselin), Maison Mulot; Domenica «🛍️ Per voi due» (9 negozi, const `NEG`, senza «per lui/per lei») + «Non andateci»; Disney «🛍️ Negozi Disney e Pixar»; «🧳 Valigia» (const `VAL`, pannello `#valPan`, tasti `.valApri` in Info e «Prima di partire», `localStorage` `pdn-valigia`); Notre-Dame domenica 10–21 (sito ufficiale del mercatino); messaggio ai gestori chiede anche gli asciugamani. Prove locali: tutte verdi, `prova-scritte` 36/36 (una volta fermata da una pagina lenta, rifatta verde).
-- Foto mandate a Mario: `archivio/2026-12-09-icona-lumiere/`, `archivio/2026-12-09-v57-foto/`.
-- **Già deciso da Mario (non richiedere):** v57 online senza attesa; nome e icona li sceglievo io («inventati qualcosa»: «Lumière», cambiabile in un minuto; alternative dette: «Parigi Magica», «Oh là là»); niente «per lui/per lei»; **DOMANDA 1 = 2: foto Disney vere da internet** (Mario 9/12 11:04 «ti do l'autorizzazione io», uso solo suo; la pagina ha `noindex`); prima: valigia per trolley da cabina con nota della borsa 40×30×20; gusti: videogiochi, anime/manga, chitarre e rock, Harry Potter, Disney, Pixar, Stranger Things, Nightmare Before Christmas, Malefica, Up.
-- **Da non rifare:** ricerche del 9/12 (168 ristoranti con le domeniche, specialità, Reddit e forum su 50 posti, negozi aperti domenica 13), mercatini (mairie del 6° e sito di Notre-Dame), strade a piedi, sciopero ADP ricontrollato il 9/12 mattina.
-- **Cosa preme a Mario adesso:** le foto Disney vere nella guida (v58) e vedere l'icona nuova sul telefono; ultima versione nuova sabato 12 entro le 18.
-- Controllo Da fare: 0 voci aggiunte (i 2 messaggi dopo l'handoff sono in C34 e in «Aspetta Mario»).
+## Stato (Controllo 38 `session_01Rwcxc6SF1W9nFhdzLhMdDK`, 09/12 11:34 ora italiana, chiusa alla soglia; la apre la Controllo 38 con `create_session` (catena 5 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc6SF1W/claude/parigi-ramo-definitivo.
+- **v58 online** (PR 60 da `versione-v58`, commit 3f9dbfb, unita 09/12 11:32; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 58}`, `dicembre/sw.js` del sito con 6 righe `foto/…webp`): copertine 16:10 con foto vere in Domenica (Jack), Mangiare (Rémy), Disney (Mickey's Dazzling Christmas Parade 2026, foto ufficiale Disney Parks Blog), Ritorno (casa di Up); scheda «🖤 Malefica e il castello» in Disney (Galerie de la Belle au Bois Dormant, sito ufficiale); Harry Potter (Sala Grande a Natale) sulla scheda «Per voi due». Foto in `dicembre/foto/` (WebP, 220 KB in tutto), precaricate dal service worker (`BASE`); fonti in `research_notes/foto/foto-disney-v58.md` e nelle Fonti della pagina. Prove: tutte verdi (prova-web-app 43 VERO, prova-scritte 36/36, `--controlla` VERO), allineamenti a posto a 360/390/1366, contrasto del titolo ≥ 8:1 sul 5% più chiaro dello sfondo.
+- Foto mandate a Mario: `archivio/2026-12-09-v58-foto/` (3 foto, due telefoni ciascuna), notifica sul telefono mandata.
+- **Già deciso da Mario (non richiedere):** foto Disney vere (DOMANDA 1 = 2 del 9/12 11:04, uso solo suo, `noindex`); v57 e v58 pubblicate senza attesa delle foto; nome «Lumière» e icona scelti da me; niente «per lui/per lei»; valigia per trolley da cabina; gusti: videogiochi, anime/manga, chitarre e rock, Harry Potter, Disney, Pixar, Stranger Things, Nightmare Before Christmas (lui), Malefica (lei), Up.
+- **Da non rifare:** ricerca delle foto (6 scelte, fonti scritte); ricerche del 9/12 (168 ristoranti, specialità, Reddit, negozi aperti domenica 13), mercatini, strade a piedi, sciopero ADP ricontrollato il 9/12 mattina.
+- **Cosa preme a Mario adesso:** vedere la v58 sul telefono e scegliere la Malefica (DOMANDA 1 della Controllo 38: 1 · film con Angelina Jolie, consiglio · 2 · cartone «La bella addormentata»); ultima versione nuova sabato 12 entro le 18.
+- Controllo Da fare: 0 voci aggiunte (in questa sessione nessun messaggio di Mario oltre l'avvio).
 
 ## Strade provate e scartate (perché; così la prossima non le rifà)
+- Sito ufficiale disneylandparis.com: coda d'attesa (queue-it) per i programmi → foto ufficiali dal Disney Parks Blog; Wikimedia Commons: 429 → wiki Fandom (`api.php` funziona con User-Agent da browser).
+- Titolo E frase sopra la foto: coprivano i personaggi (Jack non si vedeva) → solo il titolo sulla foto, frase sotto, foto 16:10. A 360 px il titolo del Ritorno andava su 2 righe sulle nuvole bianche (contrasto 2,5) → sfumatura dal 40% e titolo `clamp(1.75rem,8vw,2.15rem)`.
+- «Il drago della Tanière du Dragon è Malefica»: fonti non ufficiali in disaccordo → non scritto.
+- `controlla-colori.py dicembre/parigi-disney-natale.html` dà FALSO per `--dur` e `--len` anche prima della v58 (le mette il JS della mappa): non è un errore nuovo; il controllo normale (`index.html`) è verde.
 - Minuti a piedi di OSRM contro il testo delle tappe: misurano da punto a punto della mappa → non correggere i tempi del testo con quei numeri (ERRORI 09/12).
 - Parallel Search: limite gratuito finito il 9/12 → WebSearch o `curl` sul sito ufficiale. Wikimedia Commons API: 429 senza un User-Agent giusto.
 - Nome dell'app lungo («Parigi Magica», 13 lettere): sul telefono di Mario (Android, un rigo sotto l'icona) rischia il taglio → nome corto «Lumière».
@@ -20,9 +24,9 @@
 - Mappa salvata senza `crossOrigin`: non salvava niente → `crossOrigin:'anonymous'`.
 - Foto con `?ora=`: conto alla rovescia fermo e posizione «precisione 0 m»: normale.
 ## Prossimi passi
-1. Avvio normale. In «⚠️ Aspettano te» prima la riga «guarda la v57 sul telefono» (link `https://kur0chanx.github.io/parigi-in-tasca/dicembre/`; icona: se resta quella con le casette, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»).
-2. **v58 «tocco Disney» con foto Disney vere** (specifica in `docs/lavori-in-corso/C34-guida-smart.md` «Specifica v58»): ricerca immagini (WebSearch, siti Disney e Disneyland Paris, Wikimedia), scaricate in una cartella nuova, convertite in WebP piccole dentro `dicembre/` (vanno senza rete: aggiungerle al service worker se serve), fonte e data in `research_notes/` e nelle Fonti. Piccole e curate: Mario ama la grafica «molto moderna». Occhio critico: peso della pagina (~406 KB), contrasto delle scritte sopra le foto, foto con la scritta in alto a Mario.
-3. v58 pubblicata direttamente (prove complete: `fai-dicembre.py --controlla`, `fai-mangiare.py --controlla`, `fai-strade.py --controlla`, `controlla-colori.py`, `prova-web-app.js`, `prova-scritte.js`; ramo-copia `versione-v58` → PR → squash; sito vero = 58; nastro, notifica).
+1. Avvio normale. In «⚠️ Aspettano te» prima la riga della Controllo 38 «guarda le 3 foto della v58 … quale Malefica».
+2. Se Mario sceglie 2 (Malefica del cartone): foto da `https://disney.fandom.com/wiki/Maleficent/Gallery` (fotogramma largo, sfondo scuro), stesso ritaglio 840×350 (`aspect-ratio:12/5`), WebP ≤ 59 KB, nome file NUOVO, es. `dicembre/foto/malefica-2.webp` (con lo stesso nome, senza rete resterebbe la copia vecchia salvata), in pagina e in `BASE` di `sw.js`, fonte in `research_notes/foto/foto-disney-v58.md`, versione v59.
+3. Se Mario chiede altre foto (Stranger Things, Pixar, Adesso o Info): stesse regole (copertina `.sec-h.cop` > `.ft`, chip `.chi`, contrasto misurato con lo script del 9/12: nascondi il titolo e fotografa lo sfondo), sempre con la scritta «DI LAVORO» sui fogli di prova.
 4. Ultima versione nuova sabato 12 entro le 18; dopo solo correzioni urgenti.
 5. Mer 16/12 sera: sciopero ADP (17–20/12) confermato o tolto? → avviso in «Ritorno».
 6. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
@@ -39,22 +43,20 @@
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 38
-la apre la Controllo 37 con `create_session` (catena 4 di 8). Scritto da Controllo 37 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 39
+la apre la Controllo 38 con `create_session` (catena 5 di 8). Scritto da Controllo 38 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 38 · foto Disney v58`
+Titolo: `🟩 🗼 Controllo 39 · guarda la v58`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 38 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 39 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 10:20 · [AVVIO] Sei la chat parallela Controllo 37 di Parigi in tasca, linea «Controllo»… → avvio; v57 online (PR 59): Da assaggiare, Reddit, Per voi due, Valigia, mercatini (C34)
-- 2026-12-09 10:37 · non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose ch… → negozi senza «per lui/per lei», nome «Lumière» e icona nuova nella v57 (C34)
-- 2026-12-09 11:04 · No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare … → risposta alla DOMANDA 1 (= 2, foto Disney vere): v58 per la Controllo 38 (C34 «Specifica v58»); link ridato
+- 2026-12-09 11:07 · [AVVIO] Sei la chat parallela Controllo 38 di Parigi in tasca, linea «Controllo»… → avvio; v58 online (PR 60): foto Disney vere, Malefica, Harry Potter (C34)
 
 Ultimo, intero:
-> No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
+> [AVVIO] Sei la chat parallela Controllo 38 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 
