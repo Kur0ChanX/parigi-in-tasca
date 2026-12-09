@@ -1,0 +1,663 @@
+{
+ "visto": "09/12/2026",
+ "controllo": [
+  {
+   "nome": "Angelina",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Cioccolata densa e buona, ma famosa più che eccellente; coda 10-20 min. Trucco: banco da asporto con fila separata.",
+   "fonti": [
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1scssqz/paris_trip_report (05/04/2026)",
+    "https://francevoyager.com/best-hot-chocolate-in-paris (31/07/2026)",
+    "https://salon-de-the.angelina-paris.fr/fr/patisserie-salon-de-the/rue-de-rivoli-paris-1/ (recensioni nov-dic 2026)"
+   ]
+  },
+  {
+   "nome": "Pierre Hermé Bonaparte",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Macaron tra i migliori di Parigi per le recensioni 2026 (Ispahan, Mogador); solo asporto, niente posti a sedere.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJLQIP351x5kcRmOEfd42jxN0 (recensioni mag-set 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Odette",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Choux freschi e lodati, a due passi da Notre-Dame; un po' cari per la misura ma recensioni 2026 molto buone.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d4401740-Reviews-Odette_Paris-Paris_Ile_de_France.html (rec. ott 2026, non ufficiale)",
+    "https://www.yelp.com/biz/odette-paris (rec. apr 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Maison Thevenin (Buci)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "3° miglior croissant del Grand Paris 2026; croissant grande e onesto (1,35 €), Paris-Brest lodato. Saltare cioccolata e caffè.",
+   "fonti": [
+    "https://www.latoque.fr/boulangerie/article/899616/le-meilleur-croissant-du-grand-paris-est-dans-le-2e-arrondissement (09/06/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJsY7kWHxx5kcRwsTfM6YEA3E (rec. mag-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Mille et Un",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Flan premiato e creativo (Infatuation 2026), ma domenica 13 è CHIUSO.",
+   "fonti": [
+    "http://www.theinfatuation.com/paris/reviews/mille-et-un (21/04/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJCThLsChx5kcRA6nzHg4EgW0 (dati Google 05/11/2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Yann Couvreur (Marais)",
+   "ancora_aperto": true,
+   "hype": null,
+   "giudizio": "Flan lodato (giu 2026), ma diverse recensioni mar-apr 2026 parlano di qualità in calo e dolci poco freschi.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d13165535-Reviews-Yann_Couvreur_Patisserie-Paris_Ile_de_France.html (mar-apr 2026, non ufficiale)",
+    "https://www.google.com/maps/place?q=place_id:ChIJq6p-XgJu5kcRfKHqeCgKDek (giu-ago 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Breizh Café Le Marais",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Su Reddit (ago 2026) indicata come la miglior crêperie di Parigi; qualche turista la trova cara e rumorosa.",
+   "fonti": [
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1vq4obx/whats_the_best_cr%C3%AAperie_in_paris/ (16/08/2026)",
+    "https://www.tripadvisor.com/LocationPhotoDirectLink-g187147-d968731-i54322996-Breizh_Cafe_Le_Marais-Paris_Ile_de_France.html (apr-mag 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Berthillon",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Ancora il riferimento per i sorbetti (Reddit 2026); per alcuni «buono ma non wow». A dicembre niente coda.",
+   "fonti": [
+    "https://www.reddit.com/r/TheParisianGuide/comments/1tmi5a8/i_tried_the_ice_cream_from_berthillon_a_true (24/05/2026)",
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1qnystj/ice_cream_recommendations (27/01/2026)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d1013459-Reviews-Berthillon-Paris_Ile_de_France.html (nov 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Stohrer",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Pasticceria storica, recensioni 2026 buone (éclair top); baba molto alcolico. Croissant bocciato da una pasticcera (2,85/5).",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJdz7rPhhu5kcRq862GQcM148 (rec. mar-ott 2026, non ufficiale)",
+    "https://www.kelseyparrytravel.com/a-pastry-chefs-guide-to-the-best-croissants-in-paris (09/10/2026)"
+   ]
+  },
+  {
+   "nome": "Jacques Genin (Marais)",
+   "ancora_aperto": true,
+   "hype": null,
+   "giudizio": "Caramelli e pâtes de fruits ancora lodati (mag-giu 2026), ma alcune recensioni 2026 parlano di calo e accoglienza fredda.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d1808763-Reviews-La_Chocolaterie_de_Jacques_Genin-Paris_Ile_de_France.html (mar-ott 2026, non ufficiale)",
+    "https://www.google.com/maps/place?q=place_id:ChIJvXFJSgZu5kcRx2g72xwIHjg (rec. feb-giu 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Sébastien Gaudard – Pâtisserie des Tuileries",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Dolci classici buoni (Mont-Blanc, tarte ai fichi), ma piccoli e cari; Google 3,6 per servizio a volte sgarbato.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJZ0WcoS9u5kcRJyrWDSrEKZ8 (rec. 2025-2026, non ufficiale)",
+    "https://www.gillespudlowski.com/392492/produits/paris-1er-gouter-lorrain-chez-sebastien-gaudard (15/02/2025)"
+   ]
+  },
+  {
+   "nome": "Cédric Grolet Opéra",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "TripAdvisor 2,6/5: «trappola Instagram», dolci-frutto da 18 € deludenti (ott-nov 2026). Solo il croissant si salva, a volte.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d19488076-Reviews-Cedric_Grolet_Opera-Paris_Ile_de_France.html (ott-nov 2026, non ufficiale)",
+    "https://www.kelseyparrytravel.com/a-pastry-chefs-guide-to-the-best-croissants-in-paris (09/10/2026)"
+   ]
+  },
+  {
+   "nome": "Carette (Place des Vosges)",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Cioccolata con panna davvero buona ma cara (~13-14 €) e virale su TikTok; per un local «trappola per il prezzo».",
+   "fonti": [
+    "https://www.islands.com/2095036/paris-tiktok-famous-hot-chocolate-carette-worth-locals-parisian-opinion (08/02/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJRxF0GABu5kcR-uoWlZrLDN4 (rec. lug-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Ritz Paris Le Comptoir",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Lusso: jambon-beurre sfogliato 15 €, madeleine ~5 €. Reddit 2026 contento, altri delusi dalle madeleine. Esperienza più che sapore.",
+   "fonti": [
+    "https://www.reddit.com/r/TheParisianGuide/comments/1szvsnr/ritz_paris_le_comptoir_one_of_the_most_refined (30/04/2026)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d23380994-Reviews-Ritz_Paris_Le_Comptoir-Paris_Ile_de_France.html (giu-ago 2026, non ufficiale)",
+    "https://www.lebonbon.fr/paris/les-tops-food-et-drink/meilleurs-jambon-beurre-paris (09/10/2025)"
+   ]
+  },
+  {
+   "nome": "Boulangerie du Sentier",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Miglior croissant del Grand Paris 2026, confermato da recensioni e pasticcera (4,5/5). I croissant finiscono presto.",
+   "fonti": [
+    "https://www.latoque.fr/boulangerie/article/899616/le-meilleur-croissant-du-grand-paris-est-dans-le-2e-arrondissement (09/06/2026)",
+    "https://www.kelseyparrytravel.com/a-pastry-chefs-guide-to-the-best-croissants-in-paris (09/10/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJ-RAq4qlv5kcRn1044z82OMU (ago-set 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "La Parisienne (Faubourg Poissonnière)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Boulangerie premiata, buona e onesta (anche jambon-beurre lodato ott 2026); domenica chiude alle 14:30.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJwxfX0BVu5kcR8hSQk5TFCnA (rec. dic 2025-ott 2026, non ufficiale)",
+    "https://gointernationaltravel.com/best-croissant-in-paris (17/08/2025)"
+   ]
+  },
+  {
+   "nome": "Mori Yoshida",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Pasticceria franco-giapponese «mai una nota falsa» (ott 2026); flan e Mont-Blanc top. Lontana dal giro.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d4215690-Reviews-Mori_Yoshida-Paris_Ile_de_France.html (ott 2026, non ufficiale)",
+    "https://www.google.com/maps/place?q=place_id:ChIJ3d4NyC9w5kcRh3SX56mZxo4 (ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Pleincœur",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Pasticceria di Maxime Frédéric molto lodata nel 2026 (pasticceria fine, gelati); qualche viennoiserie «nella media».",
+   "fonti": [
+    "http://wanderlog.com/place/details/12584209 (rec. lug 2026, non ufficiale)",
+    "https://www.google.com/maps/place?q=place_id:ChIJL1S1UQBv5kcRB9tByYVE0XE (set-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Tapisserie",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Pasticceria del gruppo Septime: flan e choux alla flouve lodati (gen-ago 2026). Quasi niente posti a sedere.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJE9Axxg9z5kcRzsIjvp-FpPQ (gen-ago 2026, non ufficiale)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d25174846-Reviews-Tapisserie_Charonne-Paris_Ile_de_France.html (mar 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Plaq",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Cioccolata bean-to-bar «gemma nascosta» (2026), intensa e poco dolce: c'è chi la trova troppo amara.",
+   "fonti": [
+    "https://francevoyager.com/best-hot-chocolate-in-paris (31/07/2026)",
+    "https://www.islands.com/2095036/paris-tiktok-famous-hot-chocolate-carette-worth-locals-parisian-opinion (08/02/2026)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d27398443-Reviews-Plaq-Paris_Ile_de_France.html (feb-apr 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "À la Mère de Famille (boutique storica)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Cioccolateria più antica di Parigi (1761), bottega bellissima; recensioni 2026 positive. Domenica 10-19:30 (sito).",
+   "fonti": [
+    "https://www.lameredefamille.com/pages/store/la-boutique-historique (letto 09/12/2026)",
+    "https://www.google.com/maps/place/%C3%80+la+M%C3%A8re+de+Famille/@48.8739394,2.3422933,17z (rec. 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Maison Boissier (Galerie Vivienne)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Confermata l'apertura straordinaria domenica 13/12 (11-13:30 e 14-18:30) sul sito ufficiale; marrons glacés storici.",
+   "fonti": [
+    "https://maison-boissier.com/pages/nous-trouver (letto 09/12/2026)"
+   ]
+  },
+  {
+   "nome": "Christophe Louie",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Flan e madeleine lodati (ott 2026); panettone di Natale in boutique dal 27/11.",
+   "fonti": [
+    "https://www.google.com/maps/search/Christophe%20Louie%20l'Artisan%20du%20Panettone%2C%2012%20Rue%20Dupetit-Thouars%20%2C%20Paris (post 15/11/2026 e rec. ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Ladurée Champs-Élysées",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Bella sala e coda; macaron «troppo dolci, 21 € per 6» (ott 2026), «nome più della qualità». Meglio Pierre Hermé.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJXUi-ScJv5kcRaUX9yJaj4ys (rec. ott 2026, non ufficiale)",
+    "https://thesingletraveller.ca/2026/02/are-macarons-at-laduree-on-the-champs-elysees-worth-the-price (03/02/2026)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d4786908-Reviews-Laduree_Paris_Champs_Elysees-Paris_Ile_de_France.html (nov 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Une Glace à Paris",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Gelati d'autore molto lodati nel 2026 (vaniglia affumicata); per un utente Reddit un po' cari.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJH0x20QJu5kcRI9QE1MOadJQ (rec. mar-ott 2026, non ufficiale)",
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1qnystj/ice_cream_recommendations (27/01/2026)"
+   ]
+  },
+  {
+   "nome": "La Crêperie de Josselin",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Crêperie storica di Montparnasse, recensioni 2026 buone ma miste (rumorosa). TripAdvisor indica domenica chiuso: da verificare.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJNZKKCsxx5kcRKI18uxbygPI (rec. mar-ott 2026, non ufficiale)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html (nov 2026, non ufficiale)",
+    "https://www.petitfute.com/v17231-17288-paris-75014/c1165-restaurants/c4-cuisine-francaise/692584-creperie-de-josselin.html (18/05/2026)"
+   ]
+  },
+  {
+   "nome": "L'As du Fallafel",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Falafel buono e abbondante, ma «famoso perché famoso»: coda lunga, rec. nov 2026 su falafel secchi. Miznon vicino è più sicuro.",
+   "fonti": [
+    "https://www.reddit.com/r/TheParisianGuide/comments/1tn4bwy/las_du_fallafel_worth_it_or_tourist_trap (25/05/2026)",
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d718129-Reviews-L_As_du_Fallafel-Paris_Ile_de_France.html (ott-nov 2026, non ufficiale)",
+    "https://www.theinfatuation.com/paris/reviews/las-du-fallafel (08/10/2025)"
+   ]
+  },
+  {
+   "nome": "Miznon Marais",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Time Out 5/5 «miglior falafel di Parigi», Infatuation 2026 entusiasta (cavolfiore arrosto, pita all'agnello).",
+   "fonti": [
+    "https://www.timeout.com/paris/en/restaurants/miznon (09/04/2025)",
+    "https://www.theinfatuation.com/paris/reviews/miznon (08/07/2026)"
+   ]
+  },
+  {
+   "nome": "Homer Lobster (Marais)",
+   "ancora_aperto": true,
+   "hype": null,
+   "giudizio": "Lobster roll buono (TA 4,3) ma caro per la porzione e senza bagno; qualche recensione dic 2025 negativa.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d13442082-Reviews-Homer_Lobster-Paris_Ile_de_France.html (giu 2025-gen 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Banh Mi Angela",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Bánh mì al maiale caramellato entusiasmante (recensioni apr-set 2026), ma domenica 13 è CHIUSO.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJGTlqaA9u5kcR6U_Ya-aVpnQ (dati Google 05/11/2026, non ufficiale)",
+    "https://lefooding.com/en/restaurants/restaurant-banh-mi-paris-5 (aggiornato 04/08/2026)"
+   ]
+  },
+  {
+   "nome": "Chez Alain Miam Miam",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Panino XXL virale ma quasi tutti lo promuovono (2026); coda di 30 min e oltre, qualcuno lo trova troppo carico.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJq5Q-nQZu5kcRR3WcrGGBKlg (rec. apr-set 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Qasti Shawarma & Grill",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Shawarma libanese dello chef Alan Geaam, promosso anche da libanesi (2026). Sito: aperto tutti i giorni 12-22.",
+   "fonti": [
+    "https://qastishawarmagrill.fr/ (letto 09/12/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJs0kKO-Bv5kcRb2TMYMb2tzc (rec. gen-lug 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Village de Noël de l'Hôtel de Ville",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Edizione 2026 confermata (4/12-3/1, 11-21): 3 chalet con crêpes, vin chaud, raclette, ostriche. Piccolo: 15 minuti, meglio dopo le 18.",
+   "fonti": [
+    "https://www.paris.fr/evenements/venez-visiter-le-village-de-noel-sur-le-parvis-de-l-hotel-de-ville-127485 (03/12/2026)",
+    "https://thefriendlytraveler.com/paris-christmas-markets (05/01/2026)"
+   ]
+  },
+  {
+   "nome": "Marché de Noël Paris Notre-Dame (square René-Viviani)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Il più artigianale (40 espositori made in France), vista cattedrale. Panino raclette lodato; castagne care e poche (6 €).",
+   "fonti": [
+    "https://www.marche-de-noel-paris-notre-dame.fr/ (letto 09/12/2026)",
+    "https://www.tripadvisor.com/Attraction_Review-g187147-d25181791-Reviews-Christmas_Market_Notre_Dame_de_Paris-Paris_Ile_de_France.html (15-19/12/2025, non ufficiale)",
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1ondira/christmas_nye_megathread (03/11/2025)"
+   ]
+  },
+  {
+   "nome": "Marché de Noël de la place Saint-Michel",
+   "ancora_aperto": true,
+   "hype": null,
+   "giudizio": "Edizione 2026 confermata (4/12-4/1), ~30 espositori made in France. Orari in disaccordo: offi.fr dice 10-20, la mairie 11-22.",
+   "fonti": [
+    "https://www.offi.fr/a-travers-paris/marches-de-noel.html (letto 09/12/2026)",
+    "https://www.parisalacarte.com/christmas-markets-in-paris/ (01/12/2026)"
+   ]
+  },
+  {
+   "nome": "Fromagerie Laurent Dubois (Maubert)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Formaggiaio MOF tra i migliori 5 di Parigi (rec. 2026); assaggi al banco. Domenica solo mattina 8-13.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJ4fRivuZx5kcR_nMndA0Lv24 (rec. gen-lug 2026, non ufficiale)",
+    "https://fromageslaurentdubois.fr/fr (letto 09/12/2026)"
+   ]
+  },
+  {
+   "nome": "Chez Copain (Casse-Croûte Grec)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Kebab di quartiere tra i migliori di Parigi (rec. nov 2025), ma kebab-frites.com dà la domenica CHIUSA: non contarci il 13.",
+   "fonti": [
+    "http://www.kebab-frites.com/kebab/casse-croute-grec-paris-05.html (rec. 20/11/2025, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Au P'tit Grec",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Crêpe da passeggio enormi ed economiche dal 1981, Google 4,5 su 8.000+; coda veloce. Contanti consigliati.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJj4GAxe5x5kcRE9ZfRR8xoY8 (rec. mag-ago 2026, non ufficiale)",
+    "https://www.corner.inc/place/pc14DSg8JLnT (26/08/2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Marché biologique Raspail (banco delle galettes di patate)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Il banco delle galettes di patate e formaggio fa ancora la coda (giu 2026); mercato solo domenica 7-14:30.",
+   "fonti": [
+    "https://culinarybackstreets.com/stories/round-ups/paris/the-ultimate-guide-to-markets-in-paris-arrondissement-by-arrondissement (15/06/2026)",
+    "https://www.paris.fr/lieux/marche-biologique-raspail-4515 (02/06/2026)"
+   ]
+  },
+  {
+   "nome": "L'Avant Comptoir du Marché",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Pancetta caramellata «un must» (mag 2026), vini a buon prezzo; in piedi e affollato, servizio a volte brusco.",
+   "fonti": [
+    "https://www.tripadvisor.com/Restaurant_Review-g187147-d12321915-Reviews-L_Avant_Comptoir_du_Marche-Paris_Ile_de_France.html (mar-lug 2026, non ufficiale)",
+    "https://www.google.com/maps/place?q=place_id:ChIJQZrietlx5kcRuJV3PWGPG14 (mag-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Marché de Noël de Saint-Germain-des-Prés",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Piccolo (~15 chalet) ma «il più goloso» (Reddit): ostriche, formaggi, tartufo, panino raclette. Orari 2026 in disaccordo (10-20 o 11-21).",
+   "fonti": [
+    "https://www.reddit.com/r/ParisTravelGuide/comments/1ondira/christmas_nye_megathread (03/11/2025)",
+    "https://www.offi.fr/a-travers-paris/marche-de-noel-saint-germain-7508.html (letto 09/12/2026)",
+    "https://thefriendlytraveler.com/paris-christmas-markets (05/01/2026)"
+   ]
+  },
+  {
+   "nome": "Nino Sandwichs & Caffè",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Nuova gemma (2026): Google 4,8, panini pugliesi, matcha e tiramisù lodati. Poche recensioni (~65).",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJERWOHMFx5kcRyC897RtC6co (rec. lug-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Le Petit Vendôme",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Jambon-beurre n.1 per Time Out (mag 2026) e molto buono, ma ora virale con coda; domenica 13 CHIUSO.",
+   "fonti": [
+    "https://www.timeout.com/paris/en/restaurants/the-ten-best-jambon-beurre-in-paris (19/05/2026)",
+    "https://www.france24.com/fr/info-en-continu/20260409-le-jambon-beurre-transfuge-de-classe (09/04/2026)"
+   ]
+  },
+  {
+   "nome": "Galeries Lafayette Le Gourmet",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Food hall top (Google 4,5): Mosugo e Starving Club ancora al 1° piano (nov 2026). Prezzi da centro, domenica 11-20.",
+   "fonti": [
+    "https://www.sialparis.com/en/trends/News/galeries-lafayette-le-gourmet-gastronomy-paris (03/11/2026)",
+    "https://www.google.com/maps/place?q=place_id:ChIJn6zfJqFv5kcRgvo4Z2qb2Jg (rec. set-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "La Magie de Noël des Tuileries (mercatino di Natale)",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Luna park più che mercatino: tartiflette 15-17 €, vin chaud 6 €, qualità bassa (Le Parisien). Andarci per luci e ruota, non per mangiare.",
+   "fonti": [
+    "https://www.leparisien.fr/paris-75/15-euros-la-tartiflette-et-6-le-vin-chaud-ca-pique-que-vaut-la-nourriture-au-marche-de-noel-des-tuileries-19-12-2025-KWTRP4I3GRH7XPWBINSDWOMZEQ.php (19/12/2025)",
+    "https://community.ricksteves.com/travel-forum/france/paris-xmas-markets-recs (22-28/11/2026)",
+    "https://www.reddit.com/r/france/comments/1ybroag/ (03/12/2026)"
+   ]
+  },
+  {
+   "nome": "Marché de Noël des Champs-Élysées",
+   "ancora_aperto": true,
+   "hype": true,
+   "giudizio": "Tornato dopo 10 anni, ma «caro e nemmeno buono»: vin chaud 7 € (25 cl), cioccolata 10 €. Solo per passeggiare.",
+   "fonti": [
+    "https://www.mariefrance.fr/actualite/societe/cher-pas-bon-prix-delirants-marche-noel-champs-elysees-choquent-touristes-hors-prix-1319028.html (04/12/2026)",
+    "https://www.reddit.com/r/france/comments/1ybroag/ (03/12/2026)"
+   ]
+  },
+  {
+   "nome": "Marché Bastille (banco bretone di galettes e banco delle ostriche)",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Mercato tra i migliori (rec. 2026), ostriche aperte al momento a buon prezzo; SCONSIGLIATO il banco «bretone» (feb 2026: galette fritte).",
+   "fonti": [
+    "https://www.tripadvisor.com/Attraction_Review-g187147-d3249136-Reviews-Bastille_Market-Paris_Ile_de_France.html (feb-ott 2026, non ufficiale)",
+    "https://www.artvisitguide.com/best-food-markets-in-paris-where-locals-actually-eat-2026 (04/08/2026)"
+   ]
+  },
+  {
+   "nome": "Urfa Dürüm",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Dürüm curdo con pane fatto al momento e brace a carbone, rec. 2026 entusiaste (una «insipido»). Petit Futé 2025 dice domenica chiuso.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJY-1XtRNu5kcR6cJga57p0dg (rec. apr-set 2026, non ufficiale)",
+    "https://www.petitfute.com/v17231-17284-paris-75010/c1165-restaurants/c1031-cuisines-du-monde/c1037-cuisine-du-proche-et-moyen-orient/c101-restaurant-turc/639442-urfa-durum.html (05/06/2025)"
+   ]
+  },
+  {
+   "nome": "La Droguerie",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Crêpes salate («La Reine») lodate in tutte le recensioni 2026; Google 4,6. Domenica 12-24.",
+   "fonti": [
+    "https://www.google.com/maps/place?q=place_id:ChIJg32f-gJu5kcRmjM2Jt0WLOg (rec. gen-ott 2026, non ufficiale)"
+   ]
+  },
+  {
+   "nome": "Saigon Sandwich",
+   "ancora_aperto": null,
+   "hype": null,
+   "giudizio": "Non ricontrollato oggi (tempo finito); resta chiuso domenica 13 secondo la scheda già in guida.",
+   "fonti": []
+  },
+  {
+   "nome": "Miett",
+   "ancora_aperto": true,
+   "hype": false,
+   "giudizio": "Nuovo (giugno 2026), jambon-beurre «divino» per Télérama e 4/5 per Time Out; Google 4,9. Lontano dal giro.",
+   "fonti": [
+    "https://www.timeout.fr/paris/restaurants/miett (24/06/2026)",
+    "https://www.telerama.fr/restos-loisirs/miett-une-sandwicherie-dans-les-hauteurs-de-belleville-qui-eleve-le-casse-croute-au-sommet_cri-7045727.php (07/09/2026)",
+    "https://monpetit20e.com/miett-des-sandwichs-a-nul-autre-pareil-a-deguster-rue-de-belleville/ (27/08/2026)"
+   ]
+  },
+  {
+   "nome": "Solo Pizza Napoletana",
+   "ancora_aperto": null,
+   "hype": null,
+   "giudizio": "Non ricontrollato oggi (Val d'Europe, fuori dal giro).",
+   "fonti": []
+  },
+  {
+   "nome": "Alfred Burger",
+   "ancora_aperto": null,
+   "hype": null,
+   "giudizio": "Non ricontrollato oggi (Val d'Europe, fuori dal giro).",
+   "fonti": []
+  },
+  {
+   "nome": "Crêperie Le Menh'ir",
+   "ancora_aperto": null,
+   "hype": null,
+   "giudizio": "Non ricontrollato oggi (Val d'Europe, fuori dal giro).",
+   "fonti": []
+  },
+  {
+   "nome": "Café Pierre Hermé Paris (La Vallée Village)",
+   "ancora_aperto": null,
+   "hype": null,
+   "giudizio": "Non ricontrollato oggi (Val d'Europe, fuori dal giro).",
+   "fonti": []
+  }
+ ],
+ "da_assaggiare": [
+  {
+   "cosa": "Crêpe al banco",
+   "emoji": "🥞",
+   "perche": "Lo street food parigino per eccellenza: crêpe dolce o galette salata fatta davanti a te.",
+   "posti": [
+    "Au P'tit Grec",
+    "Marché de Noël de la place Saint-Michel",
+    "Breizh Café Le Marais"
+   ]
+  },
+  {
+   "cosa": "Falafel del Marais",
+   "emoji": "🧆",
+   "perche": "Rue des Rosiers, quartiere ebraico: la pita ripiena è il rito del Marais.",
+   "posti": [
+    "Miznon Marais",
+    "L'As du Fallafel"
+   ]
+  },
+  {
+   "cosa": "Jambon-beurre",
+   "emoji": "🥖",
+   "perche": "Il panino dei parigini: baguette, burro buono e prosciutto cotto. Semplice ma da provare.",
+   "posti": [
+    "L'Avant Comptoir de la Terre",
+    "Ritz Paris Le Comptoir",
+    "Maison Mulot"
+   ]
+  },
+  {
+   "cosa": "Croissant",
+   "emoji": "🥐",
+   "perche": "Ogni anno Parigi premia il miglior croissant al burro: vale la pena provare un premiato.",
+   "posti": [
+    "Maison Thevenin (Buci)",
+    "Boulangerie du Sentier",
+    "Maison Mulot"
+   ]
+  },
+  {
+   "cosa": "Macaron",
+   "emoji": "🍬",
+   "perche": "Il dolcetto-icona delle pasticcerie parigine; Ispahan e pistacchio i più amati.",
+   "posti": [
+    "Pierre Hermé Bonaparte",
+    "Ladurée Champs-Élysées"
+   ]
+  },
+  {
+   "cosa": "Cioccolata calda",
+   "emoji": "☕",
+   "perche": "D'inverno i parigini la bevono densa, con panna a parte, nei saloni storici.",
+   "posti": [
+    "Angelina",
+    "Café de Flore",
+    "Plaq"
+   ]
+  },
+  {
+   "cosa": "Caldarroste e marrons glacés",
+   "emoji": "🌰",
+   "perche": "A dicembre si vendono castagne calde ai mercatini; i marrons glacés sono nati a Parigi.",
+   "posti": [
+    "Marché de Noël Paris Notre-Dame (square René-Viviani)",
+    "Maison Boissier (Galerie Vivienne)"
+   ]
+  },
+  {
+   "cosa": "Vin chaud",
+   "emoji": "🍷",
+   "perche": "Il vin brulé dei mercatini: il gusto del Natale francese, da bere passeggiando.",
+   "posti": [
+    "Village de Noël de l'Hôtel de Ville",
+    "Marché de Noël de Saint-Germain-des-Prés",
+    "Marché de Noël Paris Notre-Dame (square René-Viviani)"
+   ]
+  },
+  {
+   "cosa": "Raclette al mercatino",
+   "emoji": "🧀",
+   "perche": "Formaggio fuso raschiato sul pane davanti a te: il panino caldo dei mercatini di Natale.",
+   "posti": [
+    "Marché de Noël Paris Notre-Dame (square René-Viviani)",
+    "Marché de Noël de Saint-Germain-des-Prés",
+    "Village de Noël de l'Hôtel de Ville"
+   ]
+  },
+  {
+   "cosa": "Ostriche",
+   "emoji": "🦪",
+   "perche": "Dicembre è la stagione: a Natale i francesi le mangiano ovunque, anche in piedi al banco.",
+   "posti": [
+    "Marché de Noël de Saint-Germain-des-Prés",
+    "L'Avant Comptoir de la Mer",
+    "Village de Noël de l'Hôtel de Ville"
+   ]
+  },
+  {
+   "cosa": "Paris-Brest",
+   "emoji": "🍩",
+   "perche": "Ciambella di bignè con crema alle nocciole, nata per una corsa ciclistica Parigi-Brest.",
+   "posti": [
+    "Brasserie des Prés",
+    "Maison Thevenin (Buci)",
+    "Le Mesturet"
+   ]
+  },
+  {
+   "cosa": "Bûche di Natale",
+   "emoji": "🎄",
+   "perche": "Il dolce di Natale francese a forma di tronco: a dicembre ogni pasticceria fa la sua.",
+   "posti": [
+    "Pierre Hermé Bonaparte",
+    "Stohrer",
+    "Maison Mulot"
+   ]
+  }
+ ]
+}

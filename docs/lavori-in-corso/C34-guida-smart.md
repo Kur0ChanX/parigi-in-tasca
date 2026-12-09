@@ -68,3 +68,8 @@ Già deciso, non rifare: la ricerca dei 168 posti del 9/12 (C35) con aperture di
 - Gruppi come le app migliori (PackPoint, Packr, PackPal: ricerca aggiornata prima): vestiti, notte, igiene (liquidi ≤100 ml in busta da 1 l in cabina), elettronica (power bank in cabina mai in stiva, caricatori, cavi; prese francesi tipo E: le spine italiane piccole entrano, la tripolare grande no), documenti (carta d'identità, carte d'imbarco Volotea, biglietti Disney sul telefono), farmaci, «zainetto per Parigi» della domenica (power bank, ombrello, guanti, acqua, fazzoletti).
 - Spunta su ogni voce, conteggio «12 su 30 pronti», «Azzera»; salvataggio solo su quel telefono (ognuno il suo, try/catch), funziona senza rete.
 - Vincolo: Volotea tariffa base = solo borsa 40×30×20 sotto il sedile; trolley 55×40×25 solo con imbarco prioritario (`research_notes/…/giovedi_17_orly_verifica.md`). DOMANDA 2 a Mario: che bagaglio avete? La lista cambia (con la sola borsa: meno maglioni, strati addosso in aereo).
+
+## Parole di Mario (9/12 ~10:20, Controllo 36)
+> vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
+
+Scelte: DOMANDA 2 = consiglio (trolley da cabina + nota borsa); v57 pubblicata senza attesa delle foto; tocco Disney solo con richiami originali (niente immagini dei personaggi sul sito pubblico).
