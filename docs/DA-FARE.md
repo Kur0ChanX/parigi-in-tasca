@@ -9,6 +9,8 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 09/12 · ❓ · 🟨 Controllo 40 · 🛑 DOMANDA 1: 📌 Di cosa parliamo: delle 6 foto grandi online nella v58 hai salvato Rémy (Mangiare) e Malefica; quali restano? Scelte: 1 · Rémy e Malefica, via Jack, Harry Potter, parata e Up · 2 · tutte e 6 · 3 · scrivimi i numeri. Consiglio: 1. Foto `archivio/2026-12-09-v59-domande/d1-le-6-foto.png` (C34)
+- 09/12 · ❓ · 🟨 Controllo 40 · DOMANDA 2: 📌 Di cosa parliamo: Malefica senza il testo sul castello, dove? Scelte: 1 · in cima a Disney, sotto il titolo · 2 · in Domenica, sulla scheda «Per voi due» · 3 · in cima a Disney ma quella del cartone (serve il sì alla DOMANDA 3 della Controllo 39). Consiglio: 1. Foto `archivio/2026-12-09-v59-domande/d2-*.png` (C34)
 - 09/12 · ❓ · 🟨 Controllo 39 · 🛑 DOMANDA 3: 📌 Di cosa parliamo: per i personaggi piccoli senza sfondo e l'icona nuova (v59) devo scaricare immagini Disney da internet (Disney Wiki); il controllo dei permessi della chat l'ha bloccato 3 volte. Scelte: 1 · sì, scaricale (solo per la guida) · 2 · no. Consiglio: 1 (C34)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)

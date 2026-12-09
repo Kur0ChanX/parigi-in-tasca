@@ -109,5 +109,11 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 - Icona dell'app in stile Disney da immagini vere (niente disegni nostri), nome «Lumière» resta.
 - WebP con trasparenza, leggeri, nel service worker con nomi NUOVI; fonti in `research_notes/foto/` e nelle Fonti della pagina; foto a Mario prima di dire «fatto».
 
-## v59 e v60 (Controllo 40, 09/12)
-- Scelta mia (non decisiva): **v59 = solo via le 6 foto grandi** (pagina come la v57 + scheda «🖤 Malefica e il castello» senza foto, file `dicembre/foto/*.webp` tolti e fuori dal service worker), pubblicata subito: Mario «non le voglio proprio» e il lavoro non dipende dalla DOMANDA 3. Personaggi piccoli e icona → **v60**, dopo il «1» alla DOMANDA 3 e le foto approvate.
+## Parole di Mario (9/12 ~19:40, Controllo 40) — guardando la v58 online
+> Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
+
+## v59 (Controllo 40, 09/12) — scelte in corsa
+- Preparata e provata (prove verdi, «service worker suo» rossa a caso come sempre) una v59 «via tutte e 6 le foto»; **NON pubblicata e tolta** dopo il messaggio sopra: Rémy e Malefica gli piacciono.
+- Correzione ovvia (la faccio comunque): via il testo «Salite le scale del castello… Galerie» (conoscono Disney, c'è già la Guida Disneyland).
+- Domande a Mario: DOMANDA 1 🛑 quali foto restano (consiglio: Rémy e Malefica), DOMANDA 2 dove va Malefica (consiglio: in cima a Disney, sotto il titolo, foto 12:5 con «🖤 Malefica»). Prove delle scelte: `archivio/2026-12-09-v59-domande/`; script delle anteprime (`varianti.py`, `foto_v59.js`, `scritta.py`, `foglio.py`) nella scratchpad, persi col contenitore.
+- Personaggi piccoli e icona: dopo il «1» alla DOMANDA 3 della Controllo 39 (scaricare immagini).
