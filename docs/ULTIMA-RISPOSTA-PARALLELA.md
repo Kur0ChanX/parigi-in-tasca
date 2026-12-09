@@ -1,11 +1,22 @@
-# Ultima risposta di Claude (10/12/2026 00:13 ora italiana)
+# Ultima risposta di Claude (10/12/2026 00:48 ora italiana)
 
-Ho capito: icona 1 (Lumière) e pubblica. Poi: fiocchi e facce di Jack si vedevano attraverso le schede e confondevano.
-🧠 Opus · Medio
+Ho capito: per il tasto Mangiare vuoi il tuo Rémy, quello che tiene il cucchiaio di legno.
 
 ───
-✅ **FATTO**
-- **La v60 è online.** Il sito risponde «60» e c'è già l'icona nuova. Dentro ci sono:
-  - **Icona Lumière:** il candelabro della Bella e la Bestia, sul blu della notte. È anche nell'anteprima del link (l'immagine che appare quando mandi il link).
-  - **Tappe:** l'icona sta in riga col titolo.
-  - **Schede piene:** prima erano un po' trasparenti, adesso no. Fiocchi e facce di Jack si vedono solo negli spazi fra le schede, non più attraverso. Ho …
+✅ FATTO
+- Ho scontornato (cioè ritagliato dallo sfondo bianco) le due immagini che mi hai mandato: Dumbo in volo con Timoteo e Rémy col cucchiaio. Sono uscite pulite, senza aloni bianchi.
+- Le ho messe sui tasti Ritorno e Mangiare, e ho ingrandito tutte le icone della barra. Ti ho mandato la foto della proposta 6.
+- Le tue immagini sono salvate su GitHub. Per ora è solo una prova: il sito non è cambiato.
+
+───
+💡 PARERE
+Se vuoi cambiare altri personaggi, mandami pure le immagini con lo sfondo …
+
+## Domande a Mario
+
+❓ DOMANDE
+Restano aperte le due domande di prima:
+- **DOMANDA 1**: la barra Disney va bene così, come nella foto 6?
+- **DOMANDA 2**: quali abbellimenti Disney aggiungo?
+
+Rispondi per esempio «1 e 2 3 4 6», come nel messaggio di prima.
