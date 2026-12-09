@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (09/12/2026 02:50 ora italiana)
+# Ultimo messaggio di Mario (09/12/2026 08:21 ora italiana)
 
-Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezzi degli appartamenti non servono più. Quindi anche i biglietti di Disneyland, insomma abbiamo prenotato tutto tranne i mezzi, gli spostamenti diciamo no, ristoranti no, però biglietti dei parchi e alloggio c'è già, quindi magari quella roba si potrebbe togliere per far spazio a una pagina molto più pulita, smart, che ci aiuti nel viaggio, ecco, molto chiara. Quindi se vuoi puoi rifarla completamente. Ci deve aiutare soprattutto nel primo giorno a Parigi, perché poi a Disneyland sappiamo come muoverci, ecco. Magari il ritorno ci servirà, ritorno quando andiamo via, e basta, però magari punta molto su Parigi, ecco, del giorno dei mercatini e tutto quanto, gli spostamenti eccetera. Falla proprio effetto wow, sorprendete, una guida al passo coi tempi.
+si va bene

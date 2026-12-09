@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 02:07 · 01Rwcxc6J6cx
-@"/root/.claude/uploads/[segreto tolto dalla scorta]/8356ac8f-VID_20261123_020540.mp4" Guarda attentamente frame per frame. Dovrei aver registrato 90 frame. Guarda attentamente la torre Eiffel come flickera, e anche le renne con la slitta dovrebbero flickerare insieme.
-
 ## 2026-11-23 02:13 · 01Rwcxc6J6cx
 No, guarda, cliccherà tantissime altre volte. Come che non l'hai visto? Ed è fastidioso. Cliccherà anche la renna, nightmare, insomma tutto quello che vola.
 
@@ -127,3 +124,6 @@ Cioè, nel senso, appena arriviamo andiamo a lasciare subito le valigie nell'all
 
 ## 2026-12-09 02:50 · 01Rwcxc3jmdM
 Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezzi degli appartamenti non servono più. Quindi anche i biglietti di Disneyland, insomma abbiamo prenotato tutto tranne i mezzi, gli spostamenti diciamo no, ristoranti no, però biglietti dei parchi e alloggio c'è già, quindi magari quella roba si potrebbe togliere per far spazio a una pagina molto più pulita, smart, che ci aiuti nel viaggio, ecco, molto chiara. Quindi se vuoi puoi rifarla completamente. Ci deve aiutare soprattutto nel primo giorno a Parigi, perché poi a Disneyland sappiamo come muoverci, ecco. Magari il ritorno ci servirà, ritorno quando andiamo via, e basta, però magari punta molto su Parigi, ecco, del giorno dei mercatini e tutto quanto, gli spostamenti eccetera. Falla proprio effetto wow, sorprendete, una guida al passo coi tempi.
+
+## 2026-12-09 08:21 · 01Rwcxc5PJdH
+si va bene

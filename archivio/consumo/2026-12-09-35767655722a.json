@@ -1,0 +1,35 @@
+{
+"account": "cba507",
+"sessione": "35767655722a",
+"giorno": "2026-12-09",
+"turni": 1,
+"peso": 168757,
+"uscita": 3715,
+"contesto_max": 98405,
+"anomalie": [],
+"remota": "01Rwcxc5PJdH",
+"aiutanti": 0,
+"strumenti": 11,
+"motori": {
+"opus": 168757
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+19,
+804814,
+55745,
+0,
+3715
+]
+},
+"costo": 0.6813,
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"03:12 · Domanda a Mario poco chiara («❓ **DOMANDE** **DOMANDA 1** · Ti ho mandato la foto della gu», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+]
+}
+}
