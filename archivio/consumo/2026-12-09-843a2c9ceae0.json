@@ -2,36 +2,37 @@
 "account": "cba507",
 "sessione": "843a2c9ceae0",
 "giorno": "2026-12-09",
-"turni": 5,
-"peso": 1550670,
-"uscita": 31231,
-"contesto_max": 338343,
+"turni": 6,
+"peso": 2640500,
+"uscita": 48494,
+"contesto_max": 371679,
 "anomalie": [
 "2 uscite di strumento enormi (74 KB la più grande): leggere a pezzi (grep -n, sed -n)"
 ],
 "remota": "01Rwcxc7M2WV",
 "aiutanti": 0,
-"strumenti": 61,
+"strumenti": 88,
 "motori": {
-"opus": 1550670
+"opus": 2640500
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-117,
-12682956,
-100882,
+171,
+22312215,
+133310,
 0,
-31231
+48494
 ]
 },
-"costo": 3.9689,
+"costo": 6.4997,
 "blocchi": {
-"Stop 10 · Promessa a Mario senza voce": 1
+"Stop 10 · Promessa a Mario senza voce": 2
 },
 "esempi_blocchi": {
 "Stop 10 · Promessa a Mario senza voce": [
-"10:45 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Appena finiscono, pubblico da solo e ti scrivo.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o let"
+"10:45 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Appena finiscono, pubblico da solo e ti scrivo.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o let",
+"11:07 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Pubblicherà la v58 direttamente e ti manderà le foto.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto"
 ]
 }
 }
