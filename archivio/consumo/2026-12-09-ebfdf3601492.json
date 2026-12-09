@@ -1,0 +1,37 @@
+{
+"account": "cba507",
+"sessione": "ebfdf3601492",
+"giorno": "2026-12-09",
+"turni": 1,
+"peso": 637441,
+"uscita": 22361,
+"contesto_max": 127214,
+"anomalie": [
+"1 uscite di strumento enormi (41 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+],
+"remota": "01Rwcxc5UXeG",
+"aiutanti": 0,
+"strumenti": 47,
+"motori": {
+"opus": 637441
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+79,
+4273922,
+78532,
+0,
+22361
+]
+},
+"costo": 1.9306,
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"11:39 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 1** (foto sopra): nella v58 la scheda Di», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+]
+}
+}
