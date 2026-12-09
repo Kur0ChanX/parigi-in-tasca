@@ -116,9 +116,14 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await q.waitForFunction(() => document.querySelectorAll('#map .leaflet-tile-loaded').length > 3, null, { timeout: 15000 }).catch(() => {});
   const mp = await q.evaluate(() => ({ t: document.querySelectorAll('#map .leaflet-tile-loaded').length, pins: document.querySelectorAll('#map .pin').length, linee: document.querySelectorAll('#map path.leaflet-interactive').length }));
   ok('C33: mappa della domenica con pezzi IGN, 10 tappe numerate e le linee del giro', mp.t > 3 && mp.pins === 10 && mp.linee >= 4); if (mp.pins !== 10 || mp.t <= 3) console.log(mp);
+  { let v = ''; try { v = require('child_process').execSync('python3 -I ' + path.join(__dirname, 'fai-strade.py') + ' --controlla').toString(); } catch (e) { v = String(e.stdout || e); }
+    const st = await q.evaluate(() => VISTE.giro.segs.filter((s) => s[0] === 'w').map(([m, pp]) => linea(m, pp).length));
+    ok('C34: strade a piedi vere sulla mappa del giro (fai-strade.py --controlla; le linee seguono le vie, non dritte)', /VERO/.test(v) && st.length === 3 && st.every((n) => n > 15)); if (!/VERO/.test(v) || !st.every((n) => n > 15)) console.log(v, st); }
   await q.click('.tabs button[data-v="mattina"]'); await q.waitForTimeout(400);
   { const cas = await q.evaluate(async () => { await new Promise((r) => setTimeout(r, 1500)); const c = await caches.open('mappa-natale-v1'); const k = await c.keys(); return { salvati: k.filter((x) => /geopf/.test(x.url)).length, lista: pezzi().length, bagni: BAGNI.length }; });
     ok('C34: i pezzi della mappa guardati si salvano nel telefono (senza rete), «Mappa senza rete» ne scarica 150–400, 84 bagni ufficiali', cas.salvati > 0 && cas.lista >= 150 && cas.lista <= 400 && cas.bagni === 84); if (!cas.salvati || cas.lista < 150 || cas.lista > 400) console.log(cas); }
+  { const sv = await q.evaluate(() => ({ tasti: document.querySelectorAll('.salvaMappa').length, info: !!document.querySelector('#info .salvaMappa'), wifi: /col wifi/.test(document.body.textContent), dati: /dati del telefono/.test(document.querySelector('#info').textContent) }));
+    ok('C34: «📥 Mappa senza rete» anche in Info, con wifi o dati del telefono (niente più «col wifi»)', sv.tasti === 2 && sv.info && !sv.wifi && sv.dati); if (sv.tasti !== 2 || !sv.info || sv.wifi || !sv.dati) console.log(sv); }
   ok('C33: vista «Mattina» con Orly, Gare de Lyon, Val d\'Europe, casa e Châtelet', (await q.$$('#map .pin')).length === 5);
   await nuova(q, '2026-12-17T08:20', '#ritorno');
   const rit = await q.evaluate(() => ({ cur: (document.querySelector('#tlRit li.cur .tt') || {}).textContent || '', sc: /Sciopero/.test(document.querySelector('#ritorno').textContent) }));

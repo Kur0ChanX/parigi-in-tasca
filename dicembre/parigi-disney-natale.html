@@ -250,7 +250,7 @@ nav.bar a.on i{animation:pop .35s ease}
   <button class="btn pri" type="button" id="play">▶ Guarda il giro</button>
   <button class="btn" type="button" id="locate">📍 Dove sono</button>
   <button class="btn" type="button" id="wcBtn" aria-pressed="false">🚻 Bagni</button>
-  <button class="btn" type="button" id="salvaMappa">📥 Mappa senza rete</button>
+  <button class="btn salvaMappa" type="button" id="salvaMappa">📥 Mappa senza rete</button>
  </div>
  <div class="where" id="where"><div class="card" id="whereCard"></div></div>
  <div class="seg" role="group" aria-label="Quale giro">
@@ -358,7 +358,8 @@ nav.bar a.on i{animation:pop .35s ease}
   <p class="small muted">Treni dal vivo: app Île-de-France Mobilités o Bonjour RATP. Senza rete guardate i tabelloni in stazione.</p>
  </div>
  <div class="card"><h3>📶 Senza internet</h3>
-  <p>La guida si salva sul telefono la prima volta che la aprite: funziona anche in metro. <b>La mappa:</b> in «Domenica» toccate una volta «📥 Mappa senza rete» col wifi (circa 15 MB): poi funziona anche senza internet.</p>
+  <p>La guida si salva sul telefono la prima volta che la aprite: funziona anche in metro. <b>La mappa:</b> toccate una volta «📥 Mappa senza rete», qui o in «Domenica»: va bene il wifi o i dati del telefono (circa 20 MB). Poi funziona anche senza internet.</p>
+  <button class="btn salvaMappa" type="button" id="salvaMappaInfo">📥 Mappa senza rete</button>
   <p><b>Sul telefono come un'app:</b> menu del browser → «Aggiungi a schermata Home».</p>
  </div>
  <div class="card"><h3>📚 Fonti</h3>
@@ -386,6 +387,7 @@ nav.bar a.on i{animation:pop .35s ease}
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:56,d:'9/12',n:['Grafica nuova e «Adesso» col conto alla rovescia del treno e la barra della giornata.','🍽️ Mangiare: 168 posti per tipo con voti e prezzi, «⭐ Da non perdere», dolci e cibo di strada, «📍 Dove sono».','Portafoglio coi biglietti, meteo ora per ora con consiglio, 84 bagni pubblici sulla mappa.','Mappa con le strade a piedi vere e «📥 Mappa senza rete» anche coi dati del telefono (circa 20 MB).']},
  {v:55,d:'9/12',n:['Guida rifatta da zero per il viaggio: «Adesso» dice cosa fare in quel momento.','Domenica: valigie all\'appartamento alle 10, poi il giro dei mercatini sulla mappa, con la linea che si disegna e «📍 Dove sono».','Treni ufficiali del 13–17/12, ritorno passo per passo e avviso dello sciopero negli aeroporti.']}
 ];
 const VER=VERSIONI[0].v;
@@ -434,6 +436,8 @@ const VISTE={
  sera:{fit:['fdr','gdl','casa'],segs:[['m1',['fdr','tu','chat','gdl']],['A',['gdl','vde']],['w',['vde','casa']]],pins:[['fdr','🌟'],['gdl','🔁'],['vde','🚉'],['casa','🛏️']]}
 };
 const COL={w:'#F4C35A',m14:'#8C4FD6',A:'#E8322A',m1:'#FFCD00',m7:'#FA9ABA'};
+/* strade a piedi vere (© OpenStreetMap): le scrive tools/fai-strade.py, non a mano; senza, la linea resta dritta */
+/*STRADE-INIZIO*/const STRADE={"vde>casa":[[48.85557,2.77398],[48.85548,2.7741],[48.8557,2.77449],[48.85627,2.77348],[48.85516,2.77157],[48.85525,2.77141],[48.85505,2.77116],[48.8555,2.77046],[48.85545,2.77037],[48.85553,2.76941],[48.85527,2.76895],[48.85517,2.76885],[48.85509,2.76863],[48.8547,2.76795],[48.85457,2.76779],[48.85436,2.76808]],"casa>vde":[[48.85436,2.76808],[48.85457,2.76779],[48.8547,2.76795],[48.85509,2.76863],[48.85517,2.76885],[48.85527,2.76895],[48.85553,2.76941],[48.85545,2.77037],[48.8555,2.77046],[48.85505,2.77116],[48.85525,2.77141],[48.85516,2.77157],[48.85627,2.77348],[48.8557,2.77449],[48.85548,2.7741],[48.85557,2.77398]],"chat>hdv>nd>ndm>sm>sg":[[48.86246,2.34414],[48.86239,2.34446],[48.8623,2.3445],[48.86212,2.3444],[48.86204,2.34444],[48.86183,2.34434],[48.86168,2.34488],[48.8616,2.34498],[48.86134,2.3451],[48.86102,2.34498],[48.86091,2.3453],[48.86063,2.34583],[48.85955,2.34679],[48.85935,2.34688],[48.85933,2.34697],[48.85906,2.34723],[48.85891,2.34729],[48.85882,2.34766],[48.85877,2.3477],[48.85866,2.34804],[48.85859,2.34808],[48.85826,2.34911],[48.85831,2.34915],[48.85762,2.35139],[48.85706,2.35357],[48.85694,2.3535],[48.85689,2.35361],[48.85652,2.3534],[48.85652,2.35334],[48.85601,2.35306],[48.85597,2.3531],[48.85551,2.35283],[48.8555,2.3525],[48.85534,2.35235],[48.85584,2.3511],[48.85582,2.35081],[48.85513,2.35031],[48.85506,2.3504],[48.85438,2.34991],[48.85432,2.34982],[48.8543,2.34985],[48.85356,2.34933],[48.85331,2.35015],[48.85358,2.3493],[48.85351,2.34925],[48.85346,2.34907],[48.85242,2.34831],[48.85235,2.34841],[48.85225,2.34825],[48.85231,2.34807],[48.85198,2.34787],[48.85217,2.34741],[48.85222,2.34742],[48.85227,2.34731],[48.85249,2.34756],[48.85253,2.34751],[48.85257,2.34758],[48.85259,2.34753],[48.85254,2.34746],[48.8528,2.34676],[48.85272,2.34667],[48.85278,2.34654],[48.85312,2.3451],[48.85319,2.34454],[48.85328,2.34441],[48.85326,2.34428],[48.85334,2.34398],[48.85354,2.34374],[48.85327,2.34329],[48.85323,2.34315],[48.85333,2.3424],[48.8533,2.34239],[48.85335,2.34164],[48.85333,2.34087],[48.85336,2.34081],[48.85358,2.3385],[48.85361,2.33834],[48.85366,2.33827],[48.85383,2.33707],[48.85386,2.33706],[48.85382,2.33685],[48.85367,2.33651],[48.85326,2.33596],[48.85391,2.33339],[48.85413,2.33349]],"sg>48.8583,2.3375>lv>pr":[[48.85413,2.33349],[48.85454,2.33365],[48.85453,2.3337],[48.85554,2.33402],[48.85701,2.33502],[48.85766,2.33536],[48.85768,2.33544],[48.85775,2.33547],[48.85773,2.33596],[48.85781,2.33628],[48.85796,2.33636],[48.85781,2.33725],[48.86023,2.33847],[48.86042,2.33833],[48.86067,2.33725],[48.86075,2.3373],[48.86095,2.33649],[48.86079,2.33601],[48.86089,2.33634],[48.86143,2.33596],[48.86154,2.33602],[48.86151,2.33615],[48.86239,2.33667],[48.8624,2.33663]],"cda>gl>48.871,2.3317>pv>tu>48.8656,2.3212>ce>fdr":[[48.87292,2.33278],[48.87289,2.33281],[48.87303,2.33175],[48.87324,2.33179],[48.87329,2.33137],[48.87334,2.33128],[48.87346,2.33029],[48.87336,2.33099],[48.87326,2.33091],[48.87317,2.33075],[48.87292,2.33093],[48.87279,2.33094],[48.87202,2.33056],[48.87194,2.3308],[48.87174,2.33087],[48.87142,2.3314],[48.87125,2.33171],[48.87124,2.33183],[48.87104,2.33213],[48.87106,2.33223],[48.87085,2.33232],[48.87082,2.33224],[48.87097,2.33214],[48.87099,2.33205],[48.87087,2.33188],[48.87084,2.33175],[48.87098,2.33169],[48.87084,2.33175],[48.87087,2.33188],[48.87081,2.33198],[48.87045,2.33215],[48.87043,2.3324],[48.87052,2.33236],[48.8705,2.33228],[48.8704,2.33233],[48.87033,2.33203],[48.87026,2.33207],[48.86958,2.33138],[48.86955,2.33136],[48.86951,2.33145],[48.86928,2.33123],[48.86841,2.33036],[48.86845,2.33023],[48.86804,2.32985],[48.86798,2.32994],[48.86787,2.32983],[48.86756,2.32969],[48.8676,2.3296],[48.86756,2.32969],[48.8675,2.32965],[48.86732,2.32948],[48.86708,2.32903],[48.86599,2.32795],[48.86591,2.32809],[48.86534,2.32748],[48.86532,2.32751],[48.86518,2.3274],[48.86524,2.3272],[48.86519,2.32716],[48.86523,2.32705],[48.86514,2.32698],[48.8652,2.32695],[48.86566,2.32553],[48.86563,2.32543],[48.8657,2.32533],[48.86562,2.32527],[48.86571,2.32499],[48.86547,2.32481],[48.86594,2.32341],[48.86609,2.32352],[48.86615,2.32348],[48.86617,2.32339],[48.86621,2.32352],[48.86626,2.32348],[48.8662,2.32329],[48.86588,2.32305],[48.86588,2.32231],[48.86551,2.32207],[48.86597,2.32065],[48.8661,2.31997],[48.86649,2.31868],[48.86757,2.31529],[48.86795,2.31554],[48.86811,2.31533],[48.86825,2.31545],[48.86825,2.3157],[48.86825,2.31545],[48.86811,2.31533],[48.86823,2.31466],[48.86832,2.31439],[48.86794,2.31412],[48.86893,2.31102],[48.86888,2.3109],[48.86897,2.31061],[48.86873,2.31043],[48.86875,2.31035],[48.8687,2.31026],[48.8687,2.31003],[48.86876,2.30995],[48.86874,2.30984],[48.8688,2.30977],[48.86889,2.30977]]};/*STRADE-FINE*/
 const DIS_M=[
  {t:'08:05',ic:'🚪',ti:'Uscite di casa',s:'9 minuti fino alla stazione',d:'Così siete ai cancelli verso le 8:35, prima dell\'apertura delle 9:00.',legs:[['w','9 minuti a piedi fino a Val d\'Europe.']],go:['vde','casa','walking']},
  {t:'08:16',ic:'🚆',ti:'RER A fino a Chessy',s:'1 fermata, 3 minuti · ticket 2,55 €',d:`Treni delle 8:16 o 8:21, a Marne-la-Vallée–Chessy alle 8:19 o 8:24 ${B.ok('orari ufficiali')}. Poi uno ogni 5–6 minuti. Salite su quelli con scritto Marne-la-Vallée–Chessy.`,legs:[['A','Val d\'Europe → Marne-la-Vallée–Chessy, direzione Chessy.']],go:['chessy','vde']},
@@ -448,7 +452,7 @@ const RIT=[
  {t:'12:45',ic:'✈️',ti:'Volo Orly → Olbia',s:'arrivo alle 14:45',d:'Buon rientro! 🎄'}];
 const EAT={sg:[["L'Atelier Roulière",'carne','35–55 €','entrecôte o costata Angus per due; prima la zuppa di cipolle',[48.8516166,2.3336406]],["Brasserie des Prés",'tradizionale','25–35 €','zuppa di cipolle, salsiccia e purè, Paris-Brest',[48.852943,2.339199]],["L'Avant Comptoir de la Mer",'pesce','25–40 €','ostriche, crocchette di merluzzo; niente prenotazioni',[48.8520991,2.3387941]],["Takuto",'sushi','35–55 €','hand roll: «Kaito maki» e «Toro Taku»',[48.8541356,2.3370418]]],
  ve:[["L'Emphase",'tradizionale','circa 25 €','entrecôte al pepe; bistrot caldo',[48.858096,2.771213]],["Sushibar by Goma",'sushi','30–45 €','chirashi, sushi di toro',[48.857688,2.771704]],["Le George",'carne','circa 33 €','côte de bœuf; in hotel davanti alla stazione',[48.8555749,2.7753751]],["Brasserie Rosalie",'pesce','circa 30 €','ostriche, plateau; al Disney Village',[48.8692126,2.7861054]]]};
-const PRIMA=[['app','Scaricate l\'app Île-de-France Mobilités','Ognuno sul suo telefono: lì comprate i ticket.'],['msg','Scrivete ai gestori l\'ora delle valigie','Domenica 10:00–10:30: il messaggio pronto è in Info.'],['imb','Carte d\'imbarco Volotea sul telefono','Andata 6:05 da Olbia, ritorno 12:45 da Orly.'],['bag','Bagaglio a mano giusto','Tariffa base: solo una borsa 40×30×20. Il trolley serve l\'imbarco prioritario (al gate 65 €).'],['off','Aprite questa guida col wifi','Così si salva sul telefono: guardate anche la mappa della domenica.'],['scarpe','Scarpe impermeabili già usate, guanti, ombrello','Domenica sono 8–9 km a piedi.']];
+const PRIMA=[['app','Scaricate l\'app Île-de-France Mobilités','Ognuno sul suo telefono: lì comprate i ticket.'],['msg','Scrivete ai gestori l\'ora delle valigie','Domenica 10:00–10:30: il messaggio pronto è in Info.'],['imb','Carte d\'imbarco Volotea sul telefono','Andata 6:05 da Olbia, ritorno 12:45 da Orly.'],['bag','Bagaglio a mano giusto','Tariffa base: solo una borsa 40×30×20. Il trolley serve l\'imbarco prioritario (al gate 65 €).'],['off','Scaricate la guida per usarla senza rete','Apritela una volta e toccate «📥 Mappa senza rete» (in Info o in Domenica): va bene il wifi o i dati del telefono, circa 20 MB.'],['scarpe','Scarpe impermeabili già usate, guanti, ombrello','Domenica sono 8–9 km a piedi.']];
 const MSG=`Bonjour Philippe et Patricia,\nNous sommes deux adultes, du 13 au 17 décembre. Comme convenu, nous arriverons le dimanche 13 décembre vers 10h00–10h30 pour déposer nos valises et récupérer les clés : merci beaucoup ! Ensuite nous passerons la journée à Paris et nous rentrerons le soir, vers 21h30.\nPourriez-vous aussi nous confirmer s'il y a un four, et si l'appartement est bien chauffé en décembre ?\nLe jeudi 17, nous partons vers 8h10 : comment vous rendre les clés ?\nMerci beaucoup et à bientôt !`;
 const GIORNI=[['2026-12-13','Dom','13','🎄','domenica'],['2026-12-14','Lun','14','🏰','disney'],['2026-12-15','Mar','15','🏰','disney'],['2026-12-16','Mer','16','🏰','disney'],['2026-12-17','Gio','17','✈️','ritorno']];
 
@@ -575,21 +579,24 @@ const TM_LIB='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.'
 const carica=()=>window.L?Promise.resolve():new Promise((ok,no)=>{const c=document.createElement('link');c.rel='stylesheet';c.href=TM_LIB+'css';c.integrity=TM_SRI.css;c.crossOrigin='anonymous';document.head.appendChild(c);const s=document.createElement('script');s.src=TM_LIB+'js';s.integrity=TM_SRI.js;s.crossOrigin='anonymous';s.onload=()=>window.L?ok():no();s.onerror=no;document.head.appendChild(s)});
 let mm=null,strato=null,vistaOra='giro',pinMk={},meMk=null,meAcc=null,watch=null,mePos=null,corsa=null;
 const pt=p=>typeof p==='string'?P[p]:p;
+const kS=pp=>pp.map(p=>typeof p==='string'?p:p.join(',')).join('>'),linea=(m,pp)=>m==='w'&&STRADE[kS(pp)]||pp.map(pt);
 const mappa=()=>{if(mm){mm.invalidateSize();return}
  carica().then(()=>{if(mm)return;$('#mapWait').remove();
   mm=L.map('map',{zoomControl:true,attributionControl:false,maxBounds:[[48.5,1.9],[49.1,3.2]],minZoom:9,maxZoom:18});
   L.tileLayer('https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png',{crossOrigin:'anonymous',maxZoom:18,maxNativeZoom:18}).addTo(mm);
-  L.control.attribution({prefix:false}).addAttribution('© IGN Plan · Leaflet').addTo(mm);
+  L.control.attribution({prefix:false}).addAttribution('© IGN Plan · percorsi © OpenStreetMap · Leaflet').addTo(mm);
   vista(vistaOra)}).catch(()=>{const w=$('#mapWait');if(w)w.textContent='Mappa non disponibile senza rete: usate la lista qui sotto.'})};
 const ico=(cls,html)=>L.divIcon({className:'',html:`<div class="pin ${cls}">${html}</div>`,iconSize:[30,30],iconAnchor:[15,15]});
 const vista=v=>{vistaOra=v;$$('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(!mm)return;
  if(corsa){cancelAnimationFrame(corsa.raf);if(corsa.mk)mm.removeLayer(corsa.mk);corsa=null}
  if(strato)mm.removeLayer(strato);strato=L.layerGroup().addTo(mm);pinMk={};
  const V=VISTE[v];let ritardo=0;
- V.segs.forEach(([m,pp])=>{const ll=pp.map(pt),dash=m==='w'?'2 9':null;
+ V.segs.forEach(([m,pp])=>{const ll=linea(m,pp),dash=m==='w'?'2 9':null;
+  /* bordo scuro sotto i puntini d'oro: sulle vie gialle della mappa IGN, senza, quasi non si vedono */
+  const bordo=dash&&L.polyline(ll,{color:'#14213d',weight:9,opacity:.55,lineCap:'round',interactive:false}).addTo(strato);
   const pl=L.polyline(ll,{color:COL[m],weight:m==='w'?5:6,opacity:.95,lineCap:'round',dashArray:dash}).addTo(strato);
   const el=pl.getElement&&pl.getElement();if(el&&!dash&&el.getTotalLength){const len=el.getTotalLength();el.style.setProperty('--len',len);el.style.setProperty('--dur','1.6s');el.style.animationDelay=ritardo+'s';el.classList.add('drawn');ritardo+=.9}
-  else if(el){el.style.opacity=0;el.style.transition='opacity .8s';setTimeout(()=>{el.style.opacity=.95},ritardo*1000);ritardo+=.5}});
+  else if(el){const eb=bordo&&bordo.getElement();[el,eb].forEach(e=>{if(e){e.style.opacity=0;e.style.transition='opacity .8s'}});setTimeout(()=>{el.style.opacity=.95;if(eb)eb.style.opacity=.55},ritardo*1000);ritardo+=.5}});
  const pins=V.pins==='giro'?domLista().filter(x=>x.n!==undefined).map(x=>[x.at,String(x.n),x]):V.pins;
  pins.forEach(([k,lab,x])=>{const sf=/^\d+$/.test(lab);const cls=k==='casa'?'home':sf?(x&&x.cut?'dim':''):'st';
   const mk=L.marker(P[k],{icon:ico(cls,lab),keyboard:false}).addTo(strato);pinMk[k]=mk;
@@ -602,7 +609,7 @@ const vaiA=k=>{if(location.hash!=='#domenica')location.hash='#domenica';const go
 /* ▶ Guarda il giro: un omino percorre la linea e si ferma un attimo a ogni tappa */
 $('#play').onclick=()=>{if(!mm){mappa();return setTimeout(()=>$('#play').click(),900)}
  if(vistaOra!=='giro')vista('giro');if(corsa){cancelAnimationFrame(corsa.raf);mm.removeLayer(corsa.mk)}
- const pts=[];VISTE.giro.segs.forEach(([m,pp])=>pp.map(pt).forEach(p=>{const l=pts[pts.length-1];if(!l||l[0]!==p[0]||l[1]!==p[1])pts.push(p)}));
+ const pts=[];VISTE.giro.segs.forEach(([m,pp])=>linea(m,pp).forEach(p=>{const l=pts[pts.length-1];if(!l||l[0]!==p[0]||l[1]!==p[1])pts.push(p)}));
  const d=[0];for(let i=1;i<pts.length;i++)d.push(d[i-1]+mm.distance(pts[i-1],pts[i]));const tot=d[d.length-1],durata=14000;
  const mk=L.marker(pts[0],{icon:L.divIcon({className:'',html:'<div class="runner">🚶</div>',iconSize:[26,26],iconAnchor:[13,13]}),interactive:false,zIndexOffset:1000}).addTo(mm);
  mm.fitBounds(L.latLngBounds(VISTE.giro.fit.map(pt)),{padding:[28,28]});
@@ -648,11 +655,16 @@ $('#wcBtn').onclick=()=>{const b=$('#wcBtn'),on=b.getAttribute('aria-pressed')!=
 /* 📥 mappa senza rete: scarica i pezzi IGN della zona del giro (zoom 12–16) e di Val d'Europe (13–16); li salva il service worker */
 const pezzi=()=>{const t=(la,lo,z)=>{const n=2**z,r=la*Math.PI/180;return[Math.floor((lo+180)/360*n),Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n)]},out=[];
  [[[48.842,2.300],[48.878,2.382],12],[[48.848,2.760],[48.874,2.790],13]].forEach(([sw,ne,z0])=>{for(let z=z0;z<=16;z++){const a=t(ne[0],sw[1],z),b=t(sw[0],ne[1],z);for(let x=a[0];x<=b[0];x++)for(let y=a[1];y<=b[1];y++)out.push(`https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/png`)}});return out};
-$('#salvaMappa').onclick=async()=>{const b=$('#salvaMappa');if(b.disabled)return;if(!navigator.onLine){b.textContent='📥 Serve internet (meglio il wifi)';return}
- if(!navigator.serviceWorker||!navigator.serviceWorker.controller){b.textContent='📥 Riaprite la guida e riprovate';return}
- const u=pezzi();let f=0,ko=0;b.disabled=true;const giro=async()=>{while(u.length){const x=u.shift();try{const r=await fetch(x,{mode:'cors'});if(!r.ok)ko++}catch(e){ko++}f++;b.textContent=`📥 Salvo la mappa… ${Math.round(f/(f+u.length)*100)}%`}};
- await Promise.all([giro(),giro(),giro(),giro()]);b.disabled=false;b.textContent=ko?`📥 Salvati ${f-ko} pezzi su ${f}: riprovate col wifi`:`✅ Mappa salvata (${f} pezzi)`;if(!ko)try{localStorage.setItem('pdn-mappa',new Date().toISOString())}catch(e){}};
-try{if(localStorage.getItem('pdn-mappa'))$('#salvaMappa').textContent='✅ Mappa salvata · aggiorna'}catch(e){}
+/* 📥 Mappa senza rete (due tasti: Domenica e Info): wifi o dati del telefono, circa 20 MB (322 pezzi misurati il 9/12);
+ prima la libreria della mappa, così funziona anche se la mappa non è mai stata aperta */
+const salvaTx=t=>$$('.salvaMappa').forEach(x=>x.textContent=t);
+const salvaMappa=async()=>{const bb=$$('.salvaMappa');if(bb.some(x=>x.disabled))return;if(!navigator.onLine){salvaTx('📥 Serve internet (wifi o dati)');return}
+ if(!navigator.serviceWorker||!navigator.serviceWorker.controller){salvaTx('📥 Riaprite la guida e riprovate');return}
+ bb.forEach(x=>x.disabled=true);salvaTx('📥 Salvo la mappa… 0%');await Promise.all(['js','css'].map(x=>fetch(TM_LIB+x,{mode:'cors'}).catch(()=>{})));
+ const u=pezzi();let f=0,ko=0;const giro=async()=>{while(u.length){const x=u.shift();try{const r=await fetch(x,{mode:'cors'});if(!r.ok)ko++}catch(e){ko++}f++;salvaTx(`📥 Salvo la mappa… ${Math.round(f/(f+u.length)*100)}%`)}};
+ await Promise.all([giro(),giro(),giro(),giro()]);bb.forEach(x=>x.disabled=false);salvaTx(ko?`📥 Salvati ${f-ko} pezzi su ${f}: toccate per finire`:`✅ Mappa salvata (${f} pezzi)`);if(!ko)try{localStorage.setItem('pdn-mappa',new Date().toISOString())}catch(e){}};
+$$('.salvaMappa').forEach(x=>x.onclick=salvaMappa);
+try{if(localStorage.getItem('pdn-mappa'))salvaTx('✅ Mappa salvata · aggiorna')}catch(e){}
 
 /* ═══════════ MANGIARE (C34) ═══════════
    Dati: tools/fai-mangiare.py li scrive qui sotto dalle ricerche in research_notes/ristoranti/ (non toccare a mano). */
