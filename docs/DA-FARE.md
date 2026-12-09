@@ -9,6 +9,7 @@
 ⏳ Dopo: orari RER A del 13–17/12 (sveglia 28/11 10:17)
 
 ## 0. Aspetta Mario
+- 09/12 · ❓ · 🟨 Controllo 34 · guarda la foto della guida nuova (`archivio/2026-12-09-guida-nuova-prova.png`): va bene così? Scelte: 1 · sì, pubblicala · 2 · cambia qualcosa (dimmi cosa). Consiglio: 1. 📌 Di cosa parliamo: la guida di dicembre rifatta da zero per il viaggio (C33); senza il tuo ok non va sul telefono.
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
 - 28/11 · ❓ · 🟨 Controllo 31 · DOMANDA 1: applico il kit nuovo (Kit 56 del 27/11, Preferenze v40)? Scelte: 1 · sì · 2 · no. Consiglio: 1. 📌 Di cosa parliamo: è il pacchetto di regole e controlli automatici con cui lavoro, uguale in tutti i tuoi progetti; cambia 9 file di `.claude/` (avvio, controllo del kit, domande, piano, skill consegne, nuova-regola, domande, minuti) e la pulizia notturna delle scorte su GitHub; quei file si toccano solo col tuo ok scritto. L'app non cambia.
 - 28/11 · 🟨 Controllo 32 · guarda la v54 sul telefono (se c'è ancora «v53» o meno: numerino → «Aggiorna versione»): Piano, Giorni e Dormire dicono «Prenotato: n. 23»? In Giorni, Dom 13 dice «Meteo: … arrivano dal 29/11» e «Mangiare» è pieno anche dopo aver chiuso e riaperto? In «Mangiare» → «🏠 Vicino all'alloggio» c'è «dal n. 23 aggiungete circa 9 minuti»? Scrivi cosa vedi, anche «ok». 📌 Serve a chiudere le voci «👁» della v52 (C31) e della v53 e v54 (C32).
