@@ -9,11 +9,18 @@ Chat: Controllo 34 (dal 9/12/2026). File: `dicembre/parigi-disney-natale.html` (
 
 «Vai avanti da solo, prendila in mano tutta» = risposta alla DOMANDA 2 della Controllo 32 col mio consiglio (1: n. 23 in cima, gli altri alloggi in un riquadro chiuso in fondo).
 
-## Piano a pezzi (una versione per pezzo, ognuna provata e pubblicata)
-1. **v55 Domenica nuova**: Orly → metro 14 → Gare de Lyon → RER A → Val d'Europe (un solo ticket aeroporto 14 €) → valigie al n. 23 alle 10:00–10:30 (se aspettate: spesa al Monop' della stazione, aperto dalle 8:00) → RER A per Châtelet → mercatini (orari spostati di ~1 ora) → sera a casa senza valigie (treni ufficiali del 13/12). Via armadietti, ticket e costi ricalcolati, messaggio ai gestori con l'ora delle valigie, «orari ufficiali» al posto di «da ricontrollare», avviso sciopero aeroporti del 17/12.
-2. **v56 «Adesso»**: in cima una scheda che, secondo giorno e ora, dice la cosa da fare ora e la prossima (con l'ora, la strada, il pulsante «Portami lì»); prima del viaggio il conto alla rovescia.
-3. **v57 Mappa «dove siamo»**: posizione del telefono (solo se data l'autorizzazione) e il percorso animato fino alla prossima tappa.
-4. **v58 Pulizia**: parte per scegliere (35 alloggi, «Questo o quello?», «Hotel Disney») chiusa in fondo; testi più corti.
+> Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezzi degli appartamenti non servono più. Quindi anche i biglietti di Disneyland, insomma abbiamo prenotato tutto tranne i mezzi, gli spostamenti diciamo no, ristoranti no, però biglietti dei parchi e alloggio c'è già, quindi magari quella roba si potrebbe togliere per far spazio a una pagina molto più pulita, smart, che ci aiuti nel viaggio, ecco, molto chiara. Quindi se vuoi puoi rifarla completamente. Ci deve aiutare soprattutto nel primo giorno a Parigi, perché poi a Disneyland sappiamo come muoverci, ecco. Magari il ritorno ci servirà, ritorno quando andiamo via, e basta, però magari punta molto su Parigi, ecco, del giorno dei mercatini e tutto quanto, gli spostamenti eccetera. Falla proprio effetto wow, sorprendete, una guida al passo coi tempi.
+
+## Specifica (9/12, dopo il secondo messaggio): pagina NUOVA, rifatta da zero
+Stesso indirizzo (`/dicembre/`), stessa catena: si scrive `dicembre/parigi-disney-natale.html` → `tools/fai-dicembre.py` → `index.html`, service worker e icone uguali. La pagina vecchia (v54 + domenica nuova) resta in `dicembre/completa.html`, linkata in fondo come «Guida di prima» (paracadute).
+- Tolto: 35 alloggi, confronti, prezzi, «Questo o quello?», Hotel Disney, costi e biglietti Disney.
+- **⏱️ Adesso** (in cima): secondo giorno e ora. Prima del viaggio: conto alla rovescia + 3 cose da fare. Durante: la tappa di adesso e la prossima, grande, con «Portami lì» (Google Maps) e il treno giusto.
+- **🎄 Domenica a Parigi** (il cuore): mappa con tutto il giro, linea che si disegna da sola tappa dopo tappa (animazione), tappe numerate; tocco su una tappa → scheda (cosa vedere, quanto restare, come arrivare alla prossima, mangiare). Percorso corto se piove o siete stanchi. Pulsante **📍 Dove sono** (GPS, solo col vostro permesso): punto blu sulla mappa e minuti a piedi alla prossima tappa.
+- **🏰 Lun–Mer Disney**: corto: treni del mattino e della sera, orari dei parchi, link alla vostra Guida Disneyland.
+- **✈️ Giovedì ritorno**: passo per passo fino a Orly con i treni ufficiali, avviso sciopero aeroporti (dal 17/12).
+- **🧳 Info utili**: appartamento (indirizzo, gestori, messaggio pronto, chiavi, spesa, silenzio), ticket sul telefono (come si comprano), numeri utili, meteo, funziona senza rete.
+- **Fonti** ufficiali in fondo, come sempre.
+Prove: nuove (`tools/prova-web-app.js` riscritto per la pagina nuova), scritte sovrapposte, foto telefono prima di pubblicare.
 
 ## Scelte in corsa
 - 9/12: orari RER della domenica mattina dal PDF ufficiale 13–24/12 (sab/dom/festivi): Gare de Lyon 9:13 → Val d'Europe 9:48, 9:23 → 9:58; ritorno Val d'Europe 10:37 → Gare de Lyon 11:13 (Châtelet ~11:16), 10:47 → 11:23.
