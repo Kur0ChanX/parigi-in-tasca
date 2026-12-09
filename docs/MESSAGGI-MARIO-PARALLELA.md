@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 19:57 · 01Rwcxc2rpkc
-No, non voglio che li aggiorni da solo, ma anche a spinta si possono aggiornare, magari in qualche modo gratuito che si possa aggiornare, possa controllare da solo. Non lo so, valuta tu. Questa è per la domanda 2. Domanda a 3 vanno bene, vanno bene.
-
-## 2026-11-23 20:08 · 01Rwcxc2rpkc
-No, sono pochissimi tocchi al mese. Boh, non conviene, secondo me. Al massimo ti farò fare io una ricerca su Claude qualche giorno prima o il giorno stesso della partenza.
-
 ## 2026-11-24 11:31 · 01Rwcxc2rpkc
 salva per passaggio account
 
@@ -135,3 +129,6 @@ Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si m
 
 ## 2026-12-09 23:24 · 01Rwcxc2mciK
 e poi pubblica.
+
+## 2026-12-09 23:56 · 01Rwcxc5de5S
+1 poi publica
