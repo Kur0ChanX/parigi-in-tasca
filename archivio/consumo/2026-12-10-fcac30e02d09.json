@@ -1,0 +1,37 @@
+{
+"account": "cba507",
+"sessione": "fcac30e02d09",
+"giorno": "2026-12-10",
+"turni": 1,
+"peso": 112825,
+"uscita": 2778,
+"contesto_max": 81193,
+"anomalie": [
+"1 uscite di strumento enormi (164 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+],
+"remota": "01Rwcxc4d36R",
+"aiutanti": 0,
+"strumenti": 10,
+"motori": {
+"opus": 112825
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+15,
+582797,
+32512,
+0,
+2778
+]
+},
+"costo": 0.4323,
+"blocchi": {
+"Stop 10 · Promessa a Mario senza voce": 1
+},
+"esempi_blocchi": {
+"Stop 10 · Promessa a Mario senza voce": [
+"00:50 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Prima di pubblicarla ti mando le foto.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o lettura dei "
+]
+}
+}
