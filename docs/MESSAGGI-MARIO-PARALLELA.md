@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 15:40 · 01Rwcxc4qAM1
-metti in Parigi in generale, in posti dove si può arrivare tranquillamente con i mezzi. Certo, non mandarmi a un'ora di distanza per mangiare un piatto di pasta, ecco.
-
-## 2026-11-23 15:46 · 01Rwcxc4qAM1
-No, per i prezzi mettimi come consigli Best Buy, ma poi gli altri mettili tutti, ecco. Si può valutare tutto, però consigliami tu i Best Buy, dove mangiare carne, dove mangiare sushi giapponese, dove mangiare il pesce, dove mangiare cucina tradizionale, eccetera eccetera. Mettimi tu i consigli e poi alternative, insomma, molte alternative.
-
 ## 2026-11-23 18:39 · 01Rwcxc2rpkc
 controllo 25 ok 14 ok
 
@@ -132,3 +126,9 @@ mandami il link del programma
 
 ## 2026-12-09 19:39 · 01Rwcxc4Xtmm
 Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
+
+## 2026-12-09 23:00 · 01Rwcxc4Xtmm
+Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
+
+## 2026-12-09 23:00 · 01Rwcxc4Xtmm
+e poi publica
