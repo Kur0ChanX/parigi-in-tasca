@@ -1,5 +1,9 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
+## Stato (Controllo 41 `session_01Rwcxc2mciKe14dyPVpMmzi`, 09/12 23:35 ora italiana, chiusa alla soglia; la apre la Controllo 41 con `create_session` (catena 8 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc2mciK/claude/parigi-ramo-definitivo.
+- (qui le righe di giudizio della Controllo 41: fatto, provato, dove si verifica)
+
 ## Stato (Controllo 40 `session_01Rwcxc4XtmmCgmbaRM8Geoh`, 09/12 20:15 ora italiana, chiusa per l'attesa oltre 180k (C455); la apre la Controllo 40 con `create_session` (catena 7 di 8))
 - Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43. Online la **v58** (verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 58}`). Scorte mie e della Controllo 38 unite.
 - **v59 pronta nel ramo, NON pubblicata** (commit d87d72c + a955c8b; verifica: `cat dicembre/versione.json` = 59): neve `::before` e lucine `::after` su `.card:not(.now):not(.rc)` (solo CSS), tela `#neve` z-index 800 con fiocchi a ricciolo semitrasparenti, Malefica `<figure class="malf">` solo foto, via «🎆 Spettacoli della sera» («Mercoledì non fate tardi» in «🌙 Ogni sera»). Prove locali verdi: web app 44/44 (nuova prova «v59»), scritte 36/36, colori ok; allineamenti = v58 (9 Disney, 53 Domenica, tutti già prima). Foto e video finali mandati: `archivio/2026-12-09-v59-domande/v59-*`.
@@ -47,21 +51,23 @@
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 41
-la apre la Controllo 40 con `create_session` (catena 7 di 8). Scritto da Controllo 40 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 42
+la apre la Controllo 41 con `create_session` (catena 8 di 8). Scritto da Controllo 41 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 41 · v59 aspetta sì`
+Titolo: `🟩 🗼 Controllo 42 · v59 online, guarda`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 41 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 42 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 19:32 · [AVVIO] Sei la chat parallela Controllo 40 di Parigi in tasca, linea «Controllo»… → avvio; scorta della Controllo 38 unita
-- 2026-12-09 19:39 · Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica … → C34; DOMANDA 2; v59 (Malefica solo foto, via spettacoli), DOMANDA 6
+- 2026-12-09 20:14 · [AVVIO] Sei la chat parallela Controllo 41 di Parigi in tasca, linea «Controllo»… → 
+- 2026-12-09 23:17 · No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autoriz… → 
+- 2026-12-09 23:24 · Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si m… → 
+- 2026-12-09 23:24 · e poi pubblica. → 
 
 Ultimo, intero:
-> Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
+> e poi pubblica.
 
