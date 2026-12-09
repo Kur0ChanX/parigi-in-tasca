@@ -83,3 +83,11 @@ Nota: il sito è pubblico (GitHub Pages): prima di immagini Disney/Warner, doman
 > non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.
 
 Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata (Torre Eiffel dorata davanti, castello da fiaba dietro, luna e stelle, blu notte della guida; niente marchi Disney); nome nuovo deciso da me (Mario: «inventati qualcosa»), cambiabile in un minuto; pubblicata nella v57.
+
+## Parole di Mario (9/12 11:04, Controllo 37) = DOMANDA 1 → 2
+> No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
+
+## Specifica v58 «tocco Disney» (per la Controllo 38)
+- Foto Disney vere da internet (autorizzate da Mario; la pagina ha già `noindex`): Nightmare Before Christmas (Jack, gusto suo), Malefica (lei), Up (la casa coi palloncini), Harry Potter, Pixar. Piccole e curate, SENZA rovinare la grafica (Mario: «bellissima, molto moderna»): es. una striscia o una testata per schermata (Domenica, Disney, Valigia, Mangiare), mai disegni vettoriali fatti da noi.
+- Immagini salvate nel repo (vanno anche senza rete), leggere (WebP, ≤60 KB l'una), fonte e data in `research_notes/` e nelle Fonti della pagina.
+- Prove: `prova-web-app.js`, `prova-scritte.js`, `controlla-colori.py`, foto a Mario con la scritta in alto; poi v58 pubblicata (Mario: «pubblica direttamente»). Ultima versione nuova sabato 12 entro le 18.
