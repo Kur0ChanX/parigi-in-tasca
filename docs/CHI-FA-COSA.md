@@ -38,3 +38,4 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 54 | Controllo 32 | v52 da `versione-v52`, unita 28/11 | — | 28/11 |
 | PR 55 | Controllo 33 | v53 (urgenza meteo) da `versione-v53` (commit 4afa732), unita 28/11 01:1x | — | 28/11 |
 | PR 56 | Controllo 33 | v54 («📍 Più vicini», I24) da `versione-v54` (commit 2865122), unita 28/11 01:29 | — | 28/11 |
+| PR 59 | Controllo 37 | v57 «Lumière» da `versione-v57` (commit a95a1ec), unita 09/12 10:51 | — | 9/12 |
