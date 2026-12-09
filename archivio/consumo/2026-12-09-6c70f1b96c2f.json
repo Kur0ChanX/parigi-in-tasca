@@ -1,0 +1,47 @@
+{
+"account": "cba507",
+"sessione": "6c70f1b96c2f",
+"giorno": "2026-12-09",
+"turni": 3,
+"peso": 1181627,
+"uscita": 19314,
+"contesto_max": 321994,
+"anomalie": [
+"6 uscite di strumento enormi (473 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 296k token dopo le letture d'avvio (tetto 130k)"
+],
+"blocchi": {
+"Stop 8 · Il turno finisce con una": 2,
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Il turno finisce con una": [
+"02:51 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> ",
+"03:01 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"02:51 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Ti mostro le foto prima di pubblicare.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o lettura dei "
+],
+"Stop 7 · Domanda a Mario poco chiara": [
+"03:01 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 1**: la guida nuova nella foto ti piace », C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+]
+},
+"remota": "01Rwcxc3jmdM",
+"aiutanti": 0,
+"strumenti": 38,
+"bilancia": 2,
+"motori": {
+"opus": 1181627
+},
+"grezzi": {
+"opus": [
+62,
+10061468,
+63079,
+0,
+19314
+]
+},
+"costo": 2.9035
+}
