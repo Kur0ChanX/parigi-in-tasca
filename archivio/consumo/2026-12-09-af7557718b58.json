@@ -2,10 +2,10 @@
 "account": "cba507",
 "sessione": "af7557718b58",
 "giorno": "2026-12-09",
-"turni": 1,
+"turni": 2,
 "peso": 189348,
 "uscita": 5891,
-"contesto_max": 92434,
+"contesto_max": 203224,
 "anomalie": [],
 "remota": "01Rwcxc2mciK",
 "aiutanti": 0,
@@ -26,7 +26,9 @@
 "costo": 0.6783,
 "blocchi": {
 "Stop 10 · Promessa a Mario senza voce": 1,
-"Stop 8 · Il turno finisce con una": 1
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 15 · There are uncommitted changes in": 1,
+"Stop 3 · Consegne non su GitHub (C226,": 1
 },
 "esempi_blocchi": {
 "Stop 10 · Promessa a Mario senza voce": [
@@ -34,6 +36,12 @@
 ],
 "Stop 8 · Il turno finisce con una": [
 "20:15 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 15 · There are uncommitted changes in": [
+"23:25 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 3 · Consegne non su GitHub (C226,": [
+"23:25 · Consegne non su GitHub (C226, blocco 1/3): docs/ERRORI.md fuori dal commit. Fai commit e push adesso (`git push -u origin claude/parigi-ramo-definitivo`), controlla `git rev-parse HEAD origin/claude/p"
 ]
 }
 }
