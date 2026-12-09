@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 12:09 · 01Rwcxc5ahDd
-ok ho la chiave
-
 ## 2026-11-23 12:13 · 01Rwcxc5ahDd
 messo
 
@@ -126,6 +123,9 @@ metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio
 
 ## 2026-12-09 10:17 · 01Rwcxc5im9Y
 vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
+
+## 2026-12-09 10:18 · 01Rwcxc5im9Y
+Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
 
 ## 2026-12-09 10:37 · 01Rwcxc7M2WV
 non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.

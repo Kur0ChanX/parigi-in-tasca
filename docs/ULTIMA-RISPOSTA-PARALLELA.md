@@ -1,13 +1,12 @@
-# Ultima risposta di Claude (09/12/2026 11:34 ora italiana)
+# Ultima risposta di Claude (09/12/2026 10:20 ora italiana)
 
 ✅ FATTO
-- **La v58 è online.** L'ho controllato sul sito vero: risponde «58». Le 6 foto si aprono e la parte che salva la guida sul telefono le scarica tutte, quindi si vedono anche senza rete.
-- Prima di pubblicare tutte le prove erano verdi. Ti ho mandato una notifica sul telefono.
-
-───
-👉 DA FARE TU
-A cosa serve: vedere le foto sul tuo telefono, non solo nelle mie immagini.
-1. Apri https://kur0chanx.github.io/parigi-in-tasca/dicembre/
-2. Se in alto vedi il numerino «v57», toccalo e poi tocca «Aggiorna».
-3. Guarda Domenica, Mangiare, Disney e Ritorno. Dimmi se le foto ti piacciono.
-4. …
+- **La v56 è online.** La v57 non lo è ancora: ci sono già dentro, salvati su GitHub:
+  - in ogni scheda la specialità in alto, per esempio «🍴 Falafel nella pita con melanzane»;
+  - il tipo di locale scritto a parole, non più solo l'emoji;
+  - «😋 Sfiziosità» (dolci e cibo di strada) e il filtro «☕ Colazione»;
+  - 15 frasi utili in francese, col tasto 🔊 per sentirle;
+  - mattina di domenica spostata di 10 minuti;
+  - orari ufficiali dei mercatini di Saint-Michel e Saint-Germain.
+- **Ricerche pronte**:
+  - Negozi: 17 trovati, 10 aperti domenica 13. Manga e anime vicino a Châtelet e …

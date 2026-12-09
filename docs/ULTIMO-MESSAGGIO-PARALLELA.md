@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (09/12/2026 11:04 ora italiana)
+# Ultimo messaggio di Mario (09/12/2026 10:18 ora italiana)
 
-No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
+Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
