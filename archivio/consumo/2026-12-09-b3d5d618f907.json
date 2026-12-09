@@ -1,0 +1,46 @@
+{
+"account": "cba507",
+"sessione": "b3d5d618f907",
+"giorno": "2026-12-09",
+"turni": 2,
+"peso": 527940,
+"uscita": 19496,
+"contesto_max": 235123,
+"anomalie": [
+"5 uscite di strumento enormi (478 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 226k token dopo le letture d'avvio (tetto 130k)"
+],
+"blocchi": {
+"Stop 7 · Foto e video (E240, E247;": 1,
+"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 10 · Promessa a Mario senza voce": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Foto e video (E240, E247;": [
+"19:46 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): la domanda parla di una cosa che si muove ma nel turno non hai mandato un video: fallo con `tests/e2e/vid"
+],
+"Stop 5 · Notifica non letta (in coda": [
+"19:46 · Notifica non letta (in coda dalle 19:34: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"19:46 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Te le mando come foto prima di scrivere il codice vero.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <fo"
+]
+},
+"remota": "01Rwcxc4Xtmm",
+"aiutanti": 0,
+"strumenti": 18,
+"bilancia": 2,
+"motori": {
+"opus": 527940
+},
+"grezzi": {
+"opus": [
+34,
+3972234,
+26562,
+0,
+19496
+]
+},
+"costo": 1.397
+}
