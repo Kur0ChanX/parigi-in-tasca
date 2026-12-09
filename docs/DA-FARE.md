@@ -4,11 +4,14 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v58 · 🟩 Controllo 38 · 09/12 11:32 · foto Disney vere (PR 60; prove locali 43 VERO + 36/36)
-🧪 In prova: v59 · 🟩 Controllo 41 · neve, fiocchi e Jack (Mario 23:30 «e poi pubblica»; prove locali verdi)
+🚀 Online: v59 · 🟩 Controllo 41 · 09/12 23:33 · neve e Jack (PR 61; prove locali 45 VERO + scritte)
+🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 09/12 · 🟨 Controllo 41 · guarda la v59 sul telefono (/dicembre/, numerino «v59»; se c'è ancora v58: toccalo → «Aggiorna»): neve sul bordo, fiocchi e facce di Jack vanno bene? (C34)
+- 09/12 · 🛑 · 🟨 Controllo 42 · DOMANDA 1: quale icona «Lumière» da immagini Disney vere? Scelte: 1 · Lumière, il candelabro della Bella e la Bestia, sul blu notte con la luce delle candele · 2 · Topolino e Minnie vestiti per Natale (foto vera di Disneyland Paris) · 3 · castello di Disneyland Paris verso sera con Lumière davanti. Consiglio: 1. 📌 Di cosa parliamo: l'icona dell'app sulla schermata Home e nell'anteprima del link; adesso è disegnata da noi (Torre e castello), tu la vuoi da immagini Disney vere. Foto: `archivio/2026-12-09-icona-lumiere/proposte-icona-disney.jpg` (C34)
+- 09/12 · 🟨 Controllo 42 · DOMANDA 2 ⏭: titoli delle tappe bianchi come prima della v57 o oro come adesso? Scelte: 1 · bianchi · 2 · oro. Consiglio: 1 (vado col 1). 📌 Di cosa parliamo: i titoli delle tappe nei giorni (es. «Valigie all'appartamento»); l'oro era arrivato per sbaglio con la v57 e spostava l'icona di 3 px. Foto: `archivio/2026-12-09-icona-lumiere/v60-tappe-confronto.png` (C34)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
@@ -20,7 +23,7 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
-- 🐞 · 🟩 Controllo 40 · pagina di dicembre: nelle tappe (Domenica 53, Disney 9) l'icona sta 2,8 px più in basso del testo (`tools/allineamenti.mjs`, «in riga» `span.ic`/`span.tt`); c'era già nella v58, da sistemare nella versione dopo la v59 (promesso dalla Controllo 41) · 👁 Lo vedi: /dicembre/, tappe di Domenica e Disney, icona e testo sulla stessa riga · prova: foto e misura di `tools/allineamenti.mjs`
+- 🐞 · 🟩 Controllo 42 · tappe: icona 3 px più bassa del titolo e titoli oro piccoli dalla v57 (causa: classe «tt» usata anche per «Da assaggiare»); CORRETTO nel ramo (scarto 0 su 21 tappe, prove 45/45), esce con la v60 · 👁 Lo vedi: /dicembre/ v60, tappe di Domenica: icona e titolo in riga, titoli bianchi
 - C34 · 🟩 Controllo 41 · v59 con le correzioni di Mario (23:00): neve attaccata al bordo delle schede, fiocchi più piccoli e DIETRO le schede con le 24 facce di Jack (misure diverse, girano un po'), lucine, Malefica solo foto, via «Spettacoli della sera»; prove locali verdi (web app 44/44, scritte, colori). 👁 Lo vedi: sul telefono /dicembre/ col numerino «v59»: neve sul bordo delle schede, fiocchi e facce di Jack piccoli che cadono dietro · prova: `versione.json` = 59 e Mario lo vede
 - 🐞 · 🟩 Controllo 39 · `tools/test-archivio-messaggi.py` rosso già prima del 9/12: `docs/MESSAGGI-MARIO-PARALLELA.md` 42 testate = 40 voci (righe «## 2026-…» dentro il testo di 2 voci); nessun messaggio perso (provato con `unisci_voci`), da sistemare il controllo o le voci.
 - C34 · Controllo 38 · v58 «tocco Disney» online 09/12 11:32 (PR 60): copertine con foto vere (Jack, Rémy, parata di Natale 2026, Up), scheda «Malefica e il castello», Harry Potter in «Per voi due» (Mario 9/12 11:04, DOMANDA 1 = 2); foto mandate a Mario (`archivio/2026-12-09-v58-foto/`); resta: la scelta della Malefica (film o cartone). 👁 Lo vedi: sul telefono /dicembre/ col numerino «v58», foto Disney nelle schermate · prova: foto a Mario e lettura del sito vero (`versione.json` = 58)

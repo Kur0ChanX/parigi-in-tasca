@@ -2,15 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 18:39 · 01Rwcxc2rpkc
-controllo 25 ok 14 ok
-
-## 2026-11-23 18:40 · 01Rwcxc2rpkc
-11
-
-## 2026-11-23 18:41 · 01Rwcxc2rpkc
-Ma i voti può controllare in tempo reale senza consumare token e risorse? Se io tipo una chiamata spinta.
-
 ## 2026-11-23 19:57 · 01Rwcxc2rpkc
 No, non voglio che li aggiorni da solo, ma anche a spinta si possono aggiornare, magari in qualche modo gratuito che si possa aggiornare, possa controllare da solo. Non lo so, valuta tu. Questa è per la domanda 2. Domanda a 3 vanno bene, vanno bene.
 
@@ -124,6 +115,9 @@ E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini v
 ## 2026-12-09 19:28 · 01Rwcxc5UXeG
 mandami il link del programma
 
+## 2026-12-09 19:34 · 01Rwcxc5UXeG
+Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
+
 ## 2026-12-09 19:39 · 01Rwcxc4Xtmm
 Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
 
@@ -132,3 +126,12 @@ Allora, la neve deve essere collegata meglio alla cornice, che è collegata male
 
 ## 2026-12-09 23:00 · 01Rwcxc4Xtmm
 e poi publica
+
+## 2026-12-09 23:17 · 01Rwcxc2mciK
+No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
+
+## 2026-12-09 23:24 · 01Rwcxc2mciK
+Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.
+
+## 2026-12-09 23:24 · 01Rwcxc2mciK
+e poi pubblica.
