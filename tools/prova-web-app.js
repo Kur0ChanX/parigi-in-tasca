@@ -169,6 +169,10 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.waitForTimeout(500);
   const v59b = await qe.evaluate(() => document.getElementById('neve').toDataURL());
   ok('v59: neve attaccata al bordo delle schede e lucine sotto (non sui ristoranti), fiocchi e facce di Jack che cadono dietro le schede senza bloccare i tocchi, Disney senza spettacoli né castello', v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.facce && v59a.dis && v59a.img !== v59b); if (!(v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.facce && v59a.dis && v59a.img !== v59b)) console.log({ ...v59a, img: v59a.img.length, cambia: v59a.img !== v59b });
+  // Controllo 42: un nome di classe usato per due cose («tt» = titolo delle tappe e di «Da assaggiare») spostava l'icona di 3 px e faceva i titoli oro
+  await qe.goto(B + 'dicembre/?ora=2026-12-13T08:00&tt=1#domenica'); await qe.waitForTimeout(700);
+  const tt = await qe.evaluate(() => [...document.querySelectorAll('#domenica .tl summary')].map((s) => { const a = s.querySelector('.ic').getBoundingClientRect(), t = s.querySelector('.tt'), r = t.getBoundingClientRect(); return { d: Math.abs((a.top + a.height / 2) - (r.top + r.height / 2)), mb: getComputedStyle(t).marginBottom, h: a.height }; }).filter((x) => x.h));
+  ok('tappe: icona e titolo sulla stessa riga (scarto < 1 px, titolo senza margine di «Da assaggiare»)', tt.length > 5 && tt.every((x) => x.d < 1 && x.mb === '0px')); if (!tt.every((x) => x.d < 1)) console.log(tt.slice(0, 3));
   await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);
