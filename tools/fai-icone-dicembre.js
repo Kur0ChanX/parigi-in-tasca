@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Disegna l'icona della web app di dicembre («Lumière», Mario 9/12/2026 ~11:05: «falla in modo professionale, ma stile Parigi
+/* Disegna l'icona della web app di dicembre («Lumière», Mario 9/12/2026 ~10:40: «falla in modo professionale, ma stile Parigi
    e Disneyland… inventati qualcosa di carino») e l'immagine dell'anteprima del link (WhatsApp, Telegram).
    Notte blu della guida: Torre Eiffel dorata davanti, castello da fiaba dietro (generico, non quello di Disneyland),
    luna, stelle e una stella grande «magica». Tutto disegnato qui (niente immagini prese da internet): si rifà uguale.

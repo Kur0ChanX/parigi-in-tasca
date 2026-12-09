@@ -6,7 +6,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 37 | session_01Rwcxc7M2WV2CsUjmv9Lf9j | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 38 | session_01Rwcxc6SF1W9nFhdzLhMdDK | — |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
@@ -32,9 +32,10 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 50 | Controllo 29 | v48 da `versione-v48` (commit 76550db), unita 23/11 | — | 23/11 |
 | PR 51 | Controllo 29 | v49 da `versione-v49` (commit c2dd9ee), unita 23/11 | — | 23/11 |
 | C33 | Controllo 35 (da Controllo 34) | Guida di dicembre pronta per il viaggio: domenica con valigie al n. 23 alle 10, scheda «Adesso», mappa «dove siamo», pulizia | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C33-guida-viaggio.md` | 9/12 |
-| C34 | Controllo 37 (da Controllo 36) | Guida di dicembre più smart: v56 online (PR 58); v57 in corso (specialità, sfiziosità, colazione, frasi; ora risultati Reddit, negozi «Per voi due», valigia) | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
+| C34 | Controllo 38 (da Controllo 37) | Guida di dicembre più smart: v57 «Lumière» online (PR 59); ora v58 con foto Disney vere | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
 | PR 52 | Controllo 31 | v50 da `versione-v50` (commit 561718c), unita 27/11 | — | 27/11 |
 | PR 53 | Controllo 31 | v51 da `versione-v51` (commit 9ffe0ab), unita 28/11 | — | 28/11 |
 | PR 54 | Controllo 32 | v52 da `versione-v52`, unita 28/11 | — | 28/11 |
 | PR 55 | Controllo 33 | v53 (urgenza meteo) da `versione-v53` (commit 4afa732), unita 28/11 01:1x | — | 28/11 |
 | PR 56 | Controllo 33 | v54 («📍 Più vicini», I24) da `versione-v54` (commit 2865122), unita 28/11 01:29 | — | 28/11 |
+| PR 59 | Controllo 37 | v57 «Lumière» da `versione-v57` (commit a95a1ec), unita 09/12 10:51 | — | 9/12 |
