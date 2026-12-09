@@ -206,6 +206,16 @@ table.tr{width:100%;border-collapse:collapse;font-size:.92rem}
 table.tr td{padding:7px 4px;border-top:1px solid var(--line);vertical-align:top}
 table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .fonti{font-size:.85rem;color:var(--mut)}.fonti li{margin:.35em 0}
+/* «🛍️ Per voi due» (C34, v57) */
+.neg summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}.neg summary::-webkit-details-marker{display:none}
+.neg summary span{flex:1;min-width:0}.neg summary b{display:block;font:800 1.1rem/1.25 "Bricolage Grotesque",sans-serif}.neg summary small{display:block;color:var(--mut);font-size:.85rem;margin-top:3px}
+.neg summary::after{content:"›";font-size:1.4rem;color:var(--mut);transition:transform .2s}.neg[open] summary::after{transform:rotate(90deg)}
+.ngg{margin:16px 0 4px;font:800 .9rem Figtree;color:var(--gold2)}
+.ng{border-top:1px solid var(--line);padding:10px 0}
+.ng .ngh{display:flex;gap:10px;align-items:flex-start}.ng .ngh .ic{font-size:1.4rem;flex:none;line-height:1.2}.ng .ngh div{flex:1;min-width:0}
+.ng .ngh b{display:block;font:800 1rem/1.25 "Bricolage Grotesque",sans-serif}.ng .ngh small{display:block;color:var(--mut);font-size:.84rem;margin-top:3px}
+.ng p{margin:.35em 0;font-size:.93rem}.ng .come{color:#9CCBFF;font-weight:700}.ng .btns{margin-top:6px}.ng .btn{min-height:40px;padding:.45em .8em;font-size:.88rem}
+.chi{display:inline-block;font:800 .74rem Figtree;padding:.12em .55em;border-radius:99px;background:#2B5B4E;color:#CFF5E6;margin-right:4px}.chi.lei{background:#5a2b5e;color:#F7D6FF}.chi.lui{background:#1f3b74;color:#D6E4FF}
 /* C34: MANGIARE */
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px 2px}
 .chips::-webkit-scrollbar{display:none}
@@ -292,6 +302,10 @@ nav.bar a.on i{animation:pop .35s ease}
   <button type="button" data-g="short">☔ Stanchi o pioggia</button>
  </div>
  <ol class="tl" id="tlDom"></ol>
+ <details class="card neg" id="perVoi"><summary><span><b>🛍️ Per voi due</b><small id="negSub">Negozi per i vostri gusti aperti domenica, lungo il giro</small></span></summary>
+  <div id="negL"></div>
+  <p class="small muted" id="negNo" style="margin-top:12px"></p>
+ </details>
  <div class="card"><h3>💡 Da sapere</h3>
   <p><b>Soldi:</b> ingresso gratis ovunque. Vin brulé 5–7 €, piatto caldo 8–12 €, caldarroste 4–6 € <span class="bd nu">non ufficiale</span>. Il bicchiere a volte ha 2 € di cauzione: lo rendete e vi ridanno i soldi.</p>
   <p><b>Borseggiatori:</b> alle Tuileries e sugli Champs-Élysées c'è tanta gente. Zaino davanti, telefono in una tasca interna.</p>
@@ -332,6 +346,10 @@ nav.bar a.on i{animation:pop .35s ease}
   <p>Treni da <b>Marne-la-Vallée–Chessy</b> (la stazione davanti ai parchi) a Val d'Europe, 1 fermata, 3 minuti <span class="bd ok">ufficiale</span>:</p>
   <p style="font:800 1.15rem 'Bricolage Grotesque';color:var(--gold2)">21:41 · 21:56 · 22:11 · 22:26 · 22:41 · 22:56 · 23:12 · 23:27</p>
   <p class="small muted">Poi 23:39, 0:00, 0:15; l'ultimo alle 0:22. Prendete un treno qualsiasi: tutti fermano a Val d'Europe. Poi 9 minuti a piedi fino a casa.</p>
+ </div>
+ <div class="card"><h3>🛍️ Negozi Disney e Pixar</h3>
+  <p>Al <b>Disney Village</b>, fra la stazione e i parchi: <b>World of Disney</b>, il negozio Disney più grande d'Europa, e <b>Disney Wonders</b>, nuovo da settembre 2026, con Disney, Pixar (zona Buzz Lightyear), Marvel e Star Wars <span class="bd nu">non ufficiale</span>.</p>
+  <p class="small muted">Aperti fino a sera tardi, anche dopo i parchi: l'orario del giorno è nell'app Disneyland Paris. A Parigi un Disney Store non c'è più.</p>
  </div>
  <div class="card"><h3>🎆 Spettacoli della sera</h3>
   <p><b>Lun 14</b> · Parco Disneyland: parata di Natale 15:55 e 17:45, albero acceso alle 19:35, <b>Disney Tales of Magic alle 22:00</b>.</p>
@@ -461,6 +479,26 @@ const DOM=[
  {t:'20:15',ic:'🏠',ti:'Metro 1 e RER A verso casa',s:'un solo ticket 2,55 €',at:'fdr',d:'Niente valigie da ritirare: se volete restate di più (mercatino fino alle 23:00).',legs:[['m1','Da Franklin D. Roosevelt, direzione Château de Vincennes, fino a Gare de Lyon, circa 16 minuti.'],['A',`Treni per Marne-la-Vallée–Chessy alle 20:38, 21:08, 21:23, 21:38, 22:08, 22:23: a Val d'Europe 35 minuti dopo ${B.ok('orari ufficiali')}.`]],go:['casa','fdr']},
  {t:'21:25',ic:'🛏️',ti:'A casa',s:'col treno delle 20:38',at:'casa',d:'Val d\'Europe alle 21:13, a casa verso le 21:25. In casa silenzio dalle 20:00: piano sulla scala di legno.',legs:[['w','9 minuti a piedi dalla stazione.']],go:['casa','vde','walking']}
 ];
+/* «🛍️ Per voi due» (C34, v57; Mario 9/12: lui videogiochi, anime e manga, chitarre e rock; lei Harry Potter, Disney, Pixar, Stranger Things, anime e manga).
+   Negozi aperti domenica 13, nell'ordine del giro. Ricerca: research_notes/negozi/negozi-9-12.json (siti visti il 9/12/2026). u:1 = orario dal sito ufficiale. */
+const NEG=[
+ {g:'11:30 · Hôtel de Ville, sulla strada da Châtelet'},
+ {ic:'🎮',n:'Espace Pokémon · Le Coin des Barons',chi:'lui',o:'10–21',u:1,q:'15–25 min',d:'L\'unico spazio Pokémon ufficiale in Francia: peluche, figure, carte anche giapponesi. Non è un Pokémon Center.',a:'Le Coin des Barons, 48 bis rue de Rivoli, 75004 Paris',si:'https://lecoindesbarons.com/espace-pokemon-paris'},
+ {g:'13:00 · fra Notre-Dame e Saint-Michel'},
+ {ic:'📚',n:'Hayaku Shop',chi:'tutti e due',o:'13–18',u:1,q:'15–25 min',d:'Libreria manga storica: scaffali fino al soffitto, edizioni da collezione, figure e snack giapponesi. Manga in francese.',a:'Hayaku Shop, 4 rue Dante, 75005 Paris',si:'https://www.hayakushop.com/'},
+ {ic:'🦸',n:'Album Comics',chi:'tutti e due',o:'11–19',u:1,q:'20–30 min',d:'Fumetti, manga e figure da collezione. Secondo i clienti c\'è anche un angolo Harry Potter: bacchette e cioccorane.',a:'Album Comics, 67 boulevard Saint-Germain, 75005 Paris',si:'https://quoide9.momie.fr/nos-librairies/momie-paris-saint-germain/momie-comics-paris/'},
+ {g:'Dopo pranzo · Saint-Germain'},
+ {ic:'📚',n:'Aaapoum Bapoum',chi:'tutti e due',o:'14–21',u:1,q:'15–30 min',d:'Manga e fumetti usati, anche serie rare degli anni \'90 e 2000, a prezzi bassi. «Sembra una libreria giapponese», dicono i clienti.',a:'Aaapoum Bapoum, 14 rue Serpente, 75006 Paris',si:'https://www.aaapoumbapoum.com/'},
+ {g:'15:10 · Louvre, solo togliendo un altro pezzo'},
+ {ic:'🎮',n:'Mostra Pokémon 30 anni · Musée en Herbe',chi:'lui',o:'10–19',u:1,q:'45–60 min',d:'Le prime carte, i disegni del cartone, Game Boy giganti per rigiocare i primi giochi. 8 € a testa, con prenotazione sul sito.',a:'Musée en Herbe, 23 rue de l\'Arbre-Sec, 75001 Paris',si:'https://www.musee-en-herbe.com/admirez-les-tous-une-exposition-hommage-aux-pokemon-lo4435.html'},
+ {g:'15:40 · Galeries Lafayette e Opéra'},
+ {ic:'🌳',n:'Angolo Studio Ghibli · Galeries Lafayette, 5° piano',chi:'tutti e due',o:'11–20',u:0,q:'15–20 min',d:'Totoro, Chihiro e Kiki al piano dei giochi, nelle Galeries dove siete già.',a:'Galeries Lafayette Haussmann, 40 boulevard Haussmann, 75009 Paris',si:'https://haussmann.galerieslafayette.com/'},
+ {ic:'⚡',n:'La Boutique aux 2 Balais',chi:'lei',o:'11–18',u:1,q:'30–45 min + metro',d:'L\'unico negozio tutto Harry Potter di Parigi: bacchette, repliche dei film, libri illustrati, burrobirra. Domenica 13 apre apposta per Natale.',come:'Metro 3 da Havre-Caumartin, accanto alle Galeries, direzione Pont de Levallois: 3 fermate fino a Villiers, poi pochi minuti a piedi. Andateci al posto di un pezzo di Opéra ed entrate entro le 17:30.',a:'La Boutique aux 2 Balais, 61 boulevard des Batignolles, 75008 Paris',si:'https://laboutiqueaux2balais.com/pages/boutique-harry-potter-paris'},
+ {g:'19:25 · Champs-Élysées, verso la metro di casa'},
+ {ic:'🍄',n:'Super Mario · Galeries Lafayette Champs-Élysées',chi:'lui',o:'10–21',u:1,q:'20–30 min',d:'Il negozio di Natale di Nintendo: tunnel del Regno dei Funghi, foto con Mario e Zelda, Switch 2 da provare, oggetti esclusivi. È a due passi dalla metro Franklin D. Roosevelt.',a:'Galeries Lafayette Champs-Élysées, 60 avenue des Champs-Élysées, 75008 Paris',si:'https://www.galerieslafayette.com/h/nintendo-galeries-lafayette-champs-elysees'},
+ {ic:'⛸️',n:'Grand Palais de Glace · Harry Potter',chi:'lei',o:'14–19 e 20–02',u:1,q:'da fuori, o 2–3 ore',d:'Pattinaggio sotto la grande volta di vetro, quest\'anno a tema Harry Potter. 32–39 € a testa, solo online: costa e dura tanto, ma è bello anche da fuori.',a:'Grand Palais, 3 avenue du Général Eisenhower, 75008 Paris',si:'https://www.legrandpalaisdeglace.fr/'}
+];
+const NEG_NO='<b>Non andateci:</b> Hard Rock Cafe Paris (chiuso per sempre dal 2024), Disney Store degli Champs-Élysées (chiuso dal 2023: per Disney e Pixar c\'è il Disney Village), negozi di chitarre di rue de Douai (chiusi domenica e lunedì), Retrogame Shop (chiuso la domenica). Maison Ghibli e Book-Off di Châtelet aprono alle 14 e alle 12: quando passate sono ancora chiusi. Negozi di Stranger Things: nessuno trovato a Parigi.';
 /* giro corto: stanchi o pioggia */
 const DOM_CORTO=[...DOM.slice(0,6),
  {t:'11:35',ic:'⛪',ti:'Notre-Dame',s:'al coperto, 45 min',at:'nd',n:1,d:'Ingresso gratis. Presepe e albero sul sagrato.',legs:[['w','10 minuti a piedi da Châtelet; poi 4 minuti fino al mercatino.']],go:['ndm','nd','walking']},
@@ -753,6 +791,11 @@ $('#eatLoc').onclick=()=>{const b=$('#eatLoc');if(!('geolocation' in navigator))
  b.textContent='📡 Cerco…';navigator.geolocation.getCurrentPosition(p=>{eat.me=[p.coords.latitude,p.coords.longitude];eat.ord='d';$('#eatOrd').value='d';b.textContent='📍 Aggiorna posizione';eat.tanti=20;disegnaEat()},
   e=>{b.textContent='📍 Dove sono';$('#eatInfo').textContent=e.code===1?'Posizione non consentita: impostazioni del browser → Posizione → Consenti per questo sito.':'Posizione non trovata: riprovate all\'aperto.'},{enableHighAccuracy:true,maximumAge:60000,timeout:15000})};
 disegnaEat();
+/* «🛍️ Per voi due» */
+(()=>{const q=NEG.filter(x=>x.n);$('#negSub').textContent=`${q.length} negozi aperti domenica, lungo il giro: Pokémon, manga, Ghibli, Harry Potter, Super Mario`;
+ const vai=a=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(a)+'&travelmode=walking',cerca=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a);
+ $('#negL').innerHTML=NEG.map(x=>x.g?`<p class="ngg">${x.g}</p>`:`<div class="ng"><div class="ngh"><span class="ic" aria-hidden="true">${x.ic}</span><div><b>${x.n}</b><small><span class="chi ${x.chi==='lui'?'lui':x.chi==='lei'?'lei':''}">per ${x.chi}</span>dom ${x.o} ${x.u?B.ok():B.nu()} · ${x.q}</small></div></div><p>${x.d}</p>${x.come?`<p class="come">🚇 ${x.come}</p>`:''}<div class="btns"><a class="btn pri" href="${vai(x.a)}" target="_blank" rel="noopener">🧭 Portami</a><a class="btn" href="${cerca(x.a)}" target="_blank" rel="noopener">🗺️ Maps</a><a class="btn" href="${x.si}" target="_blank" rel="noopener">🌐 Sito</a></div></div>`).join('');
+ $('#negNo').innerHTML=NEG_NO})();
 /* 🗣️ Frasi utili: francese, pronuncia all'italiana, significato; 🔊 = voce del telefono (funziona anche senza rete se il telefono ha la voce francese) */
 const FRASI=[['Bonjour !','bon-jùr','Buongiorno: si dice sempre entrando in un negozio o in un locale'],['Bonsoir !','bon-suàr','Buonasera, dopo le 18'],['Merci beaucoup','mersì bo-cù','Grazie mille'],['S\'il vous plaît','sil vu plè','Per favore'],['Excusez-moi','ecs-cü-sé muà','Mi scusi'],['Je voudrais ça, s\'il vous plaît','je vu-drè sa, sil vu plè','Vorrei questo, per favore (indicando)'],['Deux, s\'il vous plaît','dö, sil vu plè','Due, per favore'],['C\'est combien ?','sè com-biàn','Quanto costa?'],['Une table pour deux','ün tabl pur dö','Un tavolo per due'],['Sur place ou à emporter ?','sür plas u a an-por-té','Qui o da portare via? (ve lo chiedono: «à emporter» = da portare via)'],['Je peux payer par carte ?','je pö pe-ié par cart','Posso pagare con la carta?'],['L\'addition, s\'il vous plaît','la-di-siòn, sil vu plè','Il conto, per favore'],['Où sont les toilettes ?','u son le tua-lèt','Dov\'è il bagno?'],['Je suis allergique à…','je süi a-ler-jìc a','Sono allergica/o a…'],['Un vin chaud, s\'il vous plaît','an van sciò, sil vu plè','Un vin brulé, per favore']];
 const parla=t=>{try{const u=new SpeechSynthesisUtterance(t);u.lang='fr-FR';u.rate=.85;const v=speechSynthesis.getVoices().find(x=>/^fr/i.test(x.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
