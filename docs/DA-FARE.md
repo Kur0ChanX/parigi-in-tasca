@@ -4,8 +4,8 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v58 · 🟩 Controllo 38 · 09/12 11:32 · foto Disney vere (PR 60; prove locali 43 VERO + 36/36)
-🧪 In prova: v59 · 🟩 Controllo 41 · neve, fiocchi e Jack (Mario 23:30 «e poi pubblica»; prove locali verdi)
+🚀 Online: v59 · 🟩 Controllo 41 · 09/12 23:33 · neve e Jack (PR 61; prove locali 45 VERO + scritte)
+🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
