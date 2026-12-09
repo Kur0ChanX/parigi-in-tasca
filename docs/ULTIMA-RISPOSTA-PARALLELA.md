@@ -1,14 +1,13 @@
-# Ultima risposta di Claude (09/12/2026 10:53 ora italiana)
+# Ultima risposta di Claude (09/12/2026 11:28 ora italiana)
 
-✅ FATTO
-- **La v57 è online.** Il sito vero risponde «versione 57» e il nome sul telefono è «Lumière»: l'ho controllato leggendo il sito.
-- Novità: icona e nome nuovi, «😋 Da assaggiare a Parigi», giudizi di chi c'è stato, «🛍️ Per voi due» (senza «per lui / per lei»), «🧳 Valigia» e il mercatino di Notre-Dame aperto domenica fino alle 21.
-- Le foto delle novità te le ho mandate prima.
+Ho capito: metto nella guida le foto Disney vere (le hai autorizzate tu) e pubblico la v58.
+🧠 Opus · Extra, come la sessione di prima · Fable: non serve, il lavoro è piccolo e già deciso.
 
 ───
-💡 PARERE
-Prossimo passo, la v58: il tocco Disney con le immagini. Aspetta la tua risposta alla DOMANDA 1 (che immagini usare). Ultima versione nuova: sabato 12, entro le 18.
-
-───
-👉 DA FARE TU
-A cosa serve: …
+✅ FATTO (ancora non online)
+- **6 foto vere**, leggere (in tutto 220 KB), salvate anche per l'uso senza rete:
+  - Domenica: Jack di Nightmare Before Christmas nella città del Natale.
+  - Mangiare: Rémy di Ratatouille con la Torre Eiffel.
+  - Disney: la parata di Natale 2026 (foto ufficiale Disney). Sotto c'è una scheda nuova, «Malefica e il castello».
+  - Ritorno: la casa di Up coi palloncini.
+  - «Per …
