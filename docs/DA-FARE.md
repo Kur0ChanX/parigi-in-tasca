@@ -9,7 +9,6 @@
 ⏳ Dopo: C34 guida più smart e moderna (domande a Mario)
 
 ## 0. Aspetta Mario
-- 09/12 · 🛑 · 🟨 Controllo 35 · guarda foto e video della v56 (`archivio/2026-12-09-v56-1..4.png`, `archivio/2026-12-09-v56-video.mp4`): va bene così? Scelte: 1 · sì, mettila online · 2 · cambia qualcosa (dimmi cosa). Consiglio: 1. 📌 Di cosa parliamo: la guida di dicembre con grafica nuova, conto alla rovescia, portafoglio, meteo ora per ora, «Mangiare» (168 posti) e aiuti per orientarsi; senza il tuo ok non va online.
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
 - 28/11 · ❓ · 🟨 Controllo 31 · DOMANDA 1: applico il kit nuovo (Kit 56 del 27/11, Preferenze v40)? Scelte: 1 · sì · 2 · no. Consiglio: 1. 📌 Di cosa parliamo: è il pacchetto di regole e controlli automatici con cui lavoro, uguale in tutti i tuoi progetti; cambia 9 file di `.claude/` (avvio, controllo del kit, domande, piano, skill consegne, nuova-regola, domande, minuti) e la pulizia notturna delle scorte su GitHub; quei file si toccano solo col tuo ok scritto. L'app non cambia.

@@ -19,7 +19,7 @@
 - Foto per Mario: le prove con `?ora=` fermano il conto alla rovescia (ora finta) e la posizione finta dà «precisione 0 m»: normale nelle foto.
 
 ## Prossimi passi
-1. Avvio normale; in «⚠️ Aspettano te» prima la 🛑 foto e video della v56, poi «guarda la v55» e l'ora delle chiavi.
+1. Avvio normale; Mario ha già detto «si va bene» alle foto e al video della v56 (riga 🛑 tolta): passo 2 subito. In «⚠️ Aspettano te» poi «guarda la v55» e l'ora delle chiavi.
 2. Mario dice «1» (ok v56): scrivere `{v:56,d:'9/12',n:[…]}` in testa a `VERSIONI` (novità corte, ≤130 caratteri l'una: grafica e Adesso col conto alla rovescia; Mangiare con 168 posti e «Dove sono»; portafoglio, meteo ora per ora, bagni e mappa senza rete), `python3 -I tools/fai-dicembre.py`, prove (`fai-dicembre.py --controlla`, `fai-mangiare.py --controlla`, `node tools/prova-web-app.js`, `node tools/prova-scritte.js`, `controlla-colori.py`), skill `pr` (ramo-copia `versione-v56`, PR, squash), nastro, sito vero `versione.json` = 56.
 3. Mario chiede cambi: farli nella pagina, rifare prove, allineamenti e foto (script `foto3.js` in scratchpad, se c'è ancora: scritta verde «DOPO · NUOVA», 2x).
 4. Ora delle chiavi appena Mario la dice: tappa delle 10:00 in `DOM`, carta «Appartamento» in `WAL`, messaggio `MSG`.
@@ -33,9 +33,9 @@
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-> con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+> si va bene
 
-(9/12 08:59 → C34: tasto «📍 Dove sono» in Mangiare, distanze, «Portami» a piedi; v56 pronta, foto e video mandati, aspetta l'ok. Controllo Da fare: 2 voci aggiunte (C34 in «Claude da solo», 🛑 foto e video v56 in «Aspetta Mario»), più «guarda la v55».)
+(9/12 ~09:30, dopo l'handoff, risposta alla 🛑 foto e video della v56 = 1 · sì, mettila online → Controllo 36: Prossimi passi 2 subito.)
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
