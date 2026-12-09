@@ -4,9 +4,9 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v54 · 🟩 Controllo 33 · 28/11 01:29 · distanze e n. 23 (PR 56; v53 alle 01:17, PR 55, urgenza meteo; prove locali verdi: web app 88/88, scritte 20/20)
-🧪 In prova: v55 · 🟩 Controllo 35 · guida nuova del viaggio
-⏳ Dopo: orari RER A del 13–17/12 (sveglia 28/11 10:17)
+🚀 Online: v55 · 🟩 Controllo 35 · 09/12 08:25 · guida nuova viaggio (PR 57; prove locali 63/63)
+🧪 In prova: nessuna
+⏳ Dopo: C34 guida più smart e moderna (domande a Mario)
 
 ## 0. Aspetta Mario
 - 09/12 · ❓ · 🟨 Controllo 34 · guarda la foto della guida nuova (`archivio/2026-12-09-guida-nuova-prova.png`): va bene così? Scelte: 1 · sì, pubblicala · 2 · cambia qualcosa (dimmi cosa). Consiglio: 1. 📌 Di cosa parliamo: la guida di dicembre rifatta da zero per il viaggio (C33); senza il tuo ok non va sul telefono.
