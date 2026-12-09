@@ -16,7 +16,7 @@ PAGINA = os.path.join(RADICE, 'dicembre', 'parigi-disney-natale.html')
 DATI = os.path.join(RADICE, 'research_notes', 'strade', 'strade-a-piedi.json')
 INIZIO, FINE = '/*STRADE-INIZIO*/', '/*STRADE-FINE*/'
 OSRM = 'https://routing.openstreetmap.de/routed-foot/route/v1/driving/'
-VICINO = 45     # metri: il percorso deve passare così vicino a ogni tappa e a ogni via (sennò l'omino non le accende)
+VICINO = 55     # metri: il percorso passa così vicino a ogni tappa e via (l'omino accende la tappa sotto i 60 m)
 TOLLERANZA = 2.5  # metri di semplificazione della linea
 
 # Vie dette nel testo delle tappe: il percorso più corto a volte ne prende un'altra, quindi ci passa per forza.
