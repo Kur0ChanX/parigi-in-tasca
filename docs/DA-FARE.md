@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna
 
 ## 0. Aspetta Mario
+- 09/12 · ❓ · 🟩 Controllo 36 · DOMANDA 1: correggo i minuti a piedi di 3 tratti della domenica e sposto gli orari? Scelte: 1 · sì · 2 · lascia così. Consiglio: 1 (se non dici altro, entra nella versione dopo la v56). 📌 Di cosa parliamo: nella scheda «Domenica» della guida, 3 camminate (Châtelet → Hôtel de Ville, Place Vendôme → Tuileries, Tuileries → Champs-Élysées) sono scritte più corte della strada vera, circa 13 minuti in tutto; serve adesso perché il giro è domenica 13 e con gli orari giusti non arrivate tardi alle tappe della sera.
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
 - 28/11 · ❓ · 🟨 Controllo 31 · DOMANDA 1: applico il kit nuovo (Kit 56 del 27/11, Preferenze v40)? Scelte: 1 · sì · 2 · no. Consiglio: 1. 📌 Di cosa parliamo: è il pacchetto di regole e controlli automatici con cui lavoro, uguale in tutti i tuoi progetti; cambia 9 file di `.claude/` (avvio, controllo del kit, domande, piano, skill consegne, nuova-regola, domande, minuti) e la pulizia notturna delle scorte su GitHub; quei file si toccano solo col tuo ok scritto. L'app non cambia.
