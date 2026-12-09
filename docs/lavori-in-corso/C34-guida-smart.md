@@ -46,3 +46,15 @@ Scelte (Controllo 36):
 - «pubblica» = sì alla v56 (riga 🛑 delle foto chiusa): esce con dentro anche le strade a piedi vere (`tools/fai-strade.py`, linee col bordo scuro: sulle vie gialle IGN i puntini d'oro non si vedevano) e lo scaricamento coi dati.
 - Senza rete coi dati: nel codice nulla bloccava i dati, solo le scritte «col wifi». Misurato 9/12: 322 pezzi di mappa × ~65 KB = circa 20 MB (la pagina diceva 15). Tasto anche in Info; scarica anche la libreria della mappa.
 - Cibo: la scheda «🍽️ Mangiare» (168 posti, 8 tipi, «⭐ Da non perdere», «🥐 Dolci», «🌯 Di strada») c'era già nella v56: esce così.
+
+## Parole di Mario (9/12 10:09, Controllo 36) — intere in `docs/MESSAGGI-MARIO-PARALLELA.md`
+> Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro specialità … nella scheda prima di entrare qual è la loro specialità … sfiziosità, delle bancarelle dove magari fanno le cose tipiche, come ad esempio i posti che ci sono a Napoli … verifica i forum, Reddit, i recensori che fanno recensioni di viaggi, tutti attuali … se non sono chiusi … me li dividi per filtri … migliora un po' l'applicazione … ti do carta bianca … abbiamo solo un giorno per girare Parigi … negozio bello, imperdibile … videogiochi … Disney, Harry Potter, Pixar, anime, manga … chitarristi, hard rock … Stranger Things …
+
+## Specifica v57 (Controllo 36, 9/12)
+1. Domenica: mattina +10 minuti dall'Hôtel de Ville (11:30) alle Galeries (15:40), sera uguale (DOMANDA 1 = 1).
+2. Mangiare: in ogni scheda, sotto il nome, «🍴 <specialità>» corta e in evidenza (campo `sp`, da `research_notes/ristoranti/specialita-9-12.json`, aiutante A) e il tipo scritto a parole, non solo l'emoji.
+3. «😋 Da assaggiare a Parigi»: le cose tipiche (come le bancarelle di Napoli) → 1–3 posti della lista, aperti domenica 13, vicini al giro; tocco → scheda.
+4. Controllo su Reddit, forum e recensori di viaggio 2025–2026 dei 55 posti «di strada» e «dolci» (ancora aperti? hype o buoni davvero?) e posti tipici che mancano (aiutante B, `research_notes/ristoranti/reddit-9-12.json`).
+5. «🛍️ Per voi due»: negozi imperdibili aperti domenica 13 vicino al giro: videogiochi, anime/manga, Harry Potter, Disney/Pixar, Stranger Things, chitarre/rock (aiutante C, `research_notes/negozi/negozi-9-12.json`); Disney e Pixar anche al Disney Village nei giorni di Disney.
+6. Filtri: per tipo (già), più «😋 Sfiziosità» (dolci + di strada) e «☕ Colazione».
+Già deciso, non rifare: la ricerca dei 168 posti del 9/12 (C35) con aperture di domenica 13.
