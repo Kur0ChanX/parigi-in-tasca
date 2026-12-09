@@ -252,10 +252,10 @@ def scorte_a_parte(vive, scaricate):
 
 
 def driver_scorta():
-    # C352 (soluzione 4): i file della scorta (ultimo messaggio, registro, ultima risposta) all'unione prendono la
-    # versione della scorta, che è sempre la più nuova: zero conflitti. L'attributo sta in .gitattributes; il driver
-    # va detto a ogni contenitore (git config locale), e senza di esso git fa il merge normale.
-    ok("config", "merge.scorta.driver", "cp %B %A")
+    # C352 (soluzione 4): i file della scorta (ultimo messaggio, ultima risposta) all'unione: zero conflitti. ERRORI 09/12:
+    # prima «cp %B %A» (vinceva sempre la scorta, anche quella di una sessione più vecchia); ora vince la data più nuova
+    # nella prima riga. L'attributo sta in .gitattributes; il driver va detto a ogni contenitore (git config locale).
+    ok("config", "merge.scorta.driver", 'python3 -I .claude/hooks/scorta.py unisci-ultimo %O %A %B')
     # C469 B6: i registri dei messaggi di Mario si uniscono voce per voce (con «cp» si perdevano quelli dell'altra chat)
     ok("config", "merge.registro.driver", 'python3 -I .claude/hooks/scorta.py unisci-registro %O %A %B')
     # C469 fase 1: l'archivio dei messaggi di Mario (un file al mese, senza tetto)

@@ -1,0 +1,64 @@
+{
+"account": "cba507",
+"sessione": "b3d5d618f907",
+"giorno": "2026-12-09",
+"turni": 4,
+"peso": 1003081,
+"uscita": 21036,
+"contesto_max": 322560,
+"anomalie": [
+"5 uscite di strumento enormi (478 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 226k token dopo le letture d'avvio (tetto 130k)"
+],
+"blocchi": {
+"Stop 7 · Foto e video (E240, E247;": 1,
+"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 14 · Ti fermi ad aspettare Mario": 1,
+"Stop 8 · Il turno finisce con una": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Foto e video (E240, E247;": [
+"19:46 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): la domanda parla di una cosa che si muove ma nel turno non hai mandato un video: fallo con `tests/e2e/vid"
+],
+"Stop 5 · Notifica non letta (in coda": [
+"19:46 · Notifica non letta (in coda dalle 19:34: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"19:46 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Te le mando come foto prima di scrivere il codice vero.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <fo"
+],
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"20:11 · Ti fermi ad aspettare Mario con il contesto a 281k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
+],
+"Stop 8 · Il turno finisce con una": [
+"20:11 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+]
+},
+"remota": "01Rwcxc4Xtmm",
+"aiutanti": 0,
+"strumenti": 20,
+"bilancia": 2,
+"motori": {
+"opus": 1003081
+},
+"grezzi": {
+"opus": [
+40,
+4614611,
+349120,
+0,
+21036
+]
+},
+"costo": 4.1368,
+"costo_fredde": 2.5652,
+"memoria_scaduta": 1,
+"ricreati": 320646,
+"fredde": [
+[
+320,
+166,
+0
+]
+]
+}

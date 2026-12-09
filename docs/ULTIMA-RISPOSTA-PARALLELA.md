@@ -1,14 +1,8 @@
-# Ultima risposta di Claude (09/12/2026 10:53 ora italiana)
+# Ultima risposta di Claude (09/12/2026 23:00 ora italiana)
 
-✅ FATTO
-- **La v57 è online.** Il sito vero risponde «versione 57» e il nome sul telefono è «Lumière»: l'ho controllato leggendo il sito.
-- Novità: icona e nome nuovi, «😋 Da assaggiare a Parigi», giudizi di chi c'è stato, «🛍️ Per voi due» (senza «per lui / per lei»), «🧳 Valigia» e il mercatino di Notre-Dame aperto domenica fino alle 21.
-- Le foto delle novità te le ho mandate prima.
+Ho capito: la neve va attaccata meglio al bordo delle schede, i fiocchi devono essere molto più piccoli e passare dietro le schede, cadono anche facce di Jack tutte diverse, e poi si pubblica.
+🧠 Opus · Medio
 
-───
-💡 PARERE
-Prossimo passo, la v58: il tocco Disney con le immagini. Aspetta la tua risposta alla DOMANDA 1 (che immagini usare). Ultima versione nuova: sabato 12, entro le 18.
+Ho passato tutto alla chat nuova, la Controllo 41, con le tue parole intere e la tua immagine (salvata nel progetto).
 
-───
-👉 DA FARE TU
-A cosa serve: …
+⚠️ L'immagine che hai mandato viene da Alamy, un sito di foto a pagamento: ha la scritta «alamy» stampata sopra e non abbiamo il permesso di usarla. Se la ritagliamo, la scritta finisce dentro le facce. La Controllo 41 ti proporrà un'altra strada per avere le facce di …

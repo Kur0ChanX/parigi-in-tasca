@@ -87,7 +87,61 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 ## Parole di Mario (9/12 11:04, Controllo 37) = DOMANDA 1 → 2
 > No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
 
+## v58 online (Controllo 38, 09/12 11:32, PR 60)
+- Copertine 16:10 con solo il titolo sulla foto (sfumatura blu notte, contrasto misurato ≥ 8:1 sul 5% più chiaro), frase sotto; Malefica in una scheda di Disney; Harry Potter sulla scheda «Per voi due». Foto e fonti: `research_notes/foto/foto-disney-v58.md`. Precaricate dal service worker.
+- Scelta mia, da confermare: Malefica del film (Angelina Jolie); scartato «il drago della Tanière è Malefica» (fonti in disaccordo).
+
 ## Specifica v58 «tocco Disney» (per la Controllo 38)
 - Foto Disney vere da internet (autorizzate da Mario; la pagina ha già `noindex`): Nightmare Before Christmas (Jack, gusto suo), Malefica (lei), Up (la casa coi palloncini), Harry Potter, Pixar. Piccole e curate, SENZA rovinare la grafica (Mario: «bellissima, molto moderna»): es. una striscia o una testata per schermata (Domenica, Disney, Valigia, Mangiare), mai disegni vettoriali fatti da noi.
 - Immagini salvate nel repo (vanno anche senza rete), leggere (WebP, ≤60 KB l'una), fonte e data in `research_notes/` e nelle Fonti della pagina.
 - Prove: `prova-web-app.js`, `prova-scritte.js`, `controlla-colori.py`, foto a Mario con la scritta in alto; poi v58 pubblicata (Mario: «pubblica direttamente»). Ultima versione nuova sabato 12 entro le 18.
+
+## Parole di Mario (9/12 19:22, Controllo 39) — risposta alla DOMANDA 1 della v58
+> No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
+
+> Domanda 2, vai su 1, sì. (= ok a correggere in `.claude/` il driver «scorta», ERRORI 09/12)
+
+> E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
+
+## Specifica v59 (Controllo 39)
+- Via le 6 foto grandi della v58 (copertine 16:10 di Domenica, Mangiare, Disney, Ritorno; scheda Malefica; Harry Potter in «Per voi due»): le copertine tornano come prima della v58.
+- Al loro posto personaggi PICCOLI e SCONTORNATI (immagini vere, sfondo trasparente), di contorno: affacciati al bordo dei titoli o delle schede, senza coprire testo. Malefica del CARTONE («La bella addormentata»), non del film. Gusti: Jack (Nightmare Before Christmas), Malefica, Up, Rémy, Topolino, Harry Potter.
+- Icona dell'app in stile Disney da immagini vere (niente disegni nostri), nome «Lumière» resta.
+- WebP con trasparenza, leggeri, nel service worker con nomi NUOVI; fonti in `research_notes/foto/` e nelle Fonti della pagina; foto a Mario prima di dire «fatto».
+
+## Parole di Mario (9/12 ~19:33, dopo l'handoff della Controllo 39) — CAMBIA la specifica v59
+> Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
+
+**Specifica v59 aggiornata (vale questa):** le 6 foto della v58 RESTANO (si possono migliorare). In più abbellimenti natalizi: bordi delle «finestre» (schede, riquadri) decorati, fiocchi di neve che cadono in stile Jack Skellington (Nightmare Before Christmas), pagina più natalizia e «Disney pixariana». Via i consigli su cosa vedere a Disneyland (c'è già la Guida Disneyland, altro programma, col link nella pagina): scheda «🖤 Malefica e il castello» compresa. Personaggi piccoli scontornati e Malefica del cartone: idea della 19:22, da rivedere con questa (Mario non li ha più chiesti). Icona Disney da immagini vere: resta (19:23).
+
+## Parole di Mario (9/12 ~19:40, Controllo 40) — guardando la v58 online
+> Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
+
+## v59 (Controllo 40, 09/12) — scelte in corsa
+- Una v59 «via tutte e 6 le foto» era pronta e provata: **NON pubblicata, tolta** (messaggi delle 19:33 e 19:40: le foto restano).
+- Malefica: la foto resta, il testo sul castello va via (19:33 e 19:40); dove metterla → DOMANDA 2 della Controllo 40 (⏭ consiglio: dov'è adesso, solo la foto con «🖤 Malefica»; prove in `archivio/2026-12-09-v59-domande/`).
+- Abbellimenti, prove fatte (copia della pagina, non online), codice in `archivio/2026-12-09-v59-domande/strumenti/deco.py`: bordi = elemento `<i class="deco-n|deco-l">` in cima a ogni `.card:not(.now)` (neve SVG `preserveAspectRatio='none'`: senza, buco ogni 160 px; lucine sotto la scheda quando c'è anche la neve, sennò coprono il titolo); fiocchi = tela fissa z-index 800 (sotto testata e barra), 18–40 fiocchi a ricciolo con ombra (sulla mappa bianca sennò spariscono), fermi con «riduci movimento». Scartato: neve DIETRO le schede (non si vede, foto e schede la coprono). DOMANDA 4 (consiglio 3 neve+lucine) e 5 (consiglio 1) ⏭.
+- Dopo: v59 vera = Malefica solo foto, via «🎆 Spettacoli della sera» (cosa vedere: c'è la Guida) con «Non fate tardi: giovedì si esce alle 8:10» spostato in «🌙 Ogni sera», abbellimenti scelti; prove, `allineamenti.mjs`, foto «DOPO · NUOVA · v59», pubblicazione col sì di Mario alle foto.
+- **v59 fatta nella pagina vera (Controllo 40, 20:10)**: neve `::before` e lucine `::after` su `.card:not(.now):not(.rc)` (solo CSS, valgono anche per le schede create dopo; niente sui ristoranti, sono tanti), tela `#neve` z-index 800 (fiocchi a ricciolo semitrasparenti, 18–40, fermi con «riduci movimento»), Malefica `<figure class="malf">` solo foto, via «🎆 Spettacoli della sera» con «Mercoledì non fate tardi» in «🌙 Ogni sera». Prova nuova «v59» in `tools/prova-web-app.js`. Foto e video finali `archivio/2026-12-09-v59-domande/v59-*`. Aspetta il sì di Mario (DOMANDA 6) per pubblicare.
+- `allineamenti.mjs` con i fiocchi: un fiocco che passa sopra un'emoji la fa sembrare fuori centro → rifare la misura (2 giri uguali = vero).
+
+## Parole di Mario (9/12 23:00, alla Controllo 40 chiusa, girate alla Controllo 41)
+> Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
+
+> e poi publica
+
+Con un'immagine: `archivio/2026-12-09-v59-domande/mario-facce-jack.jpg` (25 facce di Jack disegnate, immagine Alamy con filigrana).
+
+## Parole di Mario (9/12 ~23:25 e ~23:30, Controllo 41)
+> No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
+
+> Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.
+
+> e poi pubblica.
+
+## v59 corretta (Controllo 41, 09/12 23:20) — scelte in corsa
+- Neve attaccata: `::before` da `top:-1px` a bordo intero (`left/right:-1px`), angoli tondi uguali alla scheda (`border-radius:var(--r) var(--r) 0 0`), striscia piena in alto con 3 gocce ogni 160 px; niente sfumatura ai lati (era quella a farla sembrare staccata).
+- Fiocchi: raggi 8 / 6,5 / 5 (prima 21 / 16 / 12, circa 3 volte più piccoli), 24–56 secondo lo schermo, più chiari (.8–1) perché ora stanno DIETRO: tela `z-index:-1`, sopra solo lo sfondo stellato; si vedono negli spazi e velati attraverso le schede (sfondo semitrasparente).
+- Facce di Jack (Mario 23:25 «ti autorizzo… non preoccuparti per il copyright» = anche DOMANDA 3 chiusa): 24 facce ritagliate dalla sua immagine (`facce.py` in `archivio/2026-12-09-v59-domande/strumenti/`, sfondo tolto, niente ritocchi alla filigrana), foglio `dicembre/foto/jack-facce.webp` salvato dal service worker; ~1 su 3 fra i fiocchi, mai due uguali insieme, 8–26 px quasi tutte piccole, girano un po' (Mario 23:30). Anche i fiocchi di misure diverse.
+- «e poi pubblica» (23:00 e 23:30) = pubblico la v59 così (DOMANDE 2, 3, 4, 5, 6 chiuse).
+- Prove: web app 44/44 (corretta l'attesa del service worker, ERRORI 09/12), scritte verdi, colori ok, allineamenti = solo il noto 2,8 px. Foto e video: `archivio/2026-12-09-v59-domande/v59b-*`.

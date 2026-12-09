@@ -2,30 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 12:09 · 01Rwcxc5ahDd
-ok ho la chiave
-
-## 2026-11-23 12:13 · 01Rwcxc5ahDd
-messo
-
-## 2026-11-23 12:14 · 01Rwcxc5ahDd
-ora continua a migliorare l'applicazione con cose utili per me, per informazioni, insomma, valutiamoli insieme alle tue idee, io le approvo o no. Poi controlla se va tutto bene, se ci sono buchi, se ci sono mancanze, se è possibile migliorare alcune parti, se ci siamo dimenticati qualcosa, insomma, se vogliamo aggiungere qualcos'altro di intelligente, di smart, geniale, insomma, dammi delle idee,
-
-## 2026-11-23 14:42 · 01Rwcxc557ju
-si applica kit
-
-## 2026-11-23 15:31 · 01Rwcxc4qAM1
-Allora, secondo me puoi fare pulizia dei testi interni senza cancellare informazioni, cioè solo migliorarlo e renderlo più ordinato. Poi secondo me puoi fare i treni in tempo reale, i mezzi di trasporto, lista valigie con spunte no perché c'è in un'altra applicazione, il meteo va bene, i migliori ristoranti dove mangiare a Parigi con in base a tipo carne, pesce o sushi o cucina tradizionale, con insomma i migliori. Fai non i più, cioè non solo i più blasonati, ma anche ristoranti nicchie molto molto buoni, che di solito sono anche più buoni di quelli blasonati, con non so, le informazioni che mi possono servire, con il voto, il costo, mi clicco, mi fa vedere il menu, le foto, il posto dov'è, quanto mi fa vedere, quanto è distante, insomma valuta tu dei ristoranti a Parigi per pranzo e per cena.
-
-## 2026-11-23 15:39 · 01Rwcxc4qAM1
-metti Google, The Fork e TripAdvisor.
-
-## 2026-11-23 15:40 · 01Rwcxc4qAM1
-metti in Parigi in generale, in posti dove si può arrivare tranquillamente con i mezzi. Certo, non mandarmi a un'ora di distanza per mangiare un piatto di pasta, ecco.
-
-## 2026-11-23 15:46 · 01Rwcxc4qAM1
-No, per i prezzi mettimi come consigli Best Buy, ma poi gli altri mettili tutti, ecco. Si può valutare tutto, però consigliami tu i Best Buy, dove mangiare carne, dove mangiare sushi giapponese, dove mangiare il pesce, dove mangiare cucina tradizionale, eccetera eccetera. Mettimi tu i consigli e poi alternative, insomma, molte alternative.
-
 ## 2026-11-23 18:39 · 01Rwcxc2rpkc
 controllo 25 ok 14 ok
 
@@ -127,8 +103,32 @@ metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio
 ## 2026-12-09 10:17 · 01Rwcxc5im9Y
 vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
 
+## 2026-12-09 10:18 · 01Rwcxc5im9Y
+Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
+
 ## 2026-12-09 10:37 · 01Rwcxc7M2WV
 non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.
 
 ## 2026-12-09 11:04 · 01Rwcxc7M2WV
 No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
+
+## 2026-12-09 19:22 · 01Rwcxc5UXeG
+No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
+
+## 2026-12-09 19:22 · 01Rwcxc5UXeG
+Domanda 2, vai su 1, sì.
+
+## 2026-12-09 19:23 · 01Rwcxc5UXeG
+E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
+
+## 2026-12-09 19:28 · 01Rwcxc5UXeG
+mandami il link del programma
+
+## 2026-12-09 19:39 · 01Rwcxc4Xtmm
+Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
+
+## 2026-12-09 23:00 · 01Rwcxc4Xtmm
+Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
+
+## 2026-12-09 23:00 · 01Rwcxc4Xtmm
+e poi publica
