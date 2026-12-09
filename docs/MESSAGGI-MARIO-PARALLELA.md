@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-27 23:35 · 01Rwcxc7G3cY
-se vuoi me le leggo io le recensioni e faccio prima.....
-
 ## 2026-11-27 23:37 · 01Rwcxc7G3cY
 dico che senso ha se devo leggerle io me lo spieghi la tua utilità?
 
@@ -126,3 +123,6 @@ e poi pubblica.
 
 ## 2026-12-10 00:03 · 01Rwcxc5de5S
 Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
+
+## 2026-12-10 00:22 · 01Rwcxc5igh1
+oro
