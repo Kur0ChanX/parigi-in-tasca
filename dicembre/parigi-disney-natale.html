@@ -236,6 +236,17 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .rc .btns{margin-top:10px}.rc .btn{min-height:40px;padding:.45em .8em;font-size:.88rem}
 .rc details{margin-top:8px;font-size:.9rem}.rc details p{font-size:.9rem}.rc summary{cursor:pointer;color:var(--mut);font-weight:700}
 .vuoto{text-align:center;color:var(--mut);padding:24px 8px}
+/* v58 «tocco Disney» (Mario 9/12 11:04: «metti le foto proprio quelle della Disney… ti do l'autorizzazione io»): copertine con foto vere,
+   solo il titolo sulla foto, in basso su una sfumatura blu notte (contrasto); la frase sotto; nome della foto in alto a destra. Fonti: research_notes/foto/foto-disney-v58.md */
+.sec-h.cop{padding-top:4px}
+.cop .ft{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;aspect-ratio:16/10;max-height:300px;padding:0 16px 12px;border-radius:22px;border:1px solid rgb(255 255 255 / .14);background:var(--card);box-shadow:0 18px 40px -22px rgb(0 0 0 / .9)}
+.cop .ft>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;animation:kb 16s ease-out both}
+.cop .ft::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(10 18 48 / 0) 48%,rgb(10 18 48 / .62) 72%,rgb(10 18 48 / .9))}
+.cop .ft h2{text-shadow:0 2px 6px rgb(0 0 0 / .7),0 0 22px rgb(0 0 0 / .5)}
+.chi{position:absolute;top:10px;right:10px;max-width:calc(100% - 20px);font:700 .72rem/1.2 Figtree,sans-serif;color:#fff;background:rgb(10 18 48 / .6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgb(255 255 255 / .22);border-radius:99px;padding:.35em .7em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@keyframes kb{from{transform:scale(1.08)}to{transform:none}}
+.fotoc{padding-top:0;overflow:hidden}.fotoc>img{display:block;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:12/5;object-fit:cover;margin:0 -16px 12px}
+.neg summary{position:relative;flex-wrap:wrap}.neg .ngf{display:block;flex:none;width:calc(100% + 32px);max-width:none;height:auto;aspect-ratio:11/5;object-fit:cover;margin:-16px -16px 2px;border-radius:var(--r) var(--r) 0 0}
 /* barra in basso */
 nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:rgb(16 26 64 / .8);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
 nav.bar .wrap{display:flex;padding:0}
@@ -274,7 +285,7 @@ nav.bar a.on i{animation:pop .35s ease}
 
 <!-- ═══════════ DOMENICA ═══════════ -->
 <section id="domenica" aria-labelledby="h-dom">
- <div class="sec-h"><h2 id="h-dom">Domenica 13 · Parigi</h2><p>Valigie all'appartamento, poi mercatini senza pesi. Tutto il giorno sulla mappa.</p></div>
+ <div class="sec-h cop"><div class="ft"><img src="foto/jack.webp" alt="Jack Skellington a braccia aperte nella città del Natale, dal film Nightmare Before Christmas" width="960" height="600" loading="lazy" decoding="async"><span class="chi">🎃 Jack · Nightmare Before Christmas</span><h2 id="h-dom">Domenica 13 · Parigi</h2></div><p>Valigie all'appartamento, poi mercatini senza pesi. Tutto il giorno sulla mappa.</p></div>
  <div class="tabs" role="tablist" aria-label="Parte della giornata sulla mappa">
   <button type="button" data-v="mattina">☀️ Mattina: alle valigie</button>
   <button type="button" data-v="giro" class="on">🎄 Il giro dei mercatini</button>
@@ -294,7 +305,7 @@ nav.bar a.on i{animation:pop .35s ease}
   <button type="button" data-g="short">☔ Stanchi o pioggia</button>
  </div>
  <ol class="tl" id="tlDom"></ol>
- <details class="card neg" id="perVoi"><summary><span><b>🛍️ Per voi due</b><small id="negSub">Negozi per i vostri gusti aperti domenica, lungo il giro</small></span></summary>
+ <details class="card neg" id="perVoi"><summary><img class="ngf" src="foto/harry-potter.webp" alt="La Sala Grande di Hogwarts addobbata per Natale, da Harry Potter" width="840" height="382" loading="lazy" decoding="async"><span class="chi">⚡ Harry Potter e gli altri vostri gusti</span><span><b>🛍️ Per voi due</b><small id="negSub">Negozi per i vostri gusti aperti domenica, lungo il giro</small></span></summary>
   <div id="negL"></div>
   <p class="small muted" id="negNo" style="margin-top:12px"></p>
  </details>
@@ -308,7 +319,7 @@ nav.bar a.on i{animation:pop .35s ease}
 
 <!-- ═══════════ MANGIARE (C34) ═══════════ -->
 <section id="mangiare" aria-labelledby="h-eat">
- <div class="sec-h"><h2 id="h-eat">Mangiare</h2><p id="eatSub">I posti migliori per tipo di cucina, anche quelli poco conosciuti. Voti letti sui siti, con la data.</p></div>
+ <div class="sec-h cop"><div class="ft"><img src="foto/remy.webp" alt="Rémy di Ratatouille col cucchiaio di legno, dietro Parigi e la Torre Eiffel al tramonto" width="960" height="600" loading="lazy" decoding="async"><span class="chi">🐭 Rémy · Ratatouille</span><h2 id="h-eat">Mangiare</h2></div><p id="eatSub">I posti migliori per tipo di cucina, anche quelli poco conosciuti. Voti letti sui siti, con la data.</p></div>
  <div class="seg" role="group" aria-label="Dove">
   <button type="button" data-z="p" class="on">🗼 Parigi</button>
   <button type="button" data-z="v">🏡 Vicino a casa</button>
@@ -328,7 +339,7 @@ nav.bar a.on i{animation:pop .35s ease}
 
 <!-- ═══════════ DISNEY ═══════════ -->
 <section id="disney" aria-labelledby="h-dis">
- <div class="sec-h"><h2 id="h-dis">Lunedì–mercoledì · Disney</h2><p>Lì sapete muovervi: qui solo treni e orari.</p></div>
+ <div class="sec-h cop"><div class="ft"><img src="foto/disney-parata.webp" alt="La parata di Natale di notte a Disneyland Paris, con l'albero luminoso e il castello" width="880" height="550" loading="lazy" decoding="async"><span class="chi">🎄 Mickey's Dazzling Christmas Parade · 2026</span><h2 id="h-dis">Lunedì–mercoledì · Disney</h2></div><p>Lì sapete muovervi: qui solo treni e orari.</p></div>
  <a class="btn pri full" href="https://guida-disneyland-ynoy.pages.dev/?d=2026-12-14&amp;n=3&amp;a=2&amp;p=t.t.t&amp;prova=idee" target="_blank" rel="noopener">🏰 Apri la vostra Guida Disneyland ›</a>
  <div style="height:14px"></div>
  <div class="card"><h3>☀️ Ogni mattina</h3>
@@ -349,11 +360,15 @@ nav.bar a.on i{animation:pop .35s ease}
   <p><b>Mer 16</b> · i preferiti; uno spettacolo solo (si sovrappongono). <b>Non fate tardi:</b> giovedì si esce alle 8:10.</p>
   <p class="small muted">Parchi 9:00–22:00. Orari degli spettacoli dal sito Disneyland Paris; nella Guida Disneyland quelli del giorno.</p>
  </div>
+ <div class="card fotoc"><img src="foto/malefica.webp" alt="Malefica con le corna e le grandi ali, dal film Maleficent" width="840" height="350" loading="lazy" decoding="async">
+  <h3>🖤 Malefica e il castello</h3>
+  <p>Il castello del Parco Disneyland è quello della <b>Bella Addormentata</b>: la storia di Malefica. Salite le scale del castello: nella <a href="https://www.disneylandparis.com/en-usd/attractions/disneyland-park/la-galerie-de-la-belle-au-bois-dormant" target="_blank" rel="noopener">Galerie de la Belle au Bois Dormant</a> la storia è raccontata con libri, arazzi e vetrate <span class="bd ok">ufficiale</span>.</p>
+ </div>
 </section>
 
 <!-- ═══════════ RITORNO ═══════════ -->
 <section id="ritorno" aria-labelledby="h-rit">
- <div class="sec-h"><h2 id="h-rit">Giovedì 17 · Ritorno</h2><p>Volo Volotea alle 12:45 da Orly 1. Uscite alle 8:10.</p></div>
+ <div class="sec-h cop"><div class="ft"><img src="foto/up.webp" alt="La casa di Up che vola coi palloncini sopra le nuvole" width="960" height="600" loading="lazy" decoding="async"><span class="chi">🎈 Up · si torna a casa</span><h2 id="h-rit">Giovedì 17 · Ritorno</h2></div><p>Volo Volotea alle 12:45 da Orly 1. Uscite alle 8:10.</p></div>
  <div class="card alert" role="note"><h3>⚠️ Sciopero negli aeroporti di Parigi</h3>
   <p>Il personale degli aeroporti di Parigi (ADP: Orly e Roissy) ha annunciato uno sciopero <b>da giovedì 17/12 alle 5:00</b> fino a domenica 20 <span class="bd nu">non ufficiale</span>. Non tocca piloti e controllori: più probabili code che voli cancellati.</p>
   <p><b>Cosa fate:</b> mercoledì sera guardate mail e app Volotea. Se lo sciopero è confermato, uscite <b>alle 7:40</b> (mezz'ora prima) e prendete il treno delle 7:55.</p>
@@ -417,6 +432,7 @@ nav.bar a.on i{animation:pop .35s ease}
    <li>Metro 14 per Orly: <a href="https://www.bonjour-ratp.fr/stations-metro/aeroport-d-orly/" target="_blank" rel="noopener">RATP</a>; ticket e prezzi: <a href="https://www.iledefrance-mobilites.fr/titres-et-tarifs" target="_blank" rel="noopener">Île-de-France Mobilités</a>.</li>
    <li>Mercatini: <a href="https://www.paris.fr/" target="_blank" rel="noopener">paris.fr</a>, <a href="https://www.parisjetaime.com/" target="_blank" rel="noopener">Office de tourisme</a>, <a href="https://www.notredamedeparis.fr/" target="_blank" rel="noopener">Notre-Dame</a>, <a href="https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246" target="_blank" rel="noopener">mairie del 6° (Saint-Michel, Saint-Germain)</a>, <a href="https://haussmann.galerieslafayette.com/" target="_blank" rel="noopener">Galeries Lafayette</a>.</li>
    <li>Disney: <a href="https://www.disneylandparis.com/" target="_blank" rel="noopener">disneylandparis.com</a>. Volo: Volotea. Sciopero aeroporti: Air Journal 29/11 e AFP 28/11 <span class="bd nu">non ufficiale</span>.</li>
+   <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, presi da Disney Wiki; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
    <li>Meteo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Mappa: <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">Plan IGN</a>, libreria Leaflet.</li>
   </ul>
   <p class="small"><a href="completa.html">📖 La guida di prima, con tutti i dettagli ›</a></p>
@@ -453,6 +469,7 @@ nav.bar a.on i{animation:pop .35s ease}
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:58,d:'9/12',n:['🎃 Tocco Disney con foto vere: Jack in Domenica, Rémy di Ratatouille in Mangiare, la parata di Natale 2026 in Disney, la casa di Up nel Ritorno.','🖤 Disney: la scheda «Malefica e il castello». ⚡ Harry Potter sulla scheda «Per voi due».','📶 Le foto si salvano sul telefono con la guida: si vedono anche senza rete.']},
  {v:57,d:'9/12',n:['✨ Nome e icona nuovi: «Lumière», con la Torre Eiffel e un castello da fiaba nella notte.','🍴 In ogni posto la specialità da ordinare, giudizi di chi c\'è stato nel 2026, filtri «😋 Sfiziosità» e «☕ Colazione».','😋 Da assaggiare a Parigi: crêpe, falafel, croissant, vin chaud e altro. Toccate e vedete dove provarli.','🛍️ Domenica «Per voi due»: 9 negozi aperti lungo il giro (Pokémon, manga, Ghibli, Harry Potter, Super Mario).','🧳 Valigia con le scorte (in Info) e 🗣️ frasi utili in francese da ascoltare.','Mercatini con gli orari ufficiali: Notre-Dame domenica fino alle 21, Saint-Michel 11–22, Saint-Germain 11–21.']},
  {v:56,d:'9/12',n:['Grafica nuova e «Adesso» col conto alla rovescia del treno e la barra della giornata.','🍽️ Mangiare: 168 posti per tipo con voti e prezzi, «⭐ Da non perdere», dolci e cibo di strada, «📍 Dove sono».','Portafoglio coi biglietti, meteo ora per ora con consiglio, 84 bagni pubblici sulla mappa.','Mappa con le strade a piedi vere e «📥 Mappa senza rete» anche coi dati del telefono (circa 20 MB).']},
  {v:55,d:'9/12',n:['Guida rifatta da zero per il viaggio: «Adesso» dice cosa fare in quel momento.','Domenica: valigie all\'appartamento alle 10, poi il giro dei mercatini sulla mappa, con la linea che si disegna e «📍 Dove sono».','Treni ufficiali del 13–17/12, ritorno passo per passo e avviso dello sciopero negli aeroporti.']}
