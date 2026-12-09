@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 09:06 · 01Rwcxc5Bet6
-Allora, su normale flickera, luciferme no, però non flickera, però è bruttissimo. Luci ferme, e su tela c'è lo stesso problema, flickera lo stesso su tela.
-
-## 2026-11-23 11:35 · 01Rwcxc5ahDd
-Riusciamo a portare il kit aggiornato RVC qui? Dimmi cosa me posso fare.
-
 ## 2026-11-23 11:37 · 01Rwcxc5ahDd
 Poi continuo a migliorare l'applicazione con cose utili per me, per informazioni, insomma, valutiamoli insieme alle tue idee, io le approvo o no. Poi controlla se va tutto bene, se ci sono buchi, se ci sono mancanze, se è possibile migliorare alcune parti, se ci siamo dimenticati qualcosa, insomma, se vogliamo aggiungere qualcos'altro di intelligente, di smart, geniale, insomma, dammi delle idee, io vediamo un po' se funzionano o no. Però prima vediamo questa cosa del kit, risolviamola.
 
@@ -132,3 +126,9 @@ non ci sono funzioni piú utili per spostarsi o orientarsi?
 e soprattutto una ricerca dei migliori ristoranti di Parigi non prezzi spropositati da stellato a 200 euro a persona
 divisi per cibo esempio tradizionale francese, sushi, orientale , Carne, Pesce, aperitivo, dolci o golosità le migloori del posto assolutamente da non perdere.
 preso da recensioni siti e forum di utenti ecc ecc che cercano posto non solo blasonati  ma anche nicchie ecc ricerca approfondita accurata con piccola review con voti e dove si trova magari mi manda a maps e the fork o tripadvisor o google ecc ecc ne voglio tanti di ristoranti in ordine di filtri anche aggiungi anche bancarelle o piccoli locali food con sfiziosità da non perdere ecc ecc
+
+## 2026-12-09 09:42 · 01Rwcxc5im9Y
+fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
+
+## 2026-12-09 09:43 · 01Rwcxc5im9Y
+e publica con i migliori posti food e sfiziosità
