@@ -1,5 +1,9 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
+## Stato (Controllo 40 `session_01Rwcxc4XtmmCgmbaRM8Geoh`, 09/12 20:11 ora italiana, chiusa alla soglia; la apre la Controllo 40 con `create_session` (catena 7 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc4Xtmm/claude/parigi-ramo-definitivo.
+- (qui le righe di giudizio della Controllo 40: fatto, provato, dove si verifica)
+
 ## Stato (Controllo 39 `session_01Rwcxc5UXeGWJ1RGGBgvqB7`, 09/12 19:30 ora italiana, chiusa alla soglia; la apre la Controllo 39 con `create_session` (catena 6 di 8))
 - Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc5UXeG/claude/parigi-ramo-definitivo.
 - **⚠️ CAMBIO di Mario dopo l'handoff (9/12 ~19:33):** le foto della v58 gli vanno bene e RESTANO; vuole in più abbellimenti natalizi (bordi delle finestre, fiocchi di neve stile Jack Skellington che cadono, più natalizia e Disney-Pixar) e via i consigli su cosa vedere a Disneyland (c'è la Guida Disneyland). Parole intere e specifica v59 aggiornata in fondo a `docs/lavori-in-corso/C34-guida-smart.md`: vale QUELLA, le righe sotto su «bocciata» e «via le 6 foto» sono superate. DOMANDA 3 (download) serve solo se le decorazioni chiedono immagini vere.
@@ -48,24 +52,21 @@
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 40
-la apre la Controllo 39 con `create_session` (catena 6 di 8). Scritto da Controllo 39 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 41
+la apre la Controllo 40 con `create_session` (catena 7 di 8). Scritto da Controllo 40 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 40 · personaggi piccoli`
+Titolo: `🟩 🗼 Controllo 41 · v59 aspetta sì`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 40 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 41 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 11:35 · [AVVIO] Sei la chat parallela Controllo 39 di Parigi in tasca, linea «Controllo»… → avvio; scorte 36 e 37 unite
-- 2026-12-09 19:22 · No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del gen… → C34 «Specifica v59»; DOMANDA 3 (download bloccato)
-- 2026-12-09 19:22 · Domanda 2, vai su 1, sì. → risposta alla DOMANDA 2: driver «scorta» corretto
-- 2026-12-09 19:23 · E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini ve… → C34 «Specifica v59» (icona)
-- 2026-12-09 19:28 · mandami il link del programma → link dato nella risposta
+- 2026-12-09 19:32 · [AVVIO] Sei la chat parallela Controllo 40 di Parigi in tasca, linea «Controllo»… → 
+- 2026-12-09 19:39 · Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica … → 
 
 Ultimo, intero:
-> mandami il link del programma
+> Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
 
