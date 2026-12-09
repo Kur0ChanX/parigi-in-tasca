@@ -922,7 +922,7 @@ const tipi=[fiocco(21,'#ffffff'),fiocco(16,'#e4efff'),fiocco(12,'#ffffff'),punto
 const N=Math.max(18,Math.min(40,Math.round(W*H/16000))),f=[];
 function nuovo(su){const t=Math.random()<.55?Math.floor(Math.random()*3):3+Math.floor(Math.random()*2),z=t<3?[1,.8,.62][t]:.5;
  return{t,x:Math.random()*W,y:su?-30:Math.random()*H,v:14+z*30+Math.random()*10,a:10+Math.random()*24,p:Math.random()*6.3,w:.4+Math.random()*.7,
-  r:Math.random()*6.3,rv:(Math.random()-.5)*.8,o:t<3?.55+Math.random()*.35:.35+Math.random()*.4}}
+  r:Math.random()*6.3,rv:(Math.random()-.5)*.8,o:t<3?.42+Math.random()*.3:.3+Math.random()*.35}}
 for(let i=0;i<N;i++)f.push(nuovo(false));
 function passo(dt){x.clearRect(0,0,W,H);
  for(const k of f){k.y+=k.v*dt;k.p+=k.w*dt;k.r+=k.rv*dt;if(k.y>H+30)Object.assign(k,nuovo(true));
