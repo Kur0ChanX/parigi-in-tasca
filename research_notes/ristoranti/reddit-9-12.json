@@ -263,7 +263,8 @@
     "https://www.google.com/maps/place?q=place_id:ChIJNZKKCsxx5kcRKI18uxbygPI (rec. mar-ott 2026, non ufficiale)",
     "https://www.tripadvisor.com/Restaurant_Review-g187147-d718650-Reviews-La_Creperie_de_Josselin-Paris_Ile_de_France.html (nov 2026, non ufficiale)",
     "https://www.petitfute.com/v17231-17288-paris-75014/c1165-restaurants/c4-cuisine-francaise/692584-creperie-de-josselin.html (18/05/2026)"
-   ]
+   ],
+   "domenica_incerta": true
   },
   {
    "nome": "L'As du Fallafel",
@@ -372,7 +373,8 @@
    "giudizio": "Kebab di quartiere tra i migliori di Parigi (rec. nov 2025), ma kebab-frites.com dà la domenica CHIUSA: non contarci il 13.",
    "fonti": [
     "http://www.kebab-frites.com/kebab/casse-croute-grec-paris-05.html (rec. 20/11/2025, non ufficiale)"
-   ]
+   ],
+   "domenica_incerta": true
   },
   {
    "nome": "Au P'tit Grec",
@@ -483,7 +485,8 @@
    "fonti": [
     "https://www.google.com/maps/place?q=place_id:ChIJY-1XtRNu5kcR6cJga57p0dg (rec. apr-set 2026, non ufficiale)",
     "https://www.petitfute.com/v17231-17284-paris-75010/c1165-restaurants/c1031-cuisines-du-monde/c1037-cuisine-du-proche-et-moyen-orient/c101-restaurant-turc/639442-urfa-durum.html (05/06/2025)"
-   ]
+   ],
+   "domenica_incerta": true
   },
   {
    "nome": "La Droguerie",
@@ -659,5 +662,6 @@
     "Maison Mulot"
    ]
   }
- ]
+ ],
+ "nota_domenica_incerta": "Fonti in disaccordo sull'apertura di domenica 13 (vedi giudizio): nella guida «❓ Dom 13 incerto» (Controllo 37, 09/12/2026)."
 }
