@@ -159,11 +159,11 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.goto(B + 'dicembre/?ora=2026-12-14T10:00#disney'); await qe.waitForTimeout(900);
   const v59a = await qe.evaluate(() => { const cv = document.getElementById('neve'); const k = document.querySelector('#disney .card'); const b = getComputedStyle(k, '::before'), a = getComputedStyle(k, '::after');
     const r = document.querySelector('.card.rc'), rb = r ? getComputedStyle(r, '::before').content : 'none'; const t = document.getElementById('disney').textContent;
-    return { cv: !!cv && cv.width > 0 && getComputedStyle(cv).pointerEvents === 'none' && +getComputedStyle(cv).zIndex < 900, img: cv ? cv.toDataURL() : '', neve: /svg/.test(b.backgroundImage) && b.top === '-7px', luci: /svg/.test(a.backgroundImage), rc: rb === 'none' || rb === 'normal',
+    return { cv: !!cv && cv.width > 0 && getComputedStyle(cv).pointerEvents === 'none' && +getComputedStyle(cv).zIndex < 0, img: cv ? cv.toDataURL() : '', neve: /svg/.test(b.backgroundImage) && b.top === '-1px' && b.left === '-1px' && b.borderTopLeftRadius === getComputedStyle(k).borderTopLeftRadius, luci: /svg/.test(a.backgroundImage), rc: rb === 'none' || rb === 'normal',
       dis: !/Spettacoli della sera|Galerie/.test(t) && /Mercoledì non fate tardi/.test(t) && !!document.querySelector('#disney .malf img') }; });
   await qe.waitForTimeout(500);
   const v59b = await qe.evaluate(() => document.getElementById('neve').toDataURL());
-  ok('v59: neve sopra le schede e lucine sotto (non sui ristoranti), fiocchi che cadono sotto testata e barra senza bloccare i tocchi, Disney senza spettacoli né castello', v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b); if (!(v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b)) console.log({ ...v59a, img: v59a.img.length, cambia: v59a.img !== v59b });
+  ok('v59: neve attaccata al bordo delle schede e lucine sotto (non sui ristoranti), fiocchi che cadono dietro le schede senza bloccare i tocchi, Disney senza spettacoli né castello', v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b); if (!(v59a.cv && v59a.neve && v59a.luci && v59a.rc && v59a.dis && v59a.img !== v59b)) console.log({ ...v59a, img: v59a.img.length, cambia: v59a.img !== v59b });
   await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);
