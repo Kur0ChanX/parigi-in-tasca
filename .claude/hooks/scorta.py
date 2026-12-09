@@ -66,7 +66,8 @@ ARCHIVIO = "archivio/messaggi-mario"
 TESTA_ARCHIVIO = ("# Archivio dei messaggi di Mario · {mese} (tutte le chat, ora italiana)\n\n"
                   "Scritto da `.claude/hooks/scorta.py` (C469), senza tetto: non si legge all'avvio, si cerca con "
                   "`git grep`. Non si modifica a mano.\n")
-DRIVER = {"registro": "python3 -I .claude/hooks/scorta.py unisci-registro %O %A %B",
+DRIVER = {"scorta": "python3 -I .claude/hooks/scorta.py unisci-ultimo %O %A %B",  # ERRORI 09/12 (prima cp %B %A)
+          "registro": "python3 -I .claude/hooks/scorta.py unisci-registro %O %A %B",
           "archivio": "python3 -I .claude/hooks/scorta.py unisci-archivio %O %A %B",
           "impostazioni": "python3 -I tools/unisci-json.py %O %A %B"}  # E325: settings.json sempre valido
 
@@ -79,7 +80,7 @@ def file_archivio(quando):
 def configura_driver():
     # C469 B6 e fase 1: i driver vanno detti a ogni contenitore (git config locale), anche a quelli avviati prima
     for nome, comando in DRIVER.items():
-        if not git("config", "--get", f"merge.{nome}.driver"):
+        if git("config", "--get", f"merge.{nome}.driver") in ("", "cp %B %A"):  # ERRORI 09/12: anche il «cp» vecchio
             run("config", f"merge.{nome}.driver", comando)
 
 
@@ -489,6 +490,30 @@ def unisci_registri(*testi):
     in ordine di ora, le ultime REGISTRO_MAX. È il driver «registro» di .gitattributes: prima vinceva la scorta intera
     (cp %B %A) e i messaggi entrati intanto nel ramo da un'altra chat sparivano (09/11 19:11 e 19:16, rimessi a mano)."""
     return scrivi_voci(unisci_voci(*testi))
+
+
+def data_in_testa(percorso):
+    """ERRORI 09/12 (Controllo 39): la data della prima riga di ULTIMO-MESSAGGIO*/ULTIMA-RISPOSTA* («… (09/12/2026 11:04
+    ora italiana)») come (aaaa, mm, gg, hh, mm) confrontabile; None se manca o non si legge."""
+    try:
+        with open(percorso, encoding="utf-8") as f:
+            riga = f.readline()
+    except OSError:
+        return None
+    m = re.search(r"\((\d{2})/(\d{2})/(\d{4}) (\d{2}):(\d{2})", riga)
+    return (m.group(3), m.group(2), m.group(1), m.group(4), m.group(5)) if m else None
+
+
+def driver_piu_nuovo(base, nostro, loro):
+    """Driver «scorta» di .gitattributes (ERRORI 09/12, Mario 9/12 19:2x DOMANDA 2 = 1): prima era «cp %B %A» (vince sempre
+    la scorta) e unendo la scorta di una sessione PIÙ VECCHIA della catena, dopo una più nuova, ultimo messaggio e ultima
+    risposta tornavano indietro. Ora vince il file con la data più nuova nella prima riga; a pari data o data che non si
+    legge, la scorta (come prima). Uscita 0: niente conflitti."""
+    d_nostro, d_loro = data_in_testa(nostro), data_in_testa(loro)
+    if d_nostro and d_loro and d_nostro > d_loro:
+        return 0  # il nostro è più nuovo: resta
+    shutil.copyfile(loro, nostro)
+    return 0
 
 
 def driver_registro(base, nostro, loro, archivio=False):
@@ -952,6 +977,8 @@ def main():
 if __name__ == "__main__":  # C352: avvio-check.py importa lavoro_della_scorta, senza far partire la scorta
     if sys.argv[1:2] == ["unisci-registro"] and len(sys.argv) == 5:  # C469 B6: driver di git, l'uscita conta
         sys.exit(driver_registro(*sys.argv[2:5]))
+    if sys.argv[1:2] == ["unisci-ultimo"] and len(sys.argv) == 5:  # ERRORI 09/12: driver «scorta», vince il più nuovo
+        sys.exit(driver_piu_nuovo(*sys.argv[2:5]))
     if sys.argv[1:2] == ["unisci-archivio"] and len(sys.argv) == 5:  # C469 fase 1: driver «archivio», senza tetto
         sys.exit(driver_registro(*sys.argv[2:5], archivio=True))
     try:
