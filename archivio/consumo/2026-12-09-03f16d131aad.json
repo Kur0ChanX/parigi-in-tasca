@@ -1,0 +1,42 @@
+{
+"account": "cba507",
+"sessione": "03f16d131aad",
+"giorno": "2026-12-09",
+"turni": 1,
+"peso": 1206985,
+"uscita": 37513,
+"contesto_max": 171018,
+"anomalie": [
+"7 uscite di strumento enormi (56 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"37k token scritti in un turno"
+],
+"remota": "01Rwcxc5de5S",
+"aiutanti": 0,
+"strumenti": 73,
+"motori": {
+"opus": 1206985
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+130,
+8663703,
+122336,
+0,
+37513
+]
+},
+"costo": 3.4622,
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 11 · 📸 Foto o video di": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"23:43 · Domanda a Mario poco chiara («❓ **DOMANDE** **DOMANDA 1** 🛑 Quale icona vuoi per «Lumière»», C233, E145): mancano le scelte numerate «1 · … · 2 · …». NON riscrivere la domanda intera: Mario l'ha già l"
+],
+"Stop 11 · 📸 Foto o video di": [
+"23:43 · 📸 Foto o video di questa sessione in archivio/, non mandati a Mario e senza riga in «## 0. Aspetta Mario» (C516, E498): archivio/2026-12-09-icona-lumiere/strumenti/ (1 file). Per Mario → mandali ORA c"
+]
+}
+}
