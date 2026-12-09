@@ -40,8 +40,10 @@
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-(10/12 ~00:48) un'immagine: il Genio col cilindro e il bastone, sfondo trasparente → icona di Info (foto 7). Prima, a parole:
-> Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, eccetera, e abbellimenti vari.
+(10/12, dopo l'handoff, alla Controllo 43)
+> Mettile intere le icone dei personaggi, ad esempio Remy, non tagliargli il cucchiaino, il genio intero. La domenica secondo me possiamo mettere qualcosa a tema Nightmare Before Christmas, lui è vestito da Babbo Natale, e adesso non mi piace molto quello.
+
+→ icone intere (niente ritagli in `icone.py`: personaggio tutto, cucchiaio di Rémy e Genio interi); Domenica: Jack Skellington vestito da Babbo Natale (Sandy Claws) al posto di Marie. Prima la foto a Mario.
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Medio** (`medium`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
