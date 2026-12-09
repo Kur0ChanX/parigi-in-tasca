@@ -6,7 +6,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 35 | session_01Rwcxc5PJdHZ7UEmAGRrAkq | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 36 | session_01Rwcxc5im9YEjNBJDej9A8U | — |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
@@ -32,7 +32,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 50 | Controllo 29 | v48 da `versione-v48` (commit 76550db), unita 23/11 | — | 23/11 |
 | PR 51 | Controllo 29 | v49 da `versione-v49` (commit c2dd9ee), unita 23/11 | — | 23/11 |
 | C33 | Controllo 35 (da Controllo 34) | Guida di dicembre pronta per il viaggio: domenica con valigie al n. 23 alle 10, scheda «Adesso», mappa «dove siamo», pulizia | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C33-guida-viaggio.md` | 9/12 |
-| C34 | Controllo 35 | Guida di dicembre più smart e moderna (dopo la v55): prima le domande a Mario | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
+| C34 | Controllo 36 (da Controllo 35) | Guida di dicembre più smart e moderna: v56 pronta, aspetta l’ok di Mario, poi online; intanto preparo a parte le strade a piedi vere | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
 | PR 52 | Controllo 31 | v50 da `versione-v50` (commit 561718c), unita 27/11 | — | 27/11 |
 | PR 53 | Controllo 31 | v51 da `versione-v51` (commit 9ffe0ab), unita 28/11 | — | 28/11 |
 | PR 54 | Controllo 32 | v52 da `versione-v52`, unita 28/11 | — | 28/11 |
