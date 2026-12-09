@@ -9,6 +9,7 @@
 ⏳ Dopo: v58 · 🟩 Controllo 38 · foto Disney vere
 
 ## 0. Aspetta Mario
+- 09/12 · 🟩 Controllo 38 · guarda le 3 foto della v58 (`archivio/2026-12-09-v58-foto/`: Jack, Rémy, parata di Natale, Up, Malefica, Harry Potter) e poi sul telefono /dicembre/ col numerino «v58»: le foto ti piacciono? Malefica va bene quella del film o la vuoi del cartone? (C34)
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
 - 09/12 · 🟨 Controllo 34 · scrivi ai gestori su Booking «arriviamo domenica verso le 10:00–10:30 per le valigie» e dimmi l'ora esatta che confermano (C33)
