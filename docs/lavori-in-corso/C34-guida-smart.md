@@ -95,3 +95,16 @@ Scelte (Controllo 37): via «per lui/per lei» dai negozi; icona nuova disegnata
 - Foto Disney vere da internet (autorizzate da Mario; la pagina ha già `noindex`): Nightmare Before Christmas (Jack, gusto suo), Malefica (lei), Up (la casa coi palloncini), Harry Potter, Pixar. Piccole e curate, SENZA rovinare la grafica (Mario: «bellissima, molto moderna»): es. una striscia o una testata per schermata (Domenica, Disney, Valigia, Mangiare), mai disegni vettoriali fatti da noi.
 - Immagini salvate nel repo (vanno anche senza rete), leggere (WebP, ≤60 KB l'una), fonte e data in `research_notes/` e nelle Fonti della pagina.
 - Prove: `prova-web-app.js`, `prova-scritte.js`, `controlla-colori.py`, foto a Mario con la scritta in alto; poi v58 pubblicata (Mario: «pubblica direttamente»). Ultima versione nuova sabato 12 entro le 18.
+
+## Parole di Mario (9/12 19:22, Controllo 39) — risposta alla DOMANDA 1 della v58
+> No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
+
+> Domanda 2, vai su 1, sì. (= ok a correggere in `.claude/` il driver «scorta», ERRORI 09/12)
+
+> E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
+
+## Specifica v59 (Controllo 39)
+- Via le 6 foto grandi della v58 (copertine 16:10 di Domenica, Mangiare, Disney, Ritorno; scheda Malefica; Harry Potter in «Per voi due»): le copertine tornano come prima della v58.
+- Al loro posto personaggi PICCOLI e SCONTORNATI (immagini vere, sfondo trasparente), di contorno: affacciati al bordo dei titoli o delle schede, senza coprire testo. Malefica del CARTONE («La bella addormentata»), non del film. Gusti: Jack (Nightmare Before Christmas), Malefica, Up, Rémy, Topolino, Harry Potter.
+- Icona dell'app in stile Disney da immagini vere (niente disegni nostri), nome «Lumière» resta.
+- WebP con trasparenza, leggeri, nel service worker con nomi NUOVI; fonti in `research_notes/foto/` e nelle Fonti della pagina; foto a Mario prima di dire «fatto».
