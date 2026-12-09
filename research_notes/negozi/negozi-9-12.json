@@ -1,0 +1,457 @@
+[
+ {
+  "nome": "Le Coin des Barons · Espace Pokémon",
+  "interesse": "videogiochi",
+  "perche": "L'unico spazio Pokémon ufficiale di Francia (con The Pokémon Company): 80 m² a tema, peluche, figure, carte anche giapponesi. Non è un Pokémon Center.",
+  "da_vedere": "Angolo Pokémon arredato, carte giapponesi, peluche e figure.",
+  "tempo": "15–25 min",
+  "indirizzo": "48 bis rue de Rivoli, 75004 Paris",
+  "lat": 48.856949,
+  "lon": 2.354484,
+  "zona": "Hôtel de Ville",
+  "vicino_a": "Hôtel de Ville",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: tutti i giorni 10–21 (vista 09/12/2026). Google (dati 05/11/2026): domenica 10–20 (e giovedì chiuso): le due fonti non coincidono sull'ora di chiusura.",
+  "fermata": "Hôtel de Ville (M1, M11)",
+  "sito": "https://lecoindesbarons.com/espace-pokemon-paris",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le%20Coin%20des%20Barons%2C%2048%20bis%20rue%20de%20Rivoli%2C%2075004%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.7,
+    "recensioni": 1186,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJN8f4CABv5kcRLFUCI1rM80g"
+   }
+  ],
+  "fonti": [
+   "https://lecoindesbarons.com/espace-pokemon-paris (09/12/2026)",
+   "https://pokemael.com/en/blogs/infos/boutique-pokemon-paris-2026 (16/10/2026, non ufficiale: nessun Pokémon Center a Parigi)"
+  ],
+  "nota": "Un cliente straniero (08/2026) lamenta personale scortese. Pokémon Center vero a Parigi non esiste."
+ },
+ {
+  "nome": "Book-Off Châtelet",
+  "interesse": "manga-anime",
+  "perche": "Catena giapponese dell'usato: manga a pochi euro, CD e DVD, libri anche in giapponese. Su Google è segnato anche come negozio di videogiochi.",
+  "da_vedere": "Scaffali di manga usati a prezzi bassi, CD e DVD anime.",
+  "tempo": "20–30 min",
+  "indirizzo": "9 rue Saint-Martin, 75004 Paris",
+  "lat": 48.8588347,
+  "lon": 2.3498779,
+  "zona": "Châtelet",
+  "vicino_a": "Châtelet–Les Halles / Hôtel de Ville",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: «dimanches 6, 13 et 20 décembre: ouverture exceptionnelle de 12h00 à 19h30» (vista 09/12/2026).",
+  "fermata": "Châtelet (M1, M4, M7, M11, M14)",
+  "sito": "https://lingonbook.fr/pages/book-off-chatelet",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Book%20Off%2C%209%20rue%20Saint-Martin%2C%2075004%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.4,
+    "recensioni": 1228,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJJRtkiWtv5kcRZTjNpT2DAIE"
+   }
+  ],
+  "fonti": [
+   "https://lingonbook.fr/pages/book-off-chatelet (09/12/2026)"
+  ],
+  "nota": "Manga quasi tutti in francese. Apre alle 12: meglio al ritorno o dopo pranzo, non alle 11:15."
+ },
+ {
+  "nome": "Maison Ghibli · pop-up di Natale",
+  "interesse": "manga-anime",
+  "perche": "Negozio ufficiale dello Studio Ghibli (Totoro, Chihiro, Kiki): oltre mille oggetti importati dal Giappone, solo fino al 3/1/2027.",
+  "da_vedere": "Peluche Totoro, carillon «Jiji al telefono» (novità), artbook.",
+  "tempo": "15–30 min (+ possibile coda 10–15 min)",
+  "indirizzo": "15 rue des Halles, 75001 Paris",
+  "lat": 48.8600526,
+  "lon": 2.3462827,
+  "zona": "Châtelet",
+  "vicino_a": "Châtelet–Les Halles",
+  "aperto_dom13": true,
+  "orari_dom13": "Domenica 14–19: Google (dati 05/11/2026) e Paris Friendly (non ufficiale). Sito ufficiale non controllato. Un'altra fonte (Pariszigzag) dice dom 11–20.",
+  "fermata": "Châtelet (M1, M4, M7, M11, M14)",
+  "sito": "https://maison-ghibli.com/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Maison%20Ghibli%2C%2015%20rue%20des%20Halles%2C%2075001%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 3.9,
+    "recensioni": 398,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJr2a4vsZx5kcRzcrC3uKKgrI"
+   }
+  ],
+  "fonti": [
+   "https://www.paris-friendly.fr/Maison-Ghibli-Pop-up-Store.html (09/12/2026, non ufficiale)",
+   "https://www.lejapon.paris/actualite/marche-noel-japonais (01/12/2026, non ufficiale)"
+  ],
+  "nota": "Apre alle 14: alle 11:15 è ancora chiuso. Recensioni: prezzi alti, negozio piccolo. Corner Ghibli anche alle Galeries Lafayette Haussmann, 5° piano (non ufficiale)."
+ },
+ {
+  "nome": "Musée en Herbe · mostra «Admirez-les tous!» (Pokémon 30 anni)",
+  "interesse": "videogiochi",
+  "perche": "Mostra per i 30 anni di Pokémon: prime carte giapponesi e francesi, disegni dell'anime, Game Boy giganti per rigiocare i primi giochi.",
+  "da_vedere": "Game Boy giganti, carte vintage, Pokémon e folklore giapponese (yōkai).",
+  "tempo": "45–60 min (stima del museo)",
+  "indirizzo": "23 rue de l'Arbre-Sec, 75001 Paris",
+  "lat": 48.8601518,
+  "lon": 2.3421137,
+  "zona": "Louvre / Pont-Neuf",
+  "vicino_a": "Louvre (5 min dal Pont des Arts)",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: tutti i giorni 10–19 (chiuso 25/12) (vista 09/12/2026). Biglietto 8 €, ridotto 7 €; paris.fr: solo su prenotazione.",
+  "fermata": "Louvre–Rivoli (M1) o Pont Neuf (M7)",
+  "sito": "https://www.musee-en-herbe.com/admirez-les-tous-une-exposition-hommage-aux-pokemon-lo4435.html",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20en%20Herbe%2C%2023%20rue%20de%20l%27Arbre-Sec%2C%2075001%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.2,
+    "recensioni": 2206,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJk0-PIiNu5kcR9sZe1b0mK0o"
+   }
+  ],
+  "fonti": [
+   "https://www.musee-en-herbe.com/admirez-les-tous-une-exposition-hommage-aux-pokemon-lo4435.html (09/12/2026)",
+   "https://www.paris.fr/evenements/admirez-les-tous-une-exposition-hommage-a-pokemon-109297 (09/12/2026)"
+  ],
+  "nota": "Pensata anche per bambini: piccola (3 sale). Fine mostra: il sito ufficiale dice 18/04/2027, paris.fr 31/12/2026: il 13/12 è aperta in entrambi i casi."
+ },
+ {
+  "nome": "Hayaku Shop",
+  "interesse": "manga-anime",
+  "perche": "Libreria manga storica del Quartiere Latino: scaffali fino al soffitto, edizioni da collezione, artbook, figure e cibo giapponese.",
+  "da_vedere": "Edizioni collector, figure, snack giapponesi.",
+  "tempo": "15–25 min",
+  "indirizzo": "4 rue Dante, 75005 Paris",
+  "lat": 48.8514452,
+  "lon": 2.3467428,
+  "zona": "Quartiere Latino (rue Dante)",
+  "vicino_a": "Place Saint-Michel / Notre-Dame",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: domenica 13–18 (vista 09/12/2026). Google (dati 05/11/2026): domenica 13–18:30.",
+  "fermata": "Maubert–Mutualité (M10) o Saint-Michel (M4, RER B/C)",
+  "sito": "https://www.hayakushop.com/boutique/index.php?controller=cms&id_cms=7",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Hayaku%20Shop%2C%204%20rue%20Dante%2C%2075005%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.7,
+    "recensioni": 819,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJX3P4shFu5kcRyz72Ln0sJRA"
+   }
+  ],
+  "fonti": [
+   "https://www.hayakushop.com/boutique/index.php?controller=cms&id_cms=7 (09/12/2026)"
+  ],
+  "nota": "Manga solo in francese. Apre alle 13: va bene al passaggio Notre-Dame → Saint-Michel verso le 13."
+ },
+ {
+  "nome": "Album Comics (Momie)",
+  "interesse": "manga-anime",
+  "perche": "Grande negozio di fumetti, manga e figure da collezione; secondo i clienti anche angolo Harry Potter (bacchette, cioccorane, bevande a tema).",
+  "da_vedere": "Figure anime e film, comics in inglese, oggetti Harry Potter.",
+  "tempo": "20–30 min",
+  "indirizzo": "67 boulevard Saint-Germain, 75005 Paris",
+  "lat": 48.8506447,
+  "lon": 2.345638,
+  "zona": "Quartiere Latino",
+  "vicino_a": "Place Saint-Michel",
+  "aperto_dom13": true,
+  "orari_dom13": "Domenica 11–19: pagina ufficiale Momie (quoide9.momie.fr) e Google (dati 05/11/2026) (vista 09/12/2026).",
+  "fermata": "Maubert–Mutualité (M10) o Cluny–La Sorbonne (M10)",
+  "sito": "https://quoide9.momie.fr/nos-librairies/momie-paris-saint-germain/momie-comics-paris/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Album%20Comics%2C%2067%20boulevard%20Saint-Germain%2C%2075005%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.6,
+    "recensioni": 4661,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJxy57Nudx5kcRcfSt_e_iADU"
+   }
+  ],
+  "fonti": [
+   "https://quoide9.momie.fr/nos-librairies/momie-paris-saint-germain/momie-comics-paris/ (09/12/2026)"
+  ],
+  "nota": "Stesso gruppo: Momie Mangas, 38 rue Saint-Jacques (dom 13–19, pagina ufficiale Momie; Google 4,7 su 200) e Momie BD, 8 rue Dante (dom 13–19, Google). L'angolo Harry Potter viene da una recensione, non dal sito."
+ },
+ {
+  "nome": "Aaapoum Bapoum (rue Serpente)",
+  "interesse": "manga-anime",
+  "perche": "Manga e fumetti usati, anche serie fuori catalogo anni '90–2000: «sembra una libreria giapponese», dicono i clienti. Prezzi bassi.",
+  "da_vedere": "Pile di manga usati e rari, cassette a terra.",
+  "tempo": "15–30 min",
+  "indirizzo": "14 rue Serpente, 75006 Paris",
+  "lat": 48.8520709,
+  "lon": 2.342935,
+  "zona": "Saint-Michel / Odéon",
+  "vicino_a": "Place Saint-Michel → Saint-Germain-des-Prés",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: domenica 14–21 (vista 09/12/2026). Google (dati 02/11/2026): domenica 14–20.",
+  "fermata": "Saint-Michel (M4) o Odéon (M4, M10)",
+  "sito": "https://www.aaapoumbapoum.com/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Aaapoum%20Bapoum%2C%2014%20rue%20Serpente%2C%2075006%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.6,
+    "recensioni": 891,
+    "visto": "02/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJUf4tEt5x5kcRBIBm4m3fCU8"
+   }
+  ],
+  "fonti": [
+   "https://www.aaapoumbapoum.com/ (09/12/2026)"
+  ],
+  "nota": "Apre alle 14: comodo dopo il pranzo a Saint-Germain. Il negozio di rue Dante è chiuso la domenica (biblioscan.ai, non ufficiale)."
+ },
+ {
+  "nome": "Super Mario × Galeries Lafayette Champs-Élysées",
+  "interesse": "videogiochi",
+  "perche": "Pop-up Nintendo di Natale: tunnel del Regno dei Funghi, grande albero, foto con Mario e Zelda, postazioni Switch 2, oggetti esclusivi.",
+  "da_vedere": "Tunnel d'ingresso, photocall Zelda, magliette e calzini esclusivi, dolci Mario di Bo&Mie.",
+  "tempo": "20–30 min",
+  "indirizzo": "60 avenue des Champs-Élysées, 75008 Paris",
+  "lat": 48.8711,
+  "lon": 2.3058,
+  "zona": "Champs-Élysées",
+  "vicino_a": "Champs-Élysées (circa 1,3 km da Concorde)",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale Galeries Lafayette: «Ouvert du lundi au dimanche de 10h à 21h»; pop-up dal 13/11/2026 al 04/01/2027 (vista 09/12/2026).",
+  "fermata": "Franklin D. Roosevelt (M1, M9)",
+  "sito": "https://www.galerieslafayette.com/h/nintendo-galeries-lafayette-champs-elysees",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Galeries%20Lafayette%20Champs-%C3%89lys%C3%A9es%2C%2060%20avenue%20des%20Champs-%C3%89lys%C3%A9es%2C%2075008%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.galerieslafayette.com/m/magasin-champs-elysees/welcome (09/12/2026)",
+   "https://www.lejapon.paris/exposition/super-mario (30/10/2026, non ufficiale)"
+  ],
+  "nota": "Coordinate approssimate (non da Google). Prezzi alti: t-shirt esclusive 49 €, peluche 19,99 €. Chiude alle 21: compatibile con la sera agli Champs-Élysées."
+ },
+ {
+  "nome": "Grand Palais de Glace · tema Harry Potter",
+  "interesse": "harry-potter",
+  "perche": "Pattinaggio sotto la volta del Grand Palais (2.700 m², luna di 16 m), quest'anno con la nuova serie HBO «Harry Potter».",
+  "da_vedere": "La navata illuminata e le animazioni Harry Potter (dettagli non ancora pubblicati).",
+  "tempo": "2–3 h (fascia di pattinaggio) o solo da fuori",
+  "indirizzo": "3 avenue du Général Eisenhower, 75008 Paris",
+  "lat": 48.8661,
+  "lon": 2.3125,
+  "zona": "Champs-Élysées / Grand Palais",
+  "vicino_a": "Champs-Élysées (lato Concorde)",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: dal 12/12/2026 al 06/01/2027, fasce 10–13, 14–19, 20–02. Adulti 27 € mattina, 32 € pomeriggio, 39 € sera; solo online (vista 09/12/2026).",
+  "fermata": "Champs-Élysées–Clemenceau (M1, M13)",
+  "sito": "https://www.legrandpalaisdeglace.fr/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Grand%20Palais%2C%203%20avenue%20du%20G%C3%A9n%C3%A9ral%20Eisenhower%2C%2075008%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.legrandpalaisdeglace.fr/ (09/12/2026)",
+   "https://www.paris-friendly.fr/grand-palais-de-glace-2026-patinoire-paris.html (09/12/2026, non ufficiale)"
+  ],
+  "nota": "Coordinate approssimate. Costoso e lungo: non entra nel giro senza toglierne un pezzo. Recensioni degli anni passati: code fino a 2 h. Il contenuto Harry Potter preciso non è annunciato."
+ },
+ {
+  "nome": "La Boutique aux 2 Balais",
+  "interesse": "harry-potter",
+  "perche": "L'unico negozio tutto Harry Potter di Parigi: oltre 3.500 prodotti ufficiali Warner Bros, bacchette, repliche Noble Collection, libri MinaLima.",
+  "da_vedere": "Bacchette, repliche, libri illustrati MinaLima, burrobirra.",
+  "tempo": "30–45 min + 2×10 min di metro",
+  "indirizzo": "61 boulevard des Batignolles, 75008 Paris",
+  "lat": 48.882,
+  "lon": 2.317,
+  "zona": "Batignolles / Villiers",
+  "vicino_a": "Opéra (metro 3 diretta fino a Villiers)",
+  "aperto_dom13": true,
+  "orari_dom13": "Sito ufficiale: apertura eccezionale domenica 13 dicembre 11–18 (vista 09/12/2026). Di solito chiuso la domenica.",
+  "fermata": "Villiers (M2, M3)",
+  "sito": "https://laboutiqueaux2balais.com/pages/boutique-harry-potter-paris",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La%20Boutique%20aux%202%20Balais%2C%2061%20boulevard%20des%20Batignolles%2C%2075008%20Paris",
+  "voti": [
+   {
+    "fonte": "Google (dato riportato dal sito ufficiale)",
+    "valore": 4.6,
+    "recensioni": 475,
+    "visto": "09/12/2026",
+    "url": "https://laboutiqueaux2balais.com/pages/boutique-harry-potter-paris"
+   }
+  ],
+  "fonti": [
+   "https://laboutiqueaux2balais.com/pages/boutique-harry-potter-paris (09/12/2026)"
+  ],
+  "nota": "Coordinate approssimate. Fuori giro: dall'Opéra metro 3 fino a Villiers. Chiude alle 18: andarci al posto di una parte del tempo Opéra. Il negozio di Bercy Village ha chiuso."
+ },
+ {
+  "nome": "Galeries Lafayette Haussmann · 5° piano giochi e corner Ghibli",
+  "interesse": "altro",
+  "perche": "Il grande magasin col grande albero sotto la cupola; al 5° piano bambini e giocattoli c'è un corner Maison Ghibli.",
+  "da_vedere": "Albero di Natale sotto la cupola, vetrine animate di Castelbajac, 5° piano giochi.",
+  "tempo": "30–45 min",
+  "indirizzo": "40 boulevard Haussmann, 75009 Paris",
+  "lat": 48.8738,
+  "lon": 2.332,
+  "zona": "Opéra / Haussmann",
+  "vicino_a": "Galeries Lafayette e Printemps, Opéra",
+  "aperto_dom13": null,
+  "orari_dom13": "Domenica 11–20 secondo evous.fr (23/11/2026, non ufficiale) e lejapon.paris (corner Ghibli, non ufficiale). Sito ufficiale non controllato.",
+  "fermata": "Chaussée d'Antin–La Fayette (M7, M9)",
+  "sito": "https://haussmann.galerieslafayette.com/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Galeries%20Lafayette%20Haussmann%2C%2040%20boulevard%20Haussmann%2C%2075009%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://paris.evous.fr/fetes/noel/magasins-ouverts-dimanches-decembre-avant-noel (23/11/2026, non ufficiale)",
+   "https://www.lejapon.paris/actualite/marche-noel-japonais (01/12/2026, non ufficiale)"
+  ],
+  "nota": "Coordinate approssimate. Printemps Haussmann (64 bd Haussmann): giocattoli al -1 del Printemps Homme, domenica 11–20 secondo evous.fr (non ufficiale)."
+ },
+ {
+  "nome": "Disney Village · World of Disney e Disney Wonders",
+  "interesse": "disney-pixar",
+  "perche": "World of Disney è il negozio Disney più grande d'Europa; Disney Wonders (nuovo, settembre 2026) unisce Disney, Pixar, Marvel e Star Wars.",
+  "da_vedere": "Zone Pixar (Buzz Lightyear), lampadari con 40 disegni Disney-Pixar.",
+  "tempo": "30–60 min",
+  "indirizzo": "Disney Village, 77700 Chessy",
+  "lat": 48.8697,
+  "lon": 2.779,
+  "zona": "Disneyland Paris (Marne-la-Vallée)",
+  "vicino_a": "Val d'Europe (lun–mer 14–16/12)",
+  "aperto_dom13": null,
+  "orari_dom13": "Domenica 13 non serve (sono a Parigi). Orari 14–16/12/2026: NON trovati sul sito ufficiale (pagina bloccata). Siti non ufficiali: Disney Village 8–24, World of Disney fino alle 23 circa.",
+  "fermata": "Marne-la-Vallée–Chessy (RER A)",
+  "sito": "https://www.disneylandparis.com/fr-fr/boutiques/disney-village/world-of-disney/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=World%20of%20Disney%2C%20Disney%20Village%2C%20Chessy",
+  "voti": [],
+  "fonti": [
+   "https://www.sortiraparis.com/en/what-to-do-in-paris/shopping-fashion/articles/351990-disney-wonders-explore-the-worlds-of-the-new-disney-village-shop (12/09/2026, non ufficiale)",
+   "https://magic-tips.app/fr/disneyland-paris/disney-village/boutiques/world-of-disney (non ufficiale)"
+  ],
+  "nota": "Coordinate approssimate. Controllare gli orari nell'app ufficiale la sera prima. Lavori di rinnovo al Disney Village (2024–2026) anche sulla facciata del World of Disney."
+ },
+ {
+  "nome": "Hard Rock Cafe Paris (CHIUSO per sempre)",
+  "interesse": "rock-chitarre",
+  "perche": "Era il locale rock con chitarre e cimeli delle star: ha chiuso per sempre il 18/11/2024. Era l'ultimo Hard Rock Cafe in Francia.",
+  "da_vedere": "Niente: non andarci.",
+  "tempo": "0",
+  "indirizzo": "14 boulevard Montmartre, 75009 Paris",
+  "lat": 48.8718,
+  "lon": 2.3427,
+  "zona": "Grands Boulevards",
+  "vicino_a": "Opéra",
+  "aperto_dom13": false,
+  "orari_dom13": "Chiuso definitivamente dal 18/11/2024 (ICI/France Bleu 18/11/2024, Sortiraparis).",
+  "fermata": "Grands Boulevards (M8, M9)",
+  "sito": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=14%20boulevard%20Montmartre%2C%2075009%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.ici.fr/infos/economie-social/le-hard-rock-cafe-de-paris-ferme-ses-portes-apres-33-ans-d-existence-8821105 (18/11/2024)",
+   "https://www.sortiraparis.com/lieux/3684-hard-rock-cafe (09/12/2026)"
+  ],
+  "nota": "Coordinate approssimate. Alcuni siti mostrano ancora orari vecchi: sono sbagliati."
+ },
+ {
+  "nome": "Negozi di chitarre di rue de Douai (Centrale Guitars, Woodstore, Metal Guitar…)",
+  "interesse": "rock-chitarre",
+  "perche": "La via delle chitarre di Pigalle: una decina di negozi (vintage Fender e Gibson, metal, mancini). La domenica sono tutti chiusi.",
+  "da_vedere": "Solo vetrine da fuori, la domenica.",
+  "tempo": "10–15 min (solo vetrine)",
+  "indirizzo": "8–16 rue de Douai, 75009 Paris",
+  "lat": 48.881654,
+  "lon": 2.3351858,
+  "zona": "Pigalle",
+  "vicino_a": "Opéra (metro, fuori giro)",
+  "aperto_dom13": false,
+  "orari_dom13": "Centrale Guitars (sito ufficiale): «Dim. Fermé»; Woodstore (sito ufficiale): mar–sab; Custom Shop, Le Gaucher, Metal Guitar (Google 05/11/2026): domenica chiuso (vista 09/12/2026).",
+  "fermata": "Pigalle (M2, M12) o Blanche (M2)",
+  "sito": "https://centraleguitars.com/magasins",
+  "maps": "https://www.google.com/maps/search/?api=1&query=rue%20de%20Douai%2C%2075009%20Paris",
+  "voti": [
+   {
+    "fonte": "Google Maps",
+    "valore": 4.8,
+    "recensioni": 335,
+    "visto": "05/11/2026",
+    "url": "https://www.google.com/maps/place?q=place_id:ChIJyQpYAEZu5kcR7EfXiHQ1Ni4"
+   }
+  ],
+  "fonti": [
+   "https://centraleguitars.com/magasins (09/12/2026)",
+   "https://www.woodstore.fr/ (09/12/2026)"
+  ],
+  "nota": "Voto = Metal Guitar by Star's Music (7 rue de Douai). Coordinate = Custom Shop, 14 rue de Douai (Google). Anche lunedì chiusi."
+ },
+ {
+  "nome": "Disney Store Champs-Élysées (CHIUSO per sempre)",
+  "interesse": "disney-pixar",
+  "perche": "L'ultimo Disney Store di Francia ha chiuso nel 2023: in città non c'è più un negozio Disney ufficiale. Per Disney e Pixar: Disney Village.",
+  "da_vedere": "Niente: non andarci.",
+  "tempo": "0",
+  "indirizzo": "44 avenue des Champs-Élysées, 75008 Paris",
+  "lat": 48.871,
+  "lon": 2.307,
+  "zona": "Champs-Élysées",
+  "vicino_a": "Champs-Élysées",
+  "aperto_dom13": false,
+  "orari_dom13": "Chiuso definitivamente nel 2023 (Sortiraparis; Getty Images: 02/06/2023).",
+  "fermata": "Franklin D. Roosevelt (M1, M9)",
+  "sito": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=44%20avenue%20des%20Champs-%C3%89lys%C3%A9es%2C%2075008%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.sortiraparis.com/en/news/in-paris/articles/283363-paris-closing-of-the-last-disney-store-on-the-champs-elysees (2023)"
+  ],
+  "nota": "Coordinate approssimate. Bonial mostra ancora orari: sono vecchi."
+ },
+ {
+  "nome": "Retrogame Shop (rue Basfroi)",
+  "interesse": "videogiochi",
+  "perche": "Negozio retro storico: Neo Geo, Super Famicom, arcade, riviste giapponesi. Ma la domenica è chiuso ed è lontano dal giro (11°).",
+  "da_vedere": "Console e giochi retro d'importazione giapponese.",
+  "tempo": "30 min + 20 min di metro",
+  "indirizzo": "41 rue Basfroi, 75011 Paris",
+  "lat": 48.8555,
+  "lon": 2.383,
+  "zona": "Voltaire / Bastille (11°)",
+  "vicino_a": "Nessuna tappa (fuori giro)",
+  "aperto_dom13": false,
+  "orari_dom13": "Sito ufficiale: «Ouvert tous les jours de 11h à 19h sauf le lundi, jeudi et dimanche» (vista 09/12/2026).",
+  "fermata": "Voltaire (M9)",
+  "sito": "https://www.retrogame-shop.com/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Retrogame%20Shop%2C%2041%20rue%20Basfroi%2C%2075011%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.retrogame-shop.com/ (09/12/2026)"
+  ],
+  "nota": "Coordinate approssimate. Il quartiere retro (bd Voltaire: Trader Games, Retrogameplay, Full 7) è lontano; domenica non verificata. Replay Jussieu (5°) risulta chiuso per sempre (Google 05/11/2026)."
+ },
+ {
+  "nome": "Mostra «MinaLima, la magie du livre» (Galerie Gallimard)",
+  "interesse": "harry-potter",
+  "perche": "I grafici dei film di Harry Potter (MinaLima) espongono disegni e libri illustrati. Ingresso libero, ma la domenica dovrebbe essere chiusa.",
+  "da_vedere": "Tavole originali Harry Potter e libri pop-up.",
+  "tempo": "20–30 min",
+  "indirizzo": "30-32 rue de l'Université, 75007 Paris",
+  "lat": 48.8574,
+  "lon": 2.329,
+  "zona": "Saint-Germain (7°)",
+  "vicino_a": "Saint-Germain-des-Prés / Pont des Arts",
+  "aperto_dom13": null,
+  "orari_dom13": "Mar–sab 11–19, chiusa domenica e lunedì secondo palais-des-goodies.fr (13/11/2026, non ufficiale). Sito Gallimard non controllato.",
+  "fermata": "Rue du Bac (M12)",
+  "sito": null,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Galerie%20Gallimard%2C%2030%20rue%20de%20l%27Universit%C3%A9%2C%2075007%20Paris",
+  "voti": [],
+  "fonti": [
+   "https://www.palais-des-goodies.fr/blog/harry-potter/exposition-minalima-galerie-gallimard-paris.html (13/11/2026, non ufficiale)"
+  ],
+  "nota": "Coordinate approssimate. Probabile chiusa il 13/12: la guida può dirlo solo come «da verificare»."
+ }
+]
