@@ -335,3 +335,9 @@ Il 13/12/2026 a Parigi il sole sorge verso le 8:35 e tramonta alle **16:53**; al
 ### Gaps
 - Le previsioni reali per il 13/12/2026 non esistono ancora (affidabili solo da circa 5–7 giorni prima): ricontrollare su Météo-France dal 7–8 dicembre.
 - Non ho letto direttamente la scheda climatica di Météo-France (pagina dinamica): le medie vengono da siti che la citano.
+
+## Ricontrollo 9/12/2026 (Controllo 36) · fonte ufficiale: mairie du 6e
+Pagina «Avant Noël, les marchés de l'Avent illuminent le 6e» (https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246), letta il 9/12/2026:
+- Marché Saint-Michel: dal 4/12/2026 al 4/1/2027, **11:00–22:00**, place Saint-Michel, una trentaine di espositori (prima nella guida 10–20 da offi.fr, non ufficiale: corretto).
+- Marché Saint-Germain: dal 27/11/2026 al 3/1/2027, **11:00–21:00**, lungo il boulevard Saint-Germain all'altezza della chiesa Saint-Germain-des-Prés, una ventina di casette (prima «date da confermare»: ora ufficiali).
+
