@@ -4,7 +4,9 @@
 const CASSETTO = 'parigi-natale-v1';
 const BASE = ['./', 'icona-192.png', 'icona-512.png', 'icona-180.png', 'manifest.webmanifest',
   // v58: foto delle copertine, salvate subito così si vedono anche senza rete
-  'foto/jack.webp', 'foto/remy.webp', 'foto/disney-parata.webp', 'foto/up.webp', 'foto/malefica.webp', 'foto/harry-potter.webp'];
+  'foto/jack.webp', 'foto/remy.webp', 'foto/disney-parata.webp', 'foto/up.webp', 'foto/malefica.webp', 'foto/harry-potter.webp',
+  // v59: facce di Jack che cadono coi fiocchi
+  'foto/jack-facce.webp'];
 const FONT = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 // Mappa del viaggio (C15): libreria Leaflet e pezzi della mappa IGN già guardati, in un cassetto a parte
 // (non comincia con «parigi-natale-», così non lo cancella il cambio di versione). Al massimo ~900 pezzi (~50 MB).
