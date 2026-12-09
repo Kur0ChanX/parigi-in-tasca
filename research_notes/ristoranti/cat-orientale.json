@@ -1,0 +1,1608 @@
+[
+ {
+  "nome": "Mắm From Hanoï",
+  "zona": "Sentier (2e)",
+  "cucina": "orientale",
+  "sottotipo": "vietnamita del Nord (phở di Hanoi)",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: chiuso · lun 14: solo pranzo 12–14:30 · mar 15 e mer 16: 12–14:30 e 19–21:30 (Le Fooding, scheda aggiornata il 04/08/2026, vista il 09/12/2026, non ufficiale: il sito del locale non funziona più, mamfromhanoi.com oggi rimanda a un altro sito)",
+  "aperto_dom13": false,
+  "indirizzo": "39 rue de Cléry, 75002 Paris",
+  "lat": 48.8686763,
+  "lon": 2.3483565,
+  "fascia": "€€",
+  "prezzo": "25–35 € a testa: phở 18 €, bò bún e thịt kho (maiale al caramello) 17 €, 2 nem 8,50 €, dolci 6–7 € (Le Fooding, aggiornato 04/08/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 2110,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=M%E1%BA%AFm+From+Hano%C3%AF%2C+39+rue+de+Cl%C3%A9ry%2C+75002+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 28,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d26843310-Reviews-M_m_From_Hanoi-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026); si prenota con Zenchef"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Una coppia di Hanoi fa il phở del Nord come a casa: brodo di ossa limpido e poco grasso, manzo Angus saltato con aglio e zenzero; Le Fooding l'ha premiato «miglior phở» 2024 e ha il Bib Gourmand Michelin. Il difetto: è minuscolo (10 tavoli) e si riempie giorni prima.",
+  "assaggia": "Phở tái chín (manzo saltato) e i nem croccanti; per dolce il mochi gelato al pandan.",
+  "da_sapere": "Prenotazione quasi obbligatoria, anche una settimana prima (Paris Eater). Zenchef manda una mail 24 ore prima: va confermata entro le 9 del giorno stesso, sennò il tavolo viene liberato. C'è anche l'asporto. Tavoli stretti. Chiuso la domenica.",
+  "fermata": "Sentier · metro 3, ~3 min a piedi (stima); anche Bonne Nouvelle (metro 8 e 9) ~3 min",
+  "sito": "non c'è (il dominio mamfromhanoi.com rimanda a un sito di traghetti, controllato il 09/12/2026)",
+  "menu": "https://lefooding.com/restaurants/mam-from-hanoi (prezzi nella scheda, non ufficiale)",
+  "prenota": "https://bookings.zenchef.com/results?rid=363565&pid=1001",
+  "maps": "https://www.google.com/maps/search/?api=1&query=M%E1%BA%AFm+From+Hano%C3%AF%2C+39+rue+de+Cl%C3%A9ry%2C+75002+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d26843310-Reviews-M_m_From_Hanoi-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Phở da Bib Gourmand a 18 € in pieno centro, con Google 4,7 su oltre 2.000 recensioni.",
+  "top": true,
+  "fonti": [
+   "https://lefooding.com/restaurants/mam-from-hanoi — non ufficiale (09/12/2026)",
+   "https://lefooding.com/nos-meilleures-adresses/les-meilleurs-restaurants-vietnamiens-a-paris — non ufficiale (09/12/2026)",
+   "https://bookings.zenchef.com/results?rid=363565&pid=1001 (09/12/2026)",
+   "https://www.pariseater.com/restaurants/where-to-find-the-best-pho-in-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d26843310-Reviews-M_m_From_Hanoi-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=M%E1%BA%AFm+From+Hano%C3%AF%2C+39+rue+de+Cl%C3%A9ry%2C+75002+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Song Heng",
+  "zona": "Arts et Métiers · Haut-Marais (3e)",
+  "cucina": "orientale",
+  "sottotipo": "vietnamita (phở e bò bún)",
+  "pasti": [
+   "pranzo"
+  ],
+  "aperto": "dom 13: chiuso · lun 14, mar 15 e mer 16: 11:15–16 (Le Fooding, scheda aggiornata il 04/08/2026, vista il 09/12/2026, non ufficiale; Google 09/12/2026 dice 11:30–16; il locale non ha un sito)",
+  "aperto_dom13": false,
+  "indirizzo": "3 rue Volta, 75003 Paris",
+  "lat": 48.8647278,
+  "lon": 2.3567809,
+  "fascia": "€",
+  "prezzo": "13–15 € a testa: phở o bò bún 12–13 €, nem in più 1 €, tè 1 €, birra 5 € (Le Fooding, aggiornato 04/08/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 1286,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Song+Heng%2C+3+rue+Volta%2C+75003+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,3/5",
+    "recensioni": 149,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1048148-Reviews-Song_Heng-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Bugigattolo vietnamita del 2005 con due soli piatti, phở e bò bún, in formato L o XL: molti clienti lo chiamano il miglior phở di Parigi. Difetti: coda sul marciapiede, pochi posti stretti e si mangia in fretta.",
+  "assaggia": "Il phở con manzo e polpette, oppure il bò bún con il nem al manzo in più.",
+  "da_sapere": "Solo pranzo e niente prenotazioni: arriva alle 11:30 o dopo le 14. Una recensione vecchia (2016) diceva «solo contanti»: porta contanti per sicurezza. C'è l'asporto. Chiuso la domenica.",
+  "fermata": "Arts et Métiers · metro 3 e 11, ~2 min a piedi (stima)",
+  "sito": "non c'è",
+  "menu": "non c'è (due piatti; prezzi nella scheda Le Fooding)",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Song+Heng%2C+3+rue+Volta%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1048148-Reviews-Song_Heng-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Pranzo completo sotto i 15 € a 10 minuti da Beaubourg, con voti alti su tutte le piattaforme.",
+  "top": false,
+  "fonti": [
+   "https://lefooding.com/restaurants/restaurant-song-heng — non ufficiale (09/12/2026)",
+   "https://www.pariseater.com/restaurants/where-to-find-the-best-pho-in-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1048148-Reviews-Song_Heng-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Song+Heng%2C+3+rue+Volta%2C+75003+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Phở Tài",
+  "zona": "Quartiere asiatico · Maison Blanche (13e)",
+  "cucina": "orientale",
+  "sottotipo": "vietnamita",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–15 e 18:45–22:15 · lun 14: chiuso · mar 15 e mer 16: 12–15 e 18:45–22:15 (pagina Google del locale, unica fonte con gli orari, vista il 09/12/2026; il locale ha solo una pagina Facebook)",
+  "aperto_dom13": true,
+  "indirizzo": "13 rue Philibert-Lucot, 75013 Paris",
+  "lat": 48.8221548,
+  "lon": 2.3613942,
+  "fascia": "€€",
+  "prezzo": "20–30 € a testa: phở intorno ai 13 €, pasto completo con antipasto e bibita 25–30 € (restaurantsforkings.com, non ufficiale; carta non pubblicata dal locale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,2/5",
+    "recensioni": 2420,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+T%C3%A0i%2C+13+rue+Philibert-Lucot%2C+75013+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 631,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1053534-Reviews-Ph_Tai-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Piccola trattoria della famiglia Té (lui in cucina, lei in sala) segnalata dalla Guida Michelin: phở dal brodo profondo e affumicato, bò bún e bánh cuốn. Per molti è il miglior vietnamita del 13e; difetti: sala piccola e rumorosa, tavoli attaccati e coda nel weekend.",
+  "assaggia": "Phở tái (manzo crudo) e il pollo croccante allo zenzero; i bánh cuốn (fogli di riso al vapore ripieni).",
+  "da_sapere": "Si prenota solo per telefono (+33 1 45 85 97 36); nel weekend c'è coda. TripAdvisor segna sia «solo contanti» sia carte: porta contanti per sicurezza. Chiuso il lunedì.",
+  "fermata": "Maison Blanche · metro 7, ~3 min a piedi (stima)",
+  "sito": "https://www.facebook.com/photaiparis/ (solo pagina Facebook)",
+  "menu": "non trovato",
+  "prenota": "telefono +33 1 45 85 97 36",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+T%C3%A0i%2C+13+rue+Philibert-Lucot%2C+75013+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1053534-Reviews-Ph_Tai-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Phở da guida Michelin intorno ai 13 €, pasto completo sui 25 €.",
+  "top": true,
+  "fonti": [
+   "https://www.pariseater.com/restaurants/where-to-find-the-best-pho-in-paris — non ufficiale (09/12/2026)",
+   "https://restaurantsforkings.com/city/paris/pho-tai-paris — non ufficiale (09/12/2026)",
+   "https://www.petitfute.com/v17231-17287-paris-75013/c1165-restaurants/c1031-cuisines-du-monde/c1035-cuisine-d-asie/c64-restaurant-vietnamien/551952-pho-tai.html — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d1053534-Reviews-Ph_Tai-Paris_Ile_de_France.html — non ufficiale (riporta la Guida Michelin come «Good cooking»; Paris Eater nel 2024 parlava di Bib Gourmand: forse non più) (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F+T%C3%A0i%2C+13+rue+Philibert-Lucot%2C+75013+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Ha Noi 1988 (Île de la Cité)",
+  "zona": "Île de la Cité · vicino a Notre-Dame (1er)",
+  "cucina": "orientale",
+  "sottotipo": "vietnamita (phở del Nord, bò bún)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–23 continuato · lun 14, mar 15 e mer 16: 12–17 e 19–23 (scheda TripAdvisor gestita dal locale, vista il 09/12/2026, non ufficiale: il sito del locale non pubblica gli orari di questa sede e Google non mostra la tabella)",
+  "aperto_dom13": true,
+  "indirizzo": "72 quai des Orfèvres, 75001 Paris",
+  "lat": 48.8567144,
+  "lon": 2.3415724,
+  "fascia": "€€",
+  "prezzo": "20–30 € a testa: phở 14,80–18,80 € (phở du Chef 15,80 €), bò bún 17,80 €, nem 8,80–9,80 €, menu pranzo dei giorni feriali 18,80 € (menu sul sito ufficiale, visto il 09/12/2026)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 2607,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Ha+Noi+1988%2C+72+quai+des+Orf%C3%A8vres%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,3/5",
+    "recensioni": 54,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d24143088-Reviews-Ha_Noi_1988-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "questa sede non è su TheFork; c'è la sorella Ha Noi 1988 Sao Vang (Île Saint-Louis): 9,0/10 su 333 recensioni"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il vietnamita più comodo per il giro di domenica: a 5 minuti da Notre-Dame, aperto tutto il giorno, phở del Nord con brodo di ossa cotto 24 ore. Le opinioni però sono divise: Google lo premia (4,4), su TripAdvisor (3,3) molti lamentano bò bún insipido, sala rumorosissima e servizio sbrigativo.",
+  "assaggia": "Phở du Chef o il phở «Garlicky» all'aglio (15,80 €).",
+  "da_sapere": "Si prenota dal sito. Ci sono tavoli in terrazza sul lungosenna. Stessa catena: Ha Noi 1988 Sao Vang, 16 rue Le Regrattier sull'Île Saint-Louis (prenotabile su TheFork). Il blog del sito che lo mette al primo posto per il phở è del locale stesso.",
+  "fermata": "Pont Neuf · metro 7, ~3 min; Saint-Michel–Notre-Dame (RER B e C, metro 4) ~6 min a piedi (stima)",
+  "sito": "https://www.viet-eat.com/",
+  "menu": "https://www.viet-eat.com/menu",
+  "prenota": "https://www.viet-eat.com/reservations",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Ha+Noi+1988%2C+72+quai+des+Orf%C3%A8vres%2C+75001+Paris",
+  "thefork": "non c'è per questa sede (solo la sede Sao Vang: https://www.thefork.fr/restaurant/ha-noi-1988-sao-vang-r827955)",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d24143088-Reviews-Ha_Noi_1988-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.viet-eat.com/ (09/12/2026)",
+   "https://www.viet-eat.com/menu (09/12/2026)",
+   "https://www.thefork.com/restaurant/ha-noi-1988-sao-vang-r827955 — non ufficiale (09/12/2026)",
+   "https://vietnamdecouverte.com/restaurants-vietnamiens-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d24143088-Reviews-Ha_Noi_1988-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Ha+Noi+1988%2C+72+quai+des+Orf%C3%A8vres%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Bonjour Vietnam",
+  "zona": "Quartiere Latino · Mouffetard (5e)",
+  "cucina": "orientale",
+  "sottotipo": "vietnamita",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–15 e 19–23 · lun 14: 12–15 e 19–23 · mar 15: chiuso · mer 16: 12–15 e 19–23 (pagina Google del locale, unica fonte ufficiale, vista il 09/12/2026; TripAdvisor lo dà aperto anche il martedì 12–14 e 18–23: le fonti non coincidono, la domenica è aperto per entrambe)",
+  "aperto_dom13": true,
+  "indirizzo": "6 rue Thouin, 75005 Paris",
+  "lat": 48.8445017,
+  "lon": 2.3485799,
+  "fascia": "€€",
+  "prezzo": "20–30 € a testa (stima): prezzi attuali non trovati; Time Out nel 2020 citava un menu pranzo a 17 € (non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 652,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Bonjour+Vietnam%2C+6+rue+Thouin%2C+75005+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 420,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d906982-Reviews-Bonjour_vietnam-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Micro-cantina vietnamita (circa 14 coperti) con la facciata verde piena di piante, amatissima nel quartiere: Time Out ci mette uno dei migliori bò bún di Parigi. Qualche recensione recente (ottobre 2026) trova il phở al pollo poco saporito.",
+  "assaggia": "Bò bún; poi i bánh cuốn o il manzo lúc lắc.",
+  "da_sapere": "Piccolissimo e spesso pieno: telefona per prenotare (+33 1 43 54 78 04, numero preso da TripAdvisor) o arriva presto. A 10 minuti a piedi dal Pantheon.",
+  "fermata": "Place Monge o Cardinal Lemoine · metro 7 e 10, ~5 min a piedi (stima)",
+  "sito": "non c'è",
+  "menu": "non trovato",
+  "prenota": "telefono +33 1 43 54 78 04 (da TripAdvisor)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bonjour+Vietnam%2C+6+rue+Thouin%2C+75005+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d906982-Reviews-Bonjour_vietnam-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.timeout.fr/paris/restaurants/bonjour-vietnam — non ufficiale (recensione del 19/08/2020) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/vietnamiens — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d906982-Reviews-Bonjour_vietnam-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Bonjour+Vietnam%2C+6+rue+Thouin%2C+75005+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Trois Fois Plus de Piment (Beaubourg)",
+  "zona": "Beaubourg · rue Saint-Martin (3e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese del Sichuan (noodles e ravioli piccanti)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–23 continuato · lun 14: chiuso · mar 15 e mer 16: 12–23 (pagina Google del locale, vista il 09/12/2026; il sito ufficiale non mostra orari leggibili; TripAdvisor dice 12–15 e 19–23)",
+  "aperto_dom13": true,
+  "indirizzo": "184 rue Saint-Martin, 75003 Paris",
+  "lat": 48.862754,
+  "lon": 2.3523279,
+  "fascia": "€€",
+  "prezzo": "15–20 € a testa (stima): prezzi aggiornati non trovati; Time Out nel 2016 dava piatti 5,20–12,60 €, ravioli 5,20 €, dan dan 10,40 € (non ufficiale, oggi di sicuro più cari)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 3206,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Trois+Fois+Plus+de+Piment%2C+184+rue+Saint-Martin%2C+75003+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,9/5",
+    "recensioni": 412,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8791019-Reviews-Trois_Fois_Plus_de_Piment-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il locale simbolo dei noodles del Sichuan a Parigi, sempre pieno: scegli tu il piccante da 0 a 5. Attenzione: già il livello 2 brucia (Time Out consiglia di non superarlo) e spesso c'è coda.",
+  "assaggia": "Dan dan noodles e i ravioli di maiale in salsa piccante sichuanese.",
+  "da_sapere": "Nessuna prenotazione trovata: vai presto. Se non sei abituato al piccante scegli il livello 1. La sede del 5e (17 rue Frédéric-Sauton, vicino a Notre-Dame) risulta chiusa per sempre su Google: non andarci. Sedi sorelle aperte: Haussmann (58 rue des Mathurins, 8e) e Deux Fois Plus de Piment (33 rue Saint-Sébastien, 11e).",
+  "fermata": "Rambuteau · metro 11, ~2 min a piedi (stima); 5 min dal Centre Pompidou",
+  "sito": "https://troisfoisplusdepiment.fr/",
+  "menu": "non trovato (il sito non mostra la carta)",
+  "prenota": "non trovato: si va senza prenotare",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Trois+Fois+Plus+de+Piment%2C+184+rue+Saint-Martin%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8791019-Reviews-Trois_Fois_Plus_de_Piment-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://troisfoisplusdepiment.fr/en (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/trois-fois-plus-de-piment — non ufficiale (recensione del 13/10/2016) (09/12/2026)",
+   "https://www.pariseater.com/restaurants/chinese-restaurants-in-paris — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Trois+Fois+Plus+de+Piment%2C+17+rue+Fr%C3%A9d%C3%A9ric+Sauton%2C+75005+Paris — non ufficiale (sede del 5e «Permanently closed») (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8791019-Reviews-Trois_Fois_Plus_de_Piment-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Trois+Fois+Plus+de+Piment%2C+184+rue+Saint-Martin%2C+75003+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Miam-Miam Cool",
+  "zona": "Opéra · Galeries Lafayette (9e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese del Sichuan (zuppe di noodles e ravioli)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: chiuso · lun 14, mar 15 e mer 16: 12–21 continuato (sito ufficiale, visto il 09/12/2026; Google uguale)",
+  "aperto_dom13": false,
+  "indirizzo": "41 rue de Provence, 75009 Paris",
+  "lat": 48.8741641,
+  "lon": 2.3359881,
+  "fascia": "€",
+  "prezzo": "12–15 € a testa: il sito dice «menus à moins de 15 €»; Time Out (2023) zuppe 10–13 €, piatti 7,50–11,50 €, birra 3 € (non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 982,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Miam-Miam+Cool%2C+41+rue+de+Provence%2C+75009+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 23,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d15081257-Reviews-Miam_Miam_Cool-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Bugigattolo sichuanese a due passi dalle Galeries Lafayette: Time Out gli dà 5 stelle su 5 e Télérama lo ha chiamato «meilleur spot asiatique de Paris» (citato dal sito). Si mangia gomito a gomito su tavoli da sei, e il piccante si sente anche al livello più basso.",
+  "assaggia": "Zuppa di noodles al manzo brasato (o ai wonton di maiale) con piccante 1.",
+  "da_sapere": "Chiuso la domenica. Non si prenota (la prenotazione online c'è solo per la sede del 13e); anche da asporto. Piccante regolabile da 0 a 4. Time Out segnalava una chiusura estiva (17/6–31/7), non a dicembre.",
+  "fermata": "Chaussée d'Antin–La Fayette · metro 7 e 9, ~4 min a piedi (stima)",
+  "sito": "https://www.miammiamcool.fr/",
+  "menu": "https://www.miammiamcool.fr/Menu/Menu-paris9.pdf",
+  "prenota": "non si prenota (solo la sede del 13e ha la prenotazione online)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Miam-Miam+Cool%2C+41+rue+de+Provence%2C+75009+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d15081257-Reviews-Miam_Miam_Cool-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Pranzo vero sotto i 15 € accanto ai grandi magazzini.",
+  "top": false,
+  "fonti": [
+   "https://www.miammiamcool.fr/ (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/miam-miam-cool — non ufficiale (recensione del 20/01/2023) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/asiatique-selection — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d15081257-Reviews-Miam_Miam_Cool-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Miam-Miam+Cool%2C+41+rue+de+Provence%2C+75009+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Royal China",
+  "zona": "Beaubourg · Chinatown del Marais (3e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese cantonese (dim sum fatti in casa, anatra laccata)",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 11:30–15 e 18–23 · lun 14: 11:30–15 e 18–23 · mar 15: chiuso · mer 16: 11:30–15 e 18–23 (sito ufficiale, visto il 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "85 rue Beaubourg, 75003 Paris",
+  "lat": 48.8640618,
+  "lon": 2.354889,
+  "fascia": "€€",
+  "prezzo": "20–25 € a testa: dim sum 6,90 € (4 pezzi), crêpes di riso 6,90–9,90 €, zuppe 5,80–6,50 €, manzo brasato 10,50 € (carta sul sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 2461,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Royal+China%2C+85+rue+Beaubourg%2C+75003+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 146,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d11932421-Reviews-Le_Royal_China-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Grande refettorio cantonese dove tutto è fatto in casa: dim sum, rosticceria laccata e crêpes di riso. Time Out (4/5) loda i ravioli al vapore e le crêpes di riso al maiale grigliato; i difetti sono la sala molto rumorosa e qualche bao poco pieno.",
+  "assaggia": "Crêpes di riso (cheung fun) al maiale, xiao long bao e le palline al cocco per dolce.",
+  "da_sapere": "Prenotazione online dal sito (we-eats). Sala grande e rumorosa, tavoli vicini. A 5 minuti dal Centre Pompidou.",
+  "fermata": "Arts et Métiers · metro 3 e 11, ~3 min; Rambuteau (metro 11) ~4 min (stima)",
+  "sito": "http://leroyalchinaparis.fr/",
+  "menu": "http://leroyalchinaparis.fr/ (sezione «La carte»)",
+  "prenota": "https://reservation.we-eats.com/leroyalchinaparis",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Royal+China%2C+85+rue+Beaubourg%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d11932421-Reviews-Le_Royal_China-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Dim sum fatti in casa a 6,90 € la porzione in centro, aperto la domenica a pranzo e a cena.",
+  "top": false,
+  "fonti": [
+   "http://leroyalchinaparis.fr/ (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/le-royal-china — non ufficiale (recensione del 18/01/2023) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/chinois — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d11932421-Reviews-Le_Royal_China-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Le+Royal+China%2C+85+rue+Beaubourg%2C+75003+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Steam Bar",
+  "zona": "Saint-Germain-des-Prés (6e)",
+  "cucina": "orientale",
+  "sottotipo": "dim sum di Hong Kong rivisitati e cocktail",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12:30–15 e 19–23 · lun 14, mar 15 e mer 16: 12–14:30 e 19–22:30 (sito ufficiale, visto il 09/12/2026: «Ouvert tous les jours, midi et soir, même le dimanche»; Google e TripAdvisor danno la domenica sera fino alle 22:30)",
+  "aperto_dom13": true,
+  "indirizzo": "2 rue du Sabot, 75006 Paris",
+  "lat": 48.8530169,
+  "lon": 2.3313456,
+  "fascia": "€€€",
+  "prezzo": "40–50 € a testa: dim sum 11–14 € (3–5 pezzi), bao 9–11 €, noodles dan dan 15 €, dolci 10–12 €; a pranzo dal lunedì al venerdì «Steam Tower» 31 € (carta PDF ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1430,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Steam+Bar%2C+2+rue+du+Sabot%2C+75006+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,5/5",
+    "recensioni": 71,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d17334871-Reviews-Steam_Bar-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Dim sum creativi in una sala elegante e raccolta a due passi da Saint-Germain, con chef ex Shang Palace e buoni cocktail. Time Out (2019, 3 stelle) trova il conto salato e i piatti «piccanti» poco piccanti; Google invece lo premia con 4,6.",
+  "assaggia": "I ravioli «Little Hanoï» e «Black Pearl»; la melanzana al vapore con miso e saté.",
+  "da_sapere": "Prenota per telefono (+33 1 45 48 96 65) o dal sito. Il conto sale in fretta. Comodo per il pranzo di domenica a Saint-Germain (12:30–15). Recensione di gennaio 2025: sala rumorosa.",
+  "fermata": "Saint-Sulpice o Saint-Germain-des-Prés · metro 4, ~4 min a piedi (stima)",
+  "sito": "https://www.steambar.fr/",
+  "menu": "https://www.steambar.fr/_files/ugd/9439fc_27e336dab5fa42b289be12de5d1aeea6.pdf",
+  "prenota": "https://www.steambar.fr/ (bottone «Find a table») o telefono +33 1 45 48 96 65",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Steam+Bar%2C+2+rue+du+Sabot%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d17334871-Reviews-Steam_Bar-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.steambar.fr/ (09/12/2026)",
+   "https://www.steambar.fr/_files/ugd/9439fc_27e336dab5fa42b289be12de5d1aeea6.pdf (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/steam-bar — non ufficiale (recensione del 19/11/2019) (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d17334871-Reviews-Steam_Bar-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Steam+Bar%2C+2+rue+du+Sabot%2C+75006+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Raviolis Nord-Est (Belleville)",
+  "zona": "Belleville (10e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese del Nord-Est (ravioli jiaozi fatti a mano)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 11–23 continuato · lun 14, mar 15 e mer 16: 11–23 (pagina Google del locale, vista il 09/12/2026; il sito ufficiale non pubblica gli orari; TripAdvisor lo dà chiuso il mercoledì: le fonti non coincidono)",
+  "aperto_dom13": true,
+  "indirizzo": "11 rue Civiale, 75010 Paris",
+  "lat": 48.8727005,
+  "lon": 2.3752536,
+  "fascia": "€",
+  "prezzo": "12–15 € a testa: 10 ravioli 9 € (post del locale sulla sua pagina Google, dicembre 2026); insalate e zuppe a parte",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 945,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Raviolis+Nord-Est%2C+11+rue+Civiale%2C+75010+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,3/5",
+    "recensioni": 192,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d4943528-Reviews-Raviolis_Chinois_Nord_Est-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "La casa madre (dal 2009) di una piccola catena di ravioli del Nord-Est della Cina, impastati ogni mattina con la ricetta di famiglia: bolliti o grigliati, tra i più amati di Belleville. Locale piccolo e vivace; su TripAdvisor il servizio prende voti più bassi del cibo.",
+  "assaggia": "Ravioli maiale e cavolo bolliti e quelli grigliati; l'insalata di alghe.",
+  "da_sapere": "Si prenota online (Oko), ma di solito si entra anche senza. In centro ci sono due sedi della stessa casa: 115 rue Saint-Denis (Châtelet, 1er) e 17 rue du Faubourg-Montmartre (Grands Boulevards, 9e).",
+  "fermata": "Belleville · metro 2 e 11, ~2 min a piedi (stima)",
+  "sito": "https://www.raviolinordest.fr/",
+  "menu": "https://www.raviolinordest.fr/menu",
+  "prenota": "https://reservation.joinoko.com/choice-people/308c9196b93d1c8f4a527c80",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Raviolis+Nord-Est%2C+11+rue+Civiale%2C+75010+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d4943528-Reviews-Raviolis_Chinois_Nord_Est-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Pasto pieno con 10–15 € e ravioli fatti a mano ogni mattina.",
+  "top": false,
+  "fonti": [
+   "https://www.raviolinordest.fr/ (09/12/2026)",
+   "https://www.raviolinordest.fr/restaurant (09/12/2026)",
+   "https://www.pariszigzag.fr/bar-restaurant/restaurant/restaurant-chinois-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d4943528-Reviews-Raviolis_Chinois_Nord_Est-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Raviolis+Nord-Est%2C+11+rue+Civiale%2C+75010+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "New Hoa Khoan",
+  "zona": "Quartiere asiatico · Porte de Choisy (13e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese cantonese e sino-cambogiano (dim sum, zuppe)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 10–23 continuato · lun 14, mar 15 e mer 16: 10–23 (Le Fooding, scheda aggiornata il 09/09/2026, non ufficiale; pagina Google del locale uguale, vista il 09/12/2026; TripAdvisor dice dalle 9; nessun sito, solo Instagram)",
+  "aperto_dom13": true,
+  "indirizzo": "15 avenue de Choisy, 75013 Paris",
+  "lat": 48.8208968,
+  "lon": 2.3637002,
+  "fascia": "€€",
+  "prezzo": "20–25 € a testa: dim sum 7–10 €, zuppe 12–14 €, piatti 11–16 €, birra 5 € (Le Fooding, aggiornato 09/09/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 2038,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=New+Hoa+Khoan%2C+15+avenue+de+Choisy%2C+75013+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,9/5",
+    "recensioni": 167,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d790476-Reviews-New_hoa_khoan-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Cantina rumorosa e illuminata come un supermercato, ma per Le Fooding i dim sum della coppia sino-cambogiana Luong sono tra i migliori del 13e. Su TripAdvisor qualcuno lamenta un'accoglienza sgarbata (luglio 2026) e nelle ore di punta si aspetta.",
+  "assaggia": "Cheung fun al maiale laccato, siu mai ai gamberi, torta di rapa e i bao alla crema d'uovo.",
+  "da_sapere": "Aperto tutti i giorni dalle 10 alle 23 senza pausa: buono per un pranzo tardi. Nessuna prenotazione online trovata: telefono +33 1 45 85 81 31. Carte accettate (TripAdvisor).",
+  "fermata": "Porte de Choisy · metro 7 e tram T3a, ~2 min a piedi (stima; Le Fooding indica Tolbiac)",
+  "sito": "https://www.instagram.com/newhoakhoan (solo Instagram, indicato da Le Fooding)",
+  "menu": "non trovato",
+  "prenota": "telefono +33 1 45 85 81 31",
+  "maps": "https://www.google.com/maps/search/?api=1&query=New+Hoa+Khoan%2C+15+avenue+de+Choisy%2C+75013+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d790476-Reviews-New_hoa_khoan-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Dim sum da 7–10 € tra i migliori del 13e, aperto tutto il giorno anche la domenica.",
+  "top": false,
+  "fonti": [
+   "https://lefooding.com/restaurants/new-hoa-khoan — non ufficiale (09/12/2026)",
+   "https://lefooding.com/nos-meilleures-adresses/nos-meilleurs-restaurants-chinois-a-paris — non ufficiale (09/12/2026)",
+   "https://bestrestaurantsparis.com/fr/meilleur-restaurant-chinois-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d790476-Reviews-New_hoa_khoan-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=New+Hoa+Khoan%2C+15+avenue+de+Choisy%2C+75013+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Uncle Kang",
+  "zona": "Quartiere asiatico · Maison Blanche (13e)",
+  "cucina": "orientale",
+  "sottotipo": "cinese dello Shaanxi (noodles biang biang tirati a mano, rou jia mo)",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–15 e 18:30–22:30 · lun 14: 12–15 e 18:30–22:30 · mar 15: chiuso · mer 16: 12–15 e 18:30–22:30 (pagina Google del locale, vista il 09/12/2026; Time Out 31/12/2025: da mercoledì a lunedì; nessun sito; una copia Google del 05/11/2026 mostrava orari ridotti: telefona prima)",
+  "aperto_dom13": true,
+  "indirizzo": "88 rue Baudricourt, 75013 Paris",
+  "lat": 48.8241645,
+  "lon": 2.3620334,
+  "fascia": "€€",
+  "prezzo": "15–20 € a testa: ciotola di noodles 13,90 €, panino rou jia mo 5,90–8,50 € (Time Out, 31/12/2025, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 535,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Uncle+Kang%2C+88+rue+Baudricourt%2C+75013+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,8/5",
+    "recensioni": 4,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d33258741-Reviews-Uncle_Kang-Paris_Ile_de_France.html",
+    "nota": "solo 4 recensioni; letto nel risultato di ricerca di tripadvisor.ca, non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Cantina moderna di giovani cuochi dello Shaanxi, la regione degli stufati e dei noodles larghi tirati a mano: Time Out le ha dato 5 stelle su 5 a fine 2025. È lontano dal centro e alcuni brodi al pepe del Sichuan sono decisi.",
+  "assaggia": "Biang biang noodles col maiale sfilacciato in brodo; un rou jia mo (pane sfogliato con carne brasata).",
+  "da_sapere": "Prenotazione per telefono (+33 6 95 33 21 79). Porzioni abbondanti (recensioni Google). Chiuso il martedì.",
+  "fermata": "Maison Blanche · metro 7, ~6 min; Tolbiac ~7 min (stima)",
+  "sito": "non c'è",
+  "menu": "non trovato",
+  "prenota": "telefono +33 6 95 33 21 79",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Uncle+Kang%2C+88+rue+Baudricourt%2C+75013+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d33258741-Reviews-Uncle_Kang-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Noodles tirati a mano a 13,90 € con Google 4,7 e Time Out 5/5.",
+  "top": true,
+  "fonti": [
+   "https://www.timeout.fr/paris/restaurants/uncle-kang — non ufficiale (recensione del 31/12/2025) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/chinois — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.ca/Restaurant_Review-g187147-d33258741-Reviews-Uncle_Kang-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Uncle+Kang%2C+88+rue+Baudricourt%2C+75013+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Menkicchi",
+  "zona": "Rue Sainte-Anne · Pyramides (1er)",
+  "cucina": "orientale",
+  "sottotipo": "giapponese · ramen tonkotsu di Kyushu",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 11:30–22:15 continuato · lun 14, mar 15 e mer 16: 11:30–15 e 18:30–22:15 (pagina Google del locale, vista il 09/12/2026; il sito ufficiale non mostra gli orari; parisauthority.com, 30/10/2026: aperto anche domenica e lunedì)",
+  "aperto_dom13": true,
+  "indirizzo": "41 rue Sainte-Anne, 75001 Paris",
+  "lat": 48.8665179,
+  "lon": 2.3355925,
+  "fascia": "€€",
+  "prezzo": "16–22 € a testa: ramen 14–15 €, contorni 3–6 €, uovo marinato 2 € (parisauthority.com da Le Fooding, 30/10/2026, e Time Out; non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1618,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Menkicchi%2C+41+rue+Sainte-Anne%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata (ricerca del 09/12/2026)"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Facciata larga come una persona ma, per Time Out, uno dei migliori ramen di Parigi: brodo tonkotsu denso e cremoso dello chef Makoto Saegusa e noodles fatti ogni mattina; buona anche la versione vegetale al latte di soia. Difetto: pochissimi posti (metà su fusti di birra) e coda nelle ore di punta.",
+  "assaggia": "Ramen shoyu tonkotsu con uovo marinato; per chi non mangia carne il ramen di verdure al latte di soia.",
+  "da_sapere": "Nessuna prenotazione trovata: vai alle 11:30 o dopo le 14. Non adatto ai gruppi. A 10 minuti a piedi dal Louvre.",
+  "fermata": "Pyramides · metro 7 e 14, ~2 min a piedi (stima)",
+  "sito": "https://kintarogroup.com/menkicchi/",
+  "menu": "non trovato sul sito",
+  "prenota": "non si prenota (nessun sistema trovato)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Menkicchi%2C+41+rue+Sainte-Anne%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Ramen da guida a 14–15 € a 10 minuti dal Louvre, aperto la domenica tutto il giorno.",
+  "top": true,
+  "fonti": [
+   "https://kintarogroup.com/menkicchi/ (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/menkicchi — non ufficiale (recensione del 12/03/2020) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/les-meilleurs-ramens-udon-et-soba-de-paris — non ufficiale (09/12/2026)",
+   "https://parisauthority.com/en/articles/paris-japanese-restaurants-ramen — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Menkicchi%2C+41+rue+Sainte-Anne%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Higuma",
+  "zona": "Rue Sainte-Anne · Pyramides (1er)",
+  "cucina": "orientale",
+  "sottotipo": "giapponese · ramen, gyoza e donburi",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 11:30–22 continuato · lun 14, mar 15 e mer 16: 11:30–22 (pagina Google del locale, vista il 09/12/2026; il sito ufficiale non scrive gli orari, solo le chiusure del 25/12, 1/1 e 14/7)",
+  "aperto_dom13": true,
+  "indirizzo": "32 bis rue Sainte-Anne, 75001 Paris",
+  "lat": 48.8664614,
+  "lon": 2.3356759,
+  "fascia": "€",
+  "prezzo": "12–18 € a testa: ramen 10–12 €, gyoza 7 € (7 pezzi), donburi 11–13 €, riso saltato 11 € (menu PDF ufficiale, prezzi di maggio 2026)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 7207,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Higuma%2C+32+bis+rue+Sainte-Anne%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,7/5",
+    "recensioni": 1779,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779165-Reviews-Higuma-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il classico della rue Sainte-Anne dagli anni '80: cucina a vista, fumo, velocità e prezzi bassi; i gyoza sono tra i migliori della via. Il ramen è semplice e su TripAdvisor (3,7) molti lo trovano nella media, con servizio frettoloso.",
+  "assaggia": "Gyoza e un miso lamen; oppure il tendon.",
+  "da_sapere": "Non si prenota (sito ufficiale): la sera c'è coda ma gira veloce. Aperto tutti i giorni, chiuso solo 25/12, 1/1 e 14/7.",
+  "fermata": "Pyramides · metro 7 e 14, ~2 min a piedi (stima)",
+  "sito": "https://www.higuma.fr/",
+  "menu": "https://www.higuma.fr/menu.pdf",
+  "prenota": "non si prenota (sito ufficiale)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Higuma%2C+32+bis+rue+Sainte-Anne%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779165-Reviews-Higuma-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Ramen da 10 € e gyoza da 7 € a 10 minuti dal Louvre, aperto tutto il giorno.",
+  "top": false,
+  "fonti": [
+   "https://www.higuma.fr/ (09/12/2026)",
+   "https://www.higuma.fr/menu.pdf (09/12/2026)",
+   "https://www.admagazine.fr/adadresses/galerie/meilleurs-restaurants-japonais-rue-sainte-anne-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779165-Reviews-Higuma-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Higuma%2C+32+bis+rue+Sainte-Anne%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Sanukiya",
+  "zona": "Rue Sainte-Anne · Palais-Royal (1er)",
+  "cucina": "orientale",
+  "sottotipo": "giapponese · udon di Sanuki fatti in casa",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 11:30–22 continuato · lun 14, mar 15 e mer 16: 11:30–22 (pagina Google del locale, vista il 09/12/2026; nessun sito, TripAdvisor uguale; il Petit Futé segnala la chiusura il 2° martedì del mese, cioè l'8/12: non tocca il viaggio)",
+  "aperto_dom13": true,
+  "indirizzo": "9 rue d'Argenteuil, 75001 Paris",
+  "lat": 48.8646927,
+  "lon": 2.3338041,
+  "fascia": "€€",
+  "prezzo": "15–25 € a testa: udon da 9 € (zaru, freddi) a 20 € (con tempura), donburi 15–20 €, karaage 10 € (francesushi.fr, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 4783,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Sanukiya%2C+9+rue+d%27Argenteuil%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,4/5",
+    "recensioni": 854,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d2703577-Reviews-Sanukiya-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Bancone di udon spessi ed elastici fatti sul posto, con tempura leggera, a 5 minuti dal Louvre: TripAdvisor lo mette fra i migliori giapponesi della zona. Difetti: solo sgabelli al bancone, coda veloce ma costante e gli extra fanno salire il conto.",
+  "assaggia": "Tempura udon caldo; d'inverno il curry udon.",
+  "da_sapere": "Niente tavoli, solo banconi e qualche posto fuori. Telefono +33 1 42 60 52 61. Una recensione di maggio 2026 consiglia di non contare sul Bistrot Mee accanto, che chiude prima dell'orario.",
+  "fermata": "Pyramides · metro 7 e 14, ~2 min; Palais Royal–Musée du Louvre ~5 min (stima)",
+  "sito": "https://www.facebook.com/sanukiyaparis (solo Facebook)",
+  "menu": "non trovato",
+  "prenota": "telefono +33 1 42 60 52 61",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sanukiya%2C+9+rue+d%27Argenteuil%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d2703577-Reviews-Sanukiya-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Udon fatti in casa da 9–15 € accanto al Louvre, con 4,4 su Google e TripAdvisor.",
+  "top": false,
+  "fonti": [
+   "https://www.francesushi.fr/entreprises/sanukiya — non ufficiale (09/12/2026)",
+   "https://www.petitfute.com/v17231-17295-paris-75001/c1165-restaurants/c1031-cuisines-du-monde/c1035-cuisine-d-asie/c56-restaurant-japonais/689383-sanukiya.html — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d2703577-Reviews-Sanukiya-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Sanukiya%2C+9+rue+d%27Argenteuil%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Udon Bistro Kunitoraya",
+  "zona": "Rue Sainte-Anne · Palais-Royal (1er)",
+  "cucina": "orientale",
+  "sottotipo": "giapponese · bistrot di udon",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–16 (solo pranzo) · lun 14, mar 15 e mer 16: 12–14:30 e 19–22 (sito ufficiale, visto il 09/12/2026: «Ouvert tous les jours»; Google uguale; parisauthority.com, 30/10/2026, lo dava chiuso domenica e lunedì: vale il sito)",
+  "aperto_dom13": true,
+  "indirizzo": "41 rue de Richelieu, 75001 Paris (all'angolo con rue Villédo; Google lo segna al 1 rue Villédo)",
+  "lat": 48.8659849,
+  "lon": 2.3366817,
+  "fascia": "€€",
+  "prezzo": "25–35 € a testa: udon kake 15 €, kunitora 21 €, tempura 26 €, wagyu 28 €; donburi 21–28 € (menu PDF ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 2006,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Udon+Bistro+Kunitoraya%2C+41+rue+de+Richelieu%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 465,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d783239-Reviews-Udon_Bistro_Kunitoraya-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il primo bistrot di udon di Parigi (dal 2013), dello chef Masafumi Nomoto: noodles fatti in casa e brodo dashi di bonito molto curato, in una sala da bistrot con banconi sulla strada. È più caro di un ramen: su Google e TripAdvisor qualcuno trova porzioni piccole per il prezzo.",
+  "assaggia": "Komachi udon (gamberi e alghe wakame) o il kama-age con le tempure da intingere.",
+  "da_sapere": "Non si prenota (sito ufficiale). Carta di credito solo da 20 €, niente assegni né ticket restaurant. La domenica solo pranzo fino alle 16.",
+  "fermata": "Pyramides · metro 7 e 14, ~3 min a piedi (stima)",
+  "sito": "https://udon-bistro.com/",
+  "menu": "https://udon-bistro.com/menu/bistro.pdf",
+  "prenota": "non si prenota (sito ufficiale)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Udon+Bistro+Kunitoraya%2C+41+rue+de+Richelieu%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d783239-Reviews-Udon_Bistro_Kunitoraya-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://udon-bistro.com/ (09/12/2026)",
+   "https://udon-bistro.com/menu/bistro.pdf (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/les-meilleurs-ramens-udon-et-soba-de-paris — non ufficiale (09/12/2026)",
+   "https://parisauthority.com/en/articles/paris-japanese-restaurants-ramen — non ufficiale (orari superati dal sito) (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d783239-Reviews-Udon_Bistro_Kunitoraya-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Udon+Bistro+Kunitoraya%2C+41+rue+de+Richelieu%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Foodi Jia-Ba-Buay",
+  "zona": "Sentier (2e)",
+  "cucina": "orientale",
+  "sottotipo": "taiwanese",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: chiuso · lun 14, mar 15 e mer 16: 12–14:30 e 19–22, solo su prenotazione (sito ufficiale, visto il 09/12/2026)",
+  "aperto_dom13": false,
+  "indirizzo": "2 rue du Nil, 75002 Paris (entrata dal 3 rue Damiette)",
+  "lat": 48.8678903,
+  "lon": 2.3482531,
+  "fascia": "€€",
+  "prezzo": "25–35 € a testa: menu pranzo antipasto + piatto 21 €, niu rou mian 20 €, riso al maiale brasato 16 €, 4 wonton in olio rosso 8 €, panna cotta al tè nero 8 € (Sortiraparis, aggiornato 05/02/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 788,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Foodi+Jia-Ba-Buay%2C+2+rue+du+Nil%2C+75002+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,7/5",
+    "recensioni": 370,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d6456766-Reviews-FOODI_Jia_Ba_Buay-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Ristorante e scuola di cucina taiwanese aperto nel 2015 da Virginia Chuang: piatti di casa, carta che cambia ogni mese e voti altissimi ovunque (4,7 su Google e su TripAdvisor). La squadra è piccola: dopo l'ordine si aspetta un po'.",
+  "assaggia": "Niu rou mian (zuppa di noodles al manzo brasato) e la panna cotta al tè nero.",
+  "da_sapere": "Solo su prenotazione (bottone «Réserver» sul sito, Zenchef) e chiuso la domenica. L'entrata è dal 3 rue Damiette. C'è anche l'asporto.",
+  "fermata": "Sentier · metro 3, ~2 min a piedi (stima)",
+  "sito": "https://www.foodi-jia-ba-buay.fr/",
+  "menu": "https://www.foodi-jia-ba-buay.fr/ (sezione «Cartes & Menus»)",
+  "prenota": "https://www.foodi-jia-ba-buay.fr/ (bottone «Réserver», Zenchef)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Foodi+Jia-Ba-Buay%2C+2+rue+du+Nil%2C+75002+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d6456766-Reviews-FOODI_Jia_Ba_Buay-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Menu pranzo a 21 € in un locale con 4,7 su Google e su TripAdvisor.",
+  "top": true,
+  "fonti": [
+   "https://www.foodi-jia-ba-buay.fr/ (09/12/2026)",
+   "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/340912-foody-jia-ba-buay-is-a-tasty-taiwanese-restaurant-nestled-in-the-sentier-district — non ufficiale (articolo su invito, lo dichiara) (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d6456766-Reviews-FOODI_Jia_Ba_Buay-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Foodi+Jia-Ba-Buay%2C+2+rue+du+Nil%2C+75002+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Goût de Taïwan",
+  "zona": "Saint-Michel · Saint-André-des-Arts (6e)",
+  "cucina": "orientale",
+  "sottotipo": "taiwanese · gua bao da asporto",
+  "pasti": [
+   "pranzo",
+   "merenda"
+  ],
+  "aperto": "dom 13: 12–18 continuato · lun 14: chiuso · mar 15 e mer 16: 12–18 (sito ufficiale, visto il 09/12/2026; Google dice 12–16: meglio arrivare prima delle 16)",
+  "aperto_dom13": true,
+  "indirizzo": "21 rue des Grands-Augustins, 75006 Paris",
+  "lat": 48.8539894,
+  "lon": 2.3404672,
+  "fascia": "€",
+  "prezzo": "prezzi non pubblicati (il sito dice «affichés au comptoir»): è street food, sotto i 15 € a testa (stima); c'è il menu 3 gua bao + 1 bibita",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 358,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Go%C3%BBt+de+Ta%C3%AFwan%2C+21+rue+des+Grands-Augustins%2C+75006+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata (ricerca del 09/12/2026)"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Banco di gua bao, il panino taiwanese al vapore piegato a mano e farcito al momento (maiale, pollo o tofu con senape in foglie, arachidi e coriandolo), cucinato da una chef di Taiwan. Solo asporto e niente sala: è uno spuntino, non un pranzo seduto.",
+  "assaggia": "Gua bao al maiale brasato e il riso lu rou fan; da bere il succo di guava.",
+  "da_sapere": "Solo da asporto, si ordina al banco e non c'è telefono. A 2 minuti da Place Saint-Michel: spuntino perfetto nel giro di domenica, da mangiare lungo la Senna.",
+  "fermata": "Saint-Michel (metro 4, RER B e C) o Odéon (metro 4 e 10), ~3–4 min a piedi (stima)",
+  "sito": "https://www.legoutdetaiwan.com/",
+  "menu": "https://www.legoutdetaiwan.com/ (sezione «La carte», senza prezzi)",
+  "prenota": "non serve (solo asporto)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Go%C3%BBt+de+Ta%C3%AFwan%2C+21+rue+des+Grands-Augustins%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.legoutdetaiwan.com/ (09/12/2026)",
+   "https://rankeat.fr/restaurants/le-gout-de-taiwan-paris-6e — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Le+Go%C3%BBt+de+Ta%C3%AFwan%2C+21+rue+des+Grands-Augustins%2C+75006+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Chantira",
+  "zona": "Quartiere Latino · Mouffetard (5e)",
+  "cucina": "orientale",
+  "sottotipo": "thailandese moderno",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12:30–14 e 19:30–21:30 · lun 14 e mar 15: chiuso · mer 16: solo cena 19:30–22 (pagina Google del locale, vista il 09/12/2026; nessun sito, solo Instagram; Le Fooding 07/2026 e TripAdvisor danno gli stessi giorni)",
+  "aperto_dom13": true,
+  "indirizzo": "46 rue Daubenton, 75005 Paris",
+  "lat": 48.8401954,
+  "lon": 2.3502455,
+  "fascia": "€€",
+  "prezzo": "25–35 € a testa: menu pranzo 19–23 €, piattini 7–10 €, piatti 16–18 € (Time Out, 23/05/2025, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,9/5",
+    "recensioni": 221,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Chantira%2C+46+rue+Daubenton%2C+75005+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,9/5",
+    "recensioni": 7,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d33086000-Reviews-Chantira-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Piccolo locale con cucina a vista dove la chef Ti Tienchutima fa thai moderno e autentico: niente pad thai, ma il kaphrao, il vero piatto nazionale. Time Out chiude con «que du bon»; l'unico difetto citato è l'attesa, perché tutto è cucinato al momento.",
+  "assaggia": "Kaphrao (riso al basilico thai con carne stufata) e il mango sticky rice al riso nero.",
+  "da_sapere": "Pochi posti: prenota per telefono (+33 6 26 92 92 89, numero da TripAdvisor) o su Instagram. Vini naturali. A due passi da rue Mouffetard. Chiuso lunedì e martedì.",
+  "fermata": "Censier–Daubenton · metro 7, ~2 min a piedi (stima)",
+  "sito": "https://www.instagram.com/chantira.paris/ (solo Instagram)",
+  "menu": "non trovato",
+  "prenota": "telefono +33 6 26 92 92 89 (da TripAdvisor)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Chantira%2C+46+rue+Daubenton%2C+75005+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d33086000-Reviews-Chantira-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.timeout.fr/paris/restaurants/chantira — non ufficiale (recensione del 23/05/2025) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/thailandais — non ufficiale (09/12/2026)",
+   "https://lefooding.com/nos-meilleures-adresses/les-meilleurs-restaurants-thailandais-a-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d33086000-Reviews-Chantira-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Chantira%2C+46+rue+Daubenton%2C+75005+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Naam",
+  "zona": "Belleville (19e)",
+  "cucina": "orientale",
+  "sottotipo": "thailandese di strada e regionale",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–15 e 19–22:30 · lun 14, mar 15 e mer 16: 12–14 e 19–22:30 (pagina Google del locale, vista il 09/12/2026; Time Out, 05/12/2025: sabato e domenica 13–15:30 e 19–23; TripAdvisor ha orari diversi e vecchi: telefona prima)",
+  "aperto_dom13": true,
+  "indirizzo": "73 rue de Belleville, 75019 Paris",
+  "lat": null,
+  "lon": null,
+  "fascia": "€€€",
+  "prezzo": "40–50 € a testa: som tam 10 €, curry massaman di manzo 25 €, curry giallo vegetale 24 €, dolce 8 €, vino bio da 6 € al bicchiere, riso a parte (Time Out, 05/12/2025, e recensione Google di novembre 2026; non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 220,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Naam%2C+73+rue+de+Belleville%2C+75019+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "nessun voto",
+    "recensioni": 0,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d27786807-Reviews-Naam-Paris_Ile_de_France.html",
+    "nota": "scheda senza recensioni, non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Anne Coppin, autrice di libri di cucina thai, e il compagno Franck portano a Belleville i piatti imparati in Thailandia, dalle bancarelle ai ristoranti fini: Time Out gli dà 5 stelle su 5. Locale minuscolo e prezzi alti per un thai; una recensione di novembre 2026 lamenta un servizio freddo.",
+  "assaggia": "Curry massaman nuea (manzo confit, latte di cocco, tamarindo) con la galette sfogliata; som tam.",
+  "da_sapere": "Prenota su OpenTable. La carta cambia coi viaggi della chef. Il riso si paga a parte.",
+  "fermata": "Pyrénées · metro 11, ~3 min a piedi (stima)",
+  "sito": "https://www.naam.love/",
+  "menu": "non trovato",
+  "prenota": "https://www.opentable.fr/restaurant/profile/495474",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Naam%2C+73+rue+de+Belleville%2C+75019+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d27786807-Reviews-Naam-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.naam.love/ (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/naam — non ufficiale (recensione del 05/12/2025) (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/thailandais — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Naam%2C+73+rue+de+Belleville%2C+75019+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Bistrot Mee",
+  "zona": "Rue Sainte-Anne · Palais-Royal (1er)",
+  "cucina": "orientale",
+  "sottotipo": "coreano",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–14:30 e 19–22 · lun 14, mar 15 e mer 16: 12–14:30 e 19–22 (sito ufficiale, visto il 09/12/2026: «Tous les jours»; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "5 rue d'Argenteuil, 75001 Paris",
+  "lat": 48.864454,
+  "lon": 2.3339895,
+  "fascia": "€€",
+  "prezzo": "20–30 € a testa: bibimbap e dolsot bibimbap 16 €, bulgogi 16 €, mandu al kimchi 7 € (menu sul sito ufficiale); prezzo medio su TheFork 24 €",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1458,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Bistrot+Mee%2C+5+rue+d%27Argenteuil%2C+75001+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 321,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8068494-Reviews-Bistrot_Mee-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "9,0/10",
+    "recensioni": 3534,
+    "visto": "09/12/2026",
+    "url": "https://www.thefork.fr/restaurant/bistrot-mee-r63282",
+    "nota": "letto nella scheda TheFork (risultato di ricerca), non ufficiale"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Coreano elegante ma a prezzi dolci, a 5 minuti dal Louvre: Time Out ci trova uno dei migliori bibimbap di Parigi, sfrigolante nella ciotola di pietra. Difetti: piccolo e affollato, ventilazione debole (i vestiti prendono odore) e qualcuno trova il bibimbap poco saporito.",
+  "assaggia": "Dolsot bibimbap e i mandu.",
+  "da_sapere": "La sera su TheFork si prenota solo alle 19:00 o alle 20:30 (due turni). Un cliente (maggio 2026) scrive che chiude circa 40 minuti prima dell'orario: arriva presto. È della stessa chef di Table de Mee.",
+  "fermata": "Pyramides · metro 7 e 14, ~2 min; Palais Royal–Musée du Louvre ~4 min (stima)",
+  "sito": "https://www.meeandyou.com/bistrot",
+  "menu": "https://www.meeandyou.com/bistrot/menu",
+  "prenota": "https://bookings.zenchef.com/results?rid=372085",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+Mee%2C+5+rue+d%27Argenteuil%2C+75001+Paris",
+  "thefork": "https://www.thefork.fr/restaurant/bistrot-mee-r63282",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8068494-Reviews-Bistrot_Mee-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Bibimbap a 16 € a due passi dal Louvre, aperto anche la domenica a pranzo e a cena.",
+  "top": false,
+  "fonti": [
+   "https://www.meeandyou.com/bistrot (09/12/2026)",
+   "https://www.meeandyou.com/bistrot/menu (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurant/asiatique-selection — non ufficiale (09/12/2026)",
+   "https://www.thefork.fr/restaurant/bistrot-mee-r63282 — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8068494-Reviews-Bistrot_Mee-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Bistrot+Mee%2C+5+rue+d%27Argenteuil%2C+75001+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Table de Mee",
+  "zona": "Saint-Germain-des-Prés (6e)",
+  "cucina": "orientale",
+  "sottotipo": "coreano d'autore (Bib Gourmand)",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: chiuso secondo il sito ufficiale (da martedì a sabato 12–14:30 e 19–22, visto il 09/12/2026); la pagina Google invece dice domenica 12–14:30: telefona prima (+33 1 43 54 42 56) · lun 14: chiuso · mar 15 e mer 16: 12–14:30 e 19–22",
+  "aperto_dom13": false,
+  "indirizzo": "6 rue des Ciseaux, 75006 Paris",
+  "lat": 48.8529709,
+  "lon": 2.333976,
+  "fascia": "€€",
+  "prezzo": "30–40 € a testa: bibimbap nella ciotola di ferro 18 €, ssamm di maiale 18 €, kimchimo 18 €; prezzo medio TheFork 30 €; il kimchi si paga a parte (TheFork, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 305,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Table+de+Mee%2C+6+rue+des+Ciseaux%2C+75006+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata (ricerca del 09/12/2026)"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "9,2/10",
+    "recensioni": 1535,
+    "visto": "09/12/2026",
+    "url": "https://www.thefork.fr/restaurant/table-de-mee-r726597",
+    "nota": "letto nella scheda TheFork, non ufficiale"
+   }
+  ],
+  "nicchia": true,
+  "perche": "La tavola d'autore della chef Gwon Hyun Mee, con il Bib Gourmand Michelin: coreano raffinato, cucina a vista e piastra al bancone, a due passi dal boulevard Saint-Germain. Locale piccolo con molti posti al bancone; qualche cliente trova i prezzi alti per le porzioni.",
+  "assaggia": "Ostriche fritte, costine di maiale e il bibimbap nella ciotola di ferro.",
+  "da_sapere": "Prenota (Zenchef dal sito, o TheFork): a cena il tavolo è per 2 ore. Molti posti al bancone. Il sito scrive per errore «75001» nell'indirizzo: è nel 6e.",
+  "fermata": "Saint-Germain-des-Prés · metro 4, ~2 min a piedi (stima)",
+  "sito": "https://www.meeandyou.com/table",
+  "menu": "https://www.meeandyou.com/table/menu",
+  "prenota": "https://bookings.zenchef.com/results?rid=377352",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Table+de+Mee%2C+6+rue+des+Ciseaux%2C+75006+Paris",
+  "thefork": "https://www.thefork.fr/restaurant/table-de-mee-r726597",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Bib Gourmand Michelin con piatti a 18 € a Saint-Germain.",
+  "top": false,
+  "fonti": [
+   "https://www.meeandyou.com/table (09/12/2026)",
+   "https://www.thefork.fr/restaurant/table-de-mee-r726597 — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Table+de+Mee%2C+6+rue+des+Ciseaux%2C+75006+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Soon Grill (Marais)",
+  "zona": "Marais · Place des Vosges (3e)",
+  "cucina": "orientale",
+  "sottotipo": "coreano · barbecue al tavolo",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–14:30 e 19–22:30 · lun 14, mar 15 e mer 16: 12–14:30 e 19–22:30 (sito ufficiale: «Ouvert 7j/7» salvo 1/1, 1/5 e 25/12, visto il 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "78 rue des Tournelles, 75003 Paris",
+  "lat": 48.8580618,
+  "lon": 2.3673143,
+  "fascia": "€€€",
+  "prezzo": "45–65 € a testa: dolsot bibimbap 20 €, bulgogi 27 €, costine di manzo marinate (sogalbi) 31 €, faux-filet frollato 42 €, ravioli di gamberi 16 € (carta del 08/06/2026 su mesprestiges.com, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 3177,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Soon+Grill%2C+78+rue+des+Tournelles%2C+75003+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,2/5",
+    "recensioni": 596,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8015724-Reviews-Soon_Grill-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il barbecue coreano più curato del Marais: carni di qualità della macelleria Metzger cotte al tavolo, contorni fermentati e piatti dello chef Sunghak Han. Prezzi alti sui tagli migliori e un po' di fumo in sala (recensione di novembre 2025).",
+  "assaggia": "Sogalbi (costine marinate alla soia) alla griglia e i ravioli di gamberi.",
+  "da_sapere": "Prenota dal sito, nel weekend anche 1–2 settimane prima. C'è anche una sede agli Champs-Élysées con recensioni meno buone (TripAdvisor, gennaio 2026). A 3 minuti da Place des Vosges.",
+  "fermata": "Chemin Vert · metro 8, ~2 min a piedi; Bastille ~9 min (stima)",
+  "sito": "https://soon-grill.com/marais",
+  "menu": "https://soon-grill.com/marais/les-menus/",
+  "prenota": "https://soon-grill.com/marais/reservation/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Soon+Grill%2C+78+rue+des+Tournelles%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8015724-Reviews-Soon_Grill-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": true,
+  "fonti": [
+   "https://soon-grill.com/marais (09/12/2026)",
+   "https://soon-grill.com/marais/horaires-et-acces/ (09/12/2026)",
+   "https://mesprestiges.com/fr/paris/places/soon-grill — non ufficiale (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/trouver-un-restaurant-coreen-a-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d8015724-Reviews-Soon_Grill-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Soon+Grill%2C+78+rue+des+Tournelles%2C+75003+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Lao Siam",
+  "zona": "Belleville (19e)",
+  "cucina": "orientale",
+  "sottotipo": "laotiano e thailandese",
+  "pasti": [
+   "pranzo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–14:45 e 19–22:45 · lun 14, mar 15 e mer 16: 12–14:45 e 19–22:45 (sito ufficiale, che non indica i giorni, e pagina Google del locale, visti il 09/12/2026; Le Fooding 07/2026 lo dà chiuso il martedì, Time Out 03/2026 aperto tutti i giorni fino alle 23:30: le fonti non coincidono, ma la domenica è aperto per tutte)",
+  "aperto_dom13": true,
+  "indirizzo": "49 rue de Belleville, 75019 Paris",
+  "lat": 48.8731293,
+  "lon": 2.3809014,
+  "fascia": "€€",
+  "prezzo": "25–35 € a testa: antipasti 5,80–12 €, piatti 12,80–28 €, dolci 5–10,50 € (Time Out, 24/03/2026, non ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1874,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Lao+Siam%2C+49+rue+de+Belleville%2C+75019+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,8/5",
+    "recensioni": 523,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779700-Reviews-Lao_Siam-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato su TheFork (ricerca del 09/12/2026)"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Istituzione di Belleville dal 1985, della famiglia Souksavanh venuta dal Laos e oggi dei tre fratelli: piatti laotiani e thai acidi e piccanti, con il Bib Gourmand Michelin. Le recensioni 2026 sono divise: c'è chi trova i sapori meno intensi di una volta, servizio brusco e coda, e la carta è lunghissima.",
+  "assaggia": "Tigre che piange (manzo grigliato) con la sua salsa, nem thadeua (insalata di riso croccante) e la zuppa tom kha.",
+  "da_sapere": "Si prenota dal sito (pagina «Réservations»). Se è pieno, accanto c'è Ama Siam degli stessi proprietari (chiuso domenica e lunedì, Le Fooding). Bevande care (recensione Google di ottobre 2026).",
+  "fermata": "Belleville (metro 2 e 11) o Pyrénées (metro 11), ~5 min a piedi (stima)",
+  "sito": "https://www.laosiam.com/",
+  "menu": "non trovato sul sito",
+  "prenota": "https://www.laosiam.com/reservations",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Lao+Siam%2C+49+rue+de+Belleville%2C+75019+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779700-Reviews-Lao_Siam-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.laosiam.com/ (09/12/2026)",
+   "https://www.timeout.fr/paris/restaurants/lao-siam — non ufficiale (recensione del 24/03/2026) (09/12/2026)",
+   "https://lefooding.com/nos-meilleures-adresses/les-meilleurs-restaurants-thailandais-a-paris — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d779700-Reviews-Lao_Siam-Paris_Ile_de_France.html — non ufficiale (contiene il testo della Guida Michelin) (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Lao+Siam%2C+49+rue+de+Belleville%2C+75019+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Petit Cambodge (Alibert)",
+  "zona": "Canal Saint-Martin (10e)",
+  "cucina": "orientale",
+  "sottotipo": "cambogiano (bobun, natin)",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–23 continuato · lun 14, mar 15 e mer 16: 12–23 (sito ufficiale: «Service continu, 7j/7 12h-23h», visto il 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "20 rue Alibert, 75010 Paris",
+  "lat": 48.8717139,
+  "lon": 2.3681346,
+  "fascia": "€€",
+  "prezzo": "18–25 € a testa: bobun al manzo 12,50 €, bobun speciale con 2 pâtés impériaux 15 €, bobun ai gamberi 14 €, insalate 12–14 € (carta sul sito ufficiale)",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 3430,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Cambodge%2C+20+rue+Alibert%2C+75010+Paris",
+    "nota": "pagina Google del locale, non ufficiale"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,5/5",
+    "recensioni": 632,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d3606573-Reviews-Le_Petit_Cambodge-Paris_Ile_de_France.html",
+    "nota": "letto nella scheda TripAdvisor (risultato di ricerca), non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "la sede di Alibert non è su TheFork; il sito prenota con TheFork solo la sede di Vellefaux"
+   }
+  ],
+  "nicchia": false,
+  "perche": "La cantina cambogiana più famosa di Parigi, vicino al Canal Saint-Martin: bobun abbondanti con erbe fresche e salsa della casa, servizio continuo tutto il giorno e cucina senza glutammato. Su TripAdvisor i voti sono solo medi (3,5): rumore, servizio di corsa e qualità altalenante.",
+  "assaggia": "Bobun speciale al manzo con i pâtés impériaux; il natin (maiale al latte di cocco) con le galette di riso.",
+  "da_sapere": "Ad Alibert non si prenota: il sito offre la prenotazione solo per la sede di Vellefaux (24 avenue Claude-Vellefaux, 10e). Sala grande e terrazza; aperto 12–23 senza pausa.",
+  "fermata": "Goncourt · metro 11, ~5 min; Jacques Bonsergent (metro 5) ~9 min (stima)",
+  "sito": "https://www.lepetitcambodge.fr/",
+  "menu": "https://lepetitcambodge.fr/carte",
+  "prenota": "non si prenota ad Alibert",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+Cambodge%2C+20+rue+Alibert%2C+75010+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d3606573-Reviews-Le_Petit_Cambodge-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": null,
+  "top": false,
+  "fonti": [
+   "https://www.lepetitcambodge.fr/ (09/12/2026)",
+   "https://lepetitcambodge.fr/carte (09/12/2026)",
+   "https://www.yonder.fr/les-tops/restaurants/meilleurs-bo-bun-paris — non ufficiale (09/12/2026)",
+   "https://moodmap.paris/place/le-petit-cambodge — non ufficiale (09/12/2026)",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d3606573-Reviews-Le_Petit_Cambodge-Paris_Ile_de_France.html — non ufficiale (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Le+Petit+Cambodge%2C+20+rue+Alibert%2C+75010+Paris (09/12/2026) — pagina Google del locale, non ufficiale"
+  ]
+ }
+]

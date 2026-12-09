@@ -8,7 +8,7 @@ const file = path.resolve(process.argv[2] || path.join(__dirname, '..', 'dicembr
   const b = await chromium.launch({ executablePath: fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined });
   let falsi = 0;
   // C33: guida nuova a schermate: si prova ognuna (la vecchia aveva due tavolozze, ora una sola)
-  for (const sch of ['adesso', 'domenica', 'disney', 'ritorno', 'info']) for (const w of [360, 412, 1470]) for (const tema of ['blu']) for (const aperte of [false, true]) {
+  for (const sch of ['adesso', 'domenica', 'mangiare', 'disney', 'ritorno', 'info']) for (const w of [360, 412, 1470]) for (const tema of ['blu']) for (const aperte of [false, true]) {
     const p = await b.newPage({ viewport: { width: w, height: 800 } });
     await p.goto('file://' + file + '?ora=2026-12-13T12:40#' + sch); await p.waitForTimeout(400);
     if (tema === 'vin') await p.evaluate(() => { const x = [...document.querySelectorAll('.switch button')]; if (x[1]) x[1].click(); });
