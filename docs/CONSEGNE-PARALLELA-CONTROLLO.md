@@ -1,7 +1,7 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
 ## Stato (Controllo 40 `session_01Rwcxc4XtmmCgmbaRM8Geoh`, 09/12 20:11 ora italiana, chiusa alla soglia; la apre la Controllo 40 con `create_session` (catena 7 di 8))
-- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261209-01Rwcxc4Xtmm/claude/parigi-ramo-definitivo.
+- Ramo comune ≠ origin: PUSH DA FARE (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb.
 - (qui le righe di giudizio della Controllo 40: fatto, provato, dove si verifica)
 
 ## Stato (Controllo 39 `session_01Rwcxc5UXeGWJ1RGGBgvqB7`, 09/12 19:30 ora italiana, chiusa alla soglia; la apre la Controllo 39 con `create_session` (catena 6 di 8))
