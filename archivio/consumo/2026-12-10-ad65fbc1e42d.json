@@ -1,0 +1,45 @@
+{
+"account": "cba507",
+"sessione": "ad65fbc1e42d",
+"giorno": "2026-12-10",
+"turni": 3,
+"peso": 706402,
+"uscita": 21485,
+"contesto_max": 116765,
+"anomalie": [
+"3 uscite di strumento enormi (304 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+],
+"remota": "01Rwcxc5igh1",
+"aiutanti": 0,
+"strumenti": 55,
+"motori": {
+"opus": 706402
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+92,
+4597654,
+111296,
+0,
+21485
+]
+},
+"costo": 2.2399,
+"blocchi": {
+"Stop 7 · Foto e video (E240, E247;": 1,
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 8 · Segno delle domande nel titolo": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Foto e video (E240, E247;": [
+"00:19 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): foto o video da rimandare con lo strumento dei file, nello stesso messaggio: archivio/2026-12-09-icona-lu"
+],
+"Stop 8 · Il turno finisce con una": [
+"00:22 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 8 · Segno delle domande nel titolo": [
+"00:39 · Segno delle domande nel titolo «🟨 🗼 Controllo 43 ❓1 · guarda la v61» (era «🟨 🗼 Controllo 43 · guarda la v61»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 43 ❓1 · guarda la v61» (set_session_"
+]
+}
+}

@@ -2,21 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-27 23:35 · 01Rwcxc7G3cY
-se vuoi me le leggo io le recensioni e faccio prima.....
-
-## 2026-11-27 23:37 · 01Rwcxc7G3cY
-dico che senso ha se devo leggerle io me lo spieghi la tua utilità?
-
-## 2026-11-27 23:40 · 01Rwcxc7G3cY
-publica
-
-## 2026-11-27 23:40 · 01Rwcxc7G3cY
-ora
-
-## 2026-11-27 23:41 · 01Rwcxc7G3cY
-confronta nell'app moxy e monolocale di nice
-
 ## 2026-11-27 23:43 · 01Rwcxc6vqxe
 e publica in priorità
 
@@ -126,3 +111,18 @@ e poi pubblica.
 
 ## 2026-12-10 00:03 · 01Rwcxc5de5S
 Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
+
+## 2026-12-10 00:22 · 01Rwcxc5igh1
+oro
+
+## 2026-12-10 00:27 · 01Rwcxc5igh1
+Anche nei tasti, quelli trasparenti, falli dietro, non farli vedere i fiocchi di neve e le facce. Se no mi rovina la lettura.
+
+## 2026-12-10 00:39 · 01Rwcxc5igh1
+Secondo te che cosa posso migliorare nell'app? Dammi dei consigli di perfezionamento, insomma, come posso migliorarla? L'app.
+
+## 2026-12-10 00:39 · 01Rwcxc5igh1
+Sì, la verità anche, per esempio, i tasti di sotto non rispecchiano il template moderno.
+
+## 2026-12-10 00:42 · 01Rwcxc5igh1
+L'aereo l'hai fatto in modo pessimo. Scusa, non puoi utilizzare delle icone di Disneyland. Tutto ciò che puoi fare di Disneyland ufficiale, non puoi farlo. Tanto la guardo solo io l'app. Almeno tanto dopo il viaggio la cancello, cioè non me ne faccio niente. Almeno rendimela speciale, fatta tutta stile Disney. Rendimi felice.
