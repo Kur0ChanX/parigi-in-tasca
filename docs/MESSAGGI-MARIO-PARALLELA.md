@@ -2,15 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-23 11:53 · 01Rwcxc5ahDd
-si che ho cliccato nel video esce questo
-
-## 2026-11-23 11:54 · 01Rwcxc5ahDd
-esl se clicco mi porta qui
-
-## 2026-11-23 11:56 · 01Rwcxc5ahDd
-io ho solo l'app git hub
-
 ## 2026-11-23 12:00 · 01Rwcxc5ahDd
 metto in base all ora o contatore?
 
@@ -117,6 +108,15 @@ non ci sono funzioni piú utili per spostarsi o orientarsi?
 e soprattutto una ricerca dei migliori ristoranti di Parigi non prezzi spropositati da stellato a 200 euro a persona
 divisi per cibo esempio tradizionale francese, sushi, orientale , Carne, Pesce, aperitivo, dolci o golosità le migloori del posto assolutamente da non perdere.
 preso da recensioni siti e forum di utenti ecc ecc che cercano posto non solo blasonati  ma anche nicchie ecc ricerca approfondita accurata con piccola review con voti e dove si trova magari mi manda a maps e the fork o tripadvisor o google ecc ecc ne voglio tanti di ristoranti in ordine di filtri anche aggiungi anche bancarelle o piccoli locali food con sfiziosità da non perdere ecc ecc
+
+## 2026-12-09 08:59 · 01Rwcxc5PJdH
+con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
+
+## 2026-12-09 09:35 · 01Rwcxc5PJdH
+si va bene
+
+## 2026-12-09 09:35 · 01Rwcxc5PJdH
+tu continua a migliorarla però con ricerche ecc
 
 ## 2026-12-09 09:42 · 01Rwcxc5im9Y
 fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
