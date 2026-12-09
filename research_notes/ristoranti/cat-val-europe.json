@@ -1,0 +1,1015 @@
+[
+  {
+    "nome": "Solo Pizza Napoletana",
+    "zona": "Val d'Europe",
+    "comune": "Chessy",
+    "cucina": "strada",
+    "sottotipo": "pizzeria napoletana a legna",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: chiuso · lun 14, mar 15, mer 16: 12–14:30 e 19–22:30 (sito ufficiale, visto 09/12/2026; Google uguale, dati 05/11/2026). Apple Maps/TripAdvisor scrive chiuso anche il lunedì: fonti in disaccordo, telefonare.",
+    "aperto_dom13": false,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "11 rue d'Ariane, 77700 Chessy",
+    "lat": 48.8575366,
+    "lon": 2.7719165,
+    "fascia": "€€",
+    "prezzo": "20–30 € a testa (stima): Margherita 11 €, Margherita con bufala DOP 15 €, Diavola 16 €, fritto misto napoletano 7 €, burrata 14 € (carta sul sito ufficiale, 09/12/2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,6/5",
+        "recensioni": 784,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Solo+Pizza+Napoletana%2C+11+rue+d%27Ariane%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,6/5",
+        "recensioni": 100,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "letto su Apple Maps (dati TripAdvisor); scheda TripAdvisor non aperta"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Pizza napoletana vera, cotta nel forno a legna, a due passi dalla stazione Val d'Europe: le recensioni parlano di cornicione soffice e ingredienti freschi. Difetto: locale piccolo, una cliente TripAdvisor (novembre 2026) è rimasta fuori perché non aveva prenotato.",
+    "assaggia": "Pizza Ghiotta o Diavola, e per dolce il babà alla crema di pistacchio (citati nelle recensioni).",
+    "da_sapere": "Prenotare per telefono (01 60 43 99 56), anche se il sito non lo dice. Domenica chiuso. Anche da asporto.",
+    "fermata": "RER A Val d'Europe, circa 3 min a piedi (stima)",
+    "sito": "https://solopizzanapoletana.fr/",
+    "menu": "https://solopizzanapoletana.fr/",
+    "prenota": "telefono 01 60 43 99 56",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Solo+Pizza+Napoletana%2C+11+rue+d%27Ariane%2C+77700+Chessy",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Pizza napoletana da forno a legna a 11–16 €, Google 4,6 su quasi 800 recensioni, a piedi dall'alloggio.",
+    "top": true,
+    "fonti": [
+      "https://solopizzanapoletana.fr/ (09/12/2026)",
+      "https://guide-valdeurope.com/en/article/where-to-eat-near-disneyland-paris (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Solo+Pizza+Napoletana%2C+11+rue+d%27Ariane%2C+77700+Chessy (dati Google 05/11/2026, letto 09/12/2026, non ufficiale)",
+      "https://maps.apple.com/place?place-id=I12EE449DF1A46F21 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Alfred Burger",
+    "zona": "Val d'Europe",
+    "comune": "Chessy",
+    "cucina": "strada",
+    "sottotipo": "burger di manzo Aubrac",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "Tutti i giorni 12–14 (venerdì–domenica 14:30) e 19–22:30 (sito ufficiale, pagina Restaurants, visto 09/12/2026). Dom 13, lun 14, mar 15, mer 16: cena 19–22:30.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "33 place d'Ariane, 77700 Chessy",
+    "lat": 48.8562557,
+    "lon": 2.7739562,
+    "fascia": "€€",
+    "prezzo": "15–25 € a testa: burger 12–16 € (Classique 12 €, Burger del mese 16 €), menu con frites e bibita 16–20 €, frites al Reblochon 5 € (sito d'ordine ufficiale, visto 09/12/2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 2278,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Alfred+Burger%2C+33+place+d%27Ariane%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,5/5",
+        "recensioni": 951,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d8566688-Reviews-Alfred_Burger-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Burger di manzo Aubrac con formaggi francesi DOP, frites tagliate a mano: per molti il miglior burger della zona. Difetti: si ordina al chiosco e si ritira al banco, ambiente da fast food; alle 19 c'è già la fila.",
+    "assaggia": "Il Burger del mese (ora manzo Aubrac, raclette e bresaola) con le frites al Reblochon.",
+    "da_sapere": "Niente prenotazioni: ordine al chiosco (anche in inglese). Arrivare poco prima delle 19 per evitare la coda. Si può portare via.",
+    "fermata": "RER A Val d'Europe, circa 2 min a piedi (stima)",
+    "sito": "https://alfredburger.com/restaurants",
+    "menu": "https://alfredburger.belorder.com/order/pickUp/6560601bc1f2e40012617dbe",
+    "prenota": "non si prenota (ordine al chiosco)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Alfred+Burger%2C+33+place+d%27Ariane%2C+77700+Chessy",
+    "thefork": "non c'è",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d8566688-Reviews-Alfred_Burger-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Burger di manzo Aubrac con frites a 16–20 € tutto compreso, aperto tutte le sere, Google 4,5 su oltre 2.000 recensioni.",
+    "top": false,
+    "fonti": [
+      "https://alfredburger.com/restaurants (09/12/2026)",
+      "https://alfredburger.belorder.com/order/pickUp/6560601bc1f2e40012617dbe (09/12/2026)",
+      "https://www.google.com/maps/search/?api=1&query=Alfred+Burger%2C+33+place+d%27Ariane%2C+77700+Chessy (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g1182377-d8566688-Reviews-Alfred_Burger-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "coordinate: OpenStreetMap Nominatim, punto della piazza (non del numero civico)"
+    ]
+  },
+  {
+    "nome": "Bistrot 51",
+    "zona": "Val d'Europe",
+    "comune": "Montévrain",
+    "cucina": "tradizionale",
+    "sottotipo": "bistrot moderno (hotel Moxy)",
+    "pasti": [
+      "pranzo",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "Lunedì–domenica 12–14:30 e 18:45–22; happy hour 16–19 (sito ufficiale, visto 09/12/2026). Google (dati 05/11/2026) e Ufficio del turismo: sabato e domenica solo sera. Dom 13, lun 14, mar 15, mer 16: cena 18:45–22.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "2 avenue de l'Europe, 77144 Montévrain",
+    "lat": 48.8553542,
+    "lon": 2.7695778,
+    "fascia": "€€",
+    "prezzo": "Sera: 24 € due portate o 34 € tre portate; planche dell'happy hour 12–16 € (actu.fr, 27/09/2026, non ufficiale; la carta è sul sito ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 317,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bistrot+51%2C+2+avenue+de+l%27Europe%2C+77144+Mont%C3%A9vrain",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Il bistrot ai piedi dell'hotel Moxy: classici francesi con prodotti locali e anche piatti vegani, in una sala grande con la cucina a vista. Le recensioni lodano il menu a prezzo giusto e il personale; un cliente ha trovato strano il dolce ai funghi.",
+    "assaggia": "Tartare di manzo o l'osso al midollo (i piatti simbolo secondo actu.fr).",
+    "da_sapere": "A Montévrain, a due passi dall'alloggio. Prenotare su TheFork o allo 01 88 83 10 99. La cucina chiude alle 22. Brunch la prima domenica del mese (34 €).",
+    "fermata": "RER A Val d'Europe, circa 5 min a piedi (stima)",
+    "sito": "https://www.bistrot51.com/",
+    "menu": "https://www.bistrot51.com/fr/our-menus",
+    "prenota": "TheFork o telefono 01 88 83 10 99",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Bistrot+51%2C+2+avenue+de+l%27Europe%2C+77144+Mont%C3%A9vrain",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Cena di tre portate a 34 € in un bistrot curato, a piedi dall'alloggio e aperto tutte le sere.",
+    "top": false,
+    "fonti": [
+      "https://www.bistrot51.com/ (09/12/2026)",
+      "https://actu.fr/ile-de-france/montevrain_77307/des-grands-classiques-et-des-plats-vegans-en-seine-et-marne-le-bistrot-51-ne-fait-que-ce-qui-lui-plait_64842140.html (09/12/2026, non ufficiale)",
+      "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/6790556-bistrot-51 (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Bistrot+51%2C+2+avenue+de+l%27Europe%2C+77144+Mont%C3%A9vrain (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Mama Thaï",
+    "zona": "Val d'Europe",
+    "comune": "Montévrain",
+    "cucina": "orientale",
+    "sottotipo": "thailandese e vietnamita",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13: chiuso · lun 14, mar 15, mer 16: 12–14:20 e 19–22:20 (Google, dati 05/11/2026, non ufficiale; il sito ufficiale non scrive gli orari). Ufficio del turismo: lun–sab 12–14:30 e 19–22:30.",
+    "aperto_dom13": false,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "80 avenue de la Société des Nations, 77144 Montévrain",
+    "lat": 48.8528802,
+    "lon": 2.7661103,
+    "fascia": "€€",
+    "prezzo": "Circa 30 € a testa con antipasto, piatto e dolce; menu Thaï 18,90 € (Ufficio del turismo Seine-et-Marne, agg. 27/02/2026); satay di pollo 9,90 €, tom yam 9,90 € (carta sul sito ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,6/5",
+        "recensioni": 1207,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mama+Tha%C3%AF%2C+80+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Cucina thai e vietnamita fatta in casa, sala grande e accogliente, servizio veloce e gentile: è fra le asiatiche più votate della zona. Qualcuno trova le porzioni piccole per il prezzo.",
+    "assaggia": "Lok lak, bo bun o pad thai, con uno dei loro cocktail (i più citati nelle recensioni).",
+    "da_sapere": "Domenica chiuso. Prenotare allo 01 60 94 41 62. Parcheggio davanti. A Montévrain, vicino all'alloggio.",
+    "fermata": "RER A Val d'Europe, circa 650 m, 8–10 min a piedi (lacarte.menu; minuti stimati)",
+    "sito": "https://www.restaurant-mamathai.fr/",
+    "menu": "https://www.restaurant-mamathai.fr/la-carte.php",
+    "prenota": "telefono 01 60 94 41 62",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mama+Tha%C3%AF%2C+80+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Cena completa intorno ai 30 € con Google 4,6 su oltre 1.200 recensioni, vicino all'alloggio.",
+    "top": false,
+    "fonti": [
+      "https://www.restaurant-mamathai.fr/la-carte.php (09/12/2026)",
+      "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/5664980-mama-thai (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Mama+Tha%C3%AF%2C+80+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://lacarte.menu/restaurants/montevrain/mama-thai-1 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "La Table de Chessy",
+    "zona": "Val d'Europe",
+    "comune": "Chessy (paese vecchio)",
+    "cucina": "tradizionale",
+    "sottotipo": "bistronomia",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "dom 13 e lun 14: chiuso · mar 15 e mer 16: 12–14 e 19:30–23 (sito ufficiale, visto 09/12/2026; Google uguale, dati 05/11/2026).",
+    "aperto_dom13": false,
+    "aperto_lun14": false,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "26 rue Charles de Gaulle, 77700 Chessy",
+    "lat": 48.8795411,
+    "lon": 2.7650249,
+    "fascia": "€€€",
+    "prezzo": "Alla carta 42 € (antipasto e piatto, o piatto e dolce) o 46 € (tre portate); menu del giorno alla lavagna 24,50–28 € (sito ufficiale, visto 09/12/2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,4/5",
+        "recensioni": 409,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=La+Table+de+Chessy%2C+26+rue+Charles+de+Gaulle%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "9,1/10",
+        "recensioni": 509,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "letto su Mappy (dati TheFork); non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Bistrot curato nel vecchio paese di Chessy, lontano dalla folla di Disney: cucina francese di stagione con prodotti locali, servizio caldo e attento. Le recensioni la consigliano per una cena «vera» dopo il parco; la carta però costa più della media della zona.",
+    "assaggia": "Il menu alla carta di stagione; fra i piatti citati il merluzzo in crosta di chorizo (presentazione su Mappy/TheFork).",
+    "da_sapere": "Chiuso domenica e lunedì. Prenotare dal sito o allo 01 60 42 04 86. Aperto fino alle 23: si arriva anche dopo il parco.",
+    "fermata": "RER A Marne-la-Vallée–Chessy (1 fermata da Val d'Europe) + circa 20 min a piedi, oppure taxi (stima)",
+    "sito": "https://latabledechessy.com/",
+    "menu": "https://latabledechessy.com/",
+    "prenota": "dal sito (bottone «Réserver») o telefono 01 60 42 04 86",
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+Table+de+Chessy%2C+26+rue+Charles+de+Gaulle%2C+77700+Chessy",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": true,
+    "fonti": [
+      "https://latabledechessy.com/ (09/12/2026)",
+      "https://fr.mappy.com/poi/57ce9d3f0351d152992fee43 (09/12/2026, dati TheFork, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=La+Table+de+Chessy%2C+26+rue+Charles+de+Gaulle%2C+77700+Chessy (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Auberge Saint Nicolas",
+    "zona": "Val d'Europe",
+    "comune": "Chessy (paese vecchio)",
+    "cucina": "tradizionale",
+    "sottotipo": "auberge di paese (bar-tabacco e ristorante)",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "Ristorante: lunedì solo pranzo; martedì–sabato pranzo e cena, ultima ordinazione alle 21; domenica chiuso (sito ufficiale, visto 09/12/2026). Dom 13 chiuso · lun 14 sera chiuso · mar 15 e mer 16 cena fino alle 21 (ultimo ordine).",
+    "aperto_dom13": false,
+    "aperto_lun14": false,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "35 rue Charles de Gaulle, 77700 Chessy",
+    "lat": 48.8792513,
+    "lon": 2.7641883,
+    "fascia": "€€",
+    "prezzo": "Budget medio 30 € a testa (TheFork, letto su Mappy, non ufficiale); i prezzi della carta non sono sul sito",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 444,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Auberge+Saint+Nicolas%2C+35+rue+Charles+de+Gaulle%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "9,2/10",
+        "recensioni": 341,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "letto su Mappy (dati TheFork); non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Locanda di paese in una casa del 1619 accanto alla chiesa: cucina di casa generosa, servizio simpatico, si parla inglese. Ottimo rapporto qualità-prezzo per le recensioni; difetto: l'ultima ordinazione è alle 21, presto se uscite tardi dal parco.",
+    "assaggia": "Entrecôte di Montbéliarde con crema di brie, poi il «Colonel» (sorbetto al lime con vodka) o la crème brûlée.",
+    "da_sapere": "Ultimo ordine alle 21: andare presto. Domenica chiuso, lunedì sera chiuso. Prenotare su TheFork o allo 01 60 43 80 00. A volte concerti dal vivo il venerdì sera (post del locale su Google, giugno 2026).",
+    "fermata": "RER A Marne-la-Vallée–Chessy (1 fermata da Val d'Europe) + circa 20 min a piedi, oppure taxi (stima)",
+    "sito": "https://www.aubergesaintnicolas.fr/",
+    "menu": "https://www.aubergesaintnicolas.fr/",
+    "prenota": "TheFork o telefono 01 60 43 80 00",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Auberge+Saint+Nicolas%2C+35+rue+Charles+de+Gaulle%2C+77700+Chessy",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Cucina di casa abbondante a circa 30 € a testa, TheFork 9,2 su oltre 300 recensioni.",
+    "top": false,
+    "fonti": [
+      "https://www.aubergesaintnicolas.fr/ (09/12/2026)",
+      "https://www.petitfute.com/v17329-chessy-77700/c1165-restaurants/c1248-specialites/c3-table-d-hotes-ferme-auberge/414232-auberge-saint-nicolas.html (09/12/2026, non ufficiale)",
+      "https://fr.mappy.com/poi/4f43877ce4b00503769b5db2 (09/12/2026, dati TheFork, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Auberge+Saint+Nicolas%2C+35+rue+Charles+de+Gaulle%2C+77700+Chessy (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "La Côte et l'Arête Serris",
+    "zona": "Val d'Europe",
+    "comune": "Serris",
+    "cucina": "carne",
+    "sottotipo": "carni frollate e pesce alla griglia",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "Aperto 7 giorni su 7: lun–gio 12–14 e 19–22; domenica 12–14 e 19–22 (sito ufficiale, visto 09/12/2026; Google uguale). Dom 13, lun 14, mar 15, mer 16: cena 19–22.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "15 impasse Dorothée Le Maître, 77700 Serris",
+    "lat": 48.839814,
+    "lon": 2.7832554,
+    "fascia": "€€",
+    "prezzo": "35–50 € a testa (stima): menu delle feste «La Grande Tablée» 36 € (tre portate, dal 4/12 al 3/1); Saint-Marcellin fuso 9 €, pollo alle spugnole 19 €, surf & turf o astice intero 43,50 €, dolci 8–9,50 € (sito ufficiale, visto 09/12/2026)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,6/5",
+        "recensioni": 3012,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=La+C%C3%B4te+et+l%27Ar%C3%AAte+Serris%2C+15+impasse+Doroth%C3%A9e+Le+Ma%C3%AEtre%2C+77700+Serris",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Grande locale conviviale dove la carne frolla in cella sotto i vostri occhi e l'astice vive nella vasca; tutto fatto in casa. Google 4,6 su oltre 3.000 recensioni; difetto: quando è pieno il servizio può essere molto lento (recensione di luglio 2026).",
+    "assaggia": "Côte de bœuf frollata da dividere; prima il Saint-Marcellin fuso al pesto d'aglio orsino.",
+    "da_sapere": "Prenotare dal sito o allo 01 61 10 29 91. La cucina chiude alle 22. È una catena francese (più locali). Lontano dalla stazione: meglio bus o taxi.",
+    "fermata": "Bus fino alla fermata «Hôtel Akena / Serris Val d'Europe» (Privateaser) oppure circa 25 min a piedi dalla RER A Val d'Europe (stima)",
+    "sito": "https://www.lacoteetlarete.fr/serris",
+    "menu": "https://www.lacoteetlarete.fr/carte/serris/",
+    "prenota": "dal sito (bottone «Réserver ma table») o telefono 01 61 10 29 91",
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+C%C3%B4te+et+l%27Ar%C3%AAte+Serris%2C+15+impasse+Doroth%C3%A9e+Le+Ma%C3%AEtre%2C+77700+Serris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Menu delle feste di tre portate a 36 € in un locale da 4,6 su oltre 3.000 recensioni, aperto anche lunedì e domenica.",
+    "top": true,
+    "fonti": [
+      "https://www.lacoteetlarete.fr/serris (09/12/2026)",
+      "https://www.lacoteetlarete.fr/carte/serris/ (09/12/2026)",
+      "https://guide-valdeurope.com/en/article/where-to-eat-near-disneyland-paris (09/12/2026, non ufficiale)",
+      "https://www.privateaser.com/lieu/57281-la-cote-et-l-arete-serris (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=La+C%C3%B4te+et+l%27Ar%C3%AAte+Serris%2C+15+impasse+Doroth%C3%A9e+Le+Ma%C3%AEtre%2C+77700+Serris (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Le Bridge",
+    "zona": "Val d'Europe",
+    "comune": "Serris",
+    "cucina": "tradizionale",
+    "sottotipo": "bistronomia e bar",
+    "pasti": [
+      "colazione",
+      "pranzo",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "Servizio continuo: domenica–giovedì 9–24, venerdì–sabato 9–1 (sito ufficiale, visto 09/12/2026; Google uguale, dati 05/11/2026). Dom 13, lun 14, mar 15, mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "18 rue Magellan, 77700 Serris",
+    "lat": 48.854189,
+    "lon": 2.793311,
+    "fascia": "€€€",
+    "prezzo": "Non trovato: la carta sul sito non era leggibile e non ho trovato prezzi affidabili. Fascia stimata dai piatti (T-bone, burrata, ceviche): da verificare",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,8/5",
+        "recensioni": 207,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Le+Bridge%2C+18+rue+Magellan%2C+77700+Serris",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,9/5",
+        "recensioni": 14,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.fr/Restaurant_Review-g780713-d34424752-Reviews-Le_bridge-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Locale nuovo ed elegante di Serris, aperto fino a mezzanotte, con cucina bistronomica: le recensioni lodano il T-bone frollato, la burrata e l'anatra all'arancia. Difetto: piatti lenti ad arrivare (recensione di settembre 2026) e fuori si fuma.",
+    "assaggia": "T-bone frollato; per dolce il millefoglie ai lamponi o la crème brûlée.",
+    "da_sapere": "Utile perché la cucina resta aperta fino a tardi. Prenotare allo 01 61 10 42 89. Happy hour dalle 17 alle 19.",
+    "fermata": "RER A Val d'Europe, circa 20 min a piedi (stima), meglio taxi",
+    "sito": "https://lebridgerestaurant.com/",
+    "menu": "https://lebridgerestaurant.com/",
+    "prenota": "telefono 01 61 10 42 89 o dal sito",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Le+Bridge%2C+18+rue+Magellan%2C+77700+Serris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g780713-d34424752-Reviews-Le_bridge-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://lebridgerestaurant.com/ (09/12/2026)",
+      "https://guide-valdeurope.com/en/article/where-to-eat-near-disneyland-paris (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Le+Bridge%2C+18+rue+Magellan%2C+77700+Serris (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.fr/Restaurant_Review-g780713-d34424752-Reviews-Le_bridge-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "PHO 14 Val d'Europe",
+    "zona": "Val d'Europe",
+    "comune": "Chessy",
+    "cucina": "orientale",
+    "sottotipo": "vietnamita (phở e bánh cuốn)",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "Lunedì e mercoledì–domenica 11–22:30 continuato; martedì chiuso (Google, dati 05/11/2026, non ufficiale; TripAdvisor uguale). Dom 13 sì · lun 14 sì · mar 15 chiuso · mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": false,
+    "aperto_mer16": true,
+    "indirizzo": "8 rue d'Ariane (2 rue de la Galmy), 77700 Chessy",
+    "lat": 48.8566832,
+    "lon": 2.7725693,
+    "fascia": "€€",
+    "prezzo": "Non trovato sulla fonte ufficiale; le recensioni parlano di «prezzi corretti» e porzioni grandi (stima 15–25 € a testa, da verificare)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,5/5",
+        "recensioni": 959,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=PHO+14+Val+d%27Europe%2C+8+rue+d%27Ariane+%282+rue+de+la+Galmy%29%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,3/5",
+        "recensioni": 44,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d23751246-Reviews-Pho_14-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Vietnamita semplice e autentico accanto alla stazione e al centro commerciale: brodo del phở ricco, involtini croccanti, dolci tipici. Difetti: nelle ore di punta c'è la fila e il servizio può essere lento.",
+    "assaggia": "Phở di manzo speciale, o i bánh cuốn (ravioli di riso al vapore); per dolce un chè.",
+    "da_sapere": "Martedì chiuso. Evitare le ore di punta o prendere da asporto. Telefono 01 60 43 49 65.",
+    "fermata": "RER A Val d'Europe, circa 3 min a piedi (stima)",
+    "sito": "https://pho14paris.fr/fr/val-d-europe",
+    "menu": "https://pho14paris.fr/fr/val-d-europe",
+    "prenota": "telefono 01 60 43 49 65",
+    "maps": "https://www.google.com/maps/search/?api=1&query=PHO+14+Val+d%27Europe%2C+8+rue+d%27Ariane+%282+rue+de+la+Galmy%29%2C+77700+Chessy",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d23751246-Reviews-Pho_14-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Pasto caldo e abbondante a poco prezzo (per le recensioni), aperto tutto il giorno vicino alla stazione.",
+    "top": false,
+    "fonti": [
+      "https://www.google.com/maps/search/?api=1&query=PHO+14+Val+d%27Europe%2C+8+rue+d%27Ariane+%282+rue+de+la+Galmy%29%2C+77700+Chessy (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g1182377-d23751246-Reviews-Pho_14-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://kazfeed.com/restaurants/seine-et-marne/chessy (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Shinla Galbi",
+    "zona": "Val d'Europe",
+    "comune": "Serris",
+    "cucina": "orientale",
+    "sottotipo": "barbecue coreano",
+    "pasti": [
+      "pranzo",
+      "cena"
+    ],
+    "aperto": "Lunedì 12–15 e 18:45–23; martedì chiuso; mercoledì–domenica 12–15 e sera fino alle 23 (Google, dati 05/11/2026, non ufficiale; Cylex uguale). Dom 13 sì (sera dalle 19) · lun 14 sì · mar 15 chiuso · mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": false,
+    "aperto_mer16": true,
+    "indirizzo": "7 place d'Ariane, 77700 Serris",
+    "lat": 48.8557068,
+    "lon": 2.7751774,
+    "fascia": "€€",
+    "prezzo": "25–40 € a testa (stima): bibimbap 18 €, barbecue di manzo 19 €, pancetta di maiale 19,90 €, barbecue «Seoul» per più persone 43 €, bingsu 12,90 € (menu riportato da Rankeat 05/10/2026 e PagesJaunes, non ufficiale); prezzi netti, servizio compreso",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,3/5",
+        "recensioni": 1447,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Shinla+Galbi%2C+7+place+d%27Ariane%2C+77700+Serris",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,3/5",
+        "recensioni": 248,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g780713-d10810588-Reviews-Shinla_Galbi-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Barbecue coreano cotto al tavolo, con riso e tanti contorni (banchan) e kimchi fresco, proprio davanti alla stazione. Le recensioni lodano porzioni e servizio; qualcuno lamenta odore di griglia in sala.",
+    "assaggia": "Barbecue di manzo marinato (galbi) o pancetta di maiale, oppure il bibimbap nella ciotola di pietra calda.",
+    "da_sapere": "Martedì chiuso. Si sceglie il livello di piccante da 0 a 3. Telefono 01 60 43 88 98.",
+    "fermata": "RER A Val d'Europe, davanti all'uscita (circa 20 m)",
+    "sito": "non c'è (solo menu digitale)",
+    "menu": "https://menu-touch.fr/resto/webmenu/insite.php?id_client=187",
+    "prenota": "telefono 01 60 43 88 98",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Shinla+Galbi%2C+7+place+d%27Ariane%2C+77700+Serris",
+    "thefork": "non trovato",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g780713-d10810588-Reviews-Shinla_Galbi-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.google.com/maps/search/?api=1&query=Shinla+Galbi%2C+7+place+d%27Ariane%2C+77700+Serris (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g780713-d10810588-Reviews-Shinla_Galbi-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://rankeat.fr/restaurants/shinla-galbi-serris (09/12/2026, non ufficiale)",
+      "https://www.pagesjaunes.fr/pros/56718985 (09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Les Intouchables",
+    "zona": "Val d'Europe",
+    "comune": "Montévrain",
+    "cucina": "aperitivo",
+    "sottotipo": "bar à vin e ristorante (tapas e piatti)",
+    "pasti": [
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "Ristorante martedì–venerdì 10–24, sabato 19–24; domenica e lunedì chiuso (sito ufficiale, visto 09/12/2026). Dom 13 e lun 14 chiuso · mar 15 e mer 16 sì.",
+    "aperto_dom13": false,
+    "aperto_lun14": false,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "76 avenue de la Société des Nations, 77144 Montévrain",
+    "lat": 48.8529533,
+    "lon": 2.7658849,
+    "fascia": "€€",
+    "prezzo": "Budget medio 35 € a testa (TheFork, letto su Mappy, non ufficiale); vini al bicchiere e tapas",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Les+Intouchables%2C+76+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+        "nota": "voto Google non letto"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "9,3/10",
+        "recensioni": 50,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "letto su Mappy (dati TheFork); non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "Ristorante, bar à vin e cantina con 600 etichette, a Montévrain: carta di stagione, tapas e piatti da dividere in un ambiente moderno e accogliente. Le recensioni lodano servizio e cucina fatta in casa; pochi voti in giro, quindi meno «provato» degli altri.",
+    "assaggia": "Tapas da dividere con un buon bicchiere consigliato dalla cantina; fra i piatti citati la carne Angus.",
+    "da_sapere": "Non si può prenotare per il giorno stesso: prenotare prima su TheFork. Chiuso domenica e lunedì. Telefono 07 86 32 40 99.",
+    "fermata": "RER A Val d'Europe, circa 8–10 min a piedi (stima)",
+    "sito": "https://les-intouchables.com/",
+    "menu": "https://les-intouchables.com/",
+    "prenota": "TheFork (dal sito), mai per il giorno stesso",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Les+Intouchables%2C+76+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://les-intouchables.com/ (09/12/2026)",
+      "https://les-intouchables.com/contact-us (09/12/2026)",
+      "https://fr.mappy.com/poi/5edde4b8e0a4b226e00b27ec (09/12/2026, dati TheFork, non ufficiale)",
+      "coordinate: OpenStreetMap Nominatim"
+    ]
+  },
+  {
+    "nome": "Le Cercle",
+    "zona": "Val d'Europe",
+    "comune": "Montévrain",
+    "cucina": "tradizionale",
+    "sottotipo": "brasserie",
+    "pasti": [
+      "colazione",
+      "pranzo",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "7 giorni su 7: lun–ven 8:30–23:30, sabato e domenica 9–23:30 (sito ufficiale, visto 09/12/2026; Google: fino alle 24). Dom 13, lun 14, mar 15, mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "68/70 avenue de la Société des Nations, 77144 Montévrain",
+    "lat": 48.853678,
+    "lon": 2.765195,
+    "fascia": "€€",
+    "prezzo": "25–40 € a testa (stima): piatti 17,90–27,90 €, burger 18,90 €, linguine nella forma di parmigiano 29,90 €, côte de bœuf circa 500 g 35,90 €; prezzo medio TheFork 18 € (carta su TheFork e TripAdvisor, non ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,4/5",
+        "recensioni": 1383,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Le+Cercle%2C+68%2F70+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,3/5",
+        "recensioni": 573,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g677470-d14164921-Reviews-Le_Cercle-Montevrain_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "9,3/10",
+        "recensioni": 911,
+        "visto": "09/12/2026",
+        "url": "https://www.thefork.fr/restaurant/le-cercle-r742558",
+        "nota": "non ufficiale"
+      }
+    ],
+    "nicchia": true,
+    "perche": "La brasserie più amata di Montévrain: piatti fatti in casa con buoni prodotti (Angus, salmone affumicato da loro), cocktail e terrazza coperta, aperta tutto il giorno. Difetti: quando è pieno le attese sono lunghe e la tartare è incostante (TheFork, TripAdvisor).",
+    "assaggia": "Linguine mantecate nella forma di parmigiano e flambate al cognac (solo le sere da domenica a giovedì).",
+    "da_sapere": "Aperto fino alle 23:30 anche lunedì: perfetto dopo il parco. Prenotare su TheFork o allo 01 60 35 81 95. La picanha c'è solo da giovedì a sabato.",
+    "fermata": "RER A Val d'Europe, circa 8–10 min a piedi (stima)",
+    "sito": "http://www.brasserielecercle.fr/",
+    "menu": "http://www.brasserielecercle.fr/",
+    "prenota": "TheFork o telefono 01 60 35 81 95",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Le+Cercle%2C+68%2F70+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain",
+    "thefork": "https://www.thefork.fr/restaurant/le-cercle-r742558",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g677470-d14164921-Reviews-Le_Cercle-Montevrain_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": true,
+    "perche_best_buy": "Brasserie aperta tardi tutte le sere, piatti sotto i 30 €, TheFork 9,3 su oltre 900 recensioni, vicino all'alloggio.",
+    "top": false,
+    "fonti": [
+      "http://www.brasserielecercle.fr/ (09/12/2026)",
+      "https://www.thefork.fr/restaurant/le-cercle-r742558 (09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g677470-d14164921-Reviews-Le_Cercle-Montevrain_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://www.google.com/maps/search/?api=1&query=Le+Cercle%2C+68%2F70+avenue+de+la+Soci%C3%A9t%C3%A9+des+Nations%2C+77144+Mont%C3%A9vrain (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "Crêperie Le Menh'ir",
+    "zona": "Val d'Europe",
+    "comune": "Serris",
+    "cucina": "strada",
+    "sottotipo": "crêperie bretone",
+    "pasti": [
+      "pranzo",
+      "merenda",
+      "cena"
+    ],
+    "aperto": "7 giorni su 7, servizio continuo 11–23:30 (sito ufficiale, visto 09/12/2026; Petit Futé 2026: 11:30–23:30). Dom 13, lun 14, mar 15, mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "3 place de Toscane, 77700 Serris",
+    "lat": 48.855842,
+    "lon": 2.7848935,
+    "fascia": "€€",
+    "prezzo": "Menu 14,90–20 €, alla carta circa 17 € a testa (Petit Futé 2026, non ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Le+Menh%27ir%2C+3+place+de+Toscane%2C+77700+Serris",
+        "nota": "voto Google non letto"
+      },
+      {
+        "fonte": "Petit Futé",
+        "valore": "4/5",
+        "recensioni": 83,
+        "visto": "09/12/2026",
+        "url": "https://www.petitfute.com/v17668-serris-77700/c1165-restaurants/c1029-cuisine-regionale/c6-creperie/640691-creperie-le-menh-ir.html",
+        "nota": "voti dei lettori, non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Crêperie dal 2006 sulla piazza Toscane, vicino al centro commerciale: galettes di grano saraceno (senza glutine), crêpes dolci e anche cozze con patatine, in una sala grande con travi a vista. Aperta fino alle 23:30 ogni sera; locale da famiglie, con animazioni e karaoke (Petit Futé): non è un posto tranquillo.",
+    "assaggia": "Dalla carta: una galette «complète» (prosciutto, uovo, formaggio) e una crêpe al caramello al burro salato, con sidro bretone (le recensioni sul sito parlano di crêpes abbondanti).",
+    "da_sapere": "Si può andare senza prenotare; meglio prenotare online nel weekend. Telefono 01 64 63 56 94.",
+    "fermata": "RER A Val d'Europe, circa 8 min a piedi attraverso il centro commerciale (stima)",
+    "sito": "https://creperie-lemenhir.fr/creperie-serris",
+    "menu": "https://creperie-lemenhir.fr/creperie-serris",
+    "prenota": "dal sito (prenotazione online) o telefono 01 64 63 56 94",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie+Le+Menh%27ir%2C+3+place+de+Toscane%2C+77700+Serris",
+    "thefork": "non trovato",
+    "tripadvisor": "non trovato",
+    "best_buy": true,
+    "perche_best_buy": "Cena completa sotto i 20 € e aperta fino a tardi tutte le sere.",
+    "top": false,
+    "fonti": [
+      "https://creperie-lemenhir.fr/creperie-serris (09/12/2026)",
+      "https://www.petitfute.com/v17668-serris-77700/c1165-restaurants/c1029-cuisine-regionale/c6-creperie/640691-creperie-le-menh-ir.html (09/12/2026, non ufficiale)",
+      "coordinate: OpenStreetMap Nominatim, punto della piazza"
+    ]
+  },
+  {
+    "nome": "Café Pierre Hermé Paris (La Vallée Village)",
+    "zona": "Val d'Europe",
+    "comune": "Serris",
+    "cucina": "dolci",
+    "sottotipo": "caffè-pasticceria",
+    "pasti": [
+      "colazione",
+      "merenda"
+    ],
+    "aperto": "Tutti i giorni 10–20:30 (sito ufficiale Pierre Hermé, pagina boutique, visto 09/12/2026); il Village (sito ufficiale) è aperto 10–20 il 13, 14, 15 e 16/12. Aperto, ma solo fino alle 20: non dopo il parco.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "3 cours de la Garonne, 77700 Serris",
+    "lat": 48.8523808,
+    "lon": 2.7851425,
+    "fascia": "€",
+    "prezzo": "Flan Infiniment Chocolat 9 €, scatola di 8 macaron 27 € (sito ufficiale di La Vallée Village, «prezzo Village»); croissant Ispahan e caffè circa 8 € (recensione Google, non ufficiale)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,2/5",
+        "recensioni": 524,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Pierre+Herm%C3%A9+Paris+%28La+Vall%C3%A9e+Village%29%2C+3+cours+de+la+Garonne%2C+77700+Serris",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "4,3/5",
+        "recensioni": 73,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g780713-d9592219-Reviews-Pierre_Herme_Paris-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il caffè del grande pasticcere Pierre Hermé dentro l'outlet La Vallée Village: macaron, dolci e gelati da gustare seduti, anche in terrazza. Le recensioni lodano i sapori; difetti: prezzi alti e caffè «semplice».",
+    "assaggia": "Il croissant o un macaron Ispahan (rosa, lampone, litchi), oppure il gelato pistacchio-rosa.",
+    "da_sapere": "Per una merenda di giorno, non per la cena: chiude alle 20:30 (il Village alle 20). Il 25/12 il Village è chiuso.",
+    "fermata": "RER A Val d'Europe, circa 10 min a piedi (sito ufficiale di La Vallée Village)",
+    "sito": "https://www.pierreherme.com/fr/nos-boutiques",
+    "menu": "https://www.thebicestercollection.com/la-vallee-village/fr/restaurant/pierre-herme-paris",
+    "prenota": "non serve",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Pierre+Herm%C3%A9+Paris+%28La+Vall%C3%A9e+Village%29%2C+3+cours+de+la+Garonne%2C+77700+Serris",
+    "thefork": "non c'è",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g780713-d9592219-Reviews-Pierre_Herme_Paris-Serris_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.pierreherme.com/fr/nos-boutiques (09/12/2026)",
+      "https://www.thebicestercollection.com/la-vallee-village/fr/restaurant/pierre-herme-paris (09/12/2026)",
+      "https://www.thebicestercollection.com/la-vallee-village/fr/horaire (09/12/2026)",
+      "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Pierre+Herm%C3%A9+Paris+%28La+Vall%C3%A9e+Village%29%2C+3+cours+de+la+Garonne%2C+77700+Serris (dati Google, letto 09/12/2026, non ufficiale)"
+    ]
+  },
+  {
+    "nome": "The Royal Pub",
+    "zona": "Val d'Europe",
+    "comune": "Chessy (Disney Village)",
+    "cucina": "aperitivo",
+    "sottotipo": "pub inglese",
+    "pasti": [
+      "pranzo",
+      "aperitivo",
+      "cena"
+    ],
+    "aperto": "Tutti i giorni 11:30–23 (Google, dati 05/11/2026, non ufficiale; il sito Disney non mostra gli orari nella copia letta). Dom 13, lun 14, mar 15, mer 16 sì.",
+    "aperto_dom13": true,
+    "aperto_lun14": true,
+    "aperto_mar15": true,
+    "aperto_mer16": true,
+    "indirizzo": "Disney Village, 77700 Chessy",
+    "lat": 48.8692878,
+    "lon": 2.7841755,
+    "fascia": "€€",
+    "prezzo": "30–45 € a testa con una birra (stima): fish & chips 23,50 €, burger 23,50–26 €, mac & cheese 19,50 € (menu riportato da grubbio.com 2026, non ufficiale); burger raclette 24 € (Business & Marchés, 10/2025)",
+    "voti": [
+      {
+        "fonte": "Google",
+        "valore": "4,6/5",
+        "recensioni": 6266,
+        "visto": "09/12/2026",
+        "url": "https://www.google.com/maps/search/?api=1&query=The+Royal+Pub%2C+Disney+Village%2C+77700+Chessy",
+        "nota": "dati della scheda Google del 05/11/2026, letti tramite motore di ricerca; non ufficiale"
+      },
+      {
+        "fonte": "TripAdvisor",
+        "valore": "3,4/5",
+        "recensioni": 162,
+        "visto": "09/12/2026",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d25284317-Reviews-The_Royal_Pub-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+        "nota": "non ufficiale"
+      },
+      {
+        "fonte": "TheFork",
+        "valore": "non trovato",
+        "recensioni": null,
+        "visto": "09/12/2026",
+        "url": null,
+        "nota": "scheda non trovata nelle ricerche del 09/12/2026"
+      }
+    ],
+    "nicchia": false,
+    "perche": "Il pub inglese di Disney Village (al posto del vecchio King Ludwig's Castle): birre, fish & chips e burger in un ambiente caldo, comodo appena usciti dai parchi. Voti in disaccordo: Google 4,6, TripAdvisor 3,4 (attese di 30 minuti e prezzi «da Disney» nelle recensioni di ottobre 2026).",
+    "assaggia": "Fish & chips con pastella croccante, oppure il manzo brasato alla Guinness.",
+    "da_sapere": "Prenotazione: fonti in disaccordo (wish2dream: sì, dal sito o dall'app Disneyland Paris; dein-dlrp: no). Dopo la chiusura dei parchi c'è attesa. Happy hour con birre scontate. Il conto si paga col QR code al tavolo.",
+    "fermata": "RER A Marne-la-Vallée–Chessy, circa 5 min a piedi (stima)",
+    "sito": "https://www.disneylandparis.com/fr-fr/restaurants/disney-village/the-royal-pub/",
+    "menu": "https://www.disneylandparis.com/fr-fr/restaurants/disney-village/the-royal-pub/",
+    "prenota": "forse dal sito o dall'app Disneyland Paris (fonti in disaccordo)",
+    "maps": "https://www.google.com/maps/search/?api=1&query=The+Royal+Pub%2C+Disney+Village%2C+77700+Chessy",
+    "thefork": "non c'è",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g1182377-d25284317-Reviews-The_Royal_Pub-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html",
+    "best_buy": false,
+    "perche_best_buy": "",
+    "top": false,
+    "fonti": [
+      "https://www.disneylandparis.com/en-usd/dining/disney-village/the-royal-pub (09/12/2026)",
+      "https://www.google.com/maps/search/?api=1&query=The+Royal+Pub%2C+Disney+Village%2C+77700+Chessy (dati Google, letto 09/12/2026, non ufficiale)",
+      "https://www.tripadvisor.com/Restaurant_Review-g1182377-d25284317-Reviews-The_Royal_Pub-Chessy_Marne_la_Vallee_Seine_et_Marne_Ile_de_France.html (09/12/2026, non ufficiale)",
+      "https://the-royal-pub.grubbio.com/menu (09/12/2026, non ufficiale)",
+      "https://www.businessmarches.com/the-royal-pub-a-disney-village-que-reserve-sa-nouvelle-carte-food-automne-hiver (09/12/2026, non ufficiale)",
+      "https://en.wish2dream.com/disney-village-en/the-king-ludwigs-castle-menu-at-disney-village (09/12/2026, non ufficiale: King Ludwig's Castle chiuso dal 08/01/2023)"
+    ]
+  }
+]

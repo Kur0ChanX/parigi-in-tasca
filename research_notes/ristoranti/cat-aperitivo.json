@@ -1,0 +1,1430 @@
+[
+ {
+  "nome": "L'Avant Comptoir de la Terre",
+  "zona": "Saint-Germain / Odéon",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin in piedi (piattini di terra)",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–23 continuato (ultimo ordine alle 23) · lun 14–mer 16: 12–23 («7/7, toute l'année», sito ufficiale, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "3 Carrefour de l'Odéon, 75006 Paris",
+  "lat": 48.8520522,
+  "lon": 2.3387654,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa per un aperitivo: calice da 3,50 a 17 €, mini-porzioni da 5 a 15 € (sito ufficiale, visto 09/12/2026).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 2059,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27Avant+Comptoir+de+la+Terre%2C+3+Carrefour+de+l%27Od%C3%A9on%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,4/5",
+    "recensioni": 987,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g187147-d2135872-r618752432-L_Avant_Comptoir-Paris_Ile_de_France.html",
+    "nota": "non ufficiale; scheda storica «L'Avant Comptoir», numero letto nell'elenco tapas di TripAdvisor"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il locale non prende prenotazioni"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il bancone in piedi di Yves Camdeborde, accanto all'hotel Relais Saint-Germain: piccole porzioni di carne e salumi da mangiare con un calice, senza sedie. Le recensioni lodano qualità e prezzi; i difetti sono lo spazio stretto e la calca la sera.",
+  "assaggia": "un giro di mini-porzioni di carne (salumi, animelle d'agnello, vitello: piatti citati nelle recensioni TripAdvisor) con un calice di vino bio",
+  "da_sapere": "Niente prenotazioni e niente telefono (sito ufficiale). Si sta in piedi al bancone. Vai tra le 16 e le 18: dopo è pieno. Accanto c'è L'Avant Comptoir de la Mer (pesce), già nella lista del pranzo.",
+  "fermata": "Odéon · metro 4 e 10, 1 min a piedi (stima)",
+  "sito": "https://camdeborde.com/les-restaurants/avant-comptoir-de-la-terre",
+  "menu": "non pubblicato online",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=L%27Avant+Comptoir+de+la+Terre%2C+3+Carrefour+de+l%27Od%C3%A9on%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/ShowUserReviews-g187147-d2135872-r618752432-L_Avant_Comptoir-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Calice da 3,50 € e piattini da 5 € in pieno Saint-Germain, aperto tutti i giorni a orario continuato: va bene anche domenica pomeriggio.",
+  "top": true,
+  "fonti": [
+   "https://camdeborde.com/les-restaurants/avant-comptoir-de-la-terre (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=L%27Avant+Comptoir+de+la+Terre%2C+3+Carrefour+de+l%27Od%C3%A9on%2C+75006+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/ShowUserReviews-g187147-d2135872-r618752432-L_Avant_Comptoir-Paris_Ile_de_France.html (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurants-g187147-zfd10942-Paris_Ile_de_France-Tapas.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Freddy's",
+  "zona": "Saint-Germain (rue de Seine)",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin con piattini",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–24 · lun 14–mer 16: 12:30–24 (Star Wine List e Google, visti 09/12/2026; non ufficiale: sito del locale non letto)",
+  "aperto_dom13": true,
+  "indirizzo": "54 Rue de Seine, 75006 Paris",
+  "lat": 48.854192,
+  "lon": 2.3368747,
+  "fascia": "€€",
+  "prezzo": "20–35 € a testa: calice da 5 a 18 €, piattini da 5 a 11 € (menu su freddy-paris.shop, sito non ufficiale, visto 09/12/2026); planche di formaggi e prosciutto: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1864,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Freddy%27s%2C+54+Rue+de+Seine%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,4/5",
+    "recensioni": 507,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d8380361-Reviews-Freddy_s-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il locale non prende prenotazioni"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Piccolo bar à vin aperto nel 2015 da Drew Harre e Juan Sanchez: cucina a vista al centro della sala, piattini da dividere e circa 200 vini (Star Wine List). Le recensioni lodano cibo, musica e servizio veloce; difetti: niente prenotazioni, porta senza insegna e locale pieno dalle 19.",
+  "assaggia": "la planche di formaggi e prosciutto serrano con pane a lievitazione naturale e le frittelle di patata dolce (recensioni e menu non ufficiale)",
+  "da_sapere": "Non prende prenotazioni (lo scrive il locale sulla sua scheda TripAdvisor): arriva all'apertura o nel tardo pomeriggio. Porta discreta, quasi senza insegna. Sgabelli e bancone.",
+  "fermata": "Mabillon · metro 10, 4 min a piedi; Odéon (4, 10) 5 min (stima)",
+  "sito": "freddys.paris (indicato da Star Wine List; non aperto)",
+  "menu": "https://freddy-paris.shop/menu (non ufficiale)",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Freddy%27s%2C+54+Rue+de+Seine%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d8380361-Reviews-Freddy_s-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Piattini da 5–11 € e calici da 5 € a due passi da Saint-Germain-des-Prés, con 4,6 su Google su quasi 1.900 recensioni; aperto domenica dalle 12.",
+  "top": true,
+  "fonti": [
+   "https://starwinelist.com/wine-place/freddy-s (09/12/2026) — non ufficiale",
+   "https://www.enprimeurclub.com/restaurants/freddy-s-paris-restaurant (09/12/2026) — non ufficiale",
+   "https://freddy-paris.shop/menu (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Freddy%27s%2C+54+Rue+de+Seine%2C+75006+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d8380361-Reviews-Freddy_s-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "La Palette",
+  "zona": "Saint-Germain (rue de Seine)",
+  "cucina": "aperitivo",
+  "sottotipo": "caffè storico (dal 1902) con terrazza",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 10–2 · lun 14–mer 16: 8–2 (sito ufficiale lapalette-paris.com, visto 09/12/2026; Google indica 8–2 anche la domenica)",
+  "aperto_dom13": true,
+  "indirizzo": "43 Rue de Seine, 75006 Paris",
+  "lat": 48.8554133,
+  "lon": 2.3368241,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa: planche di salumi 17 €, planche di formaggi AOP (almeno 400 g) 23,50 €, «guillotine» di prosciutto o Cantal 9 € (menu su grubbio.com, non ufficiale, visto 09/12/2026); calice: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,7/5",
+    "recensioni": 2078,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=La+Palette%2C+43+Rue+de+Seine%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,2/5",
+    "recensioni": 772,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1929356-Reviews-LA_PALETTE_PARIS-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Caffè d'artisti del 1902 tra le gallerie della rue de Seine: facciata e sala con le ceramiche anni '30 sono monumento storico (sito ufficiale). Si viene per l'atmosfera e la terrazza; le recensioni sono tiepide su servizio e prezzi.",
+  "assaggia": "la planche di salumi da dividere (17 €) con un bicchiere di rosso",
+  "da_sapere": "Si entra senza prenotare (sul sito c'è solo l'email per eventi privati). La sala in fondo, con le ceramiche, è la più bella. Voti bassi su TripAdvisor: è una tappa per il posto, non per la cucina.",
+  "fermata": "Mabillon · metro 10, 6 min a piedi; Saint-Germain-des-Prés (4) 6 min (stima)",
+  "sito": "https://lapalette-paris.com/",
+  "menu": "https://la-palette.grubbio.com/menu (non ufficiale)",
+  "prenota": "non serve (nessuna prenotazione sul sito)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Palette%2C+43+Rue+de+Seine%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1929356-Reviews-LA_PALETTE_PARIS-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://lapalette-paris.com/ (09/12/2026)",
+   "https://www.la-palette-paris.com/ (09/12/2026)",
+   "https://parisjetaime.com/restaurant/la-palette-p628 (09/12/2026) — non ufficiale",
+   "https://la-palette.grubbio.com/menu (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=La+Palette%2C+43+Rue+de+Seine%2C+75006+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d1929356-Reviews-LA_PALETTE_PARIS-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Augustin Marchand d'Vins",
+  "zona": "Saint-Michel / Saint-Germain",
+  "cucina": "aperitivo",
+  "sottotipo": "cave à manger (vini francesi e italiani)",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 17–22 · lun 14–mer 16: 17–22 (sito ufficiale «du lundi au dimanche de 17h à 22h», visto 09/12/2026). Google e Star Wine List aggiungono il pranzo del weekend (non ufficiale, in disaccordo col sito).",
+  "aperto_dom13": true,
+  "indirizzo": "26 Rue des Grands Augustins, 75006 Paris",
+  "lat": 48.8537109,
+  "lon": 2.3402596,
+  "fascia": "€€",
+  "prezzo": "25–50 € a testa (Rankeat, non ufficiale); carta e prezzi non pubblicati online. Si può bere una bottiglia della cave pagando 10 € di diritto di tappo (Le Fooding, aggiornato 04/08/2026). Calice e planche: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 211,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Augustin+Marchand+d%27Vins%2C+26+Rue+des+Grands+Augustins%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Cave à manger minuscola a due passi da place Saint-Michel, col proprietario Augustin in grembiule di cuoio: circa 900 vini francesi e italiani, formaggi e salumi di prima scelta (Le Fooding). È prima nella lista 2026 di Star Wine List; pochi posti, e il conto sale in fretta se ci si lascia tentare dalle bottiglie.",
+  "assaggia": "la burrata «camouflage» sotto mandorle tostate, basilico e champignon (Le Fooding, Star Wine List)",
+  "da_sapere": "Pochi posti: prenota dal sito (bottone «Réserver»). Prezzi non scritti online: chiedi il prezzo del calice prima di ordinare. Tel. +33 9 81 21 76 21. A 5 minuti da Notre-Dame e dal mercatino.",
+  "fermata": "Saint-Michel · metro 4 e RER B/C, 4 min a piedi; Odéon (4, 10) 5 min (stima)",
+  "sito": "https://augustinmarchand.com/",
+  "menu": "non pubblicato online",
+  "prenota": "https://augustinmarchand.com/ (bottone «Réserver»)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Augustin+Marchand+d%27Vins%2C+26+Rue+des+Grands+Augustins%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://augustinmarchand.com/ (09/12/2026)",
+   "https://lefooding.com/bars/augustin-marchand-dvins (09/12/2026) — non ufficiale",
+   "https://starwinelist.com/wine-place/augustin-marchand-d-vins (09/12/2026) — non ufficiale",
+   "https://starwinelist.com/wine-guide/great-wine-bars-in-paris (09/12/2026) — non ufficiale",
+   "https://rankeat.fr/restaurants/augustin-marchand-dvins-paris-6e (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Augustin+Marchand+d%27Vins%2C+26+Rue+des+Grands+Augustins%2C+75006+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "La Compagnie St Germain (ex Compagnie des Vins Surnaturels)",
+  "zona": "Saint-Germain (Marché Saint-Germain)",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin elegante",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 18–1 · lun 14–mer 16: 18–1 (sito ufficiale «open every day from 6pm to 1am», visto 09/12/2026; Google uguale). Chiuso 24 e 25/12 (avviso sulla scheda Google del 23/11/2026).",
+  "aperto_dom13": true,
+  "indirizzo": "7 Rue Lobineau, 75006 Paris",
+  "lat": 48.8516816,
+  "lon": 2.3363447,
+  "fascia": "€€",
+  "prezzo": "30–45 € a testa: una trentina di vini al calice, quasi tutti da 8 a 20 € (FAQ ufficiale); piatti da dividere da 5 a 18 €: tagliere di 3 formaggi 18 €, pata negra 18 €, gougère al comté 15 € (carta ufficiale PDF, vista 09/12/2026).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 478,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=La+Compagnie+St+Germain+%28ex+Compagnie+des+Vins+Surnaturels%29%2C+7+Rue+Lobineau%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Il primo bar à vin del gruppo Experimental (2011), nascosto dietro il Marché Saint-Germain: camino di marmo, poltrone e circa 800 etichette. Le recensioni lodano vini e taglieri; i prezzi sono da Saint-Germain.",
+  "assaggia": "la gougère calda al comté 18 mesi (15 €) o il croque «Prince de Paris» al burro di tartufo (17 €)",
+  "da_sapere": "Si prenota solo per telefono dalle 16 (+33 9 54 90 20 20, FAQ ufficiale); senza prenotazione cercano comunque un posto. Su Google compare come «La Compagnie St Germain».",
+  "fermata": "Mabillon · metro 10, 2 min a piedi; Odéon (4, 10) 4 min (stima)",
+  "sito": "https://www.compagniewinebar.com/",
+  "menu": "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6a3a8c6950f0cfcf3797b993_69f3abff0d28fa12e20b5b5e_Food-4-6.pdf",
+  "prenota": "telefono +33 9 54 90 20 20 dalle 16",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Compagnie+St+Germain+%28ex+Compagnie+des+Vins+Surnaturels%29%2C+7+Rue+Lobineau%2C+75006+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.compagniewinebar.com/ (09/12/2026)",
+   "https://www.experimentalgroup.com/paris/la-compagnie-st-germain/faq (09/12/2026)",
+   "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6a3a8c6950f0cfcf3797b993_69f3abff0d28fa12e20b5b5e_Food-4-6.pdf (09/12/2026)",
+   "https://parisjetaime.com/restaurant/la-compagnie-des-vins-surnaturels-p624 (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=La+Compagnie+St+Germain+%28ex+Compagnie+des+Vins+Surnaturels%29%2C+7+Rue+Lobineau%2C+75006+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Café de Flore",
+  "zona": "Saint-Germain-des-Prés",
+  "cucina": "aperitivo",
+  "sottotipo": "caffè storico (vin chaud e cioccolata)",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 7:30–1:30 · lun 14–mer 16: 7:30–1:30 (sito ufficiale «ouvert tous les jours», visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "172 Boulevard Saint-Germain, 75006 Paris",
+  "lat": 48.8541278,
+  "lon": 2.3325499,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa: vin chaud 9,50 €, cioccolata «spécial Flore» 10 €, cocktail 16,50 €, rillettes con pane Poilâne 11 €, terrina di Gilles Vérot 24 € (menu ufficiale PDF, visto 09/12/2026); calice: prezzo non letto.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,9/5",
+    "recensioni": 14794,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+de+Flore%2C+172+Boulevard+Saint-Germain%2C+75006+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,5/5",
+    "recensioni": 3830,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d695246-Reviews-Cafe_de_Flore-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il locale non prende prenotazioni"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il caffè letterario di Sartre e Simone de Beauvoir: il posto giusto per un vin chaud bollente in terrazza dopo il giro, guardando il via vai del boulevard. Le recensioni amano l'atmosfera ma si lamentano di prezzi alti, attese e camerieri a volte sgarbati.",
+  "assaggia": "il vin chaud (9,50 €) o la cioccolata calda «spécial Flore» (10 €)",
+  "da_sapere": "Non prende prenotazioni (sito ufficiale): a volte c'è fila fuori. Alternativa accanto: Les Deux Magots (Google 4,2 su 12.636 recensioni), famoso per la cioccolata calda; il vin chaud lì non è indicato sul sito.",
+  "fermata": "Saint-Germain-des-Prés · metro 4, 2 min a piedi (stima)",
+  "sito": "https://cafedeflore.fr/",
+  "menu": "https://cafedeflore.fr/wp-content/uploads/2026/05/55543_CAFE_FLORE_MENU_FR.pdf",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+de+Flore%2C+172+Boulevard+Saint-Germain%2C+75006+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d695246-Reviews-Cafe_de_Flore-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://cafedeflore.fr/ (09/12/2026)",
+   "https://cafedeflore.fr/wp-content/uploads/2026/05/55543_CAFE_FLORE_MENU_FR.pdf (09/12/2026)",
+   "https://lesdeuxmagots.fr/ (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+de+Flore%2C+172+Boulevard+Saint-Germain%2C+75006+Paris (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Les+Deux+Magots%2C+6+place+Saint-Germain-des-Pr%C3%A9s%2C+75006+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.fr/Restaurant_Review-g187147-d695246-Reviews-Cafe_de_Flore-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Fumoir",
+  "zona": "Louvre",
+  "cucina": "aperitivo",
+  "sottotipo": "cocktail bar e ristorante con biblioteca",
+  "pasti": [
+   "pranzo",
+   "merenda",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: dalle 9 (brunch 11:30–15) fino a mezzanotte · lun 14–mer 16: 9–1 (sito ufficiale «ouvert tous les jours dès 9H», senza ora di chiusura; chiusure da Google; visti 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "6 Rue de l'Amiral de Coligny, 75001 Paris",
+  "lat": 48.8605065,
+  "lon": 2.340843,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa: calice da 7 a 10 € (carta bar e vini ufficiale PDF, vista 09/12/2026); cocktail e piatto di formaggi: prezzi non letti (PDF dei cocktail non leggibile).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 4585,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Fumoir%2C+6+Rue+de+l%27Amiral+de+Coligny%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 1532,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719123-Reviews-Le_Fumoir-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Davanti al colonnato del Louvre, con un bancone che era di uno speakeasy di Filadelfia ai tempi del proibizionismo, cocktail classici e una biblioteca dove scambiare libri (sito ufficiale). Le recensioni lodano cocktail e posizione; qualcuno trova i piatti cari.",
+  "assaggia": "un cocktail classico al bancone; se fa freddo, la cioccolata calda con panna montata (sito ufficiale)",
+  "da_sapere": "Il bar non si prenota, ma un posto al bar o in terrazza si trova quasi sempre (sito ufficiale); il ristorante si prenota col modulo Zenchef. Tel. 01 42 92 00 24.",
+  "fermata": "Louvre-Rivoli · metro 1, 2 min a piedi (stima)",
+  "sito": "https://www.lefumoir.com/",
+  "menu": "https://lefumoir.com/wp-content/uploads/2021/10/bar-vins.pdf",
+  "prenota": "il bar non si prenota; ristorante: modulo Zenchef su https://www.lefumoir.com/",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Fumoir%2C+6+Rue+de+l%27Amiral+de+Coligny%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719123-Reviews-Le_Fumoir-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.lefumoir.com/ (09/12/2026)",
+   "https://lefumoir.com/wp-content/uploads/2021/10/bar-vins.pdf (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Le+Fumoir%2C+6+Rue+de+l%27Amiral+de+Coligny%2C+75001+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d719123-Reviews-Le_Fumoir-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Café Marly",
+  "zona": "Louvre (Cour Napoléon)",
+  "cucina": "aperitivo",
+  "sottotipo": "caffè con vista sulla Piramide",
+  "pasti": [
+   "colazione",
+   "pranzo",
+   "merenda",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 8–2 · lun 14–mer 16: 8–2 (sito ufficiale «tous les jours de 8h00 à 02h00», visto 09/12/2026; Google indica 8:30–2)",
+  "aperto_dom13": true,
+  "indirizzo": "93 Rue de Rivoli, 75001 Paris",
+  "lat": 48.8616428,
+  "lon": 2.3359304,
+  "fascia": "€€€",
+  "prezzo": "40–60 € a testa se si mangia: piatti da 16 a 49 €, dessert da 12 a 26 € (carta ufficiale PDF, vista 09/12/2026); assiette di salumi 29 €, 6 ostriche 15 € (lacarte.menu, non ufficiale); calice: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "3,9/5",
+    "recensioni": 12759,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Caf%C3%A9+Marly%2C+93+Rue+de+Rivoli%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,2/5",
+    "recensioni": 2998,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d714907-Reviews-Le_Cafe_Marly-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Sotto i portici del Louvre, con le poltrone davanti alla Piramide illuminata: è la vista più bella per un bicchiere al tramonto. Le recensioni sono divise: posto unico ed elegante, ma cibo caro e servizio lento, quindi meglio solo un drink.",
+  "assaggia": "un calice o un cocktail sotto i portici guardando la Piramide",
+  "da_sapere": "Per un tavolo sotto i portici prenota online o al 01 49 26 06 60 (sito ufficiale). Paghi la vista: per mangiare bene ci sono posti migliori.",
+  "fermata": "Palais Royal–Musée du Louvre · metro 1 e 7, 4 min a piedi (stima)",
+  "sito": "https://cafe-marly.com/",
+  "menu": "https://cdn.prod.website-files.com/6835b87931e0113e00db557e/6aa953c4ebfec5e79735e5ec_Menu%20Caf%C3%A9%20Marly%20-%20Restaurant%20au%20Louvre%20Paris.pdf",
+  "prenota": "https://bookings.zenchef.com/results?rid=353937",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Caf%C3%A9+Marly%2C+93+Rue+de+Rivoli%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d714907-Reviews-Le_Cafe_Marly-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://cafe-marly.com/ (09/12/2026)",
+   "https://cdn.prod.website-files.com/6835b87931e0113e00db557e/6aa953c4ebfec5e79735e5ec_Menu%20Caf%C3%A9%20Marly%20-%20Restaurant%20au%20Louvre%20Paris.pdf (09/12/2026)",
+   "https://lacarte.menu/restaurants/paris-1/cafe-marly (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Le+Caf%C3%A9+Marly%2C+93+Rue+de+Rivoli%2C+75001+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d714907-Reviews-Le_Cafe_Marly-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Danico",
+  "zona": "Palais-Royal / Galerie Vivienne",
+  "cucina": "aperitivo",
+  "sottotipo": "cocktail bar nascosto (World's 50 Best Bars)",
+  "pasti": [
+   "aperitivo"
+  ],
+  "aperto": "dom 13: 18–2 (Time Out, 18/08/2026; BarMagazine e Google: dalle 17) · lun 14–mer 16: stessi orari, tutti i giorni (non ufficiale: sito del locale non trovato)",
+  "aperto_dom13": true,
+  "indirizzo": "6 Rue Vivienne, 75002 Paris",
+  "lat": 48.8671196,
+  "lon": 2.3392939,
+  "fascia": "€€",
+  "prezzo": "17 € a cocktail (Time Out, agosto 2026, non ufficiale); circa 18 dollari secondo una recensione TripAdvisor di agosto 2026. Da mangiare: la pizzeria Daroco davanti (prezzi non letti).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1261,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Danico%2C+6+Rue+Vivienne%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,3/5",
+    "recensioni": 66,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g187147-d10676953-Reviews-Danico-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il bar non prende prenotazioni"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Bar nascosto in fondo alla pizzeria Daroco, nell'ex negozio di Jean Paul Gaultier vicino alla Galerie Vivienne: n. 26 dei World's 50 Best Bars 2026 (BarMagazine), 5 stelle per Time Out. I difetti: niente prenotazioni e cocktail non economici.",
+  "assaggia": "un cocktail della carta del momento (circa 17 €)",
+  "da_sapere": "Niente prenotazioni (BarMagazine): entra da Daroco al 6 rue Vivienne e chiedi del bar in fondo. Vai all'apertura per sederti. A 10 minuti a piedi dal Louvre.",
+  "fermata": "Bourse · metro 3, 4 min a piedi; Palais Royal–Musée du Louvre (1, 7) 8 min (stima)",
+  "sito": "non trovato",
+  "menu": "non trovato",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Danico%2C+6+Rue+Vivienne%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g187147-d10676953-Reviews-Danico-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.timeout.fr/paris/bars/danico (09/12/2026) — non ufficiale",
+   "https://barmagazine.com/best-bars/paris/cocktail-bars (09/12/2026) — non ufficiale",
+   "https://anousparis.fr/bar-paris/meilleurs-bars-cocktails-paris-guide-33758 (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Danico%2C+6+Rue+Vivienne%2C+75002+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Attraction_Review-g187147-d10676953-Reviews-Danico-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Frenchie Bar à Vins",
+  "zona": "Sentier (2e)",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin con piatti d'autore",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 18:30–23 · lun 14–mer 16: 18:30–23 (Google e Gault&Millau, visti 09/12/2026; il profilo Instagram ufficiale scrive «every night» dalle 18:30)",
+  "aperto_dom13": true,
+  "indirizzo": "6 Rue du Nil, 75002 Paris",
+  "lat": 48.8678139,
+  "lon": 2.3479481,
+  "fascia": "€€",
+  "prezzo": "25–50 € a testa: calice da 7 a 18 €, piattini 5–28 €, formaggi 15–22 € (Le Fooding, aggiornato 28/07/2026, non ufficiale); es. crocchette di testa di maiale 16 €, piatto di 2 formaggi 15 € (mesprestiges, carta del giugno 2026, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 483,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Frenchie+Bar+%C3%A0+Vins%2C+6+Rue+du+Nil%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il bar non prende prenotazioni"
+   },
+   {
+    "fonte": "Gault&Millau",
+    "valore": "12,5/20",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": "https://fr.gaultmillau.com/fr/restaurants/frenchie-bar-a-vins",
+    "nota": "voto della guida 2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il bar à vin dello chef Grégory Marchand, di fronte al suo ristorante Frenchie: tapas d'autore e una carta dei vini «spessa come la Bibbia», con molti calici (Le Fooding). Recensioni ottime; il difetto è la calca, perché non si prenota.",
+  "assaggia": "le crocchette di testa di maiale con miele piccante (16 €) e il Frenchie banoffee (12 €)",
+  "da_sapere": "Non si prenota (mesprestiges; Time Out: «armatevi di pazienza»): arriva alle 18:30. Locale piccolo, sgabelli alti.",
+  "fermata": "Sentier · metro 3, 3 min a piedi (stima)",
+  "sito": "https://www.frenchie-ruedunil.com/",
+  "menu": "https://mesprestiges.com/fr/paris/places/frenchie-bar-a-vins/menu (non ufficiale)",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Frenchie+Bar+%C3%A0+Vins%2C+6+Rue+du+Nil%2C+75002+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.frenchie-ruedunil.com/ (09/12/2026)",
+   "http://lefooding.com/restaurants/restaurant-frenchie-bar-a-vins-paris-18 (09/12/2026) — non ufficiale",
+   "https://fr.gaultmillau.com/fr/restaurants/frenchie-bar-a-vins (09/12/2026) — non ufficiale",
+   "https://mesprestiges.com/fr/paris/places/frenchie-bar-a-vins/menu (09/12/2026) — non ufficiale",
+   "https://www.timeout.fr/paris/bar/bar-vin (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Frenchie+Bar+%C3%A0+Vins%2C+6+Rue+du+Nil%2C+75002+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Harry's New York Bar",
+  "zona": "Opéra / Place Vendôme",
+  "cucina": "aperitivo",
+  "sottotipo": "cocktail bar storico (dal 1911)",
+  "pasti": [
+   "aperitivo"
+  ],
+  "aperto": "dom 13: 17–1 · lun 14–mer 16: 12–2 (sito ufficiale «tous les jours de 12h00 à 02h00 sauf dimanche de 17h00 à 01h00», visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "5 Rue Daunou, 75002 Paris",
+  "lat": 48.8692491,
+  "lon": 2.3321281,
+  "fascia": "€€",
+  "prezzo": "20–30 € a testa: Bloody Mary 16 €, French 75 17 €, hot dog 7 € (Le Fooding, aggiornato 04/08/2026, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 3056,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Harry%27s+New+York+Bar%2C+5+Rue+Daunou%2C+75002+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 525,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g187147-d188706-Reviews-Harry_s_New_York_Bar-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il bar da cocktail più antico d'Europa, smontato a New York e rimontato qui nel 1911: qui sono nati Bloody Mary, Sidecar e French 75 (sito ufficiale). Legno scuro, camerieri in giacca bianca e piano bar in cantina; le recensioni avvertono che è piccolo e spesso pieno.",
+  "assaggia": "il Bloody Mary (nato qui) o il French 75, con un hot dog",
+  "da_sapere": "La domenica apre alle 17: perfetto dopo Galeries Lafayette e Place Vendôme (5 min a piedi). Piano bar al piano di sotto dalle 22 (sito ufficiale). Prenotazione non indicata.",
+  "fermata": "Opéra · metro 3, 7, 8, 3 min a piedi; Pyramides (7, 14) 5 min (stima)",
+  "sito": "https://www.harrysbar.com/",
+  "menu": "non pubblicato (esempi di cocktail sul sito)",
+  "prenota": "non indicato",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Harry%27s+New+York+Bar%2C+5+Rue+Daunou%2C+75002+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Attraction_Review-g187147-d188706-Reviews-Harry_s_New_York_Bar-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": true,
+  "fonti": [
+   "https://www.harrysbar.com/ (09/12/2026)",
+   "https://lefooding.com/bars/harry-s-new-york-bar-paris (09/12/2026) — non ufficiale",
+   "https://barmagazine.com/best-bars/paris/cocktail-bars (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Harry%27s+New+York+Bar%2C+5+Rue+Daunou%2C+75002+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Attraction_Review-g187147-d188706-Reviews-Harry_s_New_York_Bar-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Rubis",
+  "zona": "Saint-Honoré (vicino a Place Vendôme)",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin all'antica (bancone di zinco)",
+  "pasti": [
+   "pranzo",
+   "aperitivo"
+  ],
+  "aperto": "dom 13: chiuso · lun 14–mer 16: 8–1 (Google, visto 09/12/2026; Petit Futé: lun–ven 8–2, sab 9–2, dom chiuso). Non ufficiale: il locale ha solo una pagina Facebook.",
+  "aperto_dom13": false,
+  "indirizzo": "10 Rue du Marché Saint-Honoré, 75001 Paris",
+  "lat": 48.8661799,
+  "lon": 2.3313738,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa: carta del pranzo circa 30 € (Petit Futé, non ufficiale); la sera niente cucina, solo stuzzichini. Calice e planche: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 761,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Rubis%2C+10+Rue+du+March%C3%A9+Saint-Honor%C3%A9%2C+75001+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,1/5",
+    "recensioni": 281,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719417-Reviews-Le_Rubis-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Bar à vin di quartiere rimasto com'era, col bancone di zinco, a 5 minuti da Place Vendôme: un Beaujolais e una planche di rillettes e salame (Petit Futé). Le recensioni lo amano per l'atmosfera vera e i prezzi onesti; la sera non c'è cucina.",
+  "assaggia": "una planche di salumi con rillettes e saucisson e un bicchiere di Beaujolais (Petit Futé)",
+  "da_sapere": "Chiuso la domenica (Google e Petit Futé). Tel. +33 1 42 61 03 34. Si beve anche in piedi fuori sul marciapiede.",
+  "fermata": "Tuileries · metro 1, 5 min a piedi; Pyramides (7, 14) 5 min (stima)",
+  "sito": "non c'è (solo pagina Facebook)",
+  "menu": "non trovato",
+  "prenota": "telefono +33 1 42 61 03 34",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Rubis%2C+10+Rue+du+March%C3%A9+Saint-Honor%C3%A9%2C+75001+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719417-Reviews-Le_Rubis-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.petitfute.com/v17231-17295-paris-75001/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/501126-le-rubis.html (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Le+Rubis%2C+10+Rue+du+March%C3%A9+Saint-Honor%C3%A9%2C+75001+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d719417-Reviews-Le_Rubis-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Mary Celeste",
+  "zona": "Haut-Marais",
+  "cucina": "aperitivo",
+  "sottotipo": "cocktail bar con ostriche e piattini",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–1 · lun 14–mer 16: 15–1 (sito ufficiale, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "1 Rue Commines, 75003 Paris",
+  "lat": 48.8619727,
+  "lon": 2.3657451,
+  "fascia": "€€",
+  "prezzo": "25–40 € a testa: cocktail 14 € (classici 15 €), calice 9–11 €, ostriche da 3 a 5 € l'una, coppa o comté 10 €, uova alla diavola 9 € (carte ufficiali PDF, viste 09/12/2026).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1637,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Mary+Celeste%2C+1+Rue+Commines%2C+75003+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,9/5",
+    "recensioni": 381,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d3977108-Reviews-Le_Mary_Celeste-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Bar d'angolo del 2013, dello stesso gruppo di Candelaria: cocktail creativi, vini naturali e ostriche in un locale luminoso del Marais (sito ufficiale, Time Out). Su Google lo chiamano uno dei migliori cocktail bar di Parigi; su TripAdvisor qualcuno lo trova caro e rumoroso.",
+  "assaggia": "3 ostriche Fine de Claire (3 € l'una) con un cocktail della casa (14 €)",
+  "da_sapere": "Si prenota online (CoverManager, link sul sito). Le ostriche ci sono d'inverno. Rumoroso nel weekend.",
+  "fermata": "Filles du Calvaire · metro 8, 4 min a piedi (stima)",
+  "sito": "https://www.lemaryceleste.com/",
+  "menu": "https://www.lemaryceleste.com/assets/menu-boire.pdf (piatti) · https://www.lemaryceleste.com/assets/menu-manger.pdf (cocktail)",
+  "prenota": "https://www.covermanager.com/reservation/module_restaurant/restaurant-le-mary-celeste-/french",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Mary+Celeste%2C+1+Rue+Commines%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d3977108-Reviews-Le_Mary_Celeste-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.lemaryceleste.com/ (09/12/2026)",
+   "https://www.lemaryceleste.com/assets/menu-boire.pdf (09/12/2026)",
+   "https://www.lemaryceleste.com/assets/menu-manger.pdf (09/12/2026)",
+   "https://www.timeout.fr/paris/bars/candelaria (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Le+Mary+Celeste%2C+1+Rue+Commines%2C+75003+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d3977108-Reviews-Le_Mary_Celeste-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ],
+  "nota_coord": "coordinate OpenStreetMap della via (numero civico non trovato)"
+ },
+ {
+  "nome": "La Belle Hortense",
+  "zona": "Marais (rue Vieille du Temple)",
+  "cucina": "aperitivo",
+  "sottotipo": "libreria e bar à vin",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 13–1:30 · lun 14 e mar 15: chiuso · mer 16: 17–1:30 (Google, «aggiornato per telefono» 7 settimane fa, visto 09/12/2026; non ufficiale: sito del locale non raggiungibile)",
+  "aperto_dom13": true,
+  "indirizzo": "31 Rue Vieille du Temple, 75004 Paris",
+  "lat": 48.8575029,
+  "lon": 2.3574373,
+  "fascia": "€€",
+  "prezzo": "15–30 € a testa: calice 6–10 €, piatti 15–25 € (Time Out, critica del 2023, non ufficiale: prezzi forse aumentati).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,5/5",
+    "recensioni": 418,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=La+Belle+Hortense%2C+31+Rue+Vieille+du+Temple%2C+75004+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Libreria e bar à vin insieme dal 1997: si beve un vino bio tra scaffali di libri e mostre di foto, con piatti da bistrot portati dalla cucina del locale di fronte (Time Out). Le recensioni parlano di posto unico e accogliente; è piccolo e i prezzi letti sono di 3 anni fa.",
+  "assaggia": "un calice di vino bio (tutti i vini si servono anche al bicchiere, Time Out)",
+  "da_sapere": "A 6 minuti da Hôtel de Ville: buona tappa domenica pomeriggio (apre alle 13). Prenotazione non indicata; tel. +33 1 48 04 71 60. Libri e bottiglie si comprano anche da portare via.",
+  "fermata": "Saint-Paul · metro 1, 5 min a piedi; Hôtel de Ville (1, 11) 6 min (stima)",
+  "sito": "non raggiungibile (labellehortense.fr non risponde il 09/12/2026; Sortiraparis indica cafeine.com)",
+  "menu": "non trovato",
+  "prenota": "non indicato; tel. +33 1 48 04 71 60",
+  "maps": "https://www.google.com/maps/search/?api=1&query=La+Belle+Hortense%2C+31+Rue+Vieille+du+Temple%2C+75004+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.timeout.fr/paris/bars/la-belle-hortense (09/12/2026) — non ufficiale",
+   "https://www.timeout.fr/paris/bar/bar-vin (09/12/2026) — non ufficiale",
+   "https://www.sortiraparis.com/lieux/3798-la-belle-hortense (09/12/2026) — non ufficiale",
+   "https://www.enprimeurclub.com/bars/la-belle-hortense-paris-bar (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=La+Belle+Hortense%2C+31+Rue+Vieille+du+Temple%2C+75004+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Terraza Mikuna – Le Chalet (rooftop BHV)",
+  "zona": "Hôtel de Ville (tetto del BHV Marais)",
+  "cucina": "aperitivo",
+  "sottotipo": "rooftop coperto e riscaldato d'inverno",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12–16:30 e 19–2 (chiuso tra 16:30 e 19) · lun 14–mer 16: 19–2 (sito ufficiale, visto 09/12/2026; Google segna chiuso il martedì: in disaccordo)",
+  "aperto_dom13": true,
+  "indirizzo": "1 Rue des Archives, 75004 Paris",
+  "lat": 48.8572665,
+  "lon": 2.3539718,
+  "fascia": "€€",
+  "prezzo": "30–45 € a testa: grande planche di salumi dell'Aveyron 25 €, cecina di manzo 18 €, terrina 12 € (carta ufficiale del Chalet, vista 09/12/2026); cocktail 18 €, calice da 10 € (lesmeilleursrestaurants.fr, 01/10/2026, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,0/5",
+    "recensioni": 2517,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Terraza+Mikuna+%E2%80%93+Le+Chalet+%28rooftop+BHV%29%2C+1+Rue+des+Archives%2C+75004+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Il tetto del BHV davanti all'Hôtel de Ville: d'inverno diventa «Le Chalet», tutto coperto e riscaldato, con raclette e vista sui tetti fino alla Tour Eiffel (sito ufficiale). Le recensioni lodano la vista; il voto Google è nella media e i prezzi sono da rooftop.",
+  "assaggia": "la grande planche di salumi dell'Aveyron (25 €) da dividere, con la vista sui tetti",
+  "da_sapere": "Domenica chiude tra le 16:30 e le 19: per l'aperitivo vai alle 19. Si sale con l'ascensore esterno al 1 rue des Archives, anche a negozio chiuso. Prenota sul sito. DJ nel weekend.",
+  "fermata": "Hôtel de Ville · metro 1 e 11, 1 min a piedi (stima)",
+  "sito": "https://mikunaparis.com/",
+  "menu": "https://mikunaparis.com/menu-terraza",
+  "prenota": "https://mikunaparis.com/reserver",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Terraza+Mikuna+%E2%80%93+Le+Chalet+%28rooftop+BHV%29%2C+1+Rue+des+Archives%2C+75004+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://mikunaparis.com/ (09/12/2026)",
+   "https://mikunaparis.com/menu-terraza (09/12/2026)",
+   "https://www.lesmeilleursrestaurants.fr/rooftops-restaurants-terrasse-paris (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Terraza+Mikuna+%E2%80%93+Le+Chalet+%28rooftop+BHV%29%2C+1+Rue+des+Archives%2C+75004+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Barav",
+  "zona": "Haut-Marais",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin con enoteca",
+  "pasti": [
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: chiuso · lun 14: chiuso · mar 15 e mer 16: 17–24, cucina fino alle 22:30 (sito ufficiale, visto 09/12/2026; Google uguale)",
+  "aperto_dom13": false,
+  "indirizzo": "6 Rue Charles-François Dupuis, 75003 Paris",
+  "lat": 48.8651842,
+  "lon": 2.3631892,
+  "fascia": "€",
+  "prezzo": "12–25 € a testa: calice (12 cl) da 5,50 a 7 €, planche di formaggi o salumi 17 €, mista 18 €; bottiglia della cave da bere lì = prezzo negozio + 7 € (carta ufficiale, vista 09/12/2026).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 1460,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Barav%2C+6+Rue+Charles-Fran%C3%A7ois+Dupuis%2C+75003+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,5/5",
+    "recensioni": 322,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2233071-Reviews-Le_Barav-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Bar à vin di quartiere nel Haut-Marais, attaccato alla sua enoteca: scegli una bottiglia sullo scaffale e la bevi lì con 7 € in più. Le recensioni lodano prezzi e simpatia; è spesso pieno e rumoroso.",
+  "assaggia": "la planche mista (18 €) con un calice di Loira (5,50 €)",
+  "da_sapere": "Chiuso domenica e lunedì. La cave (10 rue de la Corderie) apre anche il lunedì dalle 15. Prenotazione non indicata: vai presto.",
+  "fermata": "Temple · metro 3, 4 min a piedi; République 6 min (stima)",
+  "sito": "https://www.lebarav.fr/",
+  "menu": "https://www.lebarav.fr/menu.html",
+  "prenota": "non indicato (lebaravparis@gmail.com)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Barav%2C+6+Rue+Charles-Fran%C3%A7ois+Dupuis%2C+75003+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2233071-Reviews-Le_Barav-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Calice da 5,50 € e planche da 17 € vicino al Marais, con 4,6 su Google su quasi 1.500 recensioni.",
+  "top": false,
+  "fonti": [
+   "https://www.lebarav.fr/ (09/12/2026)",
+   "https://www.lebarav.fr/menu.html (09/12/2026)",
+   "https://www.google.com/maps/search/?api=1&query=Le+Barav%2C+6+Rue+Charles-Fran%C3%A7ois+Dupuis%2C+75003+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d2233071-Reviews-Le_Barav-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Candelaria",
+  "zona": "Haut-Marais",
+  "cucina": "aperitivo",
+  "sottotipo": "taqueria con cocktail bar nascosto",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: taqueria 12–23:30, bar 16–1:30 · lun 14–mer 16: taqueria 16–23:30, bar 18–1:30 (sito ufficiale, visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "52 Rue de Saintonge, 75003 Paris",
+  "lat": 48.8629856,
+  "lon": 2.3640177,
+  "fascia": "€€",
+  "prezzo": "25–40 € a testa: cocktail 14 € (Time Out, maggio 2026) oppure 15–20 € (Paris Eater, settembre 2026): fonti in disaccordo; 2 tacos 10 €, guacamole 8 € (Paris Eater, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,4/5",
+    "recensioni": 3180,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Candelaria%2C+52+Rue+de+Saintonge%2C+75003+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,8/5",
+    "recensioni": 574,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2178067-Reviews-Candelaria-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il locale non prende prenotazioni"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Davanti una piccola taqueria bianca, dietro una porta senza insegna un bar a lume di candela con tequila e mezcal: uno dei primi speakeasy di Parigi (2011), più volte nei World's 50 Best Bars. Tacos ottimi ma piccoli; nel weekend coda e conto che sale.",
+  "assaggia": "2 tacos (carnitas o lingua) e il cocktail della casa La Guêpe Verte (tequila, cetriolo, jalapeño)",
+  "da_sapere": "Niente prenotazioni (sito ufficiale). Nel weekend coda di 15–30 minuti (Paris Eater). Attenzione: il vecchio indirizzo candelariaparis.com oggi è un sito estraneo; quello giusto è candelaria-paris.com.",
+  "fermata": "Filles du Calvaire · metro 8, 4 min a piedi (stima)",
+  "sito": "https://www.candelaria-paris.com/",
+  "menu": "non pubblicato sul sito",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Candelaria%2C+52+Rue+de+Saintonge%2C+75003+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d2178067-Reviews-Candelaria-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.candelaria-paris.com/ (09/12/2026)",
+   "https://www.timeout.fr/paris/bars/candelaria (09/12/2026) — non ufficiale",
+   "https://www.pariseater.com/restaurants/candelaria (09/12/2026) — non ufficiale",
+   "https://barmagazine.com/best-bars/paris/cocktail-bars (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Candelaria%2C+52+Rue+de+Saintonge%2C+75003+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d2178067-Reviews-Candelaria-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Septime La Cave",
+  "zona": "11e (Charonne)",
+  "cucina": "aperitivo",
+  "sottotipo": "cave à manger (vini naturali)",
+  "pasti": [
+   "aperitivo"
+  ],
+  "aperto": "dom 13: 16–23 · lun 14–mer 16: 16–23 (sito ufficiale «tous les jours de 16h à 23h», visto 09/12/2026; Google uguale)",
+  "aperto_dom13": true,
+  "indirizzo": "3 Rue Basfroi, 75011 Paris",
+  "lat": 48.8537146,
+  "lon": 2.380211,
+  "fascia": "€€",
+  "prezzo": "15–35 € a testa: piattini da 5,50 a 12 € (olive 5,50, saucisson 7,50, comté 24 mesi 11, terrina 11, jambon de bœuf 12: lavagna ufficiale, vista 09/12/2026); calice + piatto 15–35 € (Do Eat Better, maggio 2026, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,6/5",
+    "recensioni": 490,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Septime+La+Cave%2C+3+Rue+Basfroi%2C+75011+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "L'enoteca-bar del famoso ristorante Septime: minuscola, vini naturali scelti benissimo e pochi piatti semplici ma perfetti. Dalle 18:30 è stracolma e si beve in piedi sul marciapiede (Do Eat Better).",
+  "assaggia": "il jambon de bœuf con olio d'alloro e mandorle tostate (12 €)",
+  "da_sapere": "Arriva alle 16 per un posto al bancone. Prenotazione non indicata. Si comprano anche bottiglie da portare via. Lontano dal giro di domenica (11e).",
+  "fermata": "Charonne · metro 9, 5 min a piedi; Ledru-Rollin (8) 8 min (stima)",
+  "sito": "https://www.septime-lacave.fr/",
+  "menu": "https://www.septime-lacave.fr/ (lavagna del momento)",
+  "prenota": "non indicato",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Septime+La+Cave%2C+3+Rue+Basfroi%2C+75011+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Piattini da 5,50–12 € firmati dal team di Septime e grandi vini naturali, aperto tutti i giorni dalle 16.",
+  "top": false,
+  "fonti": [
+   "https://www.septime-lacave.fr/ (09/12/2026)",
+   "http://lefooding.com/caves/septime-la-cave-3 (09/12/2026) — non ufficiale",
+   "https://doeatbetterexperience.com/fr/blog/meilleurs-bars-a-vin-naturel-paris/ (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Septime+La+Cave%2C+3+Rue+Basfroi%2C+75011+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Baron Rouge",
+  "zona": "12e (mercato d'Aligre)",
+  "cucina": "aperitivo",
+  "sottotipo": "bar à vin popolare (vino dalla botte)",
+  "pasti": [
+   "aperitivo"
+  ],
+  "aperto": "dom 13: 10–16 (solo fino alle 16!) · lun 14: 17–21 · mar 15 e mer 16: 10–14 e 17–21 (sito ufficiale, visto 09/12/2026; Time Out e Google chiudono alle 22: in disaccordo)",
+  "aperto_dom13": true,
+  "indirizzo": "1 Rue Théophile Roussel, 75012 Paris",
+  "lat": 48.8494403,
+  "lon": 2.3774423,
+  "fascia": "€",
+  "prezzo": "10–20 € a testa: calice da 4,50 a 6 € (Time Out, 2025), anche 3,50 € (Spotted by Locals, marzo 2026); planche di formaggi o salumi e ostriche: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,7/5",
+    "recensioni": 1696,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Baron+Rouge%2C+1+Rue+Th%C3%A9ophile+Roussel%2C+75012+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "4,6/5",
+    "recensioni": 548,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d782199-Reviews-Le_Baron_Rouge-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non c'è: il locale non prende prenotazioni"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Bar à vin del 1991 accanto al mercato d'Aligre: lavagne con una cinquantina di vini a prezzi bassi, tavoli di casse e gente che beve in piedi sul marciapiede. Il rito è la domenica a fine mercato con ostriche e muscadet (Time Out); è minuscolo e può chiudere la terrazza se c'è troppa folla (sito ufficiale).",
+  "assaggia": "le ostriche (sabato e domenica da metà settembre a fine aprile, sito ufficiale) con un bicchiere di muscadet",
+  "da_sapere": "Niente prenotazioni (sito ufficiale). Carta di credito solo da 20 € in su (Time Out). Domenica chiude alle 16: è un aperitivo di mezzogiorno. Lontano dal giro (12e).",
+  "fermata": "Ledru-Rollin · metro 8, 4 min a piedi (stima)",
+  "sito": "https://lebaronrouge.net/",
+  "menu": "non pubblicato (lavagne sul posto, Time Out)",
+  "prenota": "non si prenota",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Baron+Rouge%2C+1+Rue+Th%C3%A9ophile+Roussel%2C+75012+Paris",
+  "thefork": "non c'è",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d782199-Reviews-Le_Baron_Rouge-Paris_Ile_de_France.html",
+  "best_buy": true,
+  "perche_best_buy": "Calice sotto i 6 € e ostriche nel weekend, con 4,7 su Google (quasi 1.700 recensioni): il bar à vin più economico e amato della lista.",
+  "top": true,
+  "fonti": [
+   "https://lebaronrouge.net/ (09/12/2026)",
+   "https://www.timeout.fr/paris/bars/le-baron-rouge (09/12/2026) — non ufficiale",
+   "https://www.spottedbylocals.com/paris/le-baron-rouge (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Le+Baron+Rouge%2C+1+Rue+Th%C3%A9ophile+Roussel%2C+75012+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d782199-Reviews-Le_Baron_Rouge-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Classique",
+  "zona": "Pigalle (SoPi)",
+  "cucina": "aperitivo",
+  "sottotipo": "cocktail bar a base di vino (ex farmacia)",
+  "pasti": [
+   "colazione",
+   "aperitivo"
+  ],
+  "aperto": "dom 13: 9:30–24 · lun 14–mer 16: 18–1 (Google e Time Out, visti 09/12/2026; Culinary Backstreets indica dom 9:30–12: in disaccordo). Non ufficiale: il locale ha solo Instagram.",
+  "aperto_dom13": true,
+  "indirizzo": "1 bis Rue Lallier, 75009 Paris",
+  "lat": 48.8810149,
+  "lon": 2.3407276,
+  "fascia": "€€",
+  "prezzo": "20–35 € a testa: cocktail 12–14 € (Time Out 2026), 6 ostriche 15 €, formaggi 16 €, carpaccio di polpo 12 € (Time Out, non ufficiale).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,9/5",
+    "recensioni": 415,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Classique%2C+1+bis+Rue+Lallier%2C+75009+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Ex farmacia d'epoca diventata bar: cocktail classici rifatti con vini e liquori di vitigni francesi, poco alcolici, e una terrazza alberata (Time Out, 5 stelle). Su Google ha 4,9: le recensioni lodano drink e accoglienza; per la licenza coi drink più forti bisogna ordinare da mangiare.",
+  "assaggia": "il carpaccio di polpo con pane caldo a lievitazione naturale e un Negroni «al vino» (recensioni Google)",
+  "da_sapere": "Per la licenza III i drink più forti si servono solo con un piatto (Time Out). Domenica mattina fa il brunch (20 €, Time Out). Sito: solo Instagram.",
+  "fermata": "Anvers · metro 2, 5 min a piedi; Pigalle (2, 12) 5 min (stima)",
+  "sito": "https://www.instagram.com/classique.cafe/",
+  "menu": "non pubblicato",
+  "prenota": "non indicato",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Classique%2C+1+bis+Rue+Lallier%2C+75009+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": true,
+  "perche_best_buy": "Cocktail d'autore a 12–14 € (meno che nei bar famosi del centro) e 4,9 su Google: miglior rapporto qualità-prezzo tra i cocktail bar.",
+  "top": true,
+  "fonti": [
+   "http://www.timeout.fr/paris/bars/classique (09/12/2026) — non ufficiale",
+   "https://www.timeout.fr/paris/bar/terrasses (09/12/2026) — non ufficiale",
+   "https://culinarybackstreets.com/stories/paris/classique-a-parisian-wine-bar-in-cocktail-form (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Classique%2C+1+bis+Rue+Lallier%2C+75009+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Terrass'' Hotel – rooftop Le Refuge",
+  "zona": "Montmartre",
+  "cucina": "aperitivo",
+  "sottotipo": "rooftop con vista (d'inverno «Le Refuge»)",
+  "pasti": [
+   "merenda",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 15:30–23:30 cocktail e finger food · lun 14: 15:30–23:30 · mar 15 e mer 16: 15:30–0:30 (sito ufficiale, visto 09/12/2026)",
+  "aperto_dom13": true,
+  "indirizzo": "12 Rue Joseph de Maistre, 75018 Paris",
+  "lat": 48.8864711,
+  "lon": 2.3331259,
+  "fascia": "€€",
+  "prezzo": "30–45 € a testa: cocktail 16 € (classici), 18 € (creazioni), 21 € (premium); tapas 11–35 € (es. gamberi panko 15 €, tacos di pesce 17 €) (carte ufficiali PDF, viste 09/12/2026).",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,3/5",
+    "recensioni": 1484,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Terrass%27%27+Hotel+%E2%80%93+rooftop+Le+Refuge%2C+12+Rue+Joseph+de+Maistre%2C+75018+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "scheda non trovata nella ricerca del 09/12/2026"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": false,
+  "perche": "Al 7° piano di un hotel di Montmartre, con vista su tutta Parigi e sulla Tour Eiffel: d'inverno il rooftop diventa «Le Refuge», con cocktail e tapas di montagna (sito ufficiale). Bello al tramonto; i cocktail costano da hotel.",
+  "assaggia": "un cocktail «création» (18 €) al tramonto; il mercoledì sera raclette (49 € a testa, su prenotazione)",
+  "da_sapere": "Rooftop senza prenotazione (sito ufficiale), tranne la raclette del mercoledì (tel. 01 46 06 72 85). Lontano dal giro di domenica (18e).",
+  "fermata": "Blanche · metro 2, 6 min a piedi; Place de Clichy (2, 13) 7 min (stima)",
+  "sito": "https://www.terrass-hotel.com/rooftop",
+  "menu": "https://cdn.prod.website-files.com/6a184fcc8185835991207651/6accd2eb9112c91993505d34_carte-cocktails-rooftop-the-ranch-terrass-hotel-paris.pdf · https://cdn.prod.website-files.com/6a184fcc8185835991207651/6ad8de2289761a2390000976_carte-rooftop-tapas-terrass-hotel.pdf",
+  "prenota": "non serve (solo raclette del mercoledì: https://www.terrass-hotel.com/restaurant-booking)",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Terrass%27%27+Hotel+%E2%80%93+rooftop+Le+Refuge%2C+12+Rue+Joseph+de+Maistre%2C+75018+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "non trovato",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://www.terrass-hotel.com/rooftop (09/12/2026)",
+   "https://www.terrass-hotel.com/ (09/12/2026)",
+   "https://cdn.prod.website-files.com/6a184fcc8185835991207651/6accd2eb9112c91993505d34_carte-cocktails-rooftop-the-ranch-terrass-hotel-paris.pdf (09/12/2026)",
+   "https://cdn.prod.website-files.com/6a184fcc8185835991207651/6ad8de2289761a2390000976_carte-rooftop-tapas-terrass-hotel.pdf (09/12/2026)",
+   "https://parisjetaime.com/eng/article/get-a-rooftop-seat-view-a938 (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Terrass%27%27+Hotel+%E2%80%93+rooftop+Le+Refuge%2C+12+Rue+Joseph+de+Maistre%2C+75018+Paris (09/12/2026) — non ufficiale"
+  ]
+ },
+ {
+  "nome": "Le Verre Volé",
+  "zona": "Canal Saint-Martin",
+  "cucina": "aperitivo",
+  "sottotipo": "cave à manger storica (vini naturali)",
+  "pasti": [
+   "pranzo",
+   "aperitivo",
+   "cena"
+  ],
+  "aperto": "dom 13: 12:30–14:30 e 19:30–1 · lun 14–mer 16: stessi orari, 7 giorni su 7 (sito ufficiale, visto 09/12/2026; Google 19–24 e Le Fooding 19–22: in disaccordo)",
+  "aperto_dom13": true,
+  "indirizzo": "67 Rue de Lancry, 75010 Paris",
+  "lat": 48.8728069,
+  "lon": 2.3634412,
+  "fascia": "€€€",
+  "prezzo": "45–60 € a testa se si cena: carta 46–62 € (Le Fooding, febbraio 2026, non ufficiale); bottiglie di vino naturale sul posto da 49 a 59 € (Le Fooding); calice: prezzo non trovato.",
+  "voti": [
+   {
+    "fonte": "Google",
+    "valore": "4,2/5",
+    "recensioni": 1133,
+    "visto": "09/12/2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=Le+Verre+Vol%C3%A9%2C+67+Rue+de+Lancry%2C+75010+Paris",
+    "nota": "non ufficiale; letto sulla scheda Google Maps il 09/12/2026"
+   },
+   {
+    "fonte": "TripAdvisor",
+    "valore": "3,6/5",
+    "recensioni": 586,
+    "visto": "09/12/2026",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719467-Reviews-Le_Verre_Vole-Paris_Ile_de_France.html",
+    "nota": "non ufficiale"
+   },
+   {
+    "fonte": "TheFork",
+    "valore": "non trovato",
+    "recensioni": null,
+    "visto": "09/12/2026",
+    "url": null,
+    "nota": "non trovato nella ricerca del 09/12/2026"
+   }
+  ],
+  "nicchia": true,
+  "perche": "Dal 2000 la cave à manger simbolo dei vini naturali, vicino al Canal Saint-Martin: più di 400 vini e piatti di stagione che cambiano ogni giorno (sito ufficiale). Locale semplice e affollato: è più una cena che un aperitivo, e su TripAdvisor il servizio divide.",
+  "assaggia": "il piatto del giorno con una bottiglia di vino naturale consigliata dal personale",
+  "da_sapere": "Prenota online (Zenchef, link sul sito): pochi tavoli. La sera apre alle 19:30. Lontano dal giro di domenica (10e).",
+  "fermata": "Jacques Bonsergent · metro 5, 4 min a piedi (stima)",
+  "sito": "https://verrevole.com/",
+  "menu": "non pubblicato (cambia ogni giorno)",
+  "prenota": "https://bookings.zenchef.com/results?rid=rpid_DQ26MCR6&lang=fr",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Verre+Vol%C3%A9%2C+67+Rue+de+Lancry%2C+75010+Paris",
+  "thefork": "non trovato",
+  "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d719467-Reviews-Le_Verre_Vole-Paris_Ile_de_France.html",
+  "best_buy": false,
+  "perche_best_buy": "",
+  "top": false,
+  "fonti": [
+   "https://verrevole.com/ (09/12/2026)",
+   "https://lefooding.com/restaurants/restaurant-le-verre-vole-paris-14 (09/12/2026) — non ufficiale",
+   "https://www.google.com/maps/search/?api=1&query=Le+Verre+Vol%C3%A9%2C+67+Rue+de+Lancry%2C+75010+Paris (09/12/2026) — non ufficiale",
+   "https://www.tripadvisor.com/Restaurant_Review-g187147-d719467-Reviews-Le_Verre_Vole-Paris_Ile_de_France.html (09/12/2026) — non ufficiale"
+  ]
+ }
+]
