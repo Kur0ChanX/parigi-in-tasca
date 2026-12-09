@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (10/12/2026 00:03 ora italiana)
+# Ultimo messaggio di Mario (10/12/2026 00:39 ora italiana)
 
-Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
+Secondo te che cosa posso migliorare nell'app? Dammi dei consigli di perfezionamento, insomma, come posso migliorarla? L'app.
