@@ -1,5 +1,9 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
+## Stato (Controllo 42 `session_01Rwcxc5de5SVG4bUsgXWvnY`, 10/12 00:12 ora italiana, chiusa alla soglia; la apre Mario (catena a 8 di 8, o cambio account): passi in `docs/kit-progetto/CAMBIO-ACCOUNT.md`)
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb.
+- (qui le righe di giudizio della Controllo 42: fatto, provato, dove si verifica)
+
 ## Stato (Controllo 41 `session_01Rwcxc2mciKe14dyPVpMmzi`, 09/12 23:35 ora italiana, chiusa per l'attesa oltre 180k (C455); la apre la Controllo 41 con `create_session` (catena 8 di 8))
 - Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte mie e della Controllo 40 unite.
 - **Online la v59** (PR 61, unita squash `431cd16`; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 59}` e `…/dicembre/foto/jack-facce.webp` = 200). Dentro: neve `::before` attaccata al bordo (`top/left/right:-1px`, `border-radius:var(--r) var(--r) 0 0`, piastrella 160×14 = viewBox), lucine `::after`, tela `#neve` a `z-index:-1` (DIETRO le schede, sopra solo lo sfondo), fiocchi raggi 8/6,5/5 × misura a caso .55–1,3, 24 facce di Jack (~1 su 3, mai due uguali, 8–26 px quasi tutte piccole, girano un po'), Malefica solo foto, via «Spettacoli della sera».
@@ -46,25 +50,24 @@
 (9/12 23:24, dopo «Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.» e, 23:17, «No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.» → v59 con facce di Jack pubblicata, PR 61. Prima, 23:00 alla Controllo 40 chiusa: neve attaccata, fiocchi piccoli dietro, facce di Jack, «e poi publica»; intere in C34.)
 
 ## Motore e forza di pensiero
-Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Extra** (`xhigh`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
+Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Medio** (`medium`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 42
-la apre la Controllo 41 con `create_session` (catena 8 di 8). Scritto da Controllo 41 il 09/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 43
+la apre Mario (catena a 8 di 8, o cambio account): passi in `docs/kit-progetto/CAMBIO-ACCOUNT.md`. Scritto da Controllo 42 il 10/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 42 · v59 online, guarda`
+Titolo: `🟩 🗼 Controllo 43 · v60 online, guarda`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 42 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 43 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-09 20:14 · [AVVIO] Sei la chat parallela Controllo 41 di Parigi in tasca, linea «Controllo»… → avvio; scorta della Controllo 40 unita; DOMANDA 6 ripetuta
-- 2026-12-09 23:17 · No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autoriz… → C34; facce di Jack ritagliate (DOMANDA 3 chiusa), v59 PR 61
-- 2026-12-09 23:24 · Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si m… → C34; facce e fiocchi di misure diverse che girano, v59 PR 61
-- 2026-12-09 23:24 · e poi pubblica. → v59 online (PR 61, `versione.json` = 59)
+- 2026-12-09 23:36 · [AVVIO] Sei la chat parallela Controllo 42 di Parigi in tasca, linea «Controllo»… → 
+- 2026-12-09 23:56 · 1 poi publica → 
+- 2026-12-10 00:03 · Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fio… → 
 
 Ultimo, intero:
-> e poi pubblica.
+> Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
 
