@@ -16,15 +16,15 @@
 <meta property="og:url" content="https://kur0chanx.github.io/parigi-in-tasca/dicembre/">
 <meta property="og:site_name" content="Parigi in tasca">
 <meta property="og:locale" content="it_IT">
-<meta property="og:image" content="https://kur0chanx.github.io/parigi-in-tasca/dicembre/anteprima.jpg?v=6">
+<meta property="og:image" content="https://kur0chanx.github.io/parigi-in-tasca/dicembre/anteprima.jpg?v=7">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Notte blu con la Torre Eiffel dorata, un castello da fiaba, la luna e le stelle: «Lumière · Parigi e Disneyland, 13–17 dicembre 2026»">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icona-192.png?v=7">
-<link rel="apple-touch-icon" href="icona-180.png?v=7">
+<link rel="icon" type="image/png" sizes="192x192" href="icona-192.png?v=8">
+<link rel="apple-touch-icon" href="icona-180.png?v=8">
 <title>Lumière · Parigi e Disneyland</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,7 +69,7 @@ main>section{display:none;animation:in .35s ease}
 main>section.on{display:block}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .sec-h{padding:10px 0 12px}.sec-h h2{font-size:2.15rem;font-weight:800;letter-spacing:-.02em}.sec-h p{margin:.3em 0 0;color:var(--mut)}
-.card{background:linear-gradient(180deg,rgb(46 64 140 / .55),rgb(22 34 79 / .74));border:1px solid rgb(255 255 255 / .13);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .14),0 14px 34px -18px rgb(0 0 0 / .8)}
+.card{background:linear-gradient(180deg,#1E2B63,#131E47);/* piena (Mario 10/12: fiocchi e facce che si vedono attraverso le schede confondono): stessi colori di prima già fusi sul blu --bg */border:1px solid rgb(255 255 255 / .13);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:inset 0 1px 0 rgb(255 255 255 / .14),0 14px 34px -18px rgb(0 0 0 / .8)}
 /* C34: le schede entrano una dopo l'altra */
 main>section.on>*{animation:up .45s cubic-bezier(.2,.8,.2,1) both}
 main>section.on>:nth-child(2){animation-delay:.04s}main>section.on>:nth-child(3){animation-delay:.08s}main>section.on>:nth-child(4){animation-delay:.12s}main>section.on>:nth-child(5){animation-delay:.16s}main>section.on>:nth-child(n+6){animation-delay:.2s}
@@ -463,7 +463,7 @@ nav.bar a.on i{animation:pop .35s ease}
    <li>Metro 14 per Orly: <a href="https://www.bonjour-ratp.fr/stations-metro/aeroport-d-orly/" target="_blank" rel="noopener">RATP</a>; ticket e prezzi: <a href="https://www.iledefrance-mobilites.fr/titres-et-tarifs" target="_blank" rel="noopener">Île-de-France Mobilités</a>.</li>
    <li>Mercatini: <a href="https://www.paris.fr/" target="_blank" rel="noopener">paris.fr</a>, <a href="https://www.parisjetaime.com/" target="_blank" rel="noopener">Office de tourisme</a>, <a href="https://www.notredamedeparis.fr/" target="_blank" rel="noopener">Notre-Dame</a>, <a href="https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246" target="_blank" rel="noopener">mairie del 6° (Saint-Michel, Saint-Germain)</a>, <a href="https://haussmann.galerieslafayette.com/" target="_blank" rel="noopener">Galeries Lafayette</a>.</li>
    <li>Disney: <a href="https://www.disneylandparis.com/" target="_blank" rel="noopener">disneylandparis.com</a>. Volo: Volotea. Sciopero aeroporti: Air Journal 29/11 e AFP 28/11 <span class="bd nu">non ufficiale</span>.</li>
-   <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, presi da Disney Wiki; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
+   <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, e Lumière dell'icona, presi da Disney Wiki; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
    <li>Meteo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Mappa: <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">Plan IGN</a>, libreria Leaflet.</li>
   </ul>
   <p class="small"><a href="completa.html">📖 La guida di prima, con tutti i dettagli ›</a></p>
@@ -500,6 +500,7 @@ nav.bar a.on i{animation:pop .35s ease}
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:60,d:'10/12',n:['🕯️ Icona nuova: Lumière, il candelabro della Bella e la Bestia, sul blu della notte. Anche nell\'anteprima del link.','📍 Giorni: l\'icona di ogni tappa ora è in riga col titolo.','❄️ Schede piene: fiocchi e facce di Jack non si vedono più attraverso, solo negli spazi.']},
  {v:59,d:'9/12',n:['❄️ Più Natale: neve sopra le schede, lucine colorate e fiocchi a ricciolo che cadono, stile Nightmare Before Christmas.','🏰 Disney più corto: via gli spettacoli della sera (sono nella Guida Disneyland). Malefica resta, solo la foto.']},
  {v:58,d:'9/12',n:['🎃 Tocco Disney con foto vere: Jack in Domenica, Rémy di Ratatouille in Mangiare, la parata di Natale 2026 in Disney, la casa di Up nel Ritorno.','🖤 Disney: la scheda «Malefica e il castello». ⚡ Harry Potter sulla scheda «Per voi due».','📶 Le foto si salvano sul telefono con la guida: si vedono anche senza rete.']},
  {v:57,d:'9/12',n:['✨ Nome e icona nuovi: «Lumière», con la Torre Eiffel e un castello da fiaba nella notte.','🍴 In ogni posto la specialità da ordinare, giudizi di chi c\'è stato nel 2026, filtri «😋 Sfiziosità» e «☕ Colazione».','😋 Da assaggiare a Parigi: crêpe, falafel, croissant, vin chaud e altro. Toccate e vedete dove provarli.','🛍️ Domenica «Per voi due»: 9 negozi aperti lungo il giro (Pokémon, manga, Ghibli, Harry Potter, Super Mario).','🧳 Valigia con le scorte (in Info) e 🗣️ frasi utili in francese da ascoltare.','Mercatini con gli orari ufficiali: Notre-Dame domenica fino alle 21, Saint-Michel 11–22, Saint-Germain 11–21.']},
