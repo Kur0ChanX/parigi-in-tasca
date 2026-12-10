@@ -1,22 +1,9 @@
-# Ultima risposta di Claude (10/12/2026 13:55 ora italiana)
+# Ultima risposta di Claude (10/12/2026 13:56 ora italiana)
 
-Ho capito: il codice è nel modulo, ma la prova dà ancora 404.
-🧠 Sonnet · Medio. Il selettore è sceso da Extra a Medio. Per questo lavoro basta.
+Consegne fatte. La sessione nuova è già aperta: **Principale 24** (catena 5 di 8), con Sonnet 5.5 · Medio, come questa. Rispondi pure qui o nella nuova.
 
-───
-✅ **FATTO**
-- Secondo salvataggio nel modulo (12:55): fatto.
-- Prova fatta subito dopo:
+Il controllo finale è tutto vero. Il lavoro è su GitHub, locale e GitHub sono allo stesso punto. Questa chat ora è 🔴.
 
-| Cosa | Risposta |
-|---|---|
-| File pubblico `git/git` | 404 |
-| Kit RVC `VERSIONE` | 404 |
-| `scarica-kit.py --versione` | uscita 3 (rifiutata) |
+La domanda sulla chiave resta aperta: guarda se in «Network secrets» ci sono due righe per `raw.githubusercontent.com`. Se sì, cancella la più vecchia e scrivi «fatto». Se ce n'è una sola, scrivi «una sola». Se vuoi lasciare perdere, scrivi «niente kit».
 
-- Salvato su GitHub: le due ipotesi sono nella guida.
-- I due file tolti nell'unione col ramo li ha cancellati la chat Controllo 44 (commit `328589f`). Non sono miei.
-
-───
-💡 **PARERE**
-- Dopo 2 tentativi uguali …
+La sveglia di mercoledì 16/12 alle 19:00 per lo sciopero resta …
