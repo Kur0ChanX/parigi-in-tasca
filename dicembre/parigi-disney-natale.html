@@ -1074,7 +1074,7 @@ addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})(
 .int-bt .pri{background:var(--gold);color:#1a1300;border-color:var(--gold)}
 .int-fonti{font-size:.8rem;color:var(--mut);line-height:1.5}
 .int-fonti a{color:var(--blue)}
-.int-pin{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px;background:#fff;border:2.5px solid #14213d;box-shadow:0 2px 6px rgb(0 0 0 / .45)}
+.int-pin{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px;line-height:1;background:#fff;border:2.5px solid #14213d;box-shadow:0 2px 6px rgb(0 0 0 / .45)}
 .int-pin.imp{border-color:#d49a1a;box-shadow:0 0 0 3px rgb(244 195 90 / .55),0 2px 6px rgb(0 0 0 / .45)}
 .int-pin.m{width:24px;height:24px;font-size:12px;border-width:2px}
 .int-pin.ev{border-color:#e8322a}
@@ -1088,7 +1088,7 @@ addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})(
 <div id="intorno" role="dialog" aria-modal="true" aria-labelledby="intTit" hidden>
  <div class="int-top"><button type="button" class="int-x" id="intChiudi" aria-label="Chiudi la mappa">✕</button><div><h2 id="intTit">✨ Intorno a te</h2><p id="intSub">Cerco dove siete…</p></div></div>
  <div class="int-chips" id="intChips" role="group" aria-label="Cosa mostrare"></div>
- <div class="int-map"><div id="intMap" role="region" aria-label="Mappa dei posti vicini"></div><div class="int-wait" id="intWait">Mappa in arrivo…</div>
+ <div class="int-map"><!-- data-allinea="libero": i segni vicini si sovrappongono sulla mappa (voluto, come in ogni mappa); misurati da soli sono tutti al centro (10/12) --><div id="intMap" data-allinea="libero" role="region" aria-label="Mappa dei posti vicini"></div><div class="int-wait" id="intWait">Mappa in arrivo…</div>
   <div class="int-mt"><button type="button" id="intIo">📍 Io</button><button type="button" id="intQui">🎯 Cerca qui</button></div></div>
  <div class="int-panel" id="intPanel"></div>
 </div>
