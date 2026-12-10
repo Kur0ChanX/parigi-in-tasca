@@ -4,8 +4,8 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v63 · 🟩 Controllo 45 · 10/12 08:50 · meteo 3 fonti (PR 65; prove locali verdi)
-🧪 In prova: v64 · 🟩 Controllo 46 · abbellimenti Disney (saluti Jack e Malefica, polvere, fuochi, conto, scritte, spegni neve)
+🚀 Online: v64 · 🟩 Controllo 46 · 10/12 11:10 · abbellimenti Disney (PR 66; prove locali verdi)
+🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
