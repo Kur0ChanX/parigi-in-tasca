@@ -10,6 +10,7 @@
 
 ## 0. Aspetta Mario
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
+- 10/12 · 🟨 Controllo 46 · guarda la v64 sul telefono (/dicembre/, numerino «v64»; se c'è ancora v63: toccalo → «Aggiorna»): saluti con Malefica e Jack interi, polvere, fuochi, conto alla rovescia, tasto neve · 👁 Lo vedi: aprendo le sezioni · prova: foto dal telefono
 - 10/12 · 🟨 Controllo 44 · guarda la v62 sul telefono (/dicembre/, numerino «v62»; se c'è ancora v61: toccalo → «Aggiorna»): barra in basso con Malefica, Jack col cappello, Rémy, Topolino, Dumbo e Genio interi · 👁 Lo vedi: barra in basso · prova: foto dal telefono
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
 - 09/12 · 🟨 Controllo 35 · guarda la v55 sul telefono (/dicembre/, numerino «v55»; se c'è ancora v54: toccalo → «Aggiorna»): va tutto? (C33)
