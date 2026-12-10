@@ -149,3 +149,4 @@ Con un'immagine: `archivio/2026-12-09-v59-domande/mario-facce-jack.jpg` (25 facc
 ## Icona «Lumière» da immagini vere (Controllo 42, 09/12 23:4x)
 - 3 proposte da immagini Disney vere, niente disegni nostri: 1 Lumière scontornato (Disney Wiki) sul blu notte con la luce delle candele · 2 Topolino e Minnie a Natale (foto Disney Parks Blog) · 3 castello di Disneyland Paris (foto Disney Wiki) verso sera + Lumière. Consiglio 1: il nome dell'app è lui, è francese e Disney, a 60 px si riconosce (la foto di Topolino e Minnie a quella misura diventa piccola; il castello è scuro).
 - File, fonti e strumenti: `archivio/2026-12-09-icona-lumiere/` (`fonti.md`). DOMANDA 1 🛑 in «Aspetta Mario». Dopo la scelta: icone 512/192/180/maskable (soggetto dentro l'80% centrale), `?v=8` nel manifest, anteprima del link, v60 con la correzione dei 2,8 px.
+- 10/12 11:0x Mario «publica» (DOMANDA 4 → 1): v64 ok, si pubblica (Controllo 46).
