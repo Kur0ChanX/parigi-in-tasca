@@ -2,24 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-28 00:31 · 01Rwcxc5wytQ
-booking 461 preso dai un check su tutto se ci aono info giuste itinerario ecc e info generali
-
-## 2026-11-28 00:32 · 01Rwcxc5wytQ
-correggi ci saranno altei errori moxy ecc noi siamo al 23
-
-## 2026-11-28 00:33 · 01Rwcxc5wytQ
-biglietti dei parchi presi a 505
-
-## 2026-12-09 02:46 · 01Rwcxc3jmdM
-Allora, puoi aggiornare che il padrone dell'appartamento dove andiamo, insomma quello che abbiamo scelto, ci dà le chiavi per lasciare la valigia adesso non ricordo, alle 10 o alle 10:30. Quindi aggiorna tutto e penso che andremo con i mezzi per risparmiare un po' di soldi. Insomma, migliora l'app, falla proprio utile come la guida. Se vuoi riprendila in mano tutta, vai avanti da solo e rendila proprio smart, rendila molto chiara per il nostro viaggio. Anche quando siamo lì sappiamo, ci può dare delle informazioni utili senza che siano difficili da capire, che ci siano 30 miliardi di informazioni. Magari fammi vedere che la fai, magari qualche animazione di strade, di tragitti, percorsi, o magari dove siamo noi, o dove dobbiamo arrivare, insomma non lo so, però cose utili. Mi raccomando, vai avanti da solo, prendi in mano tutta la guida che ci serve come guida per quando viaggiamo, e vedi dove migliorarla, dove perfezionarla.
-
-## 2026-12-09 02:48 · 01Rwcxc3jmdM
-Cioè, nel senso, appena arriviamo andiamo a lasciare subito le valigie nell'alloggio. Appena arriviamo. E poi andiamo a farci un giro a Parigi per i mercatini, eccetera. E poi il giorno dopo andiamo a Disneyland, ecco.
-
-## 2026-12-09 02:50 · 01Rwcxc3jmdM
-Tanto tutti i confronti degli appartamenti, dei prezzi non servono più. I prezzi degli appartamenti non servono più. Quindi anche i biglietti di Disneyland, insomma abbiamo prenotato tutto tranne i mezzi, gli spostamenti diciamo no, ristoranti no, però biglietti dei parchi e alloggio c'è già, quindi magari quella roba si potrebbe togliere per far spazio a una pagina molto più pulita, smart, che ci aiuti nel viaggio, ecco, molto chiara. Quindi se vuoi puoi rifarla completamente. Ci deve aiutare soprattutto nel primo giorno a Parigi, perché poi a Disneyland sappiamo come muoverci, ecco. Magari il ritorno ci servirà, ritorno quando andiamo via, e basta, però magari punta molto su Parigi, ecco, del giorno dei mercatini e tutto quanto, gli spostamenti eccetera. Falla proprio effetto wow, sorprendete, una guida al passo coi tempi.
-
 ## 2026-12-09 08:21 · 01Rwcxc5PJdH
 si va bene
 
@@ -126,3 +108,21 @@ Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, 
 
 ## 2026-12-10 08:09 · 01Rwcxc4d36R
 B secondo me
+
+## 2026-12-10 08:10 · 01Rwcxc4d36R
+altre scelte per tasto ora altri personaggi più famosi cosa proponi?
+
+## 2026-12-10 08:11 · 01Rwcxc4d36R
+prima publica
+
+## 2026-12-10 08:16 · 01Rwcxc4d36R
+poi metti malefica questa al posto di ora
+
+## 2026-12-10 08:16 · 01Rwcxc4d36R
+e publica
+
+## 2026-12-10 08:22 · 01Rwcxc4d36R
+Per la domanda 2 vorrei vedere delle foto e dei video per capire bene. Tranne, vabbè, spegni la neve che è abbastanza chiaro.
+
+## 2026-12-10 08:28 · 01Rwcxc4d36R
+usa meteo più attendibile possibile
