@@ -1,0 +1,35 @@
+{
+"account": "cba507",
+"sessione": "e434dca44e2c",
+"giorno": "2026-12-10",
+"turni": 1,
+"peso": 113554,
+"uscita": 3517,
+"contesto_max": 84027,
+"anomalie": [],
+"remota": "01Rwcxc5yCpY",
+"aiutanti": 0,
+"strumenti": 8,
+"motori": {
+"opus": 113554
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+14,
+517740,
+35345,
+0,
+3517
+]
+},
+"costo": 0.4567,
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"09:09 · Domanda a Mario poco chiara («❓ **DOMANDE** 🛑 **DOMANDA 4**: nella v64 vanno bene queste c», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+]
+}
+}
