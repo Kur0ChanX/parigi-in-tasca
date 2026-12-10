@@ -11,3 +11,11 @@ Fonte: docs.github.com «Managing your personal access tokens» (fine-grained to
 5. Impostazioni dell'ambiente cloud (menu dell'ambiente nel titolo della sessione → «Edit»): variabile `RVC_KIT_TOKEN` con la chiave. Mai nello «Script di configurazione»: lo script non passa le variabili alla chat e chi apre l'ambiente lo legge.
 6. Arriva solo alle sessioni aperte dopo il salvataggio. Prova: `python3 -I tools/scarica-kit.py --versione` stampa la riga «Kit N».
 7. Scadenza: fra 366 giorni (22/11/2027) `scarica-kit.py` esce con 3 (chiave rifiutata): rifare dal passo 1.
+
+## Ritrovare la chiave che c'è già (10/12/2026)
+Fonti lette il 10/12/2026: code.claude.com/docs/en/cloud-environments («Set environment variables», «Add network secrets») e la guida GitHub (la chiave si vede una volta sola).
+- Su GitHub non si rilegge: si vede solo alla creazione. «Regenerate token» cambia il valore e ferma gli altri progetti che usano quella vecchia.
+- In un altro ambiente che ce l'ha come **variabile** si legge: chat di quell'ambiente → menu «⋯» dopo il titolo → «Edit environment» → riga «Environment variables» → riga `RVC_KIT_TOKEN=…`, si copia ciò che c'è dopo `=`. La chiave era nell'ambiente della catena Magic (Guida Disneyland, `env_017SC4CDoUzJtH1t2KFskKS9`, Magic 98 del 29/11).
+- Se invece è un **Network secret** (riga «Network secrets»): il valore non si rilegge più, si vede solo l'host.
+- Qui la si mette col modulo sicuro (`request_credential`, host `raw.githubusercontent.com`, prefisso `token`); gli script vanno lanciati con `RVC_KIT_TOKEN=finta` (la chiave vera la mette il proxy).
+- Prova che la chiave salvata nel modulo vale (10/12): un file di un repo PUBBLICO con la chiave messa dal proxy, `curl -s -o /dev/null -w "%{http_code}\n" https://raw.githubusercontent.com/git/git/master/README.md`. 200 = GitHub la accetta; 404 anche lì = GitHub la rifiuta (copiata male, spazi o `RVC_KIT_TOKEN=` rimasti, scaduta o revocata): rifare il modulo incollando SOLO la parte che inizia con `github_pat_`. Il 10/12 dava 404: chiave rifiutata.
