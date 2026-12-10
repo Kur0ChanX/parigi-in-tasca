@@ -1,9 +1,11 @@
-# Ultima risposta di Claude (22/11/2026 10:50 ora italiana)
+# Ultima risposta di Claude (10/12/2026 12:52 ora italiana)
 
-Ho capito: «Controllo 5» ha finito le 3 verifiche sugli hotel. Da fare per me non c'è niente.
+Ho capito: sessione 23 avviata da sola. Ho continuato dalle consegne, senza aspettare un tuo messaggio.
+
+🧠 Continuo con Opus 5.5 · Extra, come la sessione precedente. Fable non serve: sono lavori piccoli.
 
 ───
-✅ **FATTO** (lavoro di «Controllo 5», versione 22 online)
-- **Astra**: tiene le valigie gratis solo il giorno in cui arrivi o riparti. Per la notte no.
-- **Saint-Pétersbourg**: tiene le valigie gratis per qualche ora. La spa (centro benessere) apre dalle 9 alle 19, solo su prenotazione, e costa 60 € l'ora. La pagina diceva 9–23 (da un sito turistico): ora è corretta. L'errore è segnato nel registro degli errori (docs/ERRORI.md).
-- **Airbnb di David (n. 21)**: si cancella gratis solo fino a 24 …
+✅ **FATTO**
+- **Scorta** (copia di sicurezza automatica del lavoro) unita dopo il riavvio e salvata su GitHub. Prova: il mio computer e GitHub sono allo stesso punto.
+- **Sciopero negli aeroporti del 17/12**: l'avviso è già nella pagina (v64), l'ha messo la chat Controllo. La mia domanda del 7/12 è chiusa.
+- **Sveglia** (promemoria che riapre questa chat a un'ora fissa) per **mercoledì …
