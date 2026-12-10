@@ -140,6 +140,12 @@ main>section.on>:nth-child(2){animation-delay:.04s}main>section.on>:nth-child(3)
 .ore b{display:block;font-size:1.25rem;line-height:1.3}.ore span{color:var(--mut)}.ore i{display:block;font-style:normal;font-size:.72rem;color:#9CCBFF}
 .tip{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgb(90 176 255 / .1);border:1px solid rgb(90 176 255 / .3);font-size:.92rem}
 .meteo p{grid-column:1/-1;margin:0}
+/* Mario 10/12: 3 fonti meteo da scegliere, in piccolo */
+.fonti{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:12px 0 0;font-size:.7rem}
+.fonti span{color:var(--mut);margin-right:2px}
+.fonti button{font:600 .7rem Figtree,sans-serif;color:var(--mut);background:none;border:1px solid var(--line);border-radius:99px;padding:3px 8px;cursor:pointer}
+.fonti button.on{color:var(--gold);border-color:var(--gold)}
+.meteo sup{color:var(--mut);font-size:.6rem}
 .check{list-style:none;margin:0;padding:0}
 .check li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
 .check li:first-child{border-top:0}
@@ -320,7 +326,8 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
  <div class="days" id="days"></div>
  <div class="card" id="meteoCard"><h3>🌦️ Meteo</h3><div class="meteo" id="meteo"><p class="muted small">Previsioni in arrivo…</p></div>
   <div id="oreBox" hidden><p class="small muted" id="oreTit" style="margin:12px 0 0"></p><div class="ore" id="ore"></div><p class="tip" id="tip"></p></div>
-  <p class="small muted" id="meteoNota">Previsioni Open-Meteo: Parigi la domenica, Disney gli altri giorni. Toccate un giorno per vederlo ora per ora.</p></div>
+  <div class="fonti" id="fonti" role="group" aria-label="Fonte del meteo"><span>Fonte</span><button type="button" data-f="mf">🇫🇷 Météo-France</button><button type="button" data-f="ec">🇪🇺 Centro europeo</button><button type="button" data-f="de">🇩🇪 Servizio tedesco</button></div>
+  <p class="small muted" id="meteoNota"></p></div>
  <div class="card" id="primaCard"><h3>✅ Prima di partire</h3>
   <ul class="check" id="prima"></ul>
   <p class="small muted">Le spunte restano su questo telefono.</p>
@@ -470,7 +477,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
    <li>Mercatini: <a href="https://www.paris.fr/" target="_blank" rel="noopener">paris.fr</a>, <a href="https://www.parisjetaime.com/" target="_blank" rel="noopener">Office de tourisme</a>, <a href="https://www.notredamedeparis.fr/" target="_blank" rel="noopener">Notre-Dame</a>, <a href="https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246" target="_blank" rel="noopener">mairie del 6° (Saint-Michel, Saint-Germain)</a>, <a href="https://haussmann.galerieslafayette.com/" target="_blank" rel="noopener">Galeries Lafayette</a>.</li>
    <li>Disney: <a href="https://www.disneylandparis.com/" target="_blank" rel="noopener">disneylandparis.com</a>. Volo: Volotea. Sciopero aeroporti: Air Journal 29/11 e AFP 28/11 <span class="bd nu">non ufficiale</span>.</li>
    <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, e Lumière dell'icona, presi da Disney Wiki; barra in basso: Jack col cappello da Babbo Natale e Topolino da Disney Wiki, Malefica, Rémy, Dumbo e il Genio dalle immagini di Mario; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
-   <li>Meteo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Mappa: <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">Plan IGN</a>, libreria Leaflet.</li>
+   <li>Meteo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, coi modelli di <a href="https://meteofrance.com/" target="_blank" rel="noopener">Météo-France</a>, del <a href="https://www.ecmwf.int/" target="_blank" rel="noopener">Centro europeo ECMWF</a> e del <a href="https://www.dwd.de/" target="_blank" rel="noopener">servizio tedesco DWD</a>. Mappa: <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">Plan IGN</a>, libreria Leaflet.</li>
   </ul>
   <p class="small"><a href="completa.html">📖 La guida di prima, con tutti i dettagli ›</a></p>
  </div>
@@ -706,28 +713,43 @@ const disegnaPrima=()=>{let fatto={};try{fatto=JSON.parse(localStorage.getItem('
  $('#prima').onchange=e=>{fatto[e.target.id.slice(2)]=e.target.checked;try{localStorage.setItem('pdn-prima',JSON.stringify(fatto))}catch(x){}};
  if(adesso().d>'2026-12-13')$('#primaCard').hidden=true};
 
-/* ═══════════ METEO (Open-Meteo, Parigi) ═══════════ */
+/* ═══════════ METEO (3 fonti via Open-Meteo; Mario 10/12: «più attendibile possibile», sceglie la fonte) ═══════════
+   mf = Météo-France (AROME e ARPEGE, servizio ufficiale francese: il più preciso sulla Francia, solo 4 giorni)
+   ec = Centro europeo ECMWF (il più preciso a più giorni, 15 giorni) · de = servizio tedesco DWD (ICON, 7 giorni).
+   Giorni oltre la portata della fonte scelta: dal Centro europeo, segnati con «*». */
 const WMO=c=>c===0?'☀️':c<=2?'🌤️':c===3?'☁️':c<=48?'🌫️':c<=57?'🌦️':c<=67?'🌧️':c<=77?'🌨️':c<=82?'🌧️':c<=86?'🌨️':'⛈️';
 const LUOGO=d=>d==='2026-12-13'?0:1;/* 0 = Parigi, 1 = Disney (Chessy) */
-let meteoJ=null,meteoG=null;
-const consiglio=(H,day)=>{const idx=H.time.map((t,i)=>t.startsWith(day)&&+t.slice(11,13)>=9&&+t.slice(11,13)<=22?i:-1).filter(i=>i>=0);if(!idx.length)return'';
- const pi=idx.filter(i=>(H.precipitation_probability[i]??0)>=50),pe=Math.min(...idx.map(i=>H.apparent_temperature[i])),ve=Math.max(...idx.map(i=>H.wind_speed_10m[i])),out=[];
- out.push(pi.length?`☂️ <b>Ombrello</b>: pioggia probabile dalle ${+H.time[pi[0]].slice(11,13)} (${H.precipitation_probability[pi[0]]}%).`:'🌂 Pioggia poco probabile fra le 9 e le 22.');
+const FONTI={mf:{m:'meteofrance_seamless',n:'Météo-France',d:'servizio meteo ufficiale francese, il più preciso nei primi 4 giorni'},ec:{m:'ecmwf_ifs025',n:'Centro europeo',d:'ECMWF, il più preciso a più giorni (fino a 15)'},de:{m:'icon_seamless',n:'Servizio tedesco',d:'DWD, fino a 7 giorni'}};
+let meteoJ={},meteoG=null,meteoF='mf';try{meteoF=FONTI[localStorage.getItem('pdn-meteo-fonte')]?localStorage.getItem('pdn-meteo-fonte'):'mf'}catch(e){}
+const piove=(H,i)=>H.precipitation_probability?.[i]!=null?H.precipitation_probability[i]>=50:(H.precipitation?.[i]??0)>=0.3;
+const goccia=(pp,mm)=>pp!=null?`💧${pp}%`:mm!=null?`💧${mm<0.1?0:Math.round(mm*10)/10} mm`:'💧–';
+/* una fonte, un giorno: i dati di quella fonte, se li ha; sennò quelli del Centro europeo (fonte «*») */
+const fonteDi=(g,f)=>{const J=meteoJ[f];if(J){const D=J[LUOGO(g)].daily,k=D.time.indexOf(g);if(k>=0&&D.weather_code[k]!=null)return f}return meteoJ.ec?'ec':null};
+const consiglio=(H,day)=>{const idx=H.time.map((t,i)=>t.startsWith(day)&&+t.slice(11,13)>=9&&+t.slice(11,13)<=22&&H.temperature_2m[i]!=null?i:-1).filter(i=>i>=0);if(!idx.length)return'';
+ const pi=idx.filter(i=>piove(H,i)),pe=Math.min(...idx.map(i=>H.apparent_temperature[i]??99)),ve=Math.max(...idx.map(i=>H.wind_speed_10m[i]??0)),out=[];
+ out.push(pi.length?`☂️ <b>Ombrello</b>: pioggia probabile dalle ${+H.time[pi[0]].slice(11,13)} (${goccia(H.precipitation_probability?.[pi[0]],H.precipitation?.[pi[0]]).slice(2)}).`:'🌂 Pioggia poco probabile fra le 9 e le 22.');
  if(pe<=3)out.push(`🧤 Percepiti fino a ${Math.round(pe)}°: guanti, cappello e sciarpa.`);
  if(ve>=35)out.push(`🌬️ Vento forte, fino a ${Math.round(ve)} km/h.`);
  return out.join(' ')};
-const mostraOre=g=>{meteoG=g;if(!meteoJ)return;const H=meteoJ[LUOGO(g)].hourly,n=adesso(),idx=H.time.map((t,i)=>t.startsWith(g)&&+t.slice(11,13)>=7?i:-1).filter(i=>i>=0);
- $$('#meteo button').forEach(b=>b.classList.toggle('on',b.dataset.md===g));
+const mostraOre=g=>{meteoG=g;const f=fonteDi(g,meteoF);$$('#meteo button').forEach(b=>b.classList.toggle('on',b.dataset.md===g));if(!f){$('#oreBox').hidden=true;return}
+ const H=meteoJ[f][LUOGO(g)].hourly,n=adesso(),idx=H.time.map((t,i)=>t.startsWith(g)&&+t.slice(11,13)>=7&&H.temperature_2m[i]!=null?i:-1).filter(i=>i>=0);
  if(!idx.length){$('#oreBox').hidden=true;return}$('#oreBox').hidden=false;
- const G=GIORNI.find(x=>x[0]===g);$('#oreTit').textContent=`Ora per ora · ${G[1]} ${G[2]} · 📍 ${LUOGO(g)?'Disney':'Parigi'}`;
- $('#ore').innerHTML=idx.map(i=>{const h=+H.time[i].slice(11,13),qui=g===n.d&&h===Math.floor(n.m/60);return`<div${qui?' class="now"':''}><span>${qui?'ora':h}</span><b>${WMO(H.weather_code[i])}</b>${Math.round(H.temperature_2m[i])}°<i>💧${H.precipitation_probability[i]??'–'}%</i></div>`}).join('');
+ const G=GIORNI.find(x=>x[0]===g);$('#oreTit').textContent=`Ora per ora · ${G[1]} ${G[2]} · 📍 ${LUOGO(g)?'Disney':'Parigi'} · ${FONTI[f].n}`;
+ $('#ore').innerHTML=idx.map(i=>{const h=+H.time[i].slice(11,13),qui=g===n.d&&h===Math.floor(n.m/60);return`<div${qui?' class="now"':''}><span>${qui?'ora':h}</span><b>${WMO(H.weather_code[i])}</b>${Math.round(H.temperature_2m[i])}°<i>${goccia(H.precipitation_probability?.[i],H.precipitation?.[i])}</i></div>`}).join('');
  $('#tip').innerHTML=consiglio(H,g);const q=$('#ore .now');if(q)$('#ore').scrollLeft=q.offsetLeft-$('#ore').offsetLeft-60};
-const meteo=()=>{const mostraM=j=>{if(!Array.isArray(j)||j.length<2)return;meteoJ=j;const out=[];GIORNI.forEach(g=>{const D=j[LUOGO(g[0])].daily,k=D.time.indexOf(g[0]);if(k<0)return;out.push(`<button type="button" data-md="${g[0]}"><span>${g[1]} ${g[2]}</span><b>${WMO(D.weather_code[k])}</b>${Math.round(D.temperature_2m_max[k])}° / ${Math.round(D.temperature_2m_min[k])}°<br><span class="muted">💧${D.precipitation_probability_max[k]??'–'}%</span></button>`)});
-  if(out.length){$('#meteo').innerHTML=out.join('');const n=adesso();mostraOre(meteoG||(n.d>='2026-12-13'&&n.d<='2026-12-17'?n.d:'2026-12-13'))}else $('#meteo').innerHTML='<p class="muted small">Le previsioni per i giorni del viaggio arrivano circa 2 settimane prima.</p>'};
- $('#meteo').onclick=e=>{const b=e.target.closest('button[data-md]');if(b)mostraOre(b.dataset.md)};
- try{const s=JSON.parse(localStorage.getItem('pdn-meteo2')||'null');if(s)mostraM(s)}catch(e){}
- if(!navigator.onLine||!/^https?:/.test(location.protocol))return;
- fetch('https://api.open-meteo.com/v1/forecast?latitude=48.8566,48.8676&longitude=2.3522,2.7831&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=temperature_2m,apparent_temperature,precipitation_probability,weather_code,wind_speed_10m&timezone=Europe%2FParis&forecast_days=16').then(r=>r.ok?r.json():null).then(j=>{if(!Array.isArray(j))return;mostraM(j);try{localStorage.setItem('pdn-meteo2',JSON.stringify(j))}catch(e){}}).catch(()=>{})};
+const disegnaMeteo=()=>{$$('#fonti button').forEach(b=>b.classList.toggle('on',b.dataset.f===meteoF));const out=[];let altra=false;
+ GIORNI.forEach(g=>{const f=fonteDi(g[0],meteoF);if(!f)return;const D=meteoJ[f][LUOGO(g[0])].daily,k=D.time.indexOf(g[0]);if(k<0||D.weather_code[k]==null)return;const st=f!==meteoF;altra=altra||st;
+  out.push(`<button type="button" data-md="${g[0]}"><span>${g[1]} ${g[2]}${st?'<sup>*</sup>':''}</span><b>${WMO(D.weather_code[k])}</b>${Math.round(D.temperature_2m_max[k])}° / ${Math.round(D.temperature_2m_min[k])}°<br><span class="muted">${goccia(D.precipitation_probability_max?.[k],D.precipitation_sum?.[k])}</span></button>`)});
+ $('#meteoNota').textContent=`${FONTI[meteoF].n}: ${FONTI[meteoF].d}.${altra?' * Giorni oltre la sua portata: Centro europeo.':''} Parigi la domenica, Disney gli altri giorni. Toccate un giorno per vederlo ora per ora.`;
+ if(out.length){$('#meteo').innerHTML=out.join('');const n=adesso();mostraOre(meteoG||(n.d>='2026-12-13'&&n.d<='2026-12-17'?n.d:'2026-12-13'))}
+ else $('#meteo').innerHTML=`<p class="muted small">${navigator.onLine?'Previsioni in arrivo…':'Senza rete: le previsioni arrivano appena torna internet.'}</p>`};
+const prendiMeteo=f=>{try{const s=JSON.parse(localStorage.getItem('pdn-meteo3-'+f)||'null');if(Array.isArray(s)&&s.length===2)meteoJ[f]=s}catch(e){}
+ if(!navigator.onLine||!/^https?:/.test(location.protocol))return Promise.resolve();
+ return fetch(`https://api.open-meteo.com/v1/forecast?latitude=48.8566,48.8676&longitude=2.3522,2.7831&models=${FONTI[f].m}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum&hourly=temperature_2m,apparent_temperature,precipitation_probability,precipitation,weather_code,wind_speed_10m&timezone=Europe%2FParis&forecast_days=16`).then(r=>r.ok?r.json():null).then(j=>{if(!Array.isArray(j)||j.length!==2)return;meteoJ[f]=j;try{localStorage.setItem('pdn-meteo3-'+f,JSON.stringify(j))}catch(e){}}).catch(()=>{})};
+const meteo=()=>{$('#meteo').onclick=e=>{const b=e.target.closest('button[data-md]');if(b)mostraOre(b.dataset.md)};
+ $('#fonti').onclick=e=>{const b=e.target.closest('button[data-f]');if(!b)return;meteoF=b.dataset.f;try{localStorage.setItem('pdn-meteo-fonte',meteoF)}catch(e){}disegnaMeteo();if(!meteoJ[meteoF])prendiMeteo(meteoF).then(disegnaMeteo)};
+ const pr=[prendiMeteo('ec'),meteoF!=='ec'?prendiMeteo(meteoF):null];disegnaMeteo();/* prima la copia salvata, poi i dati nuovi */
+ Promise.all(pr).then(disegnaMeteo)};
 
 /* ═══════════ MAPPA (Leaflet 1.9.4 su Plan IGN, come la guida di prima; si carica solo aprendo Domenica) ═══════════ */
 const TM_LIB='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.',TM_SRI={js:'sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO',css:'sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb'};
