@@ -1155,7 +1155,8 @@ const scheda=x=>{sel=x;segna();if(!box.classList.contains('sk')){box.classList.a
 
 const ico=x=>L.divIcon({className:'',html:`<div class="int-pin${x.k==='m'?' m':''}${x.k==='e'?' ev':''}${(x.tag||[]).includes('imperdibile')?' imp':''}${sel===x?' sel':''}">${em(x)}</div>`,iconSize:x.k==='m'?[24,24]:[32,32],iconAnchor:x.k==='m'?[12,12]:[16,16]});
 const segna=()=>{Object.values(mk).forEach(o=>o.m.setIcon(ico(o.x)))};
-const disegna=(adatta)=>{lista();if(!mp)return;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
+/* con una scheda aperta si rifanno solo i segni sulla mappa: la scheda resta (es. quando arrivano gli eventi) */
+const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
  const{l}=vicini();l.forEach(({x})=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}});
  /* il punto resta al centro: allargo la vista ai 12 posti più vicini e al loro riflesso */
  if(adatta&&punto){const b=L.latLngBounds([punto]);l.slice(0,12).forEach(({x})=>{b.extend(x.p);b.extend([2*punto[0]-x.p[0],2*punto[1]-x.p[1]])});mp.fitBounds(b,{padding:[24,24],maxZoom:16})}};
@@ -1170,7 +1171,7 @@ const caricaEventi=()=>{if(!punto)return;const g=oggi();
  if(dm(punto,PARIGI)>9000){ev=[];evStato='';chips();return}
  const ch=g+'|'+punto[0].toFixed(3)+','+punto[1].toFixed(3);if(ch===evChiave)return;evChiave=ch;
  const ricorda=()=>{try{const s=JSON.parse(localStorage.getItem('pdn-intorno-ev')||'null');if(s&&s.g===g&&dm(punto,s.p)<1500){ev=s.e.map(x=>({...x,k:'e',cat:'eventi'}));evStato=`📅 Eventi del ${g.slice(8)}/12 dal Comune di Parigi (salvati alle ${s.h}).`;return true}}catch(e){}return false};
- if(!navigator.onLine){if(!ricorda()){ev=[];evStato='📅 Eventi del giorno: servono internet (wifi o dati).'}chips();lista();return}
+ if(!navigator.onLine){if(!ricorda()){ev=[];evStato='📅 Eventi del giorno: servono internet (wifi o dati).'}chips();if(!sel)lista();return}
  evStato='📅 Cerco gli eventi del giorno dal Comune di Parigi…';chips();
  const w=`occurrences like "*${g}*" and within_distance(lat_lon, geom'POINT(${punto[1]} ${punto[0]})', 1500m)`;
  const u='https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records?limit=60&select=id,title,lead_text,cover_url,cover_credit,date_description,lat_lon,url,price_type,address_name,qfap_tags&where='+encodeURIComponent(w);
@@ -1180,7 +1181,7 @@ const caricaEventi=()=>{if(!punto)return;const g=oggi();
   ev=(d.results||[]).filter(r=>r.lat_lon&&r.title&&!(Math.abs(r.lat_lon.lat-48.856578)<1e-5&&Math.abs(r.lat_lon.lon-2.351828)<1e-5)).map(r=>({k:'e',cat:'eventi',id:'e'+r.id,n:r.title,lead:r.lead_text||'',cover:/^https:\/\//.test(r.cover_url||'')?r.cover_url:'',credit:r.cover_credit||'',quando:String(r.date_description||'').replace(/<br\s*\/?>/g,' · ').replace(/<[^>]+>/g,'').replace(/\s+·\s*$/,''),url:/^https:\/\//.test(r.url||'')?r.url:'https://www.paris.fr/quefaire',prezzo:{gratuit:'gratis',payant:'a pagamento'}[r.price_type]||'',luogo:r.address_name||'',tg:r.qfap_tags||'',p:[r.lat_lon.lat,r.lat_lon.lon]}));
   const h=new Date().toTimeString().slice(0,5);evStato=ev.length?`📅 ${ev.length} eventi del ${g.slice(8)}/12 entro 1,5 km, dal Comune di Parigi (fonte ufficiale, testi in francese).`:`📅 Nessun evento del Comune entro 1,5 km il ${g.slice(8)}/12.`;
   try{localStorage.setItem('pdn-intorno-ev',JSON.stringify({g,p:punto,h,e:ev.map(({k,cat,...x})=>x)}))}catch(e){}
-  chips();disegna(false)}).catch(()=>{clearTimeout(t);if(ch!==evChiave)return;evChiave='';if(!ricorda()){ev=[];evStato='📅 Eventi del giorno non raggiungibili adesso: riprovo alla prossima apertura.'}chips();lista()})};
+  chips();disegna(false)}).catch(()=>{clearTimeout(t);if(ch!==evChiave)return;evChiave='';if(!ricorda()){ev=[];evStato='📅 Eventi del giorno non raggiungibili adesso: riprovo alla prossima apertura.'}chips();if(!sel)lista()})};
 
 const mappaInt=()=>{if(mp){mp.invalidateSize();return Promise.resolve()}
  return (typeof carica==='function'?carica():Promise.reject()).then(()=>{if(mp)return;const w=$i('intWait');if(w)w.remove();
