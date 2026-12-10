@@ -8,7 +8,9 @@ const BASE = ['./', 'icona-192.png', 'icona-512.png', 'icona-180.png', 'manifest
   // v59: facce di Jack che cadono coi fiocchi
   'foto/jack-facce.webp',
   // v62: personaggi della barra in basso
-  'foto/nav-adesso.webp', 'foto/nav-domenica.webp', 'foto/nav-mangiare.webp', 'foto/nav-disney.webp', 'foto/nav-ritorno.webp', 'foto/nav-info.webp'];
+  'foto/nav-adesso.webp', 'foto/nav-domenica.webp', 'foto/nav-mangiare.webp', 'foto/nav-disney.webp', 'foto/nav-ritorno.webp', 'foto/nav-info.webp',
+  // v64: Malefica e Jack interi che salutano
+  'foto/sal-malefica.webp', 'foto/sal-jack.webp'];
 const FONT = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 // Mappa del viaggio (C15): libreria Leaflet e pezzi della mappa IGN già guardati, in un cassetto a parte
 // (non comincia con «parigi-natale-», così non lo cancella il cambio di versione). Al massimo ~900 pezzi (~50 MB).
