@@ -837,7 +837,8 @@ const salvaTx=t=>$$('.salvaMappa').forEach(x=>x.textContent=t);
 const salvaMappa=async()=>{const bb=$$('.salvaMappa');if(bb.some(x=>x.disabled))return;if(!navigator.onLine){salvaTx('📥 Serve internet (wifi o dati)');return}
  if(!navigator.serviceWorker||!navigator.serviceWorker.controller){salvaTx('📥 Riaprite la guida e riprovate');return}
  bb.forEach(x=>x.disabled=true);salvaTx('📥 Salvo la mappa… 0%');await Promise.all(['js','css'].map(x=>fetch(TM_LIB+x,{mode:'cors'}).catch(()=>{})));
- const u=pezzi();let f=0,ko=0;const giro=async()=>{while(u.length){const x=u.shift();try{const r=await fetch(x,{mode:'cors'});if(!r.ok)ko++}catch(e){ko++}f++;salvaTx(`📥 Salvo la mappa… ${Math.round(f/(f+u.length)*100)}%`)}};
+ /* C44: anche le foto di «Intorno a te», così le schede si vedono senza rete */
+ const u=pezzi().concat(typeof INTORNO!=='undefined'?INTORNO.filter(x=>x.img).map(x=>x.img):[]);let f=0,ko=0;const giro=async()=>{while(u.length){const x=u.shift();try{const r=await fetch(x,{mode:'cors'});if(!r.ok)ko++}catch(e){ko++}f++;salvaTx(`📥 Salvo la mappa… ${Math.round(f/(f+u.length)*100)}%`)}};
  await Promise.all([giro(),giro(),giro(),giro()]);bb.forEach(x=>x.disabled=false);salvaTx(ko?`📥 Salvati ${f-ko} pezzi su ${f}: toccate per finire`:`✅ Mappa salvata (${f} pezzi)`);if(!ko)try{localStorage.setItem('pdn-mappa',new Date().toISOString())}catch(e){}};
 $$('.salvaMappa').forEach(x=>x.onclick=salvaMappa);
 try{if(localStorage.getItem('pdn-mappa'))salvaTx('✅ Mappa salvata · aggiorna')}catch(e){}
@@ -1097,7 +1098,7 @@ const CAT={vedere:['👀','Da vedere'],fare:['🎟️','Da fare'],natale:['🎄'
 const FILTRI=[['tutto','✨ Tutto'],['top','⭐ Da non perdere'],['chicche','💎 Chicche e novità'],['vedere','👀 Da vedere'],['fare','🎟️ Da fare'],['natale','🎄 Natale'],['negozi','🛍️ Negozi e mercati'],['mangiare','🍽️ Mangiare'],['eventi','📅 Oggi in città']];
 const PARIGI=[48.8566,2.3522],VDE=[48.8566,2.7838];
 /* giorno del viaggio: dal 13/12 al 17/12 il giorno vero; prima (prove da casa) domenica 13 */
-const oggi=()=>{const d=new Date(),s=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return s>='2026-12-13'&&s<='2026-12-17'?s:'2026-12-13'};
+const oggi=()=>{if(typeof adesso==='function'){const g=adesso().d;return g>='2026-12-13'&&g<='2026-12-17'?g:'2026-12-13'}const d=new Date(),s=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return s>='2026-12-13'&&s<='2026-12-17'?s:'2026-12-13'};
 const dm=(a,b)=>{const R=6371e3,r=Math.PI/180,x=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
 const mt=m=>m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km';
 /* minuti a piedi: stima, 4,5 km/h e strade non dritte (×1,3) */
