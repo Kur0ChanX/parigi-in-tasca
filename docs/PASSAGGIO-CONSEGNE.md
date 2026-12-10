@@ -56,11 +56,11 @@ Motore: **claude-sonnet-5-5** (Sonnet 5.5) · impegno **Medio** (`medium`, dal r
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-07 09:14 · [AVVIO] Sessione #23 di Parigi in tasca (repo Kur0ChanX/parigi-in-tasca, ramo cl… → 
-- 2026-12-10 12:52 · Non me lo ricordo, dammi modo di trovarlo. Git, user, content, eccetera. Non me … → 
-- 2026-12-10 13:01 · ti metto il codice → 
-- 2026-12-10 13:03 · provalo → 
-- 2026-12-10 13:54 · ho il codice → 
+- 2026-12-07 09:14 · [AVVIO] Sessione #23 di Parigi in tasca (repo Kur0ChanX/parigi-in-tasca, ramo cl… → avvio fatto; scorta unita, sveglia 16/12 (sciopero ADP)
+- 2026-12-10 12:52 · Non me lo ricordo, dammi modo di trovarlo. Git, user, content, eccetera. Non me … → `docs/GUIDA-CHIAVE-KIT-RVC.md` «Ritrovare la chiave»
+- 2026-12-10 13:01 · ti metto il codice → modulo `request_credential` aperto (12:01), chiave rifiutata (404)
+- 2026-12-10 13:03 · provalo → prova rifatta: 404 anche su file pubblico, guida aggiornata
+- 2026-12-10 13:54 · ho il codice → secondo modulo (12:55), ancora 404; ipotesi nella guida, domanda aperta
 
 Ultimo, intero:
 > ho il codice
