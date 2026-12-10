@@ -2,18 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-28 00:31 · 01Rwcxc5wytQ
-booking 461 preso dai un check su tutto se ci aono info giuste itinerario ecc e info generali
-
-## 2026-11-28 00:32 · 01Rwcxc5wytQ
-correggi ci saranno altei errori moxy ecc noi siamo al 23
-
-## 2026-11-28 00:33 · 01Rwcxc5wytQ
-biglietti dei parchi presi a 505
-
-## 2026-12-09 02:46 · 01Rwcxc3jmdM
-Allora, puoi aggiornare che il padrone dell'appartamento dove andiamo, insomma quello che abbiamo scelto, ci dà le chiavi per lasciare la valigia adesso non ricordo, alle 10 o alle 10:30. Quindi aggiorna tutto e penso che andremo con i mezzi per risparmiare un po' di soldi. Insomma, migliora l'app, falla proprio utile come la guida. Se vuoi riprendila in mano tutta, vai avanti da solo e rendila proprio smart, rendila molto chiara per il nostro viaggio. Anche quando siamo lì sappiamo, ci può dare delle informazioni utili senza che siano difficili da capire, che ci siano 30 miliardi di informazioni. Magari fammi vedere che la fai, magari qualche animazione di strade, di tragitti, percorsi, o magari dove siamo noi, o dove dobbiamo arrivare, insomma non lo so, però cose utili. Mi raccomando, vai avanti da solo, prendi in mano tutta la guida che ci serve come guida per quando viaggiamo, e vedi dove migliorarla, dove perfezionarla.
-
 ## 2026-12-09 02:48 · 01Rwcxc3jmdM
 Cioè, nel senso, appena arriviamo andiamo a lasciare subito le valigie nell'alloggio. Appena arriviamo. E poi andiamo a farci un giro a Parigi per i mercatini, eccetera. E poi il giorno dopo andiamo a Disneyland, ecco.
 
@@ -126,3 +114,15 @@ Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, 
 
 ## 2026-12-10 08:09 · 01Rwcxc4d36R
 B secondo me
+
+## 2026-12-10 08:10 · 01Rwcxc4d36R
+altre scelte per tasto ora altri personaggi più famosi cosa proponi?
+
+## 2026-12-10 08:11 · 01Rwcxc4d36R
+prima publica
+
+## 2026-12-10 08:16 · 01Rwcxc4d36R
+poi metti malefica questa al posto di ora
+
+## 2026-12-10 08:16 · 01Rwcxc4d36R
+e publica
