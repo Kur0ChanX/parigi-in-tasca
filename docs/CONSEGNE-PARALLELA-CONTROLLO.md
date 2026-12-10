@@ -42,10 +42,10 @@
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-(10/12 08:30)
-> magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
+(10/12 ~08:40, dopo l'handoff, alla Controllo 44)
+> va bene
 
-→ v63 pronta (3 fonti), DOMANDA 3 in «## 0».
+→ risposta alla DOMANDA 3 (meteo 3 fonti, foto 17) = 1: pubblica la v63 (prossimo passo 2).
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Medio** (`medium`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
