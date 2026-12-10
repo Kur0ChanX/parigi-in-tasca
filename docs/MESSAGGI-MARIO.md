@@ -2,18 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-21 19:43 · 01WTjqUwvARs
-Dove non andare ormai che l'hai messo, lascialo. Però si può fare in modo che in base all'hotel che scegliamo mi dai il consiglio sui mercatini.
-
-## 2026-11-21 19:43 · 01WTjqUwvARs
-Cioè mi dà il consiglio sui mercatini, ovviamente anche tutto il resto dovrebbe essere già impostato, no? Tutto il percorso che dobbiamo fare.
-
-## 2026-11-21 19:51 · 01WTjqUtLt7R
-ok publica
-
-## 2026-11-21 19:53 · 01WTjqUtLt7R
-Quando scrollo verso il basso i mercatini si nascondono. Quindi cioè, l'obiettivo di quest'app è capire qual è il miglior giro dei mercatini, che l'abbiamo capito, cioè me l'hai fatto vedere, e poi qual è la migliore opzione per dove andare a dormire, per andare a vedere i mercatini e per andare a Disneyland gli altri 3 giorni, per facilitare i trasporti, i costi, non spendere troppi costi in taxi, oppure che non ci mettiamo 1 ora e mezza con i trasporti per arrivare a Disneyland, arriviamo tardi. Insomma, un itinerario. Quindi mi confermi che una volta che scelgo l'hotel mi modifica l'itinerario?
-
 ## 2026-11-21 19:57 · 01WTjqUtLt7R
 cosa è ?!?
 
@@ -146,3 +134,15 @@ Uno è in foto, uno è nel link. Ti ho messo nell'ambiente, ti ho messo il codic
 ## 2026-11-22 17:34 · 01QTFEqRq6KH
 Attenzione perché molti, tipo questi due, uno di questi due su Booking costa meno addirittura. Ti dico esattamente quale, così non fai ricerche invano. Quello nella foto su Booking è 461 euro. Strano questi prezzi di differita. Speriamo sia affidabile la guida che mi stai facendo. Comunque potenziali per questi due che ti ho messo. Hotel, potenzia la guida.
 metti la funzione potenzia in2 alloggi da me citati e publica
+
+## 2026-12-10 12:52 · 01WTjqUxDzyX
+Non me lo ricordo, dammi modo di trovarlo. Git, user, content, eccetera. Non me lo ricordo. Non generarne uno nuovo, ma riprendere quello.
+
+## 2026-12-10 13:01 · 01WTjqUxDzyX
+ti metto il codice
+
+## 2026-12-10 13:03 · 01WTjqUxDzyX
+provalo
+
+## 2026-12-10 13:54 · 01WTjqUxDzyX
+ho il codice
