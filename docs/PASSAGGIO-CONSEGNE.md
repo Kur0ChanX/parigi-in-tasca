@@ -35,9 +35,10 @@ Sessione attuale: #23 (dopo la #22 `session_01WTjqUtegBCzTHdbgdaXDm1`, chiusa al
 - Più vecchie (Disney 403, Booking senza Genius ed elenchi vuoti, PR #2 per pubblicare, service worker su 127.0.0.1, Static Maps, OSM…): in `docs/STRADE-SCARTATE.md`.
 
 ## Prossimi passi
-1. Quando Mario scrive: risposta alla DOMANDA 1 del 7/12 (avviso dello sciopero ADP del 17/12). Con «1» o senza risposta: niente sulla pagina, la voce resta per Controllo. Con «2»: prima `git fetch` + merge e `docs/CHI-FA-COSA.md` (Controllo al lavoro sulla pagina? allora no, dillo a Mario), poi testo proposto in fondo agli appunti del 7/12, `python3 -I tools/fai-dicembre.py`, prove (`--controlla`, `node tools/prova-web-app.js`, `node tools/prova-scritte.js`), giro, pubblica (skill `pr`).
-2. Mer 16/12 sera (se la Principale è ancora aperta e Mario lo chiede): ricontrollare se lo sciopero ADP è confermato o tolto (fonti negli appunti del 7/12) e dirlo a Mario in 2 righe.
-3. DOMANDA 6 (luna) di Principale 13: ricordarla nel blocco «⚠️ Aspettano te», non riscriverla.
+1. DOMANDA 1 del 7/12 chiusa: l'avviso dello sciopero ADP l'ha messo Controllo nella pagina (v64, 10/12). Niente da fare.
+2. Mer 16/12 19:00: sveglia `trig_01Mt7fWf3ZvcNvypYEzHbzg4` (Principale 23): ricontrollare lo sciopero ADP (fonti negli appunti del 7/12) e dirlo a Mario in 2 righe. Sessione nuova: rifarla sua e cancellare questa (E248).
+3. Kit: chiave «Kit RVC lettura» assente in questo ambiente, modulo chiuso da Mario il 10/12 (riga in «Aspetta Mario»): non riaprirlo se non lo chiede.
+4. DOMANDA 6 (luna) di Principale 13: ricordarla nel blocco «⚠️ Aspettano te», non riscriverla.
 
 ## Blocchi e rischi
 - Sciopero ADP 17–20/12 (Orly e Roissy): può dare code al ritorno; può essere tolto prima. Volotea avvisa per mail e app.
