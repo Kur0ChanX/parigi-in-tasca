@@ -1,15 +1,14 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
-## Stato (Controllo 44 `session_01Rwcxc4d36RpXdJv8K7shmR`, 10/12 08:38 ora italiana, chiusa alla soglia; la apre la Controllo 44 con `create_session` (catena 2 di 8))
-- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261210-01Rwcxc4d36R/claude/parigi-ramo-definitivo.
-- **Online la v62** (PR 64, squash; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = 62, `dicembre/foto/nav-adesso.webp` risponde 200): barra in basso coi personaggi INTERI: Malefica (Adesso, immagine di Mario `archivio/2026-12-10-barra-in-basso/da-mario/mario-malefica.jpg` scontornata), Jack col cappello da Babbo Natale (Domenica, Disney Wiki «Disney Emoji Blitz - Pin Emoji - Santa Jack.png», scelta B di Mario), Rémy, Topolino (Disney Wiki «Mickey Mouse image transparent.png»), Dumbo, Genio; orecchie d'oro dietro il tasto scelto. Icone 56×44 in `dicembre/foto/nav-*.webp`, nel `sw.js`. Strumento `archivio/2026-12-10-barra-in-basso/strumenti/icone.py` (niente ritagli; sorgenti da riscaricare con `api.php` di disney.fandom.com via `curl -G`, Python urllib = 403).
-- **v63 pronta, NON pubblicata** (sul ramo; aspetta DOMANDA 3 = ok alla foto 17 `archivio/2026-12-10-abbellimenti/17-meteo-3-fonti.png`): meteo con 3 fonti in piccolo sotto la scheda: Météo-France (`models=meteofrance_seamless`, base, solo 4 giorni, niente % di pioggia → mm), Europa ECMWF (`ecmwf_ifs025`), Germania DWD (`icon_seamless`); giorni oltre la portata dal Centro europeo con «*»; scelta in `localStorage` `pdn-meteo-fonte`, copie `pdn-meteo3-<fonte>`. Prova nuova in `tools/prova-web-app.js` (48/48 VERO, scritte senza FALSO). Verifica: la pagina contiene `meteofrance_seamless` e `{v:63`. Pubblicare = come PR 64 (`versione-v63`, giro locale da `scegli-giro.py`, squash, nastro).
-- **DOMANDA 2 abbellimenti**: foto e video mandati (`archivio/2026-12-10-abbellimenti/11-16`, fatti con `prove.js` lì dentro): 1A/1B scritte, 2 polvere di Trilli, 3 saluto, 4 conto col castello, 5 fuochi (piccoli: se scelti, più grandi), 6 spegni la neve (chiaro). Aspetta la scelta.
-- **Già deciso da Mario (non richiedere):** tutto quello della Controllo 43 (app tutta Disney con immagini vere, mai disegni miei; tasti pieni; titoli oro; foto della v58; nome e icona Lumière; facce di Jack; gusti) + 10/12: icone intere, Jack col cappello (B), Malefica su Adesso, 3 fonti meteo in piccolo.
-- **Da non rifare:** ricerca fonti meteo (ECMWF Green Book 2024 Francia: AROME batte ARPEGE e HRES; Open-Meteo Météo-France = 4 giorni, niente probabilità). Le candidate per «Adesso» (Bianconiglio, Olaf, Stitch, Cenerentola: `archivio/2026-12-10-barra-in-basso/lavoro/9-adesso-scelte.png`) superate da Malefica.
-- **Cosa preme a Mario adesso:** app speciale «tutta Disney» e meteo affidabile per il viaggio 13–17/12. Ultima versione nuova sabato 12 entro le 18.
-
-- Controllo Da fare: 0 voci nuove (v62 → «guarda la v62»; meteo → DOMANDA 3; abbellimenti → DOMANDA 2, tutte in «## 0»).
+## Stato (Controllo 45 `session_01Rwcxc6zEM7rEg9XiawUNV9`, 10/12 09:07 ora italiana, chiusa alla soglia; la apre la Controllo 45 con `create_session` (catena 3 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261210-01Rwcxc6zEM7/claude/parigi-ramo-definitivo.
+- **Online la v63** (PR 65, squash; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = 63): meteo con 3 fonti in piccolo (Météo-France, ECMWF, DWD).
+- **v64 pronta, NON pubblicata** (sul ramo, `dicembre/versione.json` = 64; verifica: la pagina contiene `sal-malefica.webp` e `{v:64`): saluti (Malefica in Adesso e Jack in Domenica INTERI dalle immagini di Mario `archivio/2026-12-10-abbellimenti/da-mario/`, → `dicembre/foto/sal-*.webp`, nel `sw.js`; gli altri coi `nav-*.webp`), una volta per sezione, escono dopo 5 s; polvere di Trilli al tocco; conto alla rovescia in Adesso fino a lun 14 alle 9:00 (`#conto`); fuochi sulla copertina Disney 6 s a ogni apertura e sempre la sera 14–16 dalle 17; titoli `.sec-h h2` e `h1 .t1` in Mountains of Christmas (scelta 1A, presa da me: Mario non ha scelto A/B); tasto «❄️ Neve» in Info (`pdn-neve`). Prove locali verdi: prova-web-app 49 VERO (prova nuova «v64: …»), prova-scritte 21 VERO, fai --controlla e colori 0. Video e foto mandati: `archivio/2026-12-10-abbellimenti/21-24` (script `v64-video.js`).
+- **Pubblicazione v64 FERMATA dal controllo dei permessi** (push di `versione-v64` + PR negati, 10/12 ~09:05): Mario aveva scritto «e poi pubblica» PRIMA di vedere la v64; serve il suo ok dopo i video → DOMANDA 4 in «## 0». Non aggirare.
+- **Già deciso da Mario (non richiedere):** tutto quello delle Controllo 43–44 + 10/12 08:45: meteo 3 fonti ok; abbellimenti tutti (scritte, polvere, saluti, conto, fuochi, spegni neve); Jack e Malefica a corpo intero nei saluti.
+- **Da non rifare:** ricerca fonti meteo; candidate «Adesso»; prove degli abbellimenti (`prove.js`).
+- **Cosa preme a Mario adesso:** app speciale «tutta Disney» per il viaggio 13–17/12. Ultima versione nuova sabato 12 entro le 18.
+- Controllo Da fare: 1 voce nuova (DOMANDA 4 in «## 0»); DOMANDA 2 e 3 tolte (risposte).
 
 ## Strade provate e scartate (perché; così la prossima non le rifà)
 - Jack intero (Disney Wiki KHII): troppo sottile, a 44 px non si legge → Jack col cappello. Ritagli delle icone: Mario «non tagliargli il cucchiaino» → interi. Open-Meteo: limite giornaliero finito per il contenitore il 10/12 → prove coi dati finti (`route`), sui telefoni nessun limite. Context7: quota del mese finita. Banner verde delle prove in alto copriva i personaggi in cima → saluto in basso nella copertina.
@@ -33,47 +32,41 @@
 - `delete_trigger` fermato dai permessi → `update_trigger enabled=false`. Script Python con `$$` (o con nomi di comandi vietati) in heredoc fermato dalla guardia → script in un file (Write) e `python3 -I`.
 - Prova «dicembre: service worker suo» rossa «per lentezza»: falso, era l'attesa async che non aspetta (ERRORI 09/12, Controllo 41). Rossa a volte = prima la causa con un esperimento.
 ## Prossimi passi
-1. Avvio normale. In «⚠️ Aspettano te» prima DOMANDA 3 (meteo, foto 17) e DOMANDA 2 (abbellimenti).
-2. DOMANDA 3 = 1 → pubblica la v63 (skill `pr`, come PR 64). Se Mario chiede cambi → correggi, foto nuova, poi pubblica.
-3. DOMANDA 2 risposta → abbellimenti scelti nella v64 (codice di prova in `archivio/2026-12-10-abbellimenti/prove.js`: POLVERE, SALUTO, CONTO, FUOCHI, FONT), prova nuova, foto/video a Mario prima di pubblicare. Ultima versione nuova sabato 12 entro le 18.
+1. Avvio normale. In «⚠️ Aspettano te» prima la DOMANDA 4 (ok alla v64, video 21–22).
+2. DOMANDA 4 = 1 → pubblica la v64 (skill `pr`, come PR 65: `versione-v64` dal ramo, PR, squash, merge di main, nastro, notifica). Cambi → correggi, video nuovi, poi pubblica.
+3. Dopo: aspettare che Mario guardi v62–v64 sul telefono. Ultima versione nuova sabato 12 entro le 18.
 ## Blocchi e rischi
 - Telefono di prova = imitazione (Playwright): bussola, condivisione e posizione vera si provano solo sul telefono di Mario. `docs/DA-FARE.md` vicino al tetto di 40 KB (39,9 KB). Fiocchi e facce stanno dietro le schede: sul telefono vero li giudica Mario (se pochi: più `N` o quota facce). Orari di spettacoli Disney, sciopero e voti dei ristoranti: fonti non ufficiali, segnate.
 - Pagina grande (~406 KB, quasi tutta la lista dei ristoranti): si salva una volta nel telefono; non scrivere a mano fra `/*MANGIARE-INIZIO*/` e `/*MANGIARE-FINE*/` (lo rifà `fai-mangiare.py`, la prova lo controlla).
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-(10/12 ~08:40, dopo l'handoff, alla Controllo 44)
-> va bene
+(10/12 08:45)
+> Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
 
-→ risposta alla DOMANDA 3 (meteo 3 fonti, foto 17) = 1: pubblica la v63 (prossimo passo 2).
+(08:44, con 2 immagini: «animati metti questi corpo intero»). → v63 online; v64 fatta, pubblicazione fermata dai permessi → DOMANDA 4.
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Medio** (`medium`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 45
-la apre la Controllo 44 con `create_session` (catena 2 di 8). Scritto da Controllo 44 il 10/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 46
+la apre la Controllo 45 con `create_session` (catena 3 di 8). Scritto da Controllo 45 il 10/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 45 · v63 e abbellimenti`
+Titolo: `🟩 🗼 Controllo 46 · pubblica v64`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 45 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 46 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-10 00:50 · [AVVIO] Sei la chat parallela Controllo 44 di Parigi in tasca, linea «Controllo»… → avvio fatto: scorta unita, consegne lette, DOMANDA 1 ricordata
-- 2026-12-10 08:09 · B secondo me → Jack col cappello, v62
-- 2026-12-10 08:10 · altre scelte per tasto ora altri personaggi più famosi cosa proponi? → foto 9 (superata da Malefica)
-- 2026-12-10 08:11 · prima publica → v62 online (PR 64)
-- 2026-12-10 08:16 · poi metti malefica questa al posto di ora → Malefica su Adesso, v62
-- 2026-12-10 08:16 · e publica → v62 online (PR 64)
-- 2026-12-10 08:22 · Per la domanda 2 vorrei vedere delle foto e dei video per capire bene. Tranne, v… → foto e video 11-16, DOMANDA 2
-- 2026-12-10 08:28 · usa meteo più attendibile possibile → v63 meteo 3 fonti
-- 2026-12-10 08:29 · non sò se quello della marina sia il più attendibile → spiegato: Météo-France = servizio ufficiale
-- 2026-12-10 08:29 · metti meteo per fonte → fonte scritta nel meteo, v63
-- 2026-12-10 08:30 · magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo… → v63 pronta, DOMANDA 3
+- 2026-12-10 08:39 · [AVVIO] Sei la chat parallela Controllo 45 di Parigi in tasca, linea «Controllo»… → avvio fatto
+- 2026-12-10 08:44 · animati metti questi corpo intero → saluti con Jack e Malefica interi nella v64
+- 2026-12-10 08:45 · Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene.… → v63 online (PR 65); v64 fatta, DOMANDA 4
+- 2026-12-10 08:49 · animati metti questi corpo intero → doppione della riga 08:44
+- 2026-12-10 08:49 · Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene.… → doppione della riga 08:45
 
 Ultimo, intero:
-> magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
+> Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
 

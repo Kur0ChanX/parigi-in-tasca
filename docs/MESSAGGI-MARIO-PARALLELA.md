@@ -2,21 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 08:59 · 01Rwcxc5PJdH
-con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
-
-## 2026-12-09 09:35 · 01Rwcxc5PJdH
-si va bene
-
-## 2026-12-09 09:35 · 01Rwcxc5PJdH
-tu continua a migliorarla però con ricerche ecc
-
-## 2026-12-09 09:42 · 01Rwcxc5im9Y
-fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
-
-## 2026-12-09 09:43 · 01Rwcxc5im9Y
-e publica con i migliori posti food e sfiziosità
-
 ## 2026-12-09 10:09 · 01Rwcxc5im9Y
 Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro specialità, ecco, almeno capisco nella scheda prima di entrare qual è la loro specialità. Sicuramente mi aiuterebbe molto nella parte delle sfiziosità, delle bancarelle dove magari fanno le cose tipiche, come ad esempio i posti che ci sono a Napoli, che ci sono delle bancarelle che fanno delle cose super buone, proprio in strada. La stessa cosa vorrei vederla anche a Parigi, insomma le cose proprio da non perdere. Come ti avevo detto, verifica i forum, Reddit, i recensori che fanno recensioni di viaggi, tutti attuali, metti anche attuali, verifica se sono ancora, magari se non sono chiusi in quei posti, se non è preso database troppo vecchio. Niente, così vedo già nella scheda qual è cioè vado lì per mangiare che cosa? Che solo da quelle icone che mi ha messo da quell'emoticon non si capisce bene, e poi me li dividi per filtri eccetera, e poi migliora un po' l'applicazione. Vedi tu, ti do carta bianca, mi deve dare proprio una mano quando sono in viaggio per non perdermi cose, per vedere cose piacevoli, non lo so. Comunque alla fine andiamo lì per i mercatini, per mangiare qualcosa, far vedere i posti belli in compagnia, sono con un'amica, quindi magari da vedere in due, magari che non impegna tutta la giornata, perché non abbiamo poco tempo, abbiamo solo un giorno per girare Parigi. Magari se c'è qualche negozio bello, imperdibile, tipo come se fosse tipo, cosa ne so, ti faccio un esempio più stupido, magari a me interessano i videogiochi, qualcosa che magari qui a Olbia non si trova, capito? Magari qualcosa che qui in Sardegna non c'è. La mia amica magari gli piace la Disney, gli piace Harry Potter, fanatica di Harry Potter, Disney, Harry Potter, Pixar, anime, manga, quello anche a me, anime, manga, io videogiochi, anime, manga, roba di chitarristi, nel senso che magari l'hard rock, forse se ne vale la pena, sono posti veramente wow, ecco. Insomma, questo è quanto. Magari mi ricordo che c'era forse un posto di Stranger Things, ma ci eravamo già andati, qualcosa del genere. La mia amica gli piace Stranger Things, Harry Potter, detto Pixar, Disney, e tanto altro. Fai tu, dato giusto una dritta ti ho dato.
 
@@ -122,9 +107,17 @@ metti meteo per fonte
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
 
-
 ## 2026-12-10 08:44 · 01Rwcxc6zEM7 (con 2 immagini: archivio/2026-12-10-abbellimenti/da-mario/jack-corpo-intero.png, malefica-corpo-intero.png)
 animati metti questi corpo intero
 
 ## 2026-12-10 08:45 · 01Rwcxc6zEM7
 Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
+
+## 2026-12-10 08:49 · 01Rwcxc6zEM7
+animati metti questi corpo intero
+
+## 2026-12-10 08:49 · 01Rwcxc6zEM7
+Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
+
+## 2026-12-10 10:59 · 01Rwcxc5yCpY
+publica
