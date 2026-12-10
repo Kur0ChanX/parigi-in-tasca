@@ -29,7 +29,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400;500;600;700;800&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
 <style>
 /* Guida di viaggio (C33, Mario 9/12/2026: «una pagina molto più pulita, smart, che ci aiuti nel viaggio… punta molto su Parigi»).
    Una schermata per volta con la barra in basso: Adesso · Domenica · Disney · Ritorno · Info.
@@ -309,6 +309,27 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 @keyframes pop{40%{transform:scale(1.22)}}
 @media (min-width:900px){body{font-size:17px}#map{height:520px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}path.drawn{stroke-dashoffset:0}}
+/* v64 abbellimenti (Mario 10/12 08:45: «saluti, fuochi e polvere, va bene» + «tutto il resto»; 08:44 «animati metti questi corpo intero»: Jack e Malefica interi) */
+.sec-h h2,h1 .t1{font-family:'Mountains of Christmas',Figtree,cursive;font-weight:700;letter-spacing:0}
+.sec-h{position:relative}
+.sal{position:absolute;z-index:6;right:6px;bottom:4px;display:flex;align-items:flex-end;gap:4px;pointer-events:none;animation:salIn .7s ease-out both}
+.sal.via{animation:salVia .6s ease-in forwards}
+.sal img{height:64px;width:auto;transform-origin:50% 92%;filter:drop-shadow(0 0 6px rgb(255 227 161/.55));animation:ciao 1s ease-in-out .7s 3}
+.sal.alto img{height:112px}
+.sal b{background:#fff;color:#111A44;font:700 13px Figtree;padding:5px 9px;border-radius:14px 14px 2px 14px;margin-bottom:40px;white-space:nowrap;box-shadow:0 4px 12px rgb(0 0 0/.35)}
+.sal.alto b{margin-bottom:78px}
+@keyframes salIn{from{transform:translateX(130px);opacity:0}}
+@keyframes salVia{to{transform:translateX(130px);opacity:0}}
+@keyframes ciao{25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
+.pt{position:fixed;z-index:9998;pointer-events:none;font-size:14px;color:#FFE3A1;text-shadow:0 0 6px #F4C35A,0 0 12px #fff;animation:pt .9s ease-out forwards}
+@keyframes pt{to{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}
+.conto{margin:0 0 14px;border-radius:20px;overflow:hidden;position:relative;height:170px;background:url(foto/disney-parata.webp) center/cover;box-shadow:0 8px 24px rgb(0 0 0/.5)}
+.conto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 15%,rgb(10 16 45/.92))}
+.conto div{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#fff}
+.conto .c1{font:600 14px Figtree;opacity:.92}
+.conto .c2{font:700 44px/1.05 'Mountains of Christmas',Figtree,cursive;color:#FFE3A1;text-shadow:0 0 14px #F4C35A}
+.conto .c3{font:600 13px Figtree;opacity:.88}
+.fuochi{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 </style>
 
 <header class="top"><div class="wrap">
@@ -322,6 +343,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <!-- ═══════════ ADESSO ═══════════ -->
 <section id="adesso" aria-labelledby="h-adesso">
  <div class="sec-h"><h2 id="h-adesso">Adesso</h2><p id="oggiTxt">Cosa fare adesso, secondo il giorno e l'ora.</p></div>
+ <div class="conto" id="conto" hidden aria-live="off"></div>
  <div class="card now" id="nowCard" aria-live="polite"></div>
  <div class="wal" id="walNow"></div>
  <div class="days" id="days"></div>
@@ -471,6 +493,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
   <button class="btn salvaMappa" type="button" id="salvaMappaInfo">📥 Mappa senza rete</button>
   <p><b>Sul telefono come un'app:</b> menu del browser → «Aggiungi a schermata Home».</p>
  </div>
+ <div class="card"><h3>❄️ Neve che cade</h3><p>Fiocchi e facce di Jack dietro le schede. Se distraggono, spegnetela: il telefono se lo ricorda.</p><button type="button" class="pill" id="neveBtn" aria-pressed="true">❄️ Neve accesa · tocca per spegnere</button></div>
  <div class="card"><h3>📚 Fonti</h3>
   <ul class="fonti">
    <li>Treni RER A del 13–24/12: <a href="https://malignea.fr/horaires/" target="_blank" rel="noopener">malignea.fr, orari ufficiali</a> (PDF del 13–24/12); lavori: <a href="https://malignea.fr/travaux/" target="_blank" rel="noopener">calendario ufficiale</a>.</li>
@@ -514,6 +537,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
  {v:63,d:'10/12',n:['🌦️ Meteo più preciso: sotto le previsioni scegliete la fonte fra Météo-France (ufficiale francese, la più precisa nei primi 4 giorni), Europa (ECMWF) e Germania (DWD).']},
  {v:62,d:'10/12',n:['🐭 Barra in basso tutta Disney: Malefica, Jack col cappello da Babbo Natale, Rémy col cucchiaio, Topolino, Dumbo e il Genio, interi. Dietro il tasto scelto le orecchie d\'oro di Topolino.']},
  {v:61,d:'10/12',n:['❄️ Tasti pieni: anche nei tasti, nella barra in basso e in quella in alto fiocchi e facce di Jack non si vedono più attraverso.']},
@@ -944,11 +968,11 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){disegnaAd
    (si vedono negli spazi e, velati, attraverso le schede), sopra solo lo sfondo; senza tocchi;
    in mezzo le facce di Jack (Mario 23:00 «ritagliare le facce di Jack… farle cadere tipo fiocchi di neve, tutti diversi», 23:25 «ti autorizzo»):
    24 facce in `foto/jack-facce.webp` (ritagliate dalla sua immagine), mai due uguali insieme, di misure diverse (quasi tutte piccole), scendono, ondeggiano e girano un po' (Mario 23:30); senza il file restano i fiocchi; fermi con «riduci movimento»; si fermano in sottofondo. */
-(()=>{const fermo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(()=>{const fermo=matchMedia('(prefers-reduced-motion: reduce)').matches;let spenta=false;try{spenta=localStorage.getItem('pdn-neve')==='0'}catch(e){}
 const c=document.createElement('canvas');c.id='neve';c.setAttribute('aria-hidden','true');document.body.prepend(c);
 const x=c.getContext('2d');let W=0,H=0;
 function misura(){const D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
-misura();addEventListener('resize',()=>{misura();if(fermo)passo(0)});
+misura();addEventListener('resize',()=>{misura();if(fermo&&!spenta)passo(0)});
 function fiocco(r,col){const n=Math.ceil(r*2.6),s=document.createElement('canvas');s.width=s.height=n*2;const g=s.getContext('2d');
  g.scale(2,2);g.translate(n/2,n/2);g.strokeStyle=col;g.lineWidth=Math.max(.9,r/7);g.lineCap='round';g.lineJoin='round';g.shadowColor='rgba(14,24,64,.7)';g.shadowBlur=1.5;
  for(let k=0;k<6;k++){g.save();g.rotate(k*Math.PI/3);const L=r*.64,q=r*.19;g.beginPath();g.moveTo(0,0);g.lineTo(0,-L);
@@ -966,15 +990,50 @@ function nuovo(su){const t=Math.random()<.55?Math.floor(Math.random()*3):3+Math.
  return{t,x:Math.random()*W,y:su?-20:Math.random()*H,v:14+z*30+Math.random()*10,a:6+Math.random()*14,p:Math.random()*6.3,w:.4+Math.random()*.7,
   r:Math.random()*6.3,rv:(Math.random()-.5)*.8,s:.55+Math.pow(Math.random(),1.6)*.75,o:t<3?.8+Math.random()*.2:.55+Math.random()*.35,...(fjOk&&Math.random()<.3?faccia():{})}}
 for(let i=0;i<N;i++)f.push(nuovo(false));
-fj.onload=()=>{fjOk=true;f.forEach((k,i)=>{if(i%3===0)Object.assign(k,faccia())});if(fermo)passo(0)};fj.src='foto/jack-facce.webp';
+fj.onload=()=>{fjOk=true;f.forEach((k,i)=>{if(i%3===0)Object.assign(k,faccia())});if(fermo&&!spenta)passo(0)};fj.src='foto/jack-facce.webp';
 function passo(dt){x.clearRect(0,0,W,H);
  for(const k of f){k.y+=k.v*dt;k.p+=k.w*dt;k.r+=k.rv*dt;if(k.y>H+30)Object.assign(k,nuovo(true));
   x.save();x.globalAlpha=k.o;x.translate(k.x+Math.sin(k.p)*k.a,k.y);
   if(k.t<0){x.rotate(k.r+Math.sin(k.p*.8)*.3);x.drawImage(fj,(k.j%6)*64+2,Math.floor(k.j/6)*64+2,60,60,-k.d/2,-k.d/2,k.d,k.d)}
   else{const {s,n}=tipi[k.t],m=n*k.s;x.rotate(k.r);x.drawImage(s,-m/2,-m/2,m,m)}x.restore()}}
-if(fermo){passo(0);return}
-let prima=0;function giro(ora){passo(Math.min(.05,(ora-prima)/1000||0));prima=ora;requestAnimationFrame(giro)}
-requestAnimationFrame(giro)})();
+/* v64: interruttore in Info (Mario 10/12 08:45, scelta 6 «spegni la neve»): spenta = tela vuota e nessun giro di disegno */
+let va=false,prima=0;function giro(ora){if(spenta){va=false;x.clearRect(0,0,W,H);return}passo(Math.min(.05,(ora-prima)/1000||0));prima=ora;requestAnimationFrame(giro)}
+function parti(){if(spenta)return;if(fermo){passo(0);return}if(!va){va=true;prima=performance.now();requestAnimationFrame(giro)}}
+const btn=document.getElementById('neveBtn');function scritta(){if(btn){btn.textContent=spenta?'❄️ Neve spenta · tocca per accendere':'❄️ Neve accesa · tocca per spegnere';btn.setAttribute('aria-pressed',String(!spenta))}}
+if(btn)btn.onclick=()=>{spenta=!spenta;try{localStorage.setItem('pdn-neve',spenta?'0':'1')}catch(e){}scritta();if(spenta)x.clearRect(0,0,W,H);else parti()};
+scritta();parti()})();
+/* v64 abbellimenti (Mario 10/12 08:44–08:45): saluti, polvere di Trilli, conto alla rovescia, fuochi. Con «riduci movimento» del telefono: niente animazioni. */
+(()=>{const fermo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* polvere di Trilli: stelline d'oro dove si tocca */
+if(!fermo)addEventListener('pointerdown',e=>{for(let i=0;i<14;i++){const s=document.createElement('span');s.className='pt';s.setAttribute('aria-hidden','true');s.textContent=i%3?'✦':'✧';const a=Math.random()*6.28,r=28+Math.random()*46;s.style.left=e.clientX-7+'px';s.style.top=e.clientY-9+'px';s.style.setProperty('--x',Math.cos(a)*r+'px');s.style.setProperty('--y',Math.sin(a)*r+22+'px');document.body.append(s);setTimeout(()=>s.remove(),950)}},{passive:true});
+/* saluti: una volta per sezione a ogni apertura dell'app; Malefica e Jack interi (immagini di Mario), gli altri come nella barra */
+const SAL={adesso:['sal-malefica.webp','Bienvenue!',1],domenica:['sal-jack.webp','Bonjour!',1],mangiare:['nav-mangiare.webp','Bon appétit!'],disney:['nav-disney.webp','Ciao!'],ritorno:['nav-ritorno.webp','Bon voyage!'],info:['nav-info.webp','Ai vostri ordini!']};
+const visti=new Set();
+function saluta(id){if(fermo||visti.has(id)||!SAL[id])return;const h=document.querySelector('#'+id+' .sec-h .ft')||document.querySelector('#'+id+' .sec-h');if(!h)return;visti.add(id);
+ const [img,fr,alto]=SAL[id],d=document.createElement('div');d.className='sal'+(alto?' alto':'');d.setAttribute('aria-hidden','true');d.innerHTML='<b>'+fr+'</b><img src="foto/'+img+'" alt="">';h.append(d);
+ setTimeout(()=>{d.classList.add('via');setTimeout(()=>d.remove(),650)},5200)}
+/* conto alla rovescia: fino all'apertura dei parchi di lunedì 14 alle 9:00 */
+const conto=document.getElementById('conto');
+function aggiornaConto(){if(!conto)return;const a=adesso(),gg=Math.round((Date.parse('2026-12-14')-Date.parse(a.d))/864e5),min=gg*1440+540-a.m;
+ if(min<=0){conto.hidden=true;return}const G=Math.floor(min/1440),O=Math.floor(min%1440/60),M=min%60;
+ const big=G>=1?(G===1?'1 giorno':G+' giorni'):(O>=1?O+(O===1?' ora':' ore'):M+(M===1?' minuto':' minuti'));
+ const pic=G>=1?(O?'e '+O+(O===1?' ora':' ore')+' · ':'')+'lunedì 14 alle 9:00':(O>=1?(M?'e '+M+' min · ':'')+'apertura alle 9:00':'apertura alle 9:00');
+ conto.innerHTML='<div><div class="c1">🏰 Disneyland fra</div><div class="c2">'+big+'</div><div class="c3">'+pic+'</div></div>';conto.hidden=false}
+aggiornaConto();setInterval(aggiornaConto,60000);
+/* fuochi sul castello: 6 secondi a ogni apertura della sezione Disney; la sera dei giorni Disney (14–16, dalle 17) per tutto il tempo */
+let kf=null,fine=0,raf=0;
+function sera(){const a=adesso();return a.d>='2026-12-14'&&a.d<='2026-12-16'&&a.m>=1020}
+function fuochi(){if(fermo)return;const h=document.querySelector('#disney .sec-h .ft');if(!h)return;
+ if(!kf){kf=document.createElement('canvas');kf.className='fuochi';kf.width=360;kf.height=225;kf.setAttribute('aria-hidden','true');h.style.position='relative';h.append(kf)}
+ fine=performance.now()+6000;if(raf)return;
+ const x=kf.getContext('2d'),col=['#FFE3A1','#ff6fb5','#7fd6ff','#b28cff','#fff'];let P=[],dopo=0;
+ const f=ora=>{const vivo=document.getElementById('disney').classList.contains('on')&&(ora<fine||sera());
+  if(vivo&&ora>dopo){dopo=ora+420;const cx=40+Math.random()*280,cy=25+Math.random()*80,cc=col[Math.random()*5|0];for(let i=0;i<54;i++){const an=i/42*6.28,v=1.1+Math.random()*1.5;P.push({x:cx,y:cy,vx:Math.cos(an)*v,vy:Math.sin(an)*v,l:60,c:cc})}}
+  x.clearRect(0,0,360,225);x.globalCompositeOperation='lighter';P=P.filter(p=>p.l-->0);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.vx*=.98;x.globalAlpha=p.l/60;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2.4,0,6.3);x.fill()}
+  if(vivo||P.length)raf=requestAnimationFrame(f);else{raf=0;x.clearRect(0,0,360,225)}};
+ raf=requestAnimationFrame(f)}
+function entra(){const id=(document.querySelector('main>section.on')||{}).id;saluta(id);if(id==='disney')fuochi()}
+addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})();
 </script>
 
 <script>

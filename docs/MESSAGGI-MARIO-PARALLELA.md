@@ -2,18 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 08:59 · 01Rwcxc5PJdH
-con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
-
-## 2026-12-09 09:35 · 01Rwcxc5PJdH
-si va bene
-
-## 2026-12-09 09:35 · 01Rwcxc5PJdH
-tu continua a migliorarla però con ricerche ecc
-
-## 2026-12-09 09:42 · 01Rwcxc5im9Y
-fai scaricare la guida offline anche con i dati cell e fai una sezione per il food completa se non l'hai già fatta
-
 ## 2026-12-09 09:43 · 01Rwcxc5im9Y
 e publica con i migliori posti food e sfiziosità
 
@@ -122,9 +110,14 @@ metti meteo per fonte
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
 
-
 ## 2026-12-10 08:44 · 01Rwcxc6zEM7 (con 2 immagini: archivio/2026-12-10-abbellimenti/da-mario/jack-corpo-intero.png, malefica-corpo-intero.png)
 animati metti questi corpo intero
 
 ## 2026-12-10 08:45 · 01Rwcxc6zEM7
+Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
+
+## 2026-12-10 08:49 · 01Rwcxc6zEM7
+animati metti questi corpo intero
+
+## 2026-12-10 08:49 · 01Rwcxc6zEM7
 Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
