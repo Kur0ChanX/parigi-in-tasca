@@ -1,9 +1,14 @@
-# Ultima risposta di Claude (22/11/2026 10:50 ora italiana)
+# Ultima risposta di Claude (10/12/2026 13:03 ora italiana)
 
-Ho capito: «Controllo 5» ha finito le 3 verifiche sugli hotel. Da fare per me non c'è niente.
+Ho capito: hai incollato la chiave nel modulo. Prima di chiamarla buona l'ho provata.
+🧠 Sonnet 5.5 · Extra. Hai cambiato tu il motore, dal selettore. Fable non serve: è solo una prova.
 
 ───
-✅ **FATTO** (lavoro di «Controllo 5», versione 22 online)
-- **Astra**: tiene le valigie gratis solo il giorno in cui arrivi o riparti. Per la notte no.
-- **Saint-Pétersbourg**: tiene le valigie gratis per qualche ora. La spa (centro benessere) apre dalle 9 alle 19, solo su prenotazione, e costa 60 € l'ora. La pagina diceva 9–23 (da un sito turistico): ora è corretta. L'errore è segnato nel registro degli errori (docs/ERRORI.md).
-- **Airbnb di David (n. 21)**: si cancella gratis solo fino a 24 …
+✅ **FATTO**
+- Il modulo ha **salvato** la chiave per `raw.githubusercontent.com`.
+- Salvato su GitHub: nella guida `docs/GUIDA-CHIAVE-KIT-RVC.md` c'è la prova per controllare se una chiave vale.
+
+───
+⚠️ **ATTENZIONE**
+- **GitHub rifiuta questa chiave.** Ho provato un file di un repo pubblico (`git/git`). Con la chiave giusta dovrebbe rispondere 200. Risponde 404, uguale a una chiave finta.
+- Quindi il kit …
