@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 08:59 · 01Rwcxc5PJdH
-con un tasto carica la posizione attuale e ti dice la distanza del posto e ti manda a maps
-
 ## 2026-12-09 09:35 · 01Rwcxc5PJdH
 si va bene
 
@@ -121,3 +118,6 @@ metti meteo per fonte
 
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
+
+## 2026-12-10 08:49 · 01Rwcxc6zEM7
+animati metti questi corpo intero
