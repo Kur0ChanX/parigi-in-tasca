@@ -1,9 +1,22 @@
-# Ultima risposta di Claude (22/11/2026 10:50 ora italiana)
+# Ultima risposta di Claude (10/12/2026 13:55 ora italiana)
 
-Ho capito: «Controllo 5» ha finito le 3 verifiche sugli hotel. Da fare per me non c'è niente.
+Ho capito: il codice è nel modulo, ma la prova dà ancora 404.
+🧠 Sonnet · Medio. Il selettore è sceso da Extra a Medio. Per questo lavoro basta.
 
 ───
-✅ **FATTO** (lavoro di «Controllo 5», versione 22 online)
-- **Astra**: tiene le valigie gratis solo il giorno in cui arrivi o riparti. Per la notte no.
-- **Saint-Pétersbourg**: tiene le valigie gratis per qualche ora. La spa (centro benessere) apre dalle 9 alle 19, solo su prenotazione, e costa 60 € l'ora. La pagina diceva 9–23 (da un sito turistico): ora è corretta. L'errore è segnato nel registro degli errori (docs/ERRORI.md).
-- **Airbnb di David (n. 21)**: si cancella gratis solo fino a 24 …
+✅ **FATTO**
+- Secondo salvataggio nel modulo (12:55): fatto.
+- Prova fatta subito dopo:
+
+| Cosa | Risposta |
+|---|---|
+| File pubblico `git/git` | 404 |
+| Kit RVC `VERSIONE` | 404 |
+| `scarica-kit.py --versione` | uscita 3 (rifiutata) |
+
+- Salvato su GitHub: le due ipotesi sono nella guida.
+- I due file tolti nell'unione col ramo li ha cancellati la chat Controllo 44 (commit `328589f`). Non sono miei.
+
+───
+💡 **PARERE**
+- Dopo 2 tentativi uguali …
