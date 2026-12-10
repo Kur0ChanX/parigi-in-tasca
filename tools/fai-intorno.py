@@ -57,8 +57,11 @@ def leggi():
                     errori.append(f'{nome}: coordinate fuori dalle zone del viaggio ({la}, {lo})')
             except (KeyError, TypeError, ValueError):
                 errori.append(f'{nome}: coordinate non valide')
-            if not any(len(s) == 3 and s[2] == 1 and str(s[1]).startswith('https://') for s in x.get('f') or []):
-                errori.append(f'{nome}: nessuna fonte ufficiale (https)')
+            if any(len(s) != 3 or not str(s[1]).startswith('https://') for s in x.get('f') or []):
+                errori.append(f'{nome}: fonte senza [nome, https://…, 1|0]')
+            elif not any(s[2] == 1 for s in x.get('f') or []):
+                # ammesso solo per luoghi pubblici senza orari né prezzi da verificare: la scheda mostra «non ufficiale»
+                print(f'  ℹ️ {nome}: solo fonti non ufficiali (segnate nella scheda)')
             posti.append(x)
     return posti, errori
 
@@ -74,21 +77,25 @@ def scarica_foto(x):
     from PIL import Image  # solo qui: il resto dello strumento gira anche senza
     q = urllib.parse.urlencode({'action': 'query', 'titles': img['file'], 'prop': 'imageinfo',
                                 'iiprop': 'url', 'iiurlwidth': 500, 'format': 'json'})
-    req = urllib.request.Request('https://commons.wikimedia.org/w/api.php?' + q, headers={'User-Agent': UA})
-    pagine = json.load(urllib.request.urlopen(req, timeout=30))['query']['pages']
-    info = next(iter(pagine.values())).get('imageinfo')
-    if not info:
-        print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
+    def prendi(url):
+        # Wikimedia a volte risponde 429 (troppe richieste): si aspetta e si riprova, al massimo 5 volte
+        for prova in range(5):
+            try:
+                return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30).read()
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or prova == 4:
+                    raise
+                time.sleep(8 * (prova + 1))
+    try:
+        pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
+        info = next(iter(pagine.values())).get('imageinfo')
+        if not info:
+            print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
+            return False
+        dati = prendi(info[0]['thumburl'])
+    except (urllib.error.URLError, OSError, KeyError, ValueError) as e:
+        print(f"  ⚠️ {x['id']}: foto non scaricata ({e})")
         return False
-    for prova in range(4):
-        try:
-            dati = urllib.request.urlopen(urllib.request.Request(info[0]['thumburl'], headers={'User-Agent': UA}), timeout=30).read()
-            break
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or prova == 3:
-                print(f"  ⚠️ {x['id']}: foto non scaricata ({e.code})")
-                return False
-            time.sleep(5 * (prova + 1))
     im = Image.open(io.BytesIO(dati)).convert('RGB')
     w, h = im.size
     if w / h > 1.5:
@@ -99,7 +106,7 @@ def scarica_foto(x):
         im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     im = im.resize((480, 320), Image.LANCZOS)
     FOTO.mkdir(parents=True, exist_ok=True)
-    im.save(dest, 'WEBP', quality=62, method=6)
+    im.save(dest, 'WEBP', quality=55, method=6)
     time.sleep(1)
     return True
 

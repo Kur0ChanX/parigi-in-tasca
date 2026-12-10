@@ -510,7 +510,8 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
- {v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
+ {v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.']},
+{v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
  {v:63,d:'10/12',n:['🌦️ Meteo più preciso: sotto le previsioni scegliete la fonte fra Météo-France (ufficiale francese, la più precisa nei primi 4 giorni), Europa (ECMWF) e Germania (DWD).']},
  {v:62,d:'10/12',n:['🐭 Barra in basso tutta Disney: Malefica, Jack col cappello da Babbo Natale, Rémy col cucchiaio, Topolino, Dumbo e il Genio, interi. Dietro il tasto scelto le orecchie d\'oro di Topolino.']},
  {v:61,d:'10/12',n:['❄️ Tasti pieni: anche nei tasti, nella barra in basso e in quella in alto fiocchi e facce di Jack non si vedono più attraverso.']},
@@ -828,9 +829,9 @@ let wcLayer=null;
 $('#wcBtn').onclick=()=>{const b=$('#wcBtn'),on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.classList.toggle('pri',on);
  const f=()=>{if(!mm)return setTimeout(f,200);if(!wcLayer)wcLayer=L.layerGroup(BAGNI.map(x=>L.marker([x[0],x[1]],{icon:L.divIcon({className:'',html:'<span class="wc-b">🚻</span>',iconSize:[26,26],iconAnchor:[13,13]})}).bindPopup(`<b>🚻 ${x[2]}</b><br>${x[3]}<br><a href="${gm([x[0],x[1]],null,'walking')}" target="_blank" rel="noopener">Portami</a>`)));
   if(on){wcLayer.addTo(mm);if(mm.getZoom()<14)mm.setZoom(14)}else mm.removeLayer(wcLayer)};f()};
-/* 📥 mappa senza rete: scarica i pezzi IGN della zona del giro (zoom 12–16) e di Val d'Europe (13–16); li salva il service worker */
+/* 📥 mappa senza rete: scarica i pezzi IGN della zona del giro (zoom 12–16; C44: fino alla Torre Eiffel e al Trocadéro) e di Val d'Europe (13–16); li salva il service worker */
 const pezzi=()=>{const t=(la,lo,z)=>{const n=2**z,r=la*Math.PI/180;return[Math.floor((lo+180)/360*n),Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n)]},out=[];
- [[[48.842,2.300],[48.878,2.382],12],[[48.848,2.760],[48.874,2.790],13]].forEach(([sw,ne,z0])=>{for(let z=z0;z<=16;z++){const a=t(ne[0],sw[1],z),b=t(sw[0],ne[1],z);for(let x=a[0];x<=b[0];x++)for(let y=a[1];y<=b[1];y++)out.push(`https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/png`)}});return out};
+ [[[48.842,2.283],[48.878,2.382],12],[[48.848,2.760],[48.874,2.790],13]].forEach(([sw,ne,z0])=>{for(let z=z0;z<=16;z++){const a=t(ne[0],sw[1],z),b=t(sw[0],ne[1],z);for(let x=a[0];x<=b[0];x++)for(let y=a[1];y<=b[1];y++)out.push(`https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/png`)}});return out};
 /* 📥 Mappa senza rete (due tasti: Domenica e Info): wifi o dati del telefono, circa 20 MB (322 pezzi misurati il 9/12);
  prima la libreria della mappa, così funziona anche se la mappa non è mai stata aperta */
 const salvaTx=t=>$$('.salvaMappa').forEach(x=>x.textContent=t);
