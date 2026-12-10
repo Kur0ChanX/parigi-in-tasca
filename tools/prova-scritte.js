@@ -3,6 +3,7 @@
 // Uso: node tools/prova-scritte.js [file]  (di base dicembre/parigi-disney-natale.html)
 const { chromium } = require('playwright');
 const fs = require('fs'); const path = require('path');
+const VUOTA = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64'); // PNG trasparente 1×1
 const file = path.resolve(process.argv[2] || path.join(__dirname, '..', 'dicembre', 'parigi-disney-natale.html'));
 (async () => {
   const b = await chromium.launch({ executablePath: fs.existsSync('/opt/pw-browsers/chromium') ? '/opt/pw-browsers/chromium' : undefined });
@@ -10,6 +11,9 @@ const file = path.resolve(process.argv[2] || path.join(__dirname, '..', 'dicembr
   // C33: guida nuova a schermate: si prova ognuna (la vecchia aveva due tavolozze, ora una sola)
   for (const sch of ['adesso', 'domenica', 'mangiare', 'disney', 'ritorno', 'info']) for (const w of [360, 412, 1470]) for (const tema of ['blu']) for (const aperte of [false, true]) {
     const p = await b.newPage({ viewport: { width: w, height: 800 } });
+    // Pezzi della mappa IGN: dalla rete arrivano anche in 10 s e «load» li aspetta (goto oltre 30 s = prova rossa, Controllo 47).
+    // Leaflet li mette in riquadri fissi di 256 px: un'immagine vuota non sposta nessuna scritta.
+    await p.route('https://data.geopf.fr/**', (r) => r.fulfill({ status: 200, contentType: 'image/png', headers: { 'Access-Control-Allow-Origin': '*' }, body: VUOTA }));
     await p.goto('file://' + file + '?ora=2026-12-13T12:40#' + sch); await p.waitForTimeout(400);
     if (tema === 'vin') await p.evaluate(() => { const x = [...document.querySelectorAll('.switch button')]; if (x[1]) x[1].click(); });
     if (aperte) await p.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true; }));

@@ -703,8 +703,8 @@
     "maps": "https://www.google.com/maps/search/?api=1&query=Allard+41+rue+Saint-Andr%C3%A9-des-Arts%2C+75006+Paris",
     "thefork": "https://www.thefork.com/restaurant/allard-r408835",
     "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d695265-Reviews-Restaurant_Allard-Paris_Ile_de_France.html",
-    "fermata": "Odéon · metro 4 e 10, 3 min (anche Saint-Michel · metro 4, 3 min)",
-    "da_chatelet": "~12 min (stima): metro 4 fino a Saint-Michel (2 fermate), poi 3 min a piedi",
+    "fermata": "Odéon · metro 4 e 10, 3 min; RER B/C Saint-Michel 3 min (metro 4 chiusa fino al 19/12)",
+    "da_chatelet": "~12 min (stima): metro 4 fino a Odéon (3 fermate: a Saint-Michel non si ferma fino al 19/12), poi 3 min a piedi",
     "fonti": [
       "https://www.restaurant-allard.fr/contact/ (orari, visto 23/11/2026)",
       "https://www.restaurant-allard.fr/wp-content/uploads/2026/10/2026_10_19-ALLARD-CARTE-FOOD-GB.pdf (prezzi, 19/10/2026)",
@@ -764,7 +764,7 @@
     "maps": "https://www.google.com/maps/search/?api=1&query=Chez+Fernand+Christine+9+rue+Christine%2C+75006+Paris",
     "thefork": "non c'è",
     "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d1580042-Reviews-Chez_Fernand_Christine-Paris_Ile_de_France.html",
-    "fermata": "Odéon · metro 4 e 10, 4 min (anche Saint-Michel · metro 4, 5 min)",
+    "fermata": "Odéon · metro 4 e 10, 4 min; RER B/C Saint-Michel 5 min (metro 4 chiusa fino al 19/12)",
     "da_chatelet": "~14 min (stima): metro 4 fino a Odéon (3 fermate), poi 4 min a piedi",
     "fonti": [
       "https://www.restaurantchezfernand.fr/ (orari e cantina, visto 23/11/2026)",
