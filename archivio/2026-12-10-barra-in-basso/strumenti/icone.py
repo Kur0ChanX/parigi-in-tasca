@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 FILE = {  # chiave del tasto: immagine di partenza (trasparente)
-    'adesso': 'tockins.img',        # Tockins (La Bella e la Bestia), Disney Wiki «Cogsworth transparent.png»
+    'adesso': 'malefica.png',       # Malefica col corvo: immagine di Mario 10/12, scontornata (prima Tockins, Disney Wiki «Cogsworth transparent.png»)
     'domenica': 'jack-faccia.img',  # Jack col cappello da Babbo Natale (Nightmare Before Christmas), Disney Wiki «Disney Emoji Blitz - Pin Emoji - Santa Jack.png» (Mario 10/12: B)
     'mangiare': 'remy.png',         # Rémy col cucchiaio: immagine di Mario, scontornata con scontorna.py
     'disney': 'topolino.img',       # Topolino, Disney Wiki «Mickey Mouse image transparent.png»

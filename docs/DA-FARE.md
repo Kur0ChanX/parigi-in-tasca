@@ -4,7 +4,7 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v60 · 🟩 Controllo 42 · 10/12 00:2x · icona Lumière, tappe in riga, schede piene (PR 62; prove locali 46 VERO + scritte + colori)
+🚀 Online: v62 · 🟩 Controllo 44 · 10/12 · barra Disney intera (PR 64; prove locali 47 VERO + scritte)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
