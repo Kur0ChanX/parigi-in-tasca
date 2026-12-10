@@ -1036,6 +1036,219 @@ function entra(){const id=(document.querySelector('main>section.on')||{}).id;sal
 addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})();
 </script>
 
+<!-- ✨ INTORNO A TE (C44, Mario 10/12: «io clicco dove siamo… mi fa vedere cosa c'è vicino… immagine con la descrizione»).
+     Tasto tondo sempre presente (sopra la barra, a destra; al passaggio dello scorrimento si fa trasparente per non coprire)
+     → mappa a tutto schermo: tu (GPS) o il punto scelto (tieni premuto sulla mappa, o «Cerca qui»), intorno i posti belli,
+     filtri, lista per distanza, scheda con foto. Dati: INTORNO (tools/fai-intorno.py, fatti dalle pagine ufficiali),
+     i ristoranti di MANGIARE, e con internet gli eventi del giorno dal Comune di Parigi (open data «Que faire à Paris»). -->
+<style>
+#intBtn{position:fixed;right:max(14px,calc((100vw - 42rem) / 2 + 14px));bottom:calc(var(--int-b,96px) + var(--safe-b));z-index:1001;width:54px;height:54px;padding:0;border-radius:50%;border:1.5px solid rgb(244 195 90 / .75);background:radial-gradient(circle at 35% 28%,#2C3E82,#0F183D 72%);color:var(--gold2);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -6px rgb(0 0 0 / .75),0 0 0 4px rgb(244 195 90 / .10);transition:opacity .35s,transform .35s;-webkit-tap-highlight-color:transparent}
+#intBtn svg{width:28px;height:28px;display:block}
+#intBtn.quieto{opacity:.4;transform:scale(.88)}
+#intBtn:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+#intBolla{position:fixed;right:max(76px,calc((100vw - 42rem) / 2 + 76px));bottom:calc(var(--int-b,96px) + 9px + var(--safe-b));z-index:1001;background:var(--gold);color:#1a1300;font:700 13px/1.25 Figtree,sans-serif;padding:8px 11px;border-radius:12px;box-shadow:0 8px 20px -6px rgb(0 0 0 / .6);max-width:210px;pointer-events:none;opacity:0;transform:translateX(6px);transition:opacity .4s,transform .4s}
+#intBolla.on{opacity:1;transform:none}
+#intorno{position:fixed;inset:0;z-index:3000;background:var(--bg);color:var(--tx);display:flex;flex-direction:column;font-family:Figtree,system-ui,sans-serif}
+#intorno[hidden]{display:none}
+.int-top{display:flex;align-items:center;gap:10px;padding:calc(8px + env(safe-area-inset-top,0px)) 12px 6px}
+.int-top h2{margin:0;font:800 1.15rem/1.15 'Bricolage Grotesque',Figtree,sans-serif;color:var(--gold2)}
+.int-top p{margin:2px 0 0;font-size:.82rem;color:var(--mut);line-height:1.3}
+.int-x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:20px;cursor:pointer}
+.int-chips{display:flex;gap:6px;overflow-x:auto;padding:4px 12px 8px;scrollbar-width:none}
+.int-chips::-webkit-scrollbar{display:none}
+.int-chips button{flex:none;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 .85rem/1 Figtree,sans-serif;cursor:pointer;white-space:nowrap}
+.int-chips button.on{background:var(--gold);color:#1a1300;border-color:var(--gold)}
+.int-chips button b{font-weight:800;opacity:.7;margin-left:4px}
+.int-map{position:relative;flex:0 0 40vh;min-height:220px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#intMap{position:absolute;inset:0;background:#cfd6e6}
+.int-wait{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--mut);background:var(--bg2)}
+.int-mt{position:absolute;left:10px;bottom:10px;z-index:500;display:flex;gap:6px}
+.int-mt button{min-height:40px;padding:8px 12px;border-radius:12px;border:1px solid rgb(0 0 0 / .2);background:#fff;color:#14213d;font:700 .85rem/1 Figtree,sans-serif;box-shadow:0 3px 10px rgb(0 0 0 / .3);cursor:pointer}
+.int-panel{flex:1;overflow-y:auto;padding:10px 12px calc(16px + var(--safe-b));-webkit-overflow-scrolling:touch}
+.int-hint{font-size:.85rem;color:var(--mut);margin:0 2px 8px;line-height:1.35}
+.int-hint b{color:var(--tx)}
+.int-row{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:8px;margin:0 0 6px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;font:inherit}
+.int-row.sel{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.int-th{flex:none;width:58px;height:58px;border-radius:10px;object-fit:cover;background:var(--card2);display:grid;place-items:center;font-size:26px;overflow:hidden}
+.int-th img{width:100%;height:100%;object-fit:cover;display:block}
+.int-tx{min-width:0;flex:1}
+.int-tx b{display:block;font-size:.95rem;line-height:1.2}
+.int-tx .int-s{position:static;display:block;font-size:.8rem;color:var(--mut);line-height:1.3;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.int-m{flex:none;text-align:right;font-size:.78rem;color:var(--gold2);font-weight:700;line-height:1.25}
+.int-bd{position:static;display:inline-block;font-size:.68rem;font-weight:800;padding:2px 6px;border-radius:6px;margin:3px 4px 0 0;vertical-align:middle}
+.int-bd.imp{background:var(--gold);color:#1a1300}
+.int-bd.chi{background:#7a5cff;color:#fff}
+.int-bd.nov{background:var(--ok);color:#06210f}
+.int-bd.uff{background:rgb(123 224 166 / .16);color:var(--ok)}
+.int-bd.nou{background:rgb(255 255 255 / .1);color:var(--mut)}
+.int-sk{padding-bottom:6px}
+.int-back{min-height:40px;padding:8px 12px;margin:0 0 10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 .9rem/1 Figtree,sans-serif;cursor:pointer}
+.int-foto{margin:0 0 10px;border-radius:16px;overflow:hidden;background:var(--card2);position:relative}
+.int-foto img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.int-foto figcaption{position:absolute;right:0;bottom:0;max-width:100%;font-size:.62rem;padding:3px 7px;background:rgb(0 0 0 / .55);color:#fff;border-top-left-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.int-emoji{font-size:54px;text-align:center;padding:18px 0;background:var(--card2);border-radius:16px;margin:0 0 10px}
+.int-sk h3{margin:0 0 4px;font:800 1.2rem/1.2 'Bricolage Grotesque',Figtree,sans-serif}
+.int-sk p{margin:8px 0;line-height:1.45;font-size:.95rem}
+.int-dl{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;margin:10px 0;font-size:.9rem;line-height:1.35}
+.int-dl dt{color:var(--mut)}
+.int-dl dd{margin:0}
+.int-bt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.int-bt a,.int-bt button{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 .9rem/1 Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.int-bt .pri{background:var(--gold);color:#1a1300;border-color:var(--gold)}
+.int-fonti{font-size:.8rem;color:var(--mut);line-height:1.5}
+.int-fonti a{color:var(--blue)}
+.int-pin{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px;background:#fff;border:2.5px solid #14213d;box-shadow:0 2px 6px rgb(0 0 0 / .45)}
+.int-pin.imp{border-color:#d49a1a;box-shadow:0 0 0 3px rgb(244 195 90 / .55),0 2px 6px rgb(0 0 0 / .45)}
+.int-pin.m{width:24px;height:24px;font-size:12px;border-width:2px}
+.int-pin.ev{border-color:#e8322a}
+.int-pin.sel{transform:scale(1.3);border-color:#e8322a;z-index:1000}
+.int-me{width:18px;height:18px;border-radius:50%;background:#2f7bff;border:3px solid #fff;box-shadow:0 0 0 6px rgb(47 123 255 / .25)}
+.int-qui{font-size:28px;line-height:1;filter:drop-shadow(0 2px 3px rgb(0 0 0 / .5))}
+@media (prefers-reduced-motion:reduce){#intBtn,#intBolla{transition:none}}
+</style>
+<button type="button" id="intBtn" aria-label="Cosa c'è intorno: mappa dei posti belli vicini" title="Cosa c'è intorno"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 7.5l2.6 6 6 2.5-6 2.5-2.6 6-2.6-6-6-2.5 6-2.5z" fill="#F4C35A"/><circle cx="16" cy="16" r="1.8" fill="#0F183D"/></svg></button>
+<div id="intBolla" aria-hidden="true">✨ Novità: tocca qui per vedere le cose belle intorno a te</div>
+<div id="intorno" role="dialog" aria-modal="true" aria-labelledby="intTit" hidden>
+ <div class="int-top"><button type="button" class="int-x" id="intChiudi" aria-label="Chiudi la mappa">✕</button><div><h2 id="intTit">✨ Intorno a te</h2><p id="intSub">Cerco dove siete…</p></div></div>
+ <div class="int-chips" id="intChips" role="group" aria-label="Cosa mostrare"></div>
+ <div class="int-map"><div id="intMap" role="region" aria-label="Mappa dei posti vicini"></div><div class="int-wait" id="intWait">Mappa in arrivo…</div>
+  <div class="int-mt"><button type="button" id="intIo">📍 Io</button><button type="button" id="intQui">🎯 Cerca qui</button></div></div>
+ <div class="int-panel" id="intPanel"></div>
+</div>
+<script>
+/*INTORNO-INIZIO*/const INTORNO=[{"id":"prova-mercatino","n":"Mercatino (prova)","cat":"natale","tag":["chicca"],"z":"Saint-Germain","la":48.853,"lo":2.334,"d":"Prova natale.","f":[["Sito","https://www.paris.fr/",1]]},{"id":"prova-notre-dame","n":"Notre-Dame (prova)","cat":"vedere","tag":["imperdibile"],"z":"Île de la Cité","la":48.852968,"lo":2.349902,"d":"Prova. Seconda frase.","o":"Dom 13/12: 8–19","pz":"gratis","t":45,"f":[["Sito","https://www.notredamedeparis.fr/",1]],"img":"foto/intorno/prova-notre-dame.webp","cr":"Peter Haas · CC BY-SA 3.0"}];/*INTORNO-FINE*/
+(()=>{
+const $i=s=>document.getElementById(s),E=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const btn=$i('intBtn'),box=$i('intorno');
+const CAT={vedere:['👀','Da vedere'],fare:['🎟️','Da fare'],natale:['🎄','Natale ed eventi'],negozi:['🛍️','Negozi e mercati'],mangiare:['🍽️','Mangiare'],eventi:['📅','Oggi in città']};
+const FILTRI=[['tutto','✨ Tutto'],['top','⭐ Da non perdere'],['chicche','💎 Chicche e novità'],['vedere','👀 Da vedere'],['fare','🎟️ Da fare'],['natale','🎄 Natale'],['negozi','🛍️ Negozi e mercati'],['mangiare','🍽️ Mangiare'],['eventi','📅 Oggi in città']];
+const PARIGI=[48.8566,2.3522],VDE=[48.8566,2.7838];
+/* giorno del viaggio: dal 13/12 al 17/12 il giorno vero; prima (prove da casa) domenica 13 */
+const oggi=()=>{const d=new Date(),s=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;return s>='2026-12-13'&&s<='2026-12-17'?s:'2026-12-13'};
+const dm=(a,b)=>{const R=6371e3,r=Math.PI/180,x=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+const mt=m=>m<1000?Math.round(m/10)*10+' m':(m/1000).toFixed(1).replace('.',',')+' km';
+/* minuti a piedi: stima, 4,5 km/h e strade non dritte (×1,3) */
+const mn=m=>Math.max(1,Math.round(m*1.3/75));
+const portami=(to,from)=>`https://www.google.com/maps/dir/?api=1${from?`&origin=${from[0]},${from[1]}`:''}&destination=${to[0]},${to[1]}&travelmode=walking`;
+
+/* tutti i posti: curati + ristoranti (a Parigi solo quelli aperti domenica 13: lì siete solo quel giorno) */
+const POSTI=INTORNO.map(x=>({...x,k:'c',p:[x.la,x.lo]})).concat((typeof MANGIARE!=='undefined'?MANGIARE:[]).filter(r=>r.ve||r.d13).map((r,i)=>({k:'m',id:'m'+i,n:r.n,cat:'mangiare',tag:[r.top?'imperdibile':'',r.ni?'chicca':''].filter(Boolean),z:r.z,p:[r.la,r.lo],r})));
+let ev=[],evChiave='',evStato='';
+let mp=null,strato=null,meMk=null,quiMk=null,io=null,punto=null,manuale=false,filtro='tutto',sel=null,watch=null,mk={};
+/* «Tutto» senza riempire la mappa: posti curati, ristoranti da non perdere o chicche, eventi belli (Natale, concerti, spettacoli, mercati) */
+const BELLO=/no[eë]l|christmas|march[ée]|concert|festival|spectacle|illumin|lumi[eè]re|gourmand|nuit|enfants/i;
+const tiene=x=>filtro==='tutto'?(x.k==='c'||(x.k==='m'?(x.tag||[]).length>0:BELLO.test(x.n+' '+(x.tg||'')))):filtro==='top'?(x.tag||[]).includes('imperdibile'):filtro==='chicche'?(x.tag||[]).some(t=>t==='chicca'||t==='novita'):x.cat===filtro;
+const tuttiOra=()=>POSTI.concat(ev);
+/* posti vicini al punto: entro 1 km; se sono meno di 8, si allarga a 2 e poi 4 km */
+const vicini=()=>{if(!punto)return{r:0,l:[]};let ne=0;const a=tuttiOra().filter(tiene).map(x=>({x,m:dm(punto,x.p)})).sort((a,b)=>a.m-b.m).filter(o=>filtro!=='tutto'||o.x.k!=='e'||++ne<=8);
+ for(const r of[1000,2000,4000]){const l=a.filter(o=>o.m<=r);if(l.length>=8||r===4000)return{r,l:l.slice(0,filtro==='tutto'?60:80)}}};
+
+const chips=()=>{const t=tuttiOra();$i('intChips').innerHTML=FILTRI.filter(([k])=>k!=='eventi'||ev.length||evStato).map(([k,l])=>{const f0=filtro;filtro=k;const n=t.filter(tiene).length;filtro=f0;return`<button type="button" data-f="${k}" class="${k===filtro?'on':''}" aria-pressed="${k===filtro}">${l}${k==='tutto'||(k==='eventi'&&!ev.length)?'':`<b>${n}</b>`}</button>`}).join('');
+ $i('intChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;sel=null;chips();disegna(true)})};
+
+const badge=x=>{const g=x.tag||[];return(g.includes('imperdibile')?'<span class="int-bd imp">⭐ Da non perdere</span>':'')+(g.includes('chicca')?'<span class="int-bd chi">💎 Chicca</span>':'')+(g.includes('novita')?'<span class="int-bd nov">🆕 Novità</span>':'')};
+const em=x=>(CAT[x.cat]||['📍'])[0];
+const fotoMini=x=>x.img?`<span class="int-th"><img src="${E(x.img)}" alt="" loading="lazy" decoding="async"></span>`:x.k==='e'&&x.cover?`<span class="int-th"><img src="${E(x.cover)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>`:`<span class="int-th" aria-hidden="true">${em(x)}</span>`;
+const riga1=x=>x.k==='m'?`${x.r.st} · ${x.r.f}`:x.k==='e'?(x.luogo||'Evento del giorno'):(x.d||'').split('. ')[0];
+
+const lista=()=>{const P=$i('intPanel'),{r,l}=vicini();
+ const dove=manuale?'dal punto scelto':'da voi';
+ const lontano=io&&!manuale&&POSTI.every(x=>dm(io,x.p)>8000);
+ P.innerHTML=`<p class="int-hint">${lontano?'📍 Siete lontani dalle zone della guida: vi mostro il centro di Parigi. ':''}${l.length?`<b>${l.length} posti</b> entro ${mt(r)} ${dove}, dal più vicino.`:'Qui intorno non ho posti di questo tipo.'} Tieni premuto un punto della mappa per guardare lì intorno.</p>`+
+  l.map(({x,m})=>`<button type="button" class="int-row${sel===x?' sel':''}" data-id="${E(x.id)}">${fotoMini(x)}<span class="int-tx"><b>${em(x)} ${E(x.n)}</b><span class="int-s">${E(riga1(x))}</span>${badge(x)}</span><span class="int-m">${mt(m)}<br>${mn(m)} min</span></button>`).join('')+
+  (filtro==='eventi'||filtro==='tutto'?`<p class="int-hint" style="margin-top:12px">${evStato}</p>`:'');
+ P.querySelectorAll('.int-row').forEach(b=>b.onclick=()=>{const x=tuttiOra().find(y=>y.id===b.dataset.id);if(x)scheda(x)})};
+
+const scheda=x=>{sel=x;segna();const P=$i('intPanel'),m=punto?dm(punto,x.p):0;let h='';
+ if(x.k==='c'){h=(x.img?`<figure class="int-foto"><img src="${E(x.img)}" alt="${E(x.n)}" decoding="async"><figcaption>📷 ${E(x.cr||'')}</figcaption></figure>`:`<div class="int-emoji" aria-hidden="true">${em(x)}</div>`)+
+  `<h3>${E(x.n)}</h3><div>${badge(x)}<span class="int-bd nou">${em(x)} ${E((CAT[x.cat]||['',''])[1])}</span></div><p>${E(x.d)}</p>`+
+  `<dl class="int-dl">${x.o?`<dt>🕒 Orari</dt><dd>${E(x.o)}</dd>`:''}${x.pz?`<dt>💶 Prezzo</dt><dd>${E(x.pz)}</dd>`:''}${x.t?`<dt>⏱️ Tempo</dt><dd>circa ${x.t} min</dd>`:''}<dt>📍 Zona</dt><dd>${E(x.z)}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd>${x.nota?`<dt>⚠️ Nota</dt><dd>${E(x.nota)}</dd>`:''}</dl>`+
+  `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a><button type="button" data-c="1">🗺️ Sulla mappa</button></div>`+
+  `<p class="int-fonti">Fonti: ${(x.f||[]).map(([t,u,o])=>`<a href="${E(u)}" target="_blank" rel="noopener">${E(t)}</a> <span class="int-bd ${o?'uff':'nou'}">${o?'ufficiale':'non ufficiale'}</span>`).join(' · ')}${x.img?` · foto: ${E(x.cr||'')}, Wikimedia Commons`:''}</p>`}
+ else if(x.k==='m'){const r=x.r,v=(r.v||[])[0];h=`<div class="int-emoji" aria-hidden="true">🍽️</div><h3>${E(x.n)}</h3><div>${badge(x)}<span class="int-bd nou">${E(r.st)}</span></div><p>${E(r.pe)}</p>${r.as?`<p>😋 <b>Da prendere:</b> ${E(r.as)}</p>`:''}`+
+  `<dl class="int-dl"><dt>🕒 Aperto</dt><dd>${E(r.ap)}</dd><dt>💶 Prezzo</dt><dd>${E(r.pr)}</dd>${v?`<dt>⭐ Voto</dt><dd>${E(v[0])} ${E(v[1])}/${E(v[2])} (${E(v[3])} recensioni)</dd>`:''}<dt>📍 Zona</dt><dd>${E(r.z)}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd>${r.ds?`<dt>ℹ️ Da sapere</dt><dd>${E(r.ds)}</dd>`:''}</dl>`+
+  `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a>${r.tf?`<a target="_blank" rel="noopener" href="${E(r.tf)}">TheFork</a>`:''}${r.si?`<a target="_blank" rel="noopener" href="${E(r.si)}">Sito</a>`:''}<button type="button" data-c="1">🗺️ Sulla mappa</button></div><p class="int-fonti">Scheda completa nella schermata «Mangiare».</p>`}
+ else{h=(x.cover?`<figure class="int-foto"><img src="${E(x.cover)}" alt="" decoding="async" referrerpolicy="no-referrer">${x.credit?`<figcaption>📷 ${E(x.credit)}</figcaption>`:''}</figure>`:'<div class="int-emoji" aria-hidden="true">📅</div>')+
+  `<h3>${E(x.n)}</h3><div><span class="int-bd uff">📅 Comune di Parigi</span><span class="int-bd nou">testo in francese</span></div>${x.lead?`<p lang="fr">${E(x.lead)}</p>`:''}<dl class="int-dl"><dt>🕒 Quando</dt><dd lang="fr">${E(x.quando)}</dd>${x.prezzo?`<dt>💶 Prezzo</dt><dd>${E(x.prezzo)}</dd>`:''}<dt>📍 Dove</dt><dd>${E(x.luogo||'')}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd></dl>`+
+  `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a><a target="_blank" rel="noopener" href="${E(x.url)}">Pagina dell'evento</a><button type="button" data-c="1">🗺️ Sulla mappa</button></div><p class="int-fonti">Fonte: <a href="${E(x.url)}" target="_blank" rel="noopener">paris.fr · Que faire à Paris</a> <span class="int-bd uff">ufficiale</span>. Prima di andare guardate la pagina: alcuni eventi vanno prenotati.</p>`}
+ P.innerHTML=`<div class="int-sk"><button type="button" class="int-back" id="intBack">← Tutti i posti vicini</button>${h}</div>`;P.scrollTop=0;
+ $i('intBack').onclick=()=>{sel=null;segna();lista()};
+ const c=P.querySelector('[data-c]');if(c)c.onclick=()=>{if(mp)mp.flyTo(x.p,Math.max(mp.getZoom(),16))};
+ if(mp&&!mp.getBounds().pad(-.1).contains(x.p))mp.panTo(x.p)};
+
+const ico=x=>L.divIcon({className:'',html:`<div class="int-pin${x.k==='m'?' m':''}${x.k==='e'?' ev':''}${(x.tag||[]).includes('imperdibile')?' imp':''}${sel===x?' sel':''}">${em(x)}</div>`,iconSize:x.k==='m'?[24,24]:[32,32],iconAnchor:x.k==='m'?[12,12]:[16,16]});
+const segna=()=>{Object.values(mk).forEach(o=>o.m.setIcon(ico(o.x)))};
+const disegna=(adatta)=>{lista();if(!mp)return;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
+ const{l}=vicini();l.forEach(({x})=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}});
+ /* il punto resta al centro: allargo la vista ai 12 posti più vicini e al loro riflesso */
+ if(adatta&&punto){const b=L.latLngBounds([punto]);l.slice(0,12).forEach(({x})=>{b.extend(x.p);b.extend([2*punto[0]-x.p[0],2*punto[1]-x.p[1]])});mp.fitBounds(b,{padding:[24,24],maxZoom:16})}};
+
+const mettiPunto=(p,man)=>{punto=p;manuale=man;sel=null;
+ if(mp){if(quiMk){mp.removeLayer(quiMk);quiMk=null}if(man)quiMk=L.marker(p,{icon:L.divIcon({className:'',html:'<div class="int-qui">🎯</div>',iconSize:[28,28],iconAnchor:[14,26]}),interactive:false}).addTo(mp)}
+ $i('intSub').textContent=man?'Dal punto che hai scelto · tocca «📍 Io» per tornare a te':io?'Da dove siete adesso':'Posizione non disponibile: centro della zona';
+ caricaEventi();disegna(true)};
+
+/* eventi del giorno dal Comune di Parigi: solo con internet, solo a Parigi, solo quelli che hanno davvero una data quel giorno */
+const caricaEventi=()=>{if(!punto)return;const g=oggi();
+ if(dm(punto,PARIGI)>9000){ev=[];evStato='';chips();return}
+ const ch=g+'|'+punto[0].toFixed(3)+','+punto[1].toFixed(3);if(ch===evChiave)return;evChiave=ch;
+ const ricorda=()=>{try{const s=JSON.parse(localStorage.getItem('pdn-intorno-ev')||'null');if(s&&s.g===g&&dm(punto,s.p)<1500){ev=s.e.map(x=>({...x,k:'e',cat:'eventi'}));evStato=`📅 Eventi del ${g.slice(8)}/12 dal Comune di Parigi (salvati alle ${s.h}).`;return true}}catch(e){}return false};
+ if(!navigator.onLine){if(!ricorda()){ev=[];evStato='📅 Eventi del giorno: servono internet (wifi o dati).'}chips();lista();return}
+ evStato='📅 Cerco gli eventi del giorno dal Comune di Parigi…';chips();
+ const w=`occurrences like "*${g}*" and within_distance(lat_lon, geom'POINT(${punto[1]} ${punto[0]})', 1500m)`;
+ const u='https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records?limit=60&select=id,title,lead_text,cover_url,cover_credit,date_description,lat_lon,url,price_type,address_name,qfap_tags&where='+encodeURIComponent(w);
+ const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),9000);
+ fetch(u,{signal:ctl.signal}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{clearTimeout(t);if(ch!==evChiave)return;
+  /* scarto i luoghi senza indirizzo vero (il Comune li mette al centro di Parigi, 48.856578 2.351828) */
+  ev=(d.results||[]).filter(r=>r.lat_lon&&r.title&&!(Math.abs(r.lat_lon.lat-48.856578)<1e-5&&Math.abs(r.lat_lon.lon-2.351828)<1e-5)).map(r=>({k:'e',cat:'eventi',id:'e'+r.id,n:r.title,lead:r.lead_text||'',cover:/^https:\/\//.test(r.cover_url||'')?r.cover_url:'',credit:r.cover_credit||'',quando:String(r.date_description||'').replace(/<br\s*\/?>/g,' · ').replace(/<[^>]+>/g,'').replace(/\s+·\s*$/,''),url:/^https:\/\//.test(r.url||'')?r.url:'https://www.paris.fr/quefaire',prezzo:{gratuit:'gratis',payant:'a pagamento'}[r.price_type]||'',luogo:r.address_name||'',tg:r.qfap_tags||'',p:[r.lat_lon.lat,r.lat_lon.lon]}));
+  const h=new Date().toTimeString().slice(0,5);evStato=ev.length?`📅 ${ev.length} eventi del ${g.slice(8)}/12 entro 1,5 km, dal Comune di Parigi (fonte ufficiale, testi in francese).`:`📅 Nessun evento del Comune entro 1,5 km il ${g.slice(8)}/12.`;
+  try{localStorage.setItem('pdn-intorno-ev',JSON.stringify({g,p:punto,h,e:ev.map(({k,cat,...x})=>x)}))}catch(e){}
+  chips();disegna(false)}).catch(()=>{clearTimeout(t);if(ch!==evChiave)return;evChiave='';if(!ricorda()){ev=[];evStato='📅 Eventi del giorno non raggiungibili adesso: riprovo alla prossima apertura.'}chips();lista()})};
+
+const mappaInt=()=>{if(mp){mp.invalidateSize();return Promise.resolve()}
+ return (typeof carica==='function'?carica():Promise.reject()).then(()=>{if(mp)return;const w=$i('intWait');if(w)w.remove();
+  mp=L.map('intMap',{zoomControl:false,attributionControl:false,maxBounds:[[48.5,1.9],[49.1,3.2]],minZoom:9,maxZoom:18,center:punto||PARIGI,zoom:15});
+  L.tileLayer('https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png',{crossOrigin:'anonymous',maxZoom:18,maxNativeZoom:18}).addTo(mp);
+  L.control.zoom({position:'topright'}).addTo(mp);L.control.attribution({prefix:false}).addAttribution('© IGN Plan · Leaflet').addTo(mp);
+  mp.on('contextmenu',e=>mettiPunto([e.latlng.lat,e.latlng.lng],true));
+  if(io)mettiMe();if(punto)mettiPunto(punto,manuale)}).catch(()=>{const w=$i('intWait');if(w)w.textContent='Mappa non disponibile senza rete: qui sotto la lista dei posti vicini. (Per averla senza rete: Info → «📥 Mappa senza rete».)'})};
+const mettiMe=()=>{if(!mp||!io)return;if(!meMk)meMk=L.marker(io,{icon:L.divIcon({className:'',html:'<div class="int-me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),interactive:false,zIndexOffset:900}).addTo(mp);else meMk.setLatLng(io)};
+
+const zonaBase=()=>oggi()==='2026-12-13'?PARIGI:VDE;
+const cercaMe=()=>{if(!('geolocation' in navigator)){if(!punto)mettiPunto(zonaBase(),false);return}
+ if(watch!==null)return;
+ watch=navigator.geolocation.watchPosition(p=>{const primo=!io;io=[p.coords.latitude,p.coords.longitude];mettiMe();
+   if(primo&&!manuale){const lontano=POSTI.every(x=>dm(io,x.p)>8000);mettiPunto(lontano?zonaBase():io,false)}
+   else if(!manuale&&punto&&dm(punto,io)>150)mettiPunto(io,false)},
+  e=>{navigator.geolocation.clearWatch(watch);watch=null;if(!punto)mettiPunto(zonaBase(),false);
+   $i('intSub').textContent=e.code===1?'Posizione non consentita: vi mostro il centro della zona. Tieni premuto sulla mappa per scegliere un punto.':'Posizione non trovata: vi mostro il centro della zona.'},
+  {enableHighAccuracy:true,maximumAge:15000,timeout:15000})};
+
+let primaApertura=true;
+const apri=()=>{box.hidden=false;document.documentElement.style.overflow='hidden';try{localStorage.setItem('pdn-intorno-visto','1')}catch(e){}$i('intBolla').classList.remove('on');
+ if(primaApertura){primaApertura=false;chips();$i('intPanel').innerHTML='<p class="int-hint">📡 Cerco dove siete… Se il telefono chiede il permesso, tocca «Consenti».</p>';
+  /* senza risposta del GPS in 6 secondi parto dal centro della zona, poi mi sposto appena arriva */
+  setTimeout(()=>{if(!punto)mettiPunto(zonaBase(),false)},6000)}
+ cercaMe();mappaInt().then(()=>{if(mp)setTimeout(()=>mp.invalidateSize(),60)});
+ history.pushState({intorno:1},'');$i('intChiudi').focus()};
+const chiudi=(daIndietro)=>{if(box.hidden)return;box.hidden=true;document.documentElement.style.overflow='';
+ if(watch!==null){navigator.geolocation.clearWatch(watch);watch=null}btn.focus();if(!daIndietro&&history.state&&history.state.intorno)history.back()};
+btn.onclick=apri;$i('intChiudi').onclick=()=>chiudi(false);
+addEventListener('popstate',()=>chiudi(true));
+addEventListener('keydown',e=>{if(e.key==='Escape')chiudi(false)});
+$i('intIo').onclick=()=>{if(io){mettiPunto(POSTI.every(x=>dm(io,x.p)>8000)?zonaBase():io,false);if(mp&&meMk)mp.flyTo(io,16)}else{cercaMe();$i('intSub').textContent='📡 Cerco dove siete…'}};
+$i('intQui').onclick=()=>{if(mp){const c=mp.getCenter();mettiPunto([c.lat,c.lng],true)}};
+
+/* il tasto sta sopra la barra in basso (ne misuro l'altezza) e si fa trasparente mentre si scorre, per non coprire i testi */
+const misura=()=>{const n=document.querySelector('nav.bar');if(n){const r=n.getBoundingClientRect();document.documentElement.style.setProperty('--int-b',Math.round(innerHeight-r.top+10)+'px')}};
+addEventListener('resize',misura);setTimeout(misura,50);setTimeout(misura,800);
+let fermo=0;addEventListener('scroll',()=>{btn.classList.add('quieto');clearTimeout(fermo);fermo=setTimeout(()=>btn.classList.remove('quieto'),700)},{passive:true});
+/* la prima volta una bolla dice cos'è (poi mai più) */
+try{if(!localStorage.getItem('pdn-intorno-visto'))setTimeout(()=>{const b=$i('intBolla');b.classList.add('on');setTimeout(()=>b.classList.remove('on'),6000)},2500)}catch(e){}
+window.intornoApri=apri;
+})();
+</script>
+
 <script>
 /* Senza rete (metro, roaming): la pagina si salva sul telefono alla prima apertura. */
 if ('serviceWorker' in navigator && window.isSecureContext && location.protocol !== 'file:') {
