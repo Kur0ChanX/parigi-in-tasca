@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-28 00:31 · 01Rwcxc5wytQ
-booking 461 preso dai un check su tutto se ci aono info giuste itinerario ecc e info generali
-
 ## 2026-11-28 00:32 · 01Rwcxc5wytQ
 correggi ci saranno altei errori moxy ecc noi siamo al 23
 
@@ -126,3 +123,6 @@ Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, 
 
 ## 2026-12-10 08:09 · 01Rwcxc4d36R
 B secondo me
+
+## 2026-12-10 08:10 · 01Rwcxc4d36R
+altre scelte per tasto ora altri personaggi più famosi cosa proponi?
