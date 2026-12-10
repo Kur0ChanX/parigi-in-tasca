@@ -1,0 +1,35 @@
+{
+"account": "108763",
+"sessione": "2a3dc8c57319",
+"giorno": "2026-12-10",
+"turni": 2,
+"peso": 232087,
+"uscita": 9921,
+"contesto_max": 175113,
+"anomalie": [],
+"blocchi": {
+"Stop 8 · Segno delle domande nel titolo": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Segno delle domande nel titolo": [
+"12:52 · Segno delle domande nel titolo «🟡 🗼 Principale 23 · chiave del kit» (era «🟡 🗼 Principale 23 ❓1 · chiave del kit»; C454, « ❓N»): rinomina SOLO col titolo «🟡 🗼 Principale 23 · chiave del kit» (set_sessi"
+]
+},
+"remota": "01WTjqUxDzyX",
+"aiutanti": 0,
+"strumenti": 11,
+"bilancia": 2,
+"motori": {
+"opus": 232087
+},
+"grezzi": {
+"opus": [
+18,
+1371891,
+36220,
+0,
+9921
+]
+},
+"costo": 0.7626
+}
