@@ -1,16 +1,18 @@
 # Consegne della catena «Controllo» (chat parallela, segni 🟩 🟨 🟥 ⬛)
 
-## Stato (Controllo 43 `session_01Rwcxc5igh1UvsRPj6Hdy23`, 10/12 00:48 ora italiana, chiusa alla soglia; la apre la Controllo 43 con `create_session` (catena 1 di 8))
-- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261210-01Rwcxc5igh1/claude/parigi-ramo-definitivo.
-- **Online la v61** (PR 63, squash `a3a069c`; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = `{"v": 61}`, la pagina contiene `19203C`). Dentro: tasti fuori dalle schede (`:where(.btn,.pill):not(.card *)` e `:where(.chips) button:not(.card *)`, colore `#19203C`), barra in basso `#0F183D` e in alto `var(--bg)` pieni. Prova nuova «v61» in `tools/prova-web-app.js` (rossa sulla v60, verde sulla v61); giro locale 47/47, scritte, `fai-dicembre --controlla`, colori verdi.
-- **Barra Disney (C43, NON ancora nella pagina)**: piano e parole di Mario in `docs/lavori-in-corso/C43-stile-disney.md`. Proposta in prova (foto ultima `archivio/2026-12-10-barra-in-basso/7-disney-genio.png`): Tockins (Adesso), Marie (Domenica), Rémy col cucchiaio di Mario, Topolino, Dumbo in volo di Mario, Genio col cilindro di Mario; orecchie d'oro di Topolino dietro la scelta + stellina. Icone pronte in `archivio/2026-12-10-barra-in-basso/lavoro/icone/nav-*.webp` (6 file, ~35 KB); strumenti in `…/strumenti/`: `icone.py` (ritagli; sorgenti Disney Wiki da riscaricare, nomi dei file nel codice e in `lista.txt` non salvata: Cogsworth transparent.png, Marie DHBM.png, Mickey Mouse image transparent.png), `scontorna.py` (sfondo bianco via), `barra2.js` (CSS della proposta, da portare nella pagina).
-- **Aspetta Mario:** DOMANDA 1 🛑 (barra Disney ok?) e DOMANDA 2 (abbellimenti: 1 scritta stile Disney · 2 polvere di Trilli al tocco · 3 personaggio che saluta in cima a ogni sezione · 4 conto alla rovescia col castello · 5 fuochi sul castello la sera Disney · 6 tasto «spegni la neve»; consiglio 2 3 4 6), riga in «## 0»; «guarda la v61». Proposte 2 e 3 (icone a linea) scartate da Mario.
-- **Già deciso da Mario (non richiedere):** app tutta stile Disney con immagini Disney vere scontornate, mai icone disegnate da me (10/12: «rendimela speciale, fatta tutta stile Disney. Rendimi felice»); tasti, barre e schede pieni (niente neve attraverso, v60–v61); titoli delle tappe oro (10/12); le 6 foto grandi della v58 restano; via i consigli su cosa vedere a Disneyland (c'è la Guida Disneyland); abbellimenti natalizi e facce di Jack che cadono (dalla sua immagine, uso solo suo, copyright non è un problema per lui: 23:17); fiocchi e facce dietro le schede, piccoli, di misure diverse, che girano un po'; icona in stile Disney da immagini vere, mai disegni vettoriali nostri (19:23); nome «Lumière»; icona = Lumière della Bella e la Bestia (scelta 1, 9/12 23:56); foto Disney vere per uso suo (`noindex`); niente «per lui/per lei»; gusti: videogiochi, anime/manga, chitarre e rock, Harry Potter, Disney, Pixar, Stranger Things, Nightmare Before Christmas (lui), Malefica (lei), Up. Scaricare immagini Disney: permesso (23:17, vale per la DOMANDA 3).
-- **Da non rifare:** ricerche del 9/12 (ristoranti, specialità, negozi della domenica, mercatini, strade a piedi, sciopero ADP). Strumenti in `archivio/2026-12-09-v59-domande/strumenti/`: `foto-c41.js` (foto e video da `file://`, niente server; tempo della neve comandato con un `requestAnimationFrame` finto solo nella prova), `facce.py` (ritaglio delle facce), `scritta.py` (scritta in alto), `deco.py`, `foto_v59.js`, `video.js` (vecchi). Candidati scontornati del Disney Wiki: Malefica `https://static.wikia.nocookie.net/villains/images/6/62/MaleficentDisney.png/revision/latest`, Topolino `…/disney/images/2/2e/Disney_Mickey_Mouse.png`.
-- **Cosa preme a Mario adesso:** app speciale «tutta stile Disney» per il viaggio 13–17/12 (personaggi veri, scontornati). Ultima versione nuova sabato 12 entro le 18.
-- Controllo Da fare: 0 voci nuove (barra Disney e abbellimenti = DOMANDA 1 e 2 in «## 0»; v61 → riga «guarda la v61»).
+## Stato (Controllo 44 `session_01Rwcxc4d36RpXdJv8K7shmR`, 10/12 08:38 ora italiana, chiusa alla soglia; la apre la Controllo 44 con `create_session` (catena 2 di 8))
+- Ramo comune = origin (verifica: `git rev-parse HEAD` = `origin/claude/parigi-ramo-definitivo`). Nessun giro in corso. PR aperte: #2 (bozza) Kit 43 installato e viaggio 13–17 dicemb. Scorte NON unite: scorta-parallela-20261210-01Rwcxc4d36R/claude/parigi-ramo-definitivo.
+- **Online la v62** (PR 64, squash; verifica: `curl -s https://kur0chanx.github.io/parigi-in-tasca/dicembre/versione.json` = 62, `dicembre/foto/nav-adesso.webp` risponde 200): barra in basso coi personaggi INTERI: Malefica (Adesso, immagine di Mario `archivio/2026-12-10-barra-in-basso/da-mario/mario-malefica.jpg` scontornata), Jack col cappello da Babbo Natale (Domenica, Disney Wiki «Disney Emoji Blitz - Pin Emoji - Santa Jack.png», scelta B di Mario), Rémy, Topolino (Disney Wiki «Mickey Mouse image transparent.png»), Dumbo, Genio; orecchie d'oro dietro il tasto scelto. Icone 56×44 in `dicembre/foto/nav-*.webp`, nel `sw.js`. Strumento `archivio/2026-12-10-barra-in-basso/strumenti/icone.py` (niente ritagli; sorgenti da riscaricare con `api.php` di disney.fandom.com via `curl -G`, Python urllib = 403).
+- **v63 pronta, NON pubblicata** (sul ramo; aspetta DOMANDA 3 = ok alla foto 17 `archivio/2026-12-10-abbellimenti/17-meteo-3-fonti.png`): meteo con 3 fonti in piccolo sotto la scheda: Météo-France (`models=meteofrance_seamless`, base, solo 4 giorni, niente % di pioggia → mm), Europa ECMWF (`ecmwf_ifs025`), Germania DWD (`icon_seamless`); giorni oltre la portata dal Centro europeo con «*»; scelta in `localStorage` `pdn-meteo-fonte`, copie `pdn-meteo3-<fonte>`. Prova nuova in `tools/prova-web-app.js` (48/48 VERO, scritte senza FALSO). Verifica: la pagina contiene `meteofrance_seamless` e `{v:63`. Pubblicare = come PR 64 (`versione-v63`, giro locale da `scegli-giro.py`, squash, nastro).
+- **DOMANDA 2 abbellimenti**: foto e video mandati (`archivio/2026-12-10-abbellimenti/11-16`, fatti con `prove.js` lì dentro): 1A/1B scritte, 2 polvere di Trilli, 3 saluto, 4 conto col castello, 5 fuochi (piccoli: se scelti, più grandi), 6 spegni la neve (chiaro). Aspetta la scelta.
+- **Già deciso da Mario (non richiedere):** tutto quello della Controllo 43 (app tutta Disney con immagini vere, mai disegni miei; tasti pieni; titoli oro; foto della v58; nome e icona Lumière; facce di Jack; gusti) + 10/12: icone intere, Jack col cappello (B), Malefica su Adesso, 3 fonti meteo in piccolo.
+- **Da non rifare:** ricerca fonti meteo (ECMWF Green Book 2024 Francia: AROME batte ARPEGE e HRES; Open-Meteo Météo-France = 4 giorni, niente probabilità). Le candidate per «Adesso» (Bianconiglio, Olaf, Stitch, Cenerentola: `archivio/2026-12-10-barra-in-basso/lavoro/9-adesso-scelte.png`) superate da Malefica.
+- **Cosa preme a Mario adesso:** app speciale «tutta Disney» e meteo affidabile per il viaggio 13–17/12. Ultima versione nuova sabato 12 entro le 18.
+
+- Controllo Da fare: 0 voci nuove (v62 → «guarda la v62»; meteo → DOMANDA 3; abbellimenti → DOMANDA 2, tutte in «## 0»).
 
 ## Strade provate e scartate (perché; così la prossima non le rifà)
+- Jack intero (Disney Wiki KHII): troppo sottile, a 44 px non si legge → Jack col cappello. Ritagli delle icone: Mario «non tagliargli il cucchiaino» → interi. Open-Meteo: limite giornaliero finito per il contenitore il 10/12 → prove coi dati finti (`route`), sui telefoni nessun limite. Context7: quota del mese finita. Banner verde delle prove in alto copriva i personaggi in cima → saluto in basso nella copertina.
 - Barra a icone a linea disegnate da me (proposte 2 e 3): Mario «l'aereo l'hai fatto in modo pessimo», vuole immagini Disney vere. Dumbo e Rémy di Disney Wiki: sostituiti dalle immagini di Mario. Marie a matita con l'ombrello: sfondo bianco dentro, scartata → Marie DHBM.
 - SendUserFile di un confronto con «prima-dopo» nel nome: fermato dall'hook (lo crede due foto sciolte) → nome «…-confronto.png». `list_triggers` senza filtri: 56 KB → `enabled: true`, `limit` piccolo.
 - Icona: proposte 2 (Topolino e Minnie) e 3 (castello + Lumière) a misura di telefono si leggono peggio; Mario ha scelto 1.
@@ -31,43 +33,47 @@
 - `delete_trigger` fermato dai permessi → `update_trigger enabled=false`. Script Python con `$$` (o con nomi di comandi vietati) in heredoc fermato dalla guardia → script in un file (Write) e `python3 -I`.
 - Prova «dicembre: service worker suo» rossa «per lentezza»: falso, era l'attesa async che non aspetta (ERRORI 09/12, Controllo 41). Rossa a volte = prima la causa con un esperimento.
 ## Prossimi passi
-1. Avvio normale (prima `ReadNotifications`; scorta della Controllo 43 se c'è: contiene i messaggi di Mario di questa sessione). In «⚠️ Aspettano te» prima DOMANDA 1 e 2 della barra Disney.
-2. Mario risponde: v62 con la barra Disney (icone in `dicembre/foto/` o simile, precache nel `sw.js` di dicembre, CSS da `barra2.js` senza `!important`, `alt=""` e scritte che restano; fonti Disney Wiki e «immagini di Mario» nelle fonti della pagina) + gli abbellimenti scelti; prova nuova in `prova-web-app.js`; misura con `tools/allineamenti.mjs` (icone centrate); foto a Mario PRIMA di pubblicare; poi giro locale e PR come la 63 (ramo-copia `versione-vNN`, squash con `commit_message`).
-3. Ultima versione nuova sabato 12 entro le 18. Ora delle chiavi appena Mario la dice (`DOM`, `WAL`, `MSG`). Kit 57 se Mario dice «1» alla DOMANDA 1 della Controllo 31.
+1. Avvio normale. In «⚠️ Aspettano te» prima DOMANDA 3 (meteo, foto 17) e DOMANDA 2 (abbellimenti).
+2. DOMANDA 3 = 1 → pubblica la v63 (skill `pr`, come PR 64). Se Mario chiede cambi → correggi, foto nuova, poi pubblica.
+3. DOMANDA 2 risposta → abbellimenti scelti nella v64 (codice di prova in `archivio/2026-12-10-abbellimenti/prove.js`: POLVERE, SALUTO, CONTO, FUOCHI, FONT), prova nuova, foto/video a Mario prima di pubblicare. Ultima versione nuova sabato 12 entro le 18.
 ## Blocchi e rischi
 - Telefono di prova = imitazione (Playwright): bussola, condivisione e posizione vera si provano solo sul telefono di Mario. `docs/DA-FARE.md` vicino al tetto di 40 KB (39,9 KB). Fiocchi e facce stanno dietro le schede: sul telefono vero li giudica Mario (se pochi: più `N` o quota facce). Orari di spettacoli Disney, sciopero e voti dei ristoranti: fonti non ufficiali, segnate.
 - Pagina grande (~406 KB, quasi tutta la lista dei ristoranti): si salva una volta nel telefono; non scrivere a mano fra `/*MANGIARE-INIZIO*/` e `/*MANGIARE-FINE*/` (lo rifà `fai-mangiare.py`, la prova lo controlla).
 - Gli strumenti della pagina vecchia (`fai-mappe-dicembre.py`, `fai-mappa-viaggio.py`, `fai-ristoranti.py`) non vanno lanciati sulla pagina nuova.
 
 ## Ultimo messaggio di Mario
-(10/12, dopo l'handoff, alla Controllo 43)
-> Mettile intere le icone dei personaggi, ad esempio Remy, non tagliargli il cucchiaino, il genio intero. La domenica secondo me possiamo mettere qualcosa a tema Nightmare Before Christmas, lui è vestito da Babbo Natale, e adesso non mi piace molto quello.
+(10/12 ~08:40, dopo l'handoff, alla Controllo 44)
+> va bene
 
-→ icone intere (niente ritagli in `icone.py`: personaggio tutto, cucchiaio di Rémy e Genio interi); Domenica: Jack Skellington vestito da Babbo Natale (Sandy Claws) al posto di Marie. Prima la foto a Mario.
+→ risposta alla DOMANDA 3 (meteo 3 fonti, foto 17) = 1: pubblica la v63 (prossimo passo 2).
 
 ## Motore e forza di pensiero
 Motore: **claude-opus-5-5** (Opus 5.5) · impegno **Medio** (`medium`, dal registro della sessione): la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).
 
-## Testo per aprire la Controllo 44
-la apre la Controllo 43 con `create_session` (catena 1 di 8). Scritto da Controllo 43 il 10/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
+## Testo per aprire la Controllo 45
+la apre la Controllo 44 con `create_session` (catena 2 di 8). Scritto da Controllo 44 il 10/12/2026 (righe di fatto da `tools/consegne.py fatti --parallela`).
 
-Titolo: `🟩 🗼 Controllo 44 · barra Disney v62`
+Titolo: `🟩 🗼 Controllo 45 · v63 e abbellimenti`
 
 Testo da incollare:
 ```
-[AVVIO] Sei la chat parallela Controllo 44 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
+[AVVIO] Sei la chat parallela Controllo 45 di Parigi in tasca, linea «Controllo» (ramo claude/parigi-ramo-definitivo). git fetch origin claude/parigi-ramo-definitivo && git merge --ff-only origin/claude/parigi-ramo-definitivo (se «HEAD detached» prima git checkout claude/parigi-ramo-definitivo). Leggi CLAUDE.md, docs/ERRORI.md e le tue consegne docs/CONSEGNE-PARALLELA-CONTROLLO.md (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».
 ```
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-10 00:19 · [AVVIO] Sei la chat parallela Controllo 43 di Parigi in tasca, linea «Controllo»… → avvio; scorta della 42 unita
-- 2026-12-10 00:22 · oro → risposta alla DOMANDA 2 della Controllo 42 (titoli tappe oro, niente da cambiare)
-- 2026-12-10 00:27 · Anche nei tasti, quelli trasparenti, falli dietro, non farli vedere i fiocchi di… → v61 online (PR 63)
-- 2026-12-10 00:39 · Secondo te che cosa posso migliorare nell'app? Dammi dei consigli di perfezionam… → 5 consigli; DOMANDA 2 (abbellimenti) in «## 0»
-- 2026-12-10 00:39 · Sì, la verità anche, per esempio, i tasti di sotto non rispecchiano il template … → proposte 2 e 3 della barra (scartate), C43
-- 2026-12-10 00:42 · L'aereo l'hai fatto in modo pessimo. Scusa, non puoi utilizzare delle icone di D… → C43 barra Disney, `docs/lavori-in-corso/C43-stile-disney.md`, DOMANDA 1
-- 2026-12-10 00:42 · Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, … → icone scontornate; poi immagini di Mario (Dumbo, Rémy, Genio) in `archivio/2026-12-10-barra-in-basso/da-mario/`, foto 5 6 7
+- 2026-12-10 00:50 · [AVVIO] Sei la chat parallela Controllo 44 di Parigi in tasca, linea «Controllo»… → avvio fatto: scorta unita, consegne lette, DOMANDA 1 ricordata
+- 2026-12-10 08:09 · B secondo me → Jack col cappello, v62
+- 2026-12-10 08:10 · altre scelte per tasto ora altri personaggi più famosi cosa proponi? → foto 9 (superata da Malefica)
+- 2026-12-10 08:11 · prima publica → v62 online (PR 64)
+- 2026-12-10 08:16 · poi metti malefica questa al posto di ora → Malefica su Adesso, v62
+- 2026-12-10 08:16 · e publica → v62 online (PR 64)
+- 2026-12-10 08:22 · Per la domanda 2 vorrei vedere delle foto e dei video per capire bene. Tranne, v… → foto e video 11-16, DOMANDA 2
+- 2026-12-10 08:28 · usa meteo più attendibile possibile → v63 meteo 3 fonti
+- 2026-12-10 08:29 · non sò se quello della marina sia il più attendibile → spiegato: Météo-France = servizio ufficiale
+- 2026-12-10 08:29 · metti meteo per fonte → fonte scritta nel meteo, v63
+- 2026-12-10 08:30 · magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo… → v63 pronta, DOMANDA 3
 
 Ultimo, intero:
-> Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, eccetera, e abbellimenti vari.
+> magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
 
