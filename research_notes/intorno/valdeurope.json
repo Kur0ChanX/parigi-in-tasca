@@ -1,0 +1,691 @@
+[
+ {
+  "id": "mercatino-natale-val-deurope",
+  "n": "Mercatino di Natale di Val d'Europe (con pista di pattinaggio)",
+  "cat": "natale",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Serris · Val d'Europe",
+  "la": 48.8541,
+  "lo": 2.7815,
+  "d": "È il primo mercatino di Natale del centro commerciale Val d'Europe, nuovo nel 2026. All'aperto ci sono casette con dolci e specialità di stagione, una pista di pattinaggio per grandi e piccoli e la «stazione di Babbo Natale». Trucco: andateci la sera dopo i parchi, è aperto fino alle 22 e con le luci accese è più bello; dalla stazione RER Val d'Europe sono circa 8 minuti a piedi (stima).",
+  "o": "Dom 13, lun 14, mar 15, mer 16, gio 17/12: 11:00–22:00 (tutti i giorni fino al 3/1/2027)",
+  "p": "ingresso gratis; pista e foto con Babbo Natale a pagamento (prezzi non pubblicati)",
+  "t": 45,
+  "nota": "Il gospel c'è solo il sabato (voi non ci siete). Punto sulla mappa stimato: il mercatino è sul parcheggio esterno, tra Porte de la Volga e Porte de Seine.",
+  "f": [
+   [
+    "Val d'Europe · Un Voyage Féerique (sito ufficiale)",
+    "https://val-d-europe.klepierre.fr/evenements-actualites/evenements/un-voyage-feerique",
+    1
+   ],
+   [
+    "Sortir à Paris",
+    "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/357736-val-d-europe-s-2026-christmas-market-ice-rink-chalets-and-santa-claus-for-a-first-ever-event",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "natale-disney-village",
+  "n": "Natale al Disney Village",
+  "cat": "natale",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Chessy · Disney Village",
+  "la": 48.868172,
+  "lo": 2.784731,
+  "d": "Il Disney Village è fuori dai cancelli dei parchi: si entra gratis, senza biglietto. Fino al 6 gennaio è addobbato per Natale e nel 2026 ha decorazioni nuove: alberi e fiocchi di neve giganti ispirati a personaggi Disney, Pixar, Marvel e Star Wars (gioco: riconoscerli tutti) e nuovi angoli per le foto. Perfetto la sera: apre prima e chiude dopo i parchi.",
+  "o": "Tutti i giorni dalle 8:00 fino a tarda sera; negozi e locali hanno orari propri (app ufficiale Disneyland Paris)",
+  "p": "gratis",
+  "t": 60,
+  "nota": "Il Village è in rinnovo: qualche palizzata di cantiere. Se arrivate dalla stazione e non dai parchi c'è il controllo delle borse (fonte non ufficiale).",
+  "f": [
+   [
+    "Disneyland Paris · Disney Village (ufficiale)",
+    "https://www.disneylandparis.com/en-int/destinations/disney-village",
+    1
+   ],
+   [
+    "Disneyland Paris News · decorazioni di Natale 2026",
+    "https://news.disneylandparis.com/en/disneyland-paris-unveils-enchanting-new-holiday-decorations-for-christmas/",
+    1
+   ],
+   [
+    "Julie Ears",
+    "https://julieears.com/en/guides/disney-village",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Customers checking the menu, The Royal Pub, Disney Village, Chessy, 2026.jpg",
+   "autore": "DimiTalen",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "world-of-disney",
+  "n": "World of Disney",
+  "cat": "negozi",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Chessy · Disney Village",
+  "la": 48.868767,
+  "lo": 2.782361,
+  "d": "Il grande negozio Disney all'ingresso del Disney Village, si entra senza biglietto dei parchi. C'è di tutto: peluche, orecchie di Topolino, vestiti, la linea «Paris» con il castello e la Tour Eiffel e la linea ispirata alle attrazioni. Trucco: subito dopo la chiusura dei parchi è pienissimo; meglio un po' più tardi.",
+  "o": "Lun 14–mer 16/12: orario del giorno nell'app ufficiale; di solito fino alle 23:30 circa (fonte non ufficiale)",
+  "p": "gratis (ingresso)",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Disneyland Paris · World of Disney (ufficiale)",
+    "https://www.disneylandparis.com/en-int/shops/disney-village/world-of-disney",
+    1
+   ],
+   [
+    "Disneyland Paris · Shopping (linee «Paris» e «Attractions»)",
+    "https://www.disneylandparis.com/en-usd/shops/shopping-disneyland-paris",
+    1
+   ],
+   [
+    "Tarif Disneyland (orari indicativi)",
+    "https://www.tarif-disneyland.fr/disney-village",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "disney-wonders",
+  "n": "Disney Wonders",
+  "cat": "negozi",
+  "tag": [
+   "novita"
+  ],
+  "z": "Chessy · Disney Village",
+  "la": 48.8693,
+  "lo": 2.783,
+  "d": "Negozio nuovo, aperto il 22 settembre 2026 al posto del vecchio Disney Store, di fronte a World of Disney. È diviso in zone Disney, Pixar, Marvel e Star Wars e ha due grandi lampadari con più di 40 disegni di personaggi. Guardate le casse: Trilli e la lampada della Pixar «animano» le scene. La facciata è illuminata: di sera fa più effetto.",
+  "o": "Orario del giorno nell'app ufficiale Disneyland Paris (aperto la sera come gli altri negozi del Village)",
+  "p": "gratis (ingresso)",
+  "t": 25,
+  "nota": "Punto sulla mappa stimato: di fronte a World of Disney, vicino ad Annette's Diner.",
+  "f": [
+   [
+    "Disneyland Paris News · Disney Wonders (ufficiale)",
+    "https://news.disneylandparis.com/en/the-next-phase-of-the-transformation-of-disney-village-takes-shape",
+    1
+   ],
+   [
+    "Disneyland Paris · Disney Wonders (ufficiale)",
+    "https://www.disneylandparis.com/en-usd/shops/disney-village/disney-wonders",
+    1
+   ],
+   [
+    "Disneyphile (posizione)",
+    "https://www.disneyphile.fr/disney-wonders-boutique-disney-village",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "lego-store-disney-village",
+  "n": "LEGO Store, Disney Style e Déco by Disney",
+  "cat": "negozi",
+  "tag": [
+   "novita"
+  ],
+  "z": "Chessy · Disney Village",
+  "la": 48.869404,
+  "lo": 2.785625,
+  "d": "Tre negozi vicini, rinnovati o nuovi dal 2025. Al LEGO Store ci sono tutti i set LEGO Disney, il muro «Pick & Build» per riempire una scatola con i mattoncini che scegliete voi e la «Minifigure Factory» per creare una minifigure su misura. Accanto: Disney Style (vestiti, con servizio di personalizzazione) e Déco by Disney (oggetti per la casa e da collezione).",
+  "o": "LEGO Store: tutti i giorni 10:00–23:00. Disney Style e Déco by Disney: orari nell'app ufficiale",
+  "p": "gratis (ingresso)",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "LEGO · LEGO Store Disneyland Paris (ufficiale)",
+    "https://www.lego.com/en-us/stores/store/disneyland",
+    1
+   ],
+   [
+    "Disneyland Paris · The LEGO Store (ufficiale)",
+    "https://www.disneylandparis.com/en-int/shops/disney-village/the-lego-store",
+    1
+   ],
+   [
+    "Disneyland Paris · Disney Style (ufficiale)",
+    "https://www.disneylandparis.com/en-usd/shops/disney-village/disney-style",
+    1
+   ],
+   [
+    "Hello Disneyland (aperture 2025)",
+    "https://www.hellodisneyland.com/actualites/travaux-disney-village-disneyland-paris-nouveautes",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "panoramagique",
+  "n": "Pallone PanoraMagique",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Chessy · Disney Village",
+  "la": 48.869007,
+  "lo": 2.787114,
+  "d": "Un grande pallone pieno di elio, legato a terra, che sale a 100 metri sopra il lago del Disney Village. Da lassù vedete i parchi, gli hotel e la campagna intorno; il volo dura circa 6 minuti. Trucco: a dicembre fa buio presto, quindi il volo delle 18–19 mostra tutto illuminato. Vola solo con il bel tempo: guardate lo stato del volo in diretta sul sito.",
+  "o": "Tutti i giorni 10:00–20:00 (solo se il meteo lo permette)",
+  "p": "20 € sul posto, 19 € online (dai 12 anni)",
+  "t": 30,
+  "nota": "Può chiudere senza preavviso per il vento. I biglietti online non saltano la coda.",
+  "f": [
+   [
+    "PanoraMagique · informazioni pratiche (ufficiale)",
+    "https://panoramagique.com/informations-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime · volo PanoraMagique",
+    "https://ticket.parisjetaime.com/en/other-activities-and-experiences-c11/flight-aboard-the-ballon-panoramagique-du-disneyr-village-190",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:PanoraMagique, Disney Village, Disneyland Paris.jpg",
+   "autore": "Hans Brian Brandsberg Berg from Kalmar, SWEDEN",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "pallina-natale-hotel-new-york",
+  "n": "Pallina di Natale gigante del Disney Hotel New York",
+  "cat": "natale",
+  "tag": [
+   "chicca",
+   "novita"
+  ],
+  "z": "Chessy · Lago Disney",
+  "la": 48.870477,
+  "lo": 2.788382,
+  "d": "Davanti all'ingresso del Disney Hotel New York – The Art of Marvel, dal lato del Lago Disney, c'è la tradizionale pallina di Natale gigante. Nel 2026 ha un disegno nuovo: il Dottor Destino su sfondo verde, per l'uscita di «Avengers: Doomsday» il 16 dicembre. Ci arrivate in 5 minuti a piedi dal Disney Village, lungo il lago: di sera le luci si riflettono nell'acqua.",
+  "o": "All'aperto, visibile sempre",
+  "p": "gratis",
+  "t": 20,
+  "nota": "L'annuncio ufficiale (6/11/2026) diceva che la pallina sarebbe stata «installata a breve»: non ho una foto che confermi che c'è già. Nell'hotel c'è un negozio Marvel aperto anche a chi non dorme lì.",
+  "f": [
+   [
+    "Disneyland Paris News · decorazioni di Natale 2026 (ufficiale)",
+    "https://news.disneylandparis.com/en/disneyland-paris-unveils-enchanting-new-holiday-decorations-for-christmas/",
+    1
+   ],
+   [
+    "Disneyland Paris · Shopping negli hotel (ufficiale)",
+    "https://www.disneylandparis.com/en-usd/shops/shopping-disneyland-paris",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Hotel \"New York\" (7007364128).jpg",
+   "autore": "Alias 0591 from the Netherlands",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "albero-pneumatici-santa-fe",
+  "n": "Albero di Natale di pneumatici al Disney Hotel Santa Fe",
+  "cat": "natale",
+  "tag": [
+   "chicca",
+   "novita"
+  ],
+  "z": "Coupvray · hotel Disney",
+  "la": 48.872967,
+  "lo": 2.795874,
+  "d": "Novità 2026: l'hotel Disney Santa Fe è addobbato a tema «Cars». Fuori c'è un albero di Natale altissimo fatto di pneumatici; dentro, nella hall, un albero di 3 metri con nastri a scacchi e decorazioni di Saetta McQueen e Cricchetto. Una foto diversa dal solito, anche per adulti appassionati di auto.",
+  "o": "L'albero di pneumatici è all'aperto, visibile sempre",
+  "p": "gratis",
+  "t": 20,
+  "nota": "È un hotel: la hall non è un'attrazione, entrate con discrezione. Dal Disney Village circa 1,3 km, 15–20 minuti a piedi (stima).",
+  "f": [
+   [
+    "Disneyland Paris News · decorazioni di Natale 2026 (ufficiale)",
+    "https://news.disneylandparis.com/en/disneyland-paris-unveils-enchanting-new-holiday-decorations-for-christmas/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:DisneyLand Paris, Santa Fe Hotela - Disney's Hotel Santa Fe - Tagzania - 1777627552802.jpg",
+   "autore": "Andoni (Tagzania user ID: 30878)",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "la-vallee-village",
+  "n": "La Vallée Village (outlet di lusso)",
+  "cat": "negozi",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Serris · Val d'Europe",
+  "la": 48.853379,
+  "lo": 2.783453,
+  "d": "Un villaggio di negozi all'aperto con più di 110 boutique di moda e lusso a prezzi scontati, a circa 10 minuti a piedi dalla stazione RER Val d'Europe (stima). A Natale è tutto illuminato e a dicembre ci sono esibizioni di gospel, pianoforte e danza (date non indicate). Trucco: chiude alle 20, quindi dopo i parchi c'è poco tempo; meglio domenica mattina o giovedì mattina.",
+  "o": "Dom 13, lun 14, mar 15, mer 16, gio 17/12: 10:00–20:00",
+  "p": "gratis (ingresso)",
+  "t": 90,
+  "nota": "",
+  "f": [
+   [
+    "La Vallée Village · orari (ufficiale)",
+    "https://www.thebicestercollection.com/la-vallee-village/fr/horaire",
+    1
+   ],
+   [
+    "La Vallée Village · Natale (ufficiale)",
+    "http://www.thebicestercollection.com/la-vallee-village/ar/visit/christmas",
+    1
+   ],
+   [
+    "Paris je t'aime · La Vallée Village",
+    "https://parisjetaime.com/eng/shopping/la-vallee-village-p3722",
+    1
+   ],
+   [
+    "Paris Capitale",
+    "https://pariscapitale.com/shopping-paris/grands-magasins/la-saison-des-merveilles-souvre-a-la-vallee-village",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:La Vallée Village, février 2025 1.jpg",
+   "autore": "Artvill",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "centro-val-deurope",
+  "n": "Centro commerciale Val d'Europe e ipermercato Auchan",
+  "cat": "negozi",
+  "tag": [],
+  "z": "Serris · Val d'Europe",
+  "la": 48.855532,
+  "lo": 2.781777,
+  "d": "Grande centro commerciale con circa 190 negozi e ristoranti, attaccato alla stazione RER Val d'Europe. Utile la sera dopo i parchi: i negozi chiudono alle 20:30 e l'ipermercato Auchan alle 21:30. All'Auchan trovate regali golosi francesi (formaggi, biscotti, cioccolato, vino) a prezzi da supermercato.",
+  "o": "Negozi: lun–mer 14–16 e gio 17: 10:00–20:30; dom 13: 10:00–20:00. Auchan: lun–sab 8:30–21:30, dom 9:30–19:30",
+  "p": "gratis",
+  "t": 60,
+  "nota": "Nel periodo delle feste chiude solo il 25/12.",
+  "f": [
+   [
+    "Val d'Europe · orari e accesso (ufficiale)",
+    "https://val-d-europe.klepierre.fr/practical-information",
+    1
+   ],
+   [
+    "Paris je t'aime · Val d'Europe",
+    "https://parisjetaime.com/eng/shopping/val-d-europe-p3738",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Centre Commercial Val Europe - Serris (FR77) - 2025-10-13 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "sea-life-val-deurope",
+  "n": "Acquario SEA LIFE Paris",
+  "cat": "fare",
+  "tag": [],
+  "z": "Serris · Val d'Europe",
+  "la": 48.855438,
+  "lo": 2.784118,
+  "d": "Acquario dentro il centro Val d'Europe: circa 50 vasche e 350 specie, con squali, tartarughe marine, razze, pinguini e un tunnel sott'acqua. Nel 2026 compie 25 anni e ha un percorso speciale fino al 31 dicembre. Con i vostri orari va bene solo domenica 13 o giovedì 17 di mattina: apre alle 10 e la sera è già chiuso.",
+  "o": "Tutti i giorni 10:00–18:30, ultimo ingresso 17:30",
+  "p": "25 € sul posto, da 20 € online (adulti)",
+  "t": 90,
+  "nota": "Pasti degli animali: pinguini alle 11:00, tartarughe alle 11:30. Prenotando online almeno il giorno prima si risparmia fino al 20%.",
+  "f": [
+   [
+    "SEA LIFE Paris (ufficiale)",
+    "https://www.visitsealife.com/paris",
+    1
+   ],
+   [
+    "SEA LIFE Paris · FAQ orari e prezzi (ufficiale)",
+    "https://www.visitsealife.com/paris/preparez-votre-visite/avant-votre-visite/faq",
+    1
+   ],
+   [
+    "Paris je t'aime · Aquarium Sea Life",
+    "https://parisjetaime.com/eng/culture/aquarium-sea-life-p1447",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:France - Val d'Europe - Sea Life - Tunnel.JPG",
+   "autore": "Pinpin",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "imagi-park",
+  "n": "Imagi Park: bowling, kart elettrici e laser game",
+  "cat": "fare",
+  "tag": [
+   "novita"
+  ],
+  "z": "Serris · Val d'Europe",
+  "la": 48.854167,
+  "lo": 2.774928,
+  "d": "Polo di giochi al coperto aperto nel 2025 vicino alla stazione Val d'Europe: 14.000 m². Il cuore è Speed Park: 25 piste da bowling, una pista di kart elettrici, laser game, sale karaoke, giochi arcade e biliardo, con due bar. Ideale la sera dopo i parchi: è aperto fino a mezzanotte, anche senza prenotare.",
+  "o": "Speed Park: dom 13 11:00–24:00; lun 14, mar 15, mer 16: 13:00–24:00; gio 17: 13:00–01:00",
+  "p": "Bowling 9,70 € a partita + scarpe 1,80 €; kart 19,90 € (dai 15 anni); formula 3 attività 34 €",
+  "t": 90,
+  "nota": "Valgono gli orari «fuori vacanze scolastiche». Kart: altezza minima 1,50 m per gli adulti.",
+  "f": [
+   [
+    "Imagi Park (ufficiale)",
+    "https://imagipark-entertainment.com/",
+    1
+   ],
+   [
+    "Speed Park Val d'Europe · orari (ufficiale)",
+    "https://speedpark.fr/val-deurope",
+    1
+   ],
+   [
+    "Speed Park · bowling (ufficiale)",
+    "https://speedpark.fr/val-deurope/bowling/",
+    1
+   ],
+   [
+    "Speed Park · formule (ufficiale)",
+    "https://speedpark.fr/val-deurope/nos-formules",
+    1
+   ],
+   [
+    "Paris je t'aime · Val d'Europe (apertura 2025)",
+    "https://parisjetaime.com/eng/shopping/val-d-europe-p3738",
+    1
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "fort-boyard-aventures",
+  "n": "Fort Boyard Aventures",
+  "cat": "fare",
+  "tag": [
+   "chicca",
+   "novita"
+  ],
+  "z": "Serris · Val d'Europe",
+  "la": 48.854167,
+  "lo": 2.774928,
+  "d": "Il gioco ufficiale del celebre programma TV «Fort Boyard», aperto a fine 2025 al primo piano di Imagi Park. In squadra da 2 a 5 persone entrate nelle celle e superate prove di forza, abilità, equilibrio e logica per vincere chiavi e indizi; alla fine, nella Sala del Tesoro, indovinate la parola segreta per liberare i «Boyard». Divertente anche solo fra adulti.",
+  "o": "Lun 14: chiuso. Mar 15: 14:00–20:00. Mer 16: 12:00–20:00. Dom 13: 10:00–19:00. Gio 17: 14:00–20:00",
+  "p": "23 € (formula Scoperta, circa 50 minuti) o 29 € (Esplorazione, circa 1 ora e 15)",
+  "t": 75,
+  "nota": "Chiude alle 20: dopo i parchi serve arrivare entro le 18:30–19:00. Meglio prenotare online. Stesso edificio di Imagi Park.",
+  "f": [
+   [
+    "Fort Boyard Aventures Val d'Europe (ufficiale)",
+    "https://www.fortboyardaventures.fr/val-deurope",
+    1
+   ],
+   [
+    "Imagi Park (ufficiale)",
+    "https://imagipark-entertainment.com/",
+    1
+   ],
+   [
+    "Le Moniteur de Seine-et-Marne (apertura 1/10/2025)",
+    "https://mesinfos.fr/77700-serris/fort-boyard-s-exporte-a-serris-343435.html",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "place-de-toscane",
+  "n": "Place de Toscane",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Serris · Val d'Europe",
+  "la": 48.855842,
+  "lo": 2.784894,
+  "d": "Una piazza ovale pedonale ispirata alla Piazza dell'Anfiteatro di Lucca, disegnata dall'architetto italiano Pier Carlo Bontempi, premio Palladio 2008. Con l'obelisco al centro e i palazzi tutt'intorno sembra un angolo d'Italia accanto a Disneyland. È all'uscita del centro commerciale, vicino all'acquario: bella da vedere la sera con le luci di Natale di Serris.",
+  "o": "Piazza pubblica, sempre aperta",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "EpaMarne · Val d'Europe (ente pubblico)",
+    "https://www.epamarne-epafrance.fr/projet/le-val-deurope-entre-attractions-et-attractivites",
+    1
+   ],
+   [
+    "Ville de Serris · luci di Natale dal 1° dicembre",
+    "https://www.serris.fr/sortir-bouger/temps-forts-439.html",
+    1
+   ],
+   [
+    "Batiactu (ispirazione a Lucca)",
+    "https://www.batiactu.com/edito/euro-disney-associes-sca-devoile-place-toscane-4773.php",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Serris - place Toscane 01.jpg",
+   "autore": "Fab5669",
+   "licenza": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "mercato-serris-domenica",
+  "n": "Mercato della domenica di Serris",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Serris · Municipio",
+  "la": 48.856746,
+  "lo": 2.785635,
+  "d": "Ogni domenica mattina, sul cours du Danube accanto al Municipio, c'è il mercato del paese: solo cibo di produttori della zona e artigianato. Un momento da abitanti del posto prima di partire per Parigi, a 2 minuti a piedi da Place de Toscane.",
+  "o": "Dom 13/12: 8:00–13:00",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Serris · Marché de Serris (ufficiale)",
+    "https://www.serris.fr/vie-quotidienne/marche-de-serris-1615.html",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Hôtel Ville - Serris (FR77) - 2025-08-09 - 2.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercatino-natale-saria",
+  "n": "Mercatino di Natale di Saria (Serris vecchia)",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Serris · Bourg",
+  "la": 48.841509,
+  "lo": 2.790602,
+  "d": "Piccolo mercatino di Natale del Comune nel borgo antico di Serris: dolci, cioccolato, creazioni artigianali e idee regalo, con Babbo Natale, il laboratorio delle letterine con gli elfi e uno spettacolo di bolle di sapone. Molto locale, lontano dalla folla di Disney.",
+  "o": "Dom 13/12: 11:00–19:00 (c'è solo sab 12 e dom 13)",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Apre alle 11:00: ci state solo se partite per Parigi dopo le 11:15. Domenica sera, al vostro ritorno, è già chiuso.",
+  "f": [
+   [
+    "Ville de Serris · Marché de Noël de Saria 2026 (ufficiale)",
+    "https://serris.fr/agenda-133/marche-de-noel-de-saria-2026-2485.html",
+    1
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "feeries-noel-lagny",
+  "n": "Luci di Natale e ruota panoramica di Lagny-sur-Marne",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Lagny-sur-Marne",
+  "la": 48.880144,
+  "lo": 2.707281,
+  "d": "Lagny è un'antica cittadina medievale sulla Marna. Per le «Féeries de Noël» il giardino Foucher de Careil si riempie di luci (ingresso libero) e nel vicino square Paul Tessier ci sono una ruota panoramica con vista sul fiume e casette con vin brulé. Domenica 13 è anche l'ultimo giorno del grande mercatino sul lungofiume, con la parata di Natale dalle 17.",
+  "o": "Giardino illuminato: fino al 3/1/2027, accesso libero. Ruota: orari 2026 non pubblicati (nel 2025 tutti i giorni 14:00–19:00). Mercatino: dom 13/12 10:00–19:00, poi finisce",
+  "p": "luci gratis; ruota a pagamento (prezzo non pubblicato)",
+  "t": 60,
+  "nota": "Fuori mano: circa 15–20 minuti in auto da Serris (stima). Non è sulla linea RER A: in treno serve il Transilien P (stazione Lagny-Thorigny).",
+  "f": [
+   [
+    "Lagny-sur-Marne · Féeries de Noël 2026 (ufficiale)",
+    "https://lagny-sur-marne.fr/evenement/les-feeries-de-noel-2/",
+    1
+   ],
+   [
+    "Marne & Gondoire Tourisme · mercatino 2026 (ufficiale)",
+    "https://www.marneetgondoire-tourisme.fr/fr/accueil/marche-de-noel-de-marne-gondoire/",
+    1
+   ],
+   [
+    "Lagny-sur-Marne · Féeries 2025, orari ruota (ufficiale)",
+    "https://www.lagny-sur-marne.fr/les-feeries-de-noel",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Pont Maunoury - Lagny-sur-Marne (FR77) - 2025-07-22 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "fo-guang-shan",
+  "n": "Tempio buddista Fo Guang Shan",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Bussy-Saint-Georges",
+  "la": 48.837944,
+  "lo": 2.726204,
+  "d": "Il più grande centro buddista d'Europa (8.000 m²), aperto nel 2012 su una «Spianata delle religioni» unica in Francia, accanto a una pagoda laotiana e a una moschea. Dentro: sale silenziose, giardini zen, una galleria d'arte e un grande Buddha di giada bianca da non perdere. Ingresso libero e atmosfera molto calma.",
+  "o": "Dom 13 e gio 17/12: 10:00–17:00 (chiuso il lunedì)",
+  "p": "gratis",
+  "t": 60,
+  "nota": "Luogo di culto: vestiti sobri e silenzio. RER A fino a Bussy-Saint-Georges (1 fermata da Val d'Europe), poi circa 1,5 km a piedi (stima).",
+  "f": [
+   [
+    "Seine-et-Marne Attractivité · Temple Fo Guang Shan (ufficiale)",
+    "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/5547945-temple-fo-guang-shan",
+    1
+   ],
+   [
+    "Ville de Bussy-Saint-Georges · luoghi di culto (ufficiale)",
+    "https://www.bussysaintgeorges.fr/ma-ville/les-lieux-de-cultes",
+    1
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "castello-specchi-rentilly",
+  "n": "Castello di specchi di Rentilly",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Bussy-Saint-Martin",
+  "la": 48.846971,
+  "lo": 2.671332,
+  "d": "Un castello rivestito di una «pelle» di specchi dall'artista Xavier Veilhan: riflette il parco, l'acqua e il cielo. È un museo gratuito dentro un parco di circa 50 ettari. Mercoledì 16 c'è la «Promenade lumineuse»: una passeggiata nel parco al buio, con piccole luci, musica e artisti nascosti fra gli alberi.",
+  "o": "Parco: tutti i giorni 9:00–20:00. Museo nel castello: mer 16 14:00–18:00, dom 13 10:00–13:00 e 14:00–18:00. Promenade lumineuse: mer 16/12 alle 17:30 e alle 18:30 (45 minuti)",
+  "p": "gratis",
+  "t": 60,
+  "nota": "Promenade: dai 6 anni, posti limitati, prenotazione obbligatoria al 01 60 35 46 72 (in francese). Fuori mano: circa 15 minuti in auto da Serris (stima).",
+  "f": [
+   [
+    "Marne et Gondoire · Château de Rentilly (ufficiale)",
+    "https://www.marneetgondoire.fr/culture-et-loisirs/parc-culturel-de-rentilly-michel-chartier/le-chateau-de-rentilly-musee-intercommunal",
+    1
+   ],
+   [
+    "Parc culturel de Rentilly · programma autunno-inverno 2026 (ufficiale)",
+    "https://www.marneetgondoire.fr/documents/Publications/Parc_culturel_de_Rentilly/Programme_Automne_Hiver_2026-WEB.pdf",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Bussy-Saint-Martin (77) Château de Rentilly 597.jpg",
+   "autore": "GFreihalter",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "coupvray-castello-braille",
+  "n": "Coupvray: parco del castello e paese di Louis Braille",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Coupvray",
+  "la": 48.8889,
+  "lo": 2.795493,
+  "d": "Coupvray è il paese dove nacque Louis Braille, l'inventore della scrittura per i ciechi, a pochi minuti da Disneyland. Nel parco del castello dei Rohan passeggiate lungo il bacino d'acqua, fra le rovine consolidate del castello (costruito intorno al 1600) e la colombaia restaurata. A circa 700 metri c'è la casa natale di Braille (13 rue Louis Braille), una tipica casa contadina del Settecento.",
+  "o": "Parco: dom 13 e gio 17/12 dalle 9:00 alle 17:00 (orario invernale, chiuso il lunedì)",
+  "p": "gratis",
+  "t": 45,
+  "nota": "Il museo nella casa di Braille in inverno apre solo mer–dom 14:00–17:00: con i vostri orari lo vedete solo da fuori. Nel parco vietati bici e animali.",
+  "f": [
+   [
+    "Coupvray · Espace des Rohan (ufficiale)",
+    "https://www.coupvray.fr/decouvrir-coupvray/patrimoine/lespace-des-rohan",
+    1
+   ],
+   [
+    "Val d'Europe Agglomération · Musée Louis Braille (ufficiale)",
+    "https://www.valdeuropeagglo.fr/musee-louis-braille",
+    1
+   ],
+   [
+    "Musée Louis Braille (ufficiale)",
+    "https://museelouisbraille.com/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Coupvray (77), façade du château ruiné 2.jpg",
+   "autore": "Pierre Poschadel",
+   "licenza": "CC BY-SA 4.0"
+  }
+ }
+]
