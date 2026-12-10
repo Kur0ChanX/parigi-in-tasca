@@ -2,33 +2,36 @@
 "account": "cba507",
 "sessione": "fcac30e02d09",
 "giorno": "2026-12-10",
-"turni": 3,
-"peso": 139395,
-"uscita": 2985,
-"contesto_max": 122514,
+"turni": 4,
+"peso": 918456,
+"uscita": 24536,
+"contesto_max": 168287,
 "anomalie": [
-"1 uscite di strumento enormi (164 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+"1 uscite di strumento enormi (164 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"4 uscite di strumento enormi (175 KB la più grande): leggere a pezzi (grep -n, sed -n)"
 ],
 "remota": "01Rwcxc4d36R",
 "aiutanti": 0,
-"strumenti": 11,
+"strumenti": 54,
 "motori": {
-"opus": 139395
+"opus": 918456
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-19,
-826657,
-33428,
+101,
+7099099,
+68612,
 0,
-2985
+24536
 ]
 },
-"costo": 0.4926,
+"costo": 2.4599,
 "blocchi": {
 "Stop 10 · Promessa a Mario senza voce": 1,
-"Stop 7 · Domanda ripetuta (Mario 27/10: «non": 1
+"Stop 7 · Domanda ripetuta (Mario 27/10: «non": 1,
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 11 · 📸 Foto o video di": 1
 },
 "esempi_blocchi": {
 "Stop 10 · Promessa a Mario senza voce": [
@@ -36,6 +39,12 @@
 ],
 "Stop 7 · Domanda ripetuta (Mario 27/10: «non": [
 "01:04 · Domanda ripetuta (Mario 27/10: «non rifarmi le stesse domande in loop»): l'hai già fatta e Mario non ha scritto dopo. Togli il blocco «❓» da questo messaggio: la domanda resta nelle consegne e si rifà"
+],
+"Stop 7 · Domanda a Mario poco chiara": [
+"08:29 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 2** (con foto e video) 📌 Di cosa parliam», C233, E145): mancano le scelte numerate «1 · … · 2 · …». NON riscrivere la domanda intera: Mario l'ha già l"
+],
+"Stop 11 · 📸 Foto o video di": [
+"08:29 · 📸 Foto o video di questa sessione in archivio/, non mandati a Mario e senza riga in «## 0. Aspetta Mario» (C516, E498): archivio/2026-12-10-barra-in-basso/ (2 file). Per Mario → mandali ORA con la dom"
 ]
 }
 }
