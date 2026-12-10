@@ -2,36 +2,40 @@
 "account": "cba507",
 "sessione": "fcac30e02d09",
 "giorno": "2026-12-10",
-"turni": 1,
-"peso": 112825,
-"uscita": 2778,
-"contesto_max": 81193,
+"turni": 3,
+"peso": 139395,
+"uscita": 2985,
+"contesto_max": 122514,
 "anomalie": [
 "1 uscite di strumento enormi (164 KB la più grande): leggere a pezzi (grep -n, sed -n)"
 ],
 "remota": "01Rwcxc4d36R",
 "aiutanti": 0,
-"strumenti": 10,
+"strumenti": 11,
 "motori": {
-"opus": 112825
+"opus": 139395
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-15,
-582797,
-32512,
+19,
+826657,
+33428,
 0,
-2778
+2985
 ]
 },
-"costo": 0.4323,
+"costo": 0.4926,
 "blocchi": {
-"Stop 10 · Promessa a Mario senza voce": 1
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 7 · Domanda ripetuta (Mario 27/10: «non": 1
 },
 "esempi_blocchi": {
 "Stop 10 · Promessa a Mario senza voce": [
 "00:50 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Prima di pubblicarla ti mando le foto.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o lettura dei "
+],
+"Stop 7 · Domanda ripetuta (Mario 27/10: «non": [
+"01:04 · Domanda ripetuta (Mario 27/10: «non rifarmi le stesse domande in loop»): l'hai già fatta e Mario non ha scritto dopo. Togli il blocco «❓» da questo messaggio: la domanda resta nelle consegne e si rifà"
 ]
 }
 }
