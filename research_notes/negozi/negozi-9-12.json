@@ -135,7 +135,7 @@
   "vicino_a": "Place Saint-Michel / Notre-Dame",
   "aperto_dom13": true,
   "orari_dom13": "Sito ufficiale: domenica 13–18 (vista 09/12/2026). Google (dati 05/11/2026): domenica 13–18:30.",
-  "fermata": "Maubert–Mutualité (M10) o Saint-Michel (M4, RER B/C)",
+  "fermata": "Maubert–Mutualité (M10) o Saint-Michel–Notre-Dame (RER B/C; M4 chiusa fino al 19/12)",
   "sito": "https://www.hayakushop.com/boutique/index.php?controller=cms&id_cms=7",
   "maps": "https://www.google.com/maps/search/?api=1&query=Hayaku%20Shop%2C%204%20rue%20Dante%2C%2075005%20Paris",
   "voti": [
@@ -195,7 +195,7 @@
   "vicino_a": "Place Saint-Michel → Saint-Germain-des-Prés",
   "aperto_dom13": true,
   "orari_dom13": "Sito ufficiale: domenica 14–21 (vista 09/12/2026). Google (dati 02/11/2026): domenica 14–20.",
-  "fermata": "Saint-Michel (M4) o Odéon (M4, M10)",
+  "fermata": "Odéon (M4, M10) o RER B/C Saint-Michel–Notre-Dame (M4 a Saint-Michel chiusa fino al 19/12)",
   "sito": "https://www.aaapoumbapoum.com/",
   "maps": "https://www.google.com/maps/search/?api=1&query=Aaapoum%20Bapoum%2C%2014%20rue%20Serpente%2C%2075006%20Paris",
   "voti": [
