@@ -121,3 +121,10 @@ metti meteo per fonte
 
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
+
+
+## 2026-12-10 08:44 · 01Rwcxc6zEM7 (con 2 immagini: archivio/2026-12-10-abbellimenti/da-mario/jack-corpo-intero.png, malefica-corpo-intero.png)
+animati metti questi corpo intero
+
+## 2026-12-10 08:45 · 01Rwcxc6zEM7
+Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene. E poi pubblica.
