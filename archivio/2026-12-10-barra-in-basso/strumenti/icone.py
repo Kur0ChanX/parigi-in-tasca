@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 SRC, OUT = sys.argv[1], sys.argv[2]
 FILE = {  # chiave del tasto: immagine di partenza (trasparente)
     'adesso': 'tockins.img',        # Tockins (La Bella e la Bestia), Disney Wiki «Cogsworth transparent.png»
-    'domenica': 'jack-intero.img',  # Jack vestito da Babbo Natale (Nightmare Before Christmas), Disney Wiki «Jack Skellington (Santa outfit) KHII.png»
+    'domenica': 'jack-faccia.img',  # Jack col cappello da Babbo Natale (Nightmare Before Christmas), Disney Wiki «Disney Emoji Blitz - Pin Emoji - Santa Jack.png» (Mario 10/12: B)
     'mangiare': 'remy.png',         # Rémy col cucchiaio: immagine di Mario, scontornata con scontorna.py
     'disney': 'topolino.img',       # Topolino, Disney Wiki «Mickey Mouse image transparent.png»
     'ritorno': 'dumbo.png',         # Dumbo in volo con Timoteo: immagine di Mario, scontornata
