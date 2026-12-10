@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-11-28 00:22 · 01Rwcxc5wytQ
-Dormiano nell appartamento 23 guarda tutta l'app con cura per itinerario info ecc ecc in base a dove dormiamo
-
 ## 2026-11-28 00:31 · 01Rwcxc5wytQ
 booking 461 preso dai un check su tutto se ci aono info giuste itinerario ecc e info generali
 
@@ -126,3 +123,6 @@ L'aereo l'hai fatto in modo pessimo. Scusa, non puoi utilizzare delle icone di D
 
 ## 2026-12-10 00:42 · 01Rwcxc5igh1
 Distano dai pixel, magari scontornando, non lo so, facendo delle piccole icone, eccetera, e abbellimenti vari.
+
+## 2026-12-10 08:09 · 01Rwcxc4d36R
+B secondo me
