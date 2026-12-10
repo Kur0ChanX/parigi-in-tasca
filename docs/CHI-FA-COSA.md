@@ -33,6 +33,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | PR 51 | Controllo 29 | v49 da `versione-v49` (commit c2dd9ee), unita 23/11 | — | 23/11 |
 | C33 | Controllo 35 (da Controllo 34) | Guida di dicembre pronta per il viaggio: domenica con valigie al n. 23 alle 10, scheda «Adesso», mappa «dove siamo», pulizia | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C33-guida-viaggio.md` | 9/12 |
 | C34 | Controllo 42 (da Controllo 41) | Guida di dicembre più smart: v59 «più Natale» online (neve, lucine, fiocchi e facce di Jack), aspetta che Mario la guardi sul telefono; poi icona «Lumière» in stile Disney | `dicembre/parigi-disney-natale.html`, `tools/prova-web-app.js`, `docs/lavori-in-corso/C34-guida-smart.md` | 9/12 |
+| C44 | Controllo 46 | «Intorno a me»: posti belli vicini sulla mappa con foto e scheda (domande 1-3 aperte) | `dicembre/parigi-disney-natale.html`, `docs/lavori-in-corso/C44-intorno-a-me.md` | 10/12 |
 | PR 52 | Controllo 31 | v50 da `versione-v50` (commit 561718c), unita 27/11 | — | 27/11 |
 | PR 53 | Controllo 31 | v51 da `versione-v51` (commit 9ffe0ab), unita 28/11 | — | 28/11 |
 | PR 54 | Controllo 32 | v52 da `versione-v52`, unita 28/11 | — | 28/11 |
