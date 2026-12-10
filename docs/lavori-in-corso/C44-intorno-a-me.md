@@ -22,3 +22,13 @@
 
 ## Scelte in corsa
 - Fable: non serve (la struttura è chiara e riusa mappa e posizione; il lavoro grosso è la ricerca dei posti).
+
+## Risposte di Mario (10/12 ~12:45)
+> 1 Fai un tasto magari sempre presente ma che non rovini la pagina, che non sia troppo impegnativo, che oscuri troppo la pagina, però un tasto magari sempre presente. La facciamo solo in tutto nei pressi di Parigi, se no diventa troppo impegnativo. No, sarò a Parigi la domenica. Dalla domanda 3 ovviamente i posti devono essere magari aperti e che siano delle fonti abbastanza attendibili. Controllare i forum, siti, eccetera, eccetera. Magari i blogger, cose che magari nuove che sono uscite, negozi, eventi, mercati, cose da vedere, da mangiare, da fare, eccetera, eccetera.
+
+## Scelte prese dalle risposte
+- D1: tasto piccolo tondo sempre presente (galleggiante sopra la barra in basso, a destra), non copre i testi; apre la mappa a tutto schermo.
+- D2: zone del viaggio (scelta 1): centro di Parigi (domenica) + Serris / Val d'Europe / Disney Village (sere 13–16). Letto come «non tutta Parigi»: lo dico a Mario.
+- D3: sì, ma solo cose aperte nei giorni del viaggio e fonti attendibili: eventi in diretta SOLO dal Comune di Parigi (open data «Que faire à Paris», ufficiale). Wikipedia vicina: NO (troppi posti a caso, niente orari).
+- Ricerca: 4 aiutanti (Parigi est, Parigi ovest, Natale/eventi/negozi/mercati di Parigi, Val d'Europe); blog e forum per scoprire, fatti dalle pagine ufficiali. Mangiare = i 168 ristoranti già nella guida.
+- Foto: Wikimedia Commons (licenza libera, autore citato), miniature webp in `dicembre/foto/intorno/`.
