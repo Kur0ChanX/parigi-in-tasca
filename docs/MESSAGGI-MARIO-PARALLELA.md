@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 10:13 · 01Rwcxc5im9Y
-metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
-
 ## 2026-12-09 10:17 · 01Rwcxc5im9Y
 vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
 
@@ -103,6 +100,9 @@ metti meteo per fonte
 
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
+
+## 2026-12-10 08:43 · 01Rwcxc4d36R
+va bene
 
 ## 2026-12-10 08:44 · 01Rwcxc6zEM7 (con 2 immagini: archivio/2026-12-10-abbellimenti/da-mario/jack-corpo-intero.png, malefica-corpo-intero.png)
 animati metti questi corpo intero
