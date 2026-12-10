@@ -1,0 +1,27 @@
+{
+"account": "108763",
+"sessione": "c532938fb7e0",
+"giorno": "2026-12-10",
+"turni": 1,
+"peso": 178872,
+"uscita": 2385,
+"contesto_max": 92133,
+"anomalie": [],
+"remota": "01WTjqUuQ1QS",
+"aiutanti": 0,
+"strumenti": 8,
+"motori": {
+"sonnet": 178872
+},
+"bilancia": 2,
+"grezzi": {
+"sonnet": [
+13,
+517692,
+92132,
+0,
+2385
+]
+},
+"costo": 0.4442
+}

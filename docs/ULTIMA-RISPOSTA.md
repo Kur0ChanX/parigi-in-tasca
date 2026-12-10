@@ -1,22 +1,15 @@
-# Ultima risposta di Claude (10/12/2026 13:55 ora italiana)
+# Ultima risposta di Claude (10/12/2026 13:57 ora italiana)
 
-Ho capito: il codice è nel modulo, ma la prova dà ancora 404.
-🧠 Sonnet · Medio. Il selettore è sceso da Extra a Medio. Per questo lavoro basta.
-
-───
 ✅ **FATTO**
-- Secondo salvataggio nel modulo (12:55): fatto.
-- Prova fatta subito dopo:
-
-| Cosa | Risposta |
-|---|---|
-| File pubblico `git/git` | 404 |
-| Kit RVC `VERSIONE` | 404 |
-| `scarica-kit.py --versione` | uscita 3 (rifiutata) |
-
-- Salvato su GitHub: le due ipotesi sono nella guida.
-- I due file tolti nell'unione col ramo li ha cancellati la chat Controllo 44 (commit `328589f`). Non sono miei.
+- Sessione #24 avviata. Il ramo è allineato a GitHub.
+- Ho creato la sveglia di mer 16/12 alle 19:00. Ricontrolla lo sciopero ADP del 17/12.
+- Ho cancellato la sveglia vecchia della #23.
+- Titolo: 🟢 🗼 Principale 24 · attesa chiave.
+- Ho lasciato stare le scorte nuove. Sono della chat parallela, che è un'altra chat.
 
 ───
+
 💡 **PARERE**
-- Dopo 2 tentativi uguali …
+- **Chiave del kit:** il kit non serve al viaggio. Ti consiglio di lasciarlo a dopo il 17/12.
+- Due tentativi sono già falliti. GitHub risponde sempre 404, anche su file pubblici. Per questo non riprovo senza una novità.
+- **Pagina di dicembre:** è …
