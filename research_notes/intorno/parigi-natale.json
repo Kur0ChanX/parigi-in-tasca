@@ -1,0 +1,964 @@
+[
+ {
+  "id": "mercatino-tuileries",
+  "n": "Mercatino di Natale delle Tuileries («La Magie de Noël»)",
+  "cat": "natale",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Tuileries / Concorde",
+  "la": 48.865,
+  "lo": 2.3245,
+  "d": "Il mercatino più grande del centro: 95 casette di legno, giostre, una pista di pattinaggio e una ruota panoramica di quasi 80 metri. È più una festa che un mercato di artigianato: si viene per l'atmosfera e il cibo caldo. Trucco: sali sulla ruota verso le 18:00 o le 19:00, quando la Torre Eiffel brilla per 5 minuti allo scoccare dell'ora.",
+  "o": "Dom 13/12: 11:00–23:45",
+  "p": "ingresso gratis; pista di pattinaggio 15 € (dai 12 anni); ruota e giostre a pagamento",
+  "t": 90,
+  "nota": "Il prezzo della ruota non è sulla pagina ufficiale: si paga alla cassa. Entrata dal lato Concorde / rue de Rivoli.",
+  "f": [
+   [
+    "Ville de Paris – Magie de Noël 2026",
+    "https://www.paris.fr/evenements/edition-2026-de-la-magie-de-noel-des-tuileries-127134",
+    1
+   ],
+   [
+    "Ville de Paris – pista e mercatino (prezzi)",
+    "https://www.paris.fr/evenements/la-patinoire-et-le-marche-de-noel-du-jardin-des-tuileries-77078",
+    1
+   ],
+   [
+    "Tour Eiffel – le luci",
+    "https://www.toureiffel.paris/en/the-monument/lights",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Grande Roue Jardin Tuileries - Paris I (FR75) - 2021-12-21 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercatino-champs-elysees",
+  "n": "Mercatino e luci degli Champs-Élysées",
+  "cat": "natale",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Champs-Élysées",
+  "la": 48.867509,
+  "lo": 2.313472,
+  "d": "Torna nel 2026 dopo quasi 10 anni: circa 200 casette di legno nei giardini tra Place de la Concorde e il Rond-Point, con molti prodotti «Fabriqué à Paris», pista di pattinaggio e Babbo Natale. Sopra, i 400 alberi dell'avenue si accendono alle 17:00. Trucco: allo scoccare di ogni ora l'avenue brilla insieme alla Torre Eiffel; ai quarti d'ora (:15, :30, :45) c'è uno spettacolo di luci di 5 minuti.",
+  "o": "Dom 13/12: mercatino 10:00–23:00; luci dalle 17:00",
+  "p": "gratis (pista di pattinaggio a pagamento)",
+  "t": 75,
+  "nota": "",
+  "f": [
+   [
+    "Sito ufficiale del mercatino",
+    "https://xmaschampselysees.com/",
+    1
+   ],
+   [
+    "Ville de Paris – mercatino degli Champs-Élysées",
+    "https://www.paris.fr/evenements/marche-de-noel-des-champs-elysees-126815",
+    1
+   ],
+   [
+    "Ville de Paris – luci degli Champs-Élysées",
+    "https://www.paris.fr/pages/les-champs-elysees-a-l-heure-des-illuminations-25395",
+    1
+   ],
+   [
+    "Paris je t'aime – programma delle luci",
+    "https://parisjetaime.com/evenement/illuminations-des-champs-elysees-e221",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Illuminations de Noël 2024 des Champs-Élysées.jpg",
+   "autore": "Tangopaso",
+   "licenza": "Public domain"
+  }
+ },
+ {
+  "id": "mercatino-notre-dame",
+  "n": "Mercatino di Natale di Notre-Dame (Square Viviani)",
+  "cat": "natale",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Quartiere Latino / Notre-Dame",
+  "la": 48.852122,
+  "lo": 2.347539,
+  "d": "Il più «vero» del centro: 40 espositori con prodotti solo fatti in Francia, nel giardino di fronte alla cattedrale, sulla riva sinistra. Buono per un regalo artigianale e un assaggio di specialità regionali. Trucco: passato il ponte, sul sagrato di Notre-Dame c'è il grande albero di Natale illuminato.",
+  "o": "Dom 13/12: 10:00–20:00",
+  "p": "gratis",
+  "t": 45,
+  "nota": "Alcuni siti non ufficiali dicono fino alle 21:00 la domenica: vale l'orario del Comune (20:00).",
+  "f": [
+   [
+    "Ville de Paris – mercatino di Notre-Dame",
+    "https://www.paris.fr/evenements/marche-de-noel-notre-dame-124520",
+    1
+   ],
+   [
+    "Paris je t'aime – albero del sagrato",
+    "https://parisjetaime.com/decouvrir-paris/les-grands-rendez-vous/noel-a-paris/illuminations-de-noel/les-illuminations-de-noel-a-paris",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Square René Viviani @ Paris (30767249783).jpg",
+   "autore": "Guilhem Vellut from Paris, France",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "villaggio-hotel-de-ville",
+  "n": "Villaggio di Natale dell'Hôtel de Ville",
+  "cat": "natale",
+  "tag": [
+   "novita"
+  ],
+  "z": "Hôtel de Ville",
+  "la": 48.856687,
+  "lo": 2.351572,
+  "d": "Davanti al Municipio: casette di artigiani «Made in Paris», una giostra di cavalli di legno gratis e, novità 2026, un abete gigante di quasi 9 metri. Ogni sera dalle 18:00 sulla facciata vengono proiettati fiocchi di neve. C'è anche una mostra gratuita di foto National Geographic sull'inverno. Buono per un primo vin brulé o una crêpe.",
+  "o": "Dom 13/12: 11:00–21:00 (proiezioni dalle 18:00)",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – villaggio di Natale",
+    "https://www.paris.fr/evenements/come-visit-the-christmas-village-on-the-plaza-in-front-of-city-hall-128772",
+    1
+   ],
+   [
+    "Ville de Paris – mostra «Lumières d'Hiver»",
+    "https://www.paris.fr/evenements/exposition-lumieres-d-hiver-128298",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Sapins Noël Place Hôtel Ville Esplanade Libération - Paris IV (FR75) - 2021-12-20 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercatino-saint-germain",
+  "n": "Mercatino di Natale di Saint-Germain-des-Prés",
+  "cat": "natale",
+  "tag": [],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.853691,
+  "lo": 2.334723,
+  "d": "Una ventina di casette ai piedi della chiesa di Saint-Germain-des-Prés, lungo il boulevard. Piccolo ed elegante: miele, gioielli di artigiani, borse in pelle, scatole e giochi in legno pregiato, e da mangiare crêpe, raclette e vin brulé. Comodo durante la pausa pranzo a Saint-Germain.",
+  "o": "Dom 13/12: 11:00–21:00",
+  "p": "gratis",
+  "t": 20,
+  "nota": "Sui siti non ufficiali gli orari sono diversi (10:00–20:00): vale la pagina del Municipio del 6°.",
+  "f": [
+   [
+    "Mairie du 6e – mercatini dell'Avvento",
+    "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246",
+    1
+   ],
+   [
+    "L'Officiel des spectacles",
+    "https://www.offi.fr/a-travers-paris/marche-de-noel-saint-germain-7508.html",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Abadía de Saint-Germain-des-Prés, París, Francia, 2022-11-01, DD 01.jpg",
+   "autore": "Diego Delso",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercatino-saint-michel",
+  "n": "Mercatino di Natale di Place Saint-Michel",
+  "cat": "natale",
+  "tag": [
+   "novita"
+  ],
+  "z": "Saint-Michel",
+  "la": 48.853206,
+  "lo": 2.343734,
+  "d": "Una trentina di espositori sotto la grande fontana di Saint-Michel: è il primo mercatino qui dopo il restauro della fontana. Creazioni artigianali e cose da mangiare al volo. È a 5 minuti a piedi dal mercatino di Notre-Dame: si fanno insieme.",
+  "o": "Dom 13/12: 11:00–22:00",
+  "p": "gratis",
+  "t": 20,
+  "nota": "La fermata della metro Saint-Michel (linea 4) è chiusa fino al 19/12: usa la RER B o C (Saint-Michel–Notre-Dame) o la metro Cité. Orari diversi sui siti non ufficiali (10:00–20:00): vale la pagina del Municipio del 6°.",
+  "f": [
+   [
+    "Mairie du 6e – mercatini dell'Avvento",
+    "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246",
+    1
+   ],
+   [
+    "Paris je t'aime – mercatini 2026",
+    "https://parisjetaime.com/article/les-marches-de-noel-paris-a018",
+    1
+   ],
+   [
+    "RATP – lavori linea 4",
+    "https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/metro-ligne-4-travaux",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Fuente de Saint-Michel, París, Francia, 2022-10-29, DD 141.jpg",
+   "autore": "Diego Delso",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "galeries-lafayette-natale",
+  "n": "Galeries Lafayette: albero sotto la cupola e vetrine",
+  "cat": "natale",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Opéra / Haussmann",
+  "la": 48.873646,
+  "lo": 2.332127,
+  "d": "Il Natale 2026 è firmato dallo stilista Jean-Charles de Castelbajac: sotto la grande cupola di vetro c'è un albero colorato con un angelo in cima, e le vetrine animate sul boulevard sembrano un libro di fiabe. Sali alla terrazza sul tetto (gratis): vista sull'Opéra e sulla Torre Eiffel. Sul tetto c'è anche una pista di pattinaggio da 30 minuti.",
+  "o": "Dom 13/12: 11:00–20:00 (le vetrine si vedono anche da fuori)",
+  "p": "gratis; pista sul tetto 16 € (dai 15 anni)",
+  "t": 60,
+  "nota": "Pista sul tetto: solo con prenotazione online; ghiaccio sintetico, niente pattini propri. Guanti obbligatori e non forniti (fonte non ufficiale). La terrazza può chiudere con pioggia o vento.",
+  "f": [
+   [
+    "Galeries Lafayette – Natale 2026",
+    "https://haussmann.galerieslafayette.com/en/christmas",
+    1
+   ],
+   [
+    "Galeries Lafayette – orari",
+    "https://haussmann.galerieslafayette.com/en/our-opening-hours-2/",
+    1
+   ],
+   [
+    "Galeries Lafayette – pista sul tetto",
+    "https://haussmann.galerieslafayette.com/en/events/the-most-magical-ice-rink-in-paris",
+    1
+   ],
+   [
+    "Galeries Lafayette – terrazza",
+    "https://haussmann.galerieslafayette.com/en/the-terrace-at-galeries-lafayette",
+    1
+   ],
+   [
+    "Le Guide du Renard – patinoires (guanti)",
+    "https://www.leguidedurenard.com/les-tops-du-renard/patinoires-paris",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Christmas tree at Galeries Lafayette Haussmann in Paris, 2025.jpg",
+   "autore": "José-Raphaël1980",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "printemps-natale",
+  "n": "Printemps Haussmann: vetrine «Un Noël bien tricoté»",
+  "cat": "natale",
+  "tag": [],
+  "z": "Opéra / Haussmann",
+  "la": 48.873887,
+  "lo": 2.329051,
+  "d": "Accanto alle Galeries Lafayette. Nelle vetrine animate 2026, 160 personaggi di feltro (gatti e topi) inseguono un gomitolo gigante; dentro c'è un telaio alto 10 metri. Sul tetto del Printemps Femme c'è una piccola pista di pattinaggio gratis, con vista sui tetti di Parigi.",
+  "o": "Dom 13/12: 11:00–20:00; pista sul tetto 13:00–19:00",
+  "p": "gratis (anche la pista, su iscrizione)",
+  "t": 30,
+  "nota": "Pista: iscrizione online obbligatoria, dai 6 anni, turni di 30 minuti per 15 persone, guanti obbligatori.",
+  "f": [
+   [
+    "Printemps Haussmann – orari",
+    "https://www.printemps.com/fr/fr/printemps-paris-haussmann",
+    1
+   ],
+   [
+    "Printemps – pista sul tetto",
+    "https://www.printemps.com/fr/fr/edito-magasins-noel-ferrero-rocher-printemps-haussmann",
+    1
+   ],
+   [
+    "Paris je t'aime – vetrine 2026",
+    "https://parisjetaime.com/article/vitrines-noel-grands-magasins-paris-a939",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Printemps of Christmas - panoramio.jpg",
+   "autore": "ktanaka",
+   "licenza": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "bon-marche-natale",
+  "n": "Le Bon Marché: villaggio di Natale e Grande Épicerie",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Sèvres-Babylone (Rive Gauche)",
+  "la": 48.85095,
+  "lo": 2.3242,
+  "d": "Il grande magazzino più elegante della Rive Gauche quest'anno è un villaggio di montagna con chalet innevati. Le 4 vetrine animate di rue de Sèvres hanno maiali e pecore di peluche, alcuni alti un metro. Al 2° piano, abeti decorati con palline di vetro soffiato. Accanto c'è la Grande Épicerie, il tempio del cibo di lusso: ottima per regali golosi.",
+  "o": "Dom 13/12: Bon Marché 11:00–19:45; Grande Épicerie 10:00–20:00",
+  "p": "gratis",
+  "t": 45,
+  "nota": "",
+  "f": [
+   [
+    "Le Bon Marché – Village Noël",
+    "https://www.lebonmarche.com/fr/noel",
+    1
+   ],
+   [
+    "Le Bon Marché – vetrine",
+    "https://www.lebonmarche.com/fr/noel/vitrines",
+    1
+   ],
+   [
+    "La Grande Épicerie – orari",
+    "https://www.lagrandeepicerie.com/fr/rive-gauche",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Le Bon Marché, Paris 10 December 2016 03.jpg",
+   "autore": "Guilhem Vellut from Paris, France",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "samaritaine-natale",
+  "n": "Samaritaine: «Balade de Noël»",
+  "cat": "natale",
+  "tag": [],
+  "z": "Pont-Neuf / Louvre",
+  "la": 48.859206,
+  "lo": 2.342353,
+  "d": "Il grande magazzino Art Nouveau restaurato, accanto al Pont-Neuf. Per Natale le sue facciate si coprono di neve, fiocchi giganti e luci, e fino al 24 dicembre c'è un calendario dell'Avvento gigante. Bello anche solo per l'architettura, e utile come riparo se piove.",
+  "o": "Dom 13/12: 10:00–20:00",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Samaritaine – Balade de Noël",
+    "https://www.samaritaine.com/fr/evenements/balade-de-noel/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris 1er La Samaritaine Magasin 4 776.jpg",
+   "autore": "GFreihalter",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "place-vendome-luci",
+  "n": "Place Vendôme illuminata",
+  "cat": "natale",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Vendôme / Opéra",
+  "la": 48.867473,
+  "lo": 2.329438,
+  "d": "La piazza dei grandi gioiellieri si veste di luce: abeti giganti attorno alla colonna, archi luminosi e una pioggia di stelle sulle facciate. Le decorazioni continuano in rue de la Paix e rue de Castiglione. Meglio col buio: da qui al mercatino delle Tuileries sono 5 minuti a piedi.",
+  "o": "Dom 13/12: sempre aperta; luci accese col buio (verso le 17:00)",
+  "p": "gratis",
+  "t": 15,
+  "nota": "Le date esatte non sono sulla pagina ufficiale: i siti non ufficiali danno dal 17/11/2026 all'11/1/2027.",
+  "f": [
+   [
+    "Ville de Paris – carta delle vie illuminate",
+    "https://www.paris.fr/pages/les-rues-s-illuminent-a-paris-pour-noel-37121",
+    1
+   ],
+   [
+    "Sortir à Paris – luci di Place Vendôme",
+    "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/46469-les-illuminations-de-noel-2026-de-la-place-vendome-a-paris-la-date-et-les-decors-lumineux",
+    0
+   ],
+   [
+    "L'Officiel des spectacles – luci 2026",
+    "https://www.offi.fr/tendances/a-travers-paris/illuminations-noel-2026-paris-1172.html",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Sapin de Noël de la place Vendôme, 14 déc 2013.jpg",
+   "autore": "Frédéric BISSON from Rouen, France",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "avenue-montaigne-luci",
+  "n": "Avenue Montaigne: luci e facciate dell'alta moda",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Champs-Élysées / Montaigne",
+  "la": 48.866693,
+  "lo": 2.30612,
+  "d": "La via dell'alta moda accende gli alberi e la vicina rue François-Ier dal tramonto. Al n. 30 la facciata e le vetrine di Dior sono ispirate al progetto «Christian Dior's Night in Color»; al 29 Harry Winston copre la facciata di luci. Nel cortile dell'hotel Plaza Athénée c'è un villaggio d'inverno con pista di ghiaccio.",
+  "o": "Dom 13/12: luci col buio; a dicembre alcune boutique aprono in via eccezionale la domenica",
+  "p": "gratis",
+  "t": 20,
+  "nota": "La pista del Plaza Athénée si usa solo prenotando la merenda (bambini 3–12 anni) o la cena al «Chalet».",
+  "f": [
+   [
+    "Comité Montaigne – luci di Natale",
+    "https://avenuemontaigneparis.com/les-illuminations-de-noel/",
+    1
+   ],
+   [
+    "Comité Montaigne – feste 2026",
+    "https://avenuemontaigneparis.com/fin-dannee-2026/",
+    1
+   ],
+   [
+    "Hôtel Plaza Athénée – feste",
+    "https://www.dorchestercollection.com/paris/hotel-plaza-athenee/festive",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg",
+   "autore": "Frédéric BISSON from Rouen, France",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "rue-royale-faubourg-luci",
+  "n": "Rue Royale e Faubourg Saint-Honoré illuminati",
+  "cat": "natale",
+  "tag": [],
+  "z": "Madeleine / Concorde",
+  "la": 48.86885,
+  "lo": 2.3226,
+  "d": "Tra la Madeleine e Place de la Concorde: grandi sfere di luce in rue Royale e, nella via del lusso Faubourg Saint-Honoré, facciate e vetrine decorate dalle grandi maison. Una passeggiata breve e gratuita, sulla strada tra Place Vendôme e gli Champs-Élysées.",
+  "o": "Dom 13/12: luci accese col buio",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – carta delle vie illuminate",
+    "https://www.paris.fr/pages/les-rues-s-illuminent-a-paris-pour-noel-37121",
+    1
+   ],
+   [
+    "Arts in the City – Faubourg Saint-Honoré 2026",
+    "https://www.arts-in-the-city.com/276158-illuminations-du-faubourg-saint-honore-le-moulin-rouge-et-la-garde-republicaine-nos-photos",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Paris Rue royale depuis la Madeleine 2014.jpg",
+   "autore": "JLPC",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "grand-palais-de-glace",
+  "n": "Grand Palais de Glace: pattinaggio sotto la vetrata",
+  "cat": "natale",
+  "tag": [],
+  "z": "Champs-Élysées / Grand Palais",
+  "la": 48.86615,
+  "lo": 2.3133,
+  "d": "La pista coperta più grande del mondo: 2.700 m² di ghiaccio sotto la famosa vetrata del Grand Palais, a due passi dal mercatino degli Champs-Élysées. Pattini compresi nel prezzo. Il ristorante «Le Megève» (raclette, piatti di montagna) è aperto anche senza biglietto della pista.",
+  "o": "Dom 13/12: turni 10:00–13:00, 14:00–19:00, 20:00–02:00",
+  "p": "adulti: 27 € mattina, 32 € pomeriggio, 39 € sera",
+  "t": 90,
+  "nota": "Biglietti solo online, non rimborsabili. Guanti obbligatori sul ghiaccio (fonte non ufficiale).",
+  "f": [
+   [
+    "Le Grand Palais de Glace – sito ufficiale",
+    "https://legrandpalaisdeglace.fr/",
+    1
+   ],
+   [
+    "Grand Palais – programma",
+    "https://www.grandpalais.fr/fr/programme/le-grand-palais-de-glace-2026",
+    1
+   ],
+   [
+    "Evenitto – patinoires 2026",
+    "https://evenitto.com/fr/fr/blog/patinoires-noel-2026",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Le Grand Palais des Glaces, Paris 4 January 2015.jpg",
+   "autore": "Passion Leica from Paris, France",
+   "licenza": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "id": "galerie-vivienne-natale",
+  "n": "Galerie Vivienne a Natale",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Palais-Royal / Bourse",
+  "la": 48.866728,
+  "lo": 2.339757,
+  "d": "Il più bello dei passaggi coperti dell'Ottocento: pavimento a mosaico, vetrata e, a Natale, luci e decorazioni (è nella carta ufficiale delle vie illuminate). Si entra gratis, a due passi dai giardini del Palais-Royal. Le botteghe hanno orari loro.",
+  "o": "Dom 13/12: 8:30–20:00 (galleria)",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Galerie Vivienne – sito ufficiale",
+    "https://www.galerie-vivienne.com/",
+    1
+   ],
+   [
+    "Ville de Paris – carta delle vie illuminate",
+    "https://www.paris.fr/pages/les-rues-s-illuminent-a-paris-pour-noel-37121",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Galerie Vivienne, 12 March 2015.jpg",
+   "autore": "Benh LIEU SONG",
+   "licenza": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "id": "klin-doeil-carreau-du-temple",
+  "n": "Klin d'œil: mercatino dei creatori al Carreau du Temple",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Haut-Marais",
+  "la": 48.864432,
+  "lo": 2.362425,
+  "d": "Solo sabato 12 e domenica 13 dicembre: circa 100 creatori francesi sotto la bella halle di ferro e vetro del Carreau du Temple. Moda, ceramiche, illustrazioni, bellezza e cose buone, tutto fatto a mano e in piccola serie. Ci sono laboratori: per esempio stampi da solo la borsa di tela del mercato.",
+  "o": "Dom 13/12: 11:00–19:00",
+  "p": "gratis",
+  "t": 45,
+  "nota": "",
+  "f": [
+   [
+    "Le Carreau du Temple – Klin d'œil 2026",
+    "https://www.lecarreaudutemple.eu/evenements/klin-d-oeil-2026",
+    1
+   ],
+   [
+    "Ville de Paris – Que faire à Paris",
+    "https://www.paris.fr/evenements/klin-d-oeil-2026-117007",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Carreau du Temple.jpg",
+   "autore": "Thomon",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "messia-haendel-cattedrale-americana",
+  "n": "«Messia» di Händel da cantare insieme (Cattedrale americana)",
+  "cat": "natale",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Champs-Élysées / George V",
+  "la": 48.867506,
+  "lo": 2.30094,
+  "d": "Concerto di Natale «partecipativo» della Paris Choral Society: il pubblico canta i cori della prima parte del Messia, fino al celebre «Alleluia», con 4 solisti e l'organo della cattedrale. Non serve saper cantare: si può anche solo ascoltare. Una chicca vicino agli Champs-Élysées.",
+  "o": "Dom 13/12: 15:00–17:00",
+  "p": "15 € (10 € sotto i 26 anni)",
+  "t": 120,
+  "nota": "Biglietti sul sito della Paris Choral Society.",
+  "f": [
+   [
+    "Ville de Paris – Que faire à Paris",
+    "https://www.paris.fr/evenements/le-messie-de-haendel-concert-participatif-128946",
+    1
+   ],
+   [
+    "Paris Choral Society – biglietti",
+    "https://www.parischoralsociety.org/tickets",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Church spire of the American Cathedral in Paris (3769570587).jpg",
+   "autore": "Elliott Brown from Birmingham, United Kingdom",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "merci-concept-store",
+  "n": "Merci",
+  "cat": "negozi",
+  "tag": [],
+  "z": "Haut-Marais (bd Beaumarchais)",
+  "la": 48.860771,
+  "lo": 2.366929,
+  "d": "Il concept store più famoso di Parigi, in un palazzo dell'Ottocento: 1.500 m² di moda, casa, cancelleria e regali, pensato come una grande casa. Pausa al Used Book Café, tra libri usati da sfogliare. Nel cortile la Fiat 500 rossa da fotografare.",
+  "o": "Dom 13/12: 10:00–19:30",
+  "p": "gratis (ingresso)",
+  "t": 40,
+  "nota": "",
+  "f": [
+   [
+    "Merci – il negozio",
+    "https://merci-merci.com/pages/le-111-boulevard-beaumarchais",
+    1
+   ],
+   [
+    "StillinParis – shopping nel Marais",
+    "https://fr.stillinparis.com/shopping-fr/shopping-marais-magasins-concept-stores/",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "mariage-freres-marais",
+  "n": "Mariage Frères (Marais)",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Marais",
+  "la": 48.857691,
+  "lo": 2.356493,
+  "d": "La storica casa del tè francese nel suo negozio del Marais: un bancone con una scelta enorme di tè, scatole regalo eleganti e un salone da tè. Ottimo per un regalo di Natale che si porta in valigia.",
+  "o": "Dom 13/12: bancone 10:30–19:30; salone da tè 12:00–19:00",
+  "p": "gratis (ingresso)",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Mariage Frères – Paris Marais",
+    "https://www.mariagefreres.com/fr/comptoir/restaurant-salon-de-the-menu-paris-marais.html",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Mariage Frères, 30 Rue du Bourg-Tibourg, Paris 001.jpg",
+   "autore": "Norio NAKAYAMA from saitama, japan",
+   "licenza": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "id": "fleux-marais",
+  "n": "Fleux",
+  "cat": "negozi",
+  "tag": [],
+  "z": "Marais",
+  "la": 48.858742,
+  "lo": 2.354174,
+  "d": "La bottega di design e decorazione più amata del Marais, con più vetrine sulla stessa via: lampade, oggetti per la casa, cancelleria e regali curiosi per tutte le tasche. Comoda vicino all'Hôtel de Ville.",
+  "o": "Dom 13/12: 13:30–19:30",
+  "p": "gratis (ingresso)",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Fleux",
+    "https://parisjetaime.com/shopping/fleux-p2107",
+    1
+   ],
+   [
+    "StillinParis – shopping nel Marais",
+    "https://fr.stillinparis.com/shopping-fr/shopping-marais-magasins-concept-stores/",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "village-saint-paul",
+  "n": "Village Saint-Paul",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Marais (Saint-Paul)",
+  "la": 48.8533,
+  "lo": 2.3613,
+  "d": "Un labirinto nascosto di cortili lastricati tra rue Saint-Paul e la Senna, con antiquari, gallerie, artigiani e piccole botteghe di design. Calmo, lontano dalla folla: perfetto per un regalo unico o solo per curiosare.",
+  "o": "Dom 13/12: cortili 9:00–19:00; ogni bottega ha il suo orario",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Il sito ufficiale segnala lavori di ristrutturazione di edifici e cortili. Non tutte le botteghe aprono la domenica: sul sito c'è il filtro «aperti la domenica».",
+  "f": [
+   [
+    "Village Saint-Paul – info pratiche",
+    "https://levillagesaintpaul.com/infos-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime – Village Saint-Paul",
+    "https://parisjetaime.com/eng/culture/le-village-saint-paul-le-marais-p1368",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Village Saint-Paul Cour Rabelais.jpg",
+   "autore": "VVVCFFrance",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercato-fiori-cite",
+  "n": "Mercato dei fiori Reine Elizabeth II",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.855464,
+  "lo": 2.34766,
+  "d": "Padiglioni in ferro e vetro dell'inizio dell'Ottocento sull'Île de la Cité, a 5 minuti da Notre-Dame e dalla Sainte-Chapelle. Piante, fiori di stagione ed esotici, piccoli souvenir. Una pausa verde e tranquilla tra un monumento e l'altro.",
+  "o": "Dom 13/12: 8:00–19:30",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – Marché aux fleurs",
+    "https://www.paris.fr/lieux/marche-aux-fleurs-reine-elizabeth-ii-4506",
+    1
+   ],
+   [
+    "Visit Paris Region – Marché aux fleurs",
+    "https://www.visitparisregion.com/fr/marche-aux-fleurs-reine-elizabeth-ii",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Marché aux fleurs - île de la Cité.jpg",
+   "autore": "FreCha",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "bouquinistes-senna",
+  "n": "Bouquinistes della Senna",
+  "cat": "negozi",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Lungosenna (Saint-Michel / Louvre)",
+  "la": 48.853861,
+  "lo": 2.344219,
+  "d": "La più grande libreria all'aperto del mondo: circa 240 bouquinistes con le loro casse verdi sui parapetti, per quasi 3 km. Libri vecchi, stampe, manifesti, cartoline. Il tratto più vivace è il quai des Grands-Augustins, vicino a Place Saint-Michel.",
+  "o": "Dom 13/12: di giorno, fino al tramonto (verso le 17:00)",
+  "p": "gratis",
+  "t": 20,
+  "nota": "Ogni bouquiniste apre quando vuole: con pioggia o freddo molte casse restano chiuse.",
+  "f": [
+   [
+    "Paris je t'aime – bouquinistes",
+    "https://parisjetaime.com/shopping/les-bouquinistes-de-paris-p3737",
+    1
+   ],
+   [
+    "Ville de Paris – i bouquinistes",
+    "https://www.paris.fr/pages/les-bouquinistes-et-paris-histoire-d-amour-en-majuscules-7886",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris Quai des Grands-Augustins 20160625 bouquinistes.jpg",
+   "autore": "Guilhem Vellut from Paris, France",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "buly-bonaparte",
+  "n": "Officine Universelle Buly (rue Bonaparte)",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.85714,
+  "lo": 2.334944,
+  "d": "Un'antica profumeria ricostruita con i mobili in legno pregiato della bottega storica: sembra una farmacia d'altri tempi. Saponi, pettini, profumi, creme. Sul posto scrivono a mano in calligrafia o incidono il nome sul regalo.",
+  "o": "Dom 13/12: 10:30–19:30",
+  "p": "gratis (ingresso)",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Buly – i negozi",
+    "https://buly1803.com/pages/store-locator-1",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris 75006 Rue Bonaparte no 6 shop windows.jpg",
+   "autore": "BiaoWang3707",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "mercato-francobolli",
+  "n": "Mercato dei francobolli (Carré Marigny)",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Champs-Élysées / Marigny",
+  "la": 48.8686,
+  "lo": 2.3148,
+  "d": "Uno dei mercati più curiosi di Parigi: bancarelle all'aperto di francobolli e cartoline da collezione, sotto gli alberi dei giardini degli Champs-Élysées. Si abbina al mercatino di Natale degli Champs-Élysées, che è a due passi.",
+  "o": "Dom 13/12: 9:00–19:00",
+  "p": "gratis",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – Marché aux timbres",
+    "https://www.paris.fr/lieux/marche-aux-timbres-4508",
+    1
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "mercato-bio-raspail",
+  "n": "Mercato biologico Raspail",
+  "cat": "negozi",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Saint-Germain / Rennes",
+  "la": 48.8494,
+  "lo": 2.3272,
+  "d": "Il mercato bio più famoso di Parigi, solo la domenica mattina, sotto gli alberi del boulevard Raspail. Frutta, formaggi, pane e piatti caldi da mangiare in piedi, come le galettes di patate. Arriva presto: chiude alle 14:30.",
+  "o": "Dom 13/12: 7:00–14:30",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – Marché biologique Raspail",
+    "https://www.paris.fr/lieux/marche-biologique-raspail-4515",
+    1
+   ],
+   [
+    "Saveur Marché – mercati di Parigi",
+    "https://map.saveurmarche.app/en/france/paris/markets.html",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Marché Raspail (2405771984).jpg",
+   "autore": "yisris from Morioka, Japan",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "debeaulieu-noel",
+  "n": "Debeaulieu: negozio di Natale (temporaneo)",
+  "cat": "negozi",
+  "tag": [
+   "novita",
+   "chicca"
+  ],
+  "z": "Haut-Marais",
+  "la": 48.863132,
+  "lo": 2.362795,
+  "d": "Il fiorista parigino Debeaulieu apre un negozio di Natale senza fiori: palline di vetro dipinte a mano trovate in Europa centrale e dell'Est, corone, centrotavola e oggetti antichi. Tema circo, con vetrine dipinte a mano.",
+  "o": "Dom 13/12: 11:00–20:00",
+  "p": "gratis (ingresso)",
+  "t": 20,
+  "nota": "Secondo Marie Claire resta aperto fino al 24 dicembre (data non scritta sul sito ufficiale).",
+  "f": [
+   [
+    "Debeaulieu – sito ufficiale",
+    "https://www.debeaulieu-paris.com/",
+    1
+   ],
+   [
+    "Marie Claire – pop-up di Natale 2026",
+    "https://www.marieclaire.fr/maison/pop-up-de-noel-a-paris-2026-les-adresses-deco-et-cadeaux-a-connaitre,1523907.asp",
+    0
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "home-maison-des-fetes",
+  "n": "«La Maison des Fêtes»: negozio temporaneo di HOME Magazine",
+  "cat": "negozi",
+  "tag": [
+   "novita"
+  ],
+  "z": "Marais (Place des Vosges)",
+  "la": 48.857431,
+  "lo": 2.364925,
+  "d": "Il primo negozio temporaneo della rivista HOME: una galleria di 300 m² con una quindicina di marchi scelti dalla redazione (casa, moda, bellezza, artigianato, cibo) e piccoli laboratori. Solo dall'11 al 13 dicembre, a due passi da Place des Vosges.",
+  "o": "Dom 13/12: 11:00–17:00 (ultimo giorno)",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Domenica chiude presto, alle 17:00.",
+  "f": [
+   [
+    "HOME Magazine – La Maison des Fêtes",
+    "https://www.homemagazine.fr/pop-up-home-noel-2026",
+    1
+   ]
+  ],
+  "img": null
+ },
+ {
+  "id": "gentle-monster-marais",
+  "n": "Gentle Monster (Marais)",
+  "cat": "negozi",
+  "tag": [
+   "novita",
+   "chicca"
+  ],
+  "z": "Haut-Marais",
+  "la": 48.861778,
+  "lo": 2.364403,
+  "d": "Primo grande negozio in Europa del marchio coreano di occhiali, aperto a fine ottobre 2025. Più che un negozio è una mostra: all'ingresso tre enormi teste robot che chiudono gli occhi e muovono il capo; al primo piano una stella che gioca con la luce. Si entra anche solo per guardare.",
+  "o": "Dom 13/12: 10:30–19:30",
+  "p": "gratis (ingresso)",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Gentle Monster – comunicato ufficiale (IICOMBINED)",
+    "https://prtimes.jp/main/html/rd/p/000000052.000137182.html",
+    1
+   ],
+   [
+    "FashionUnited – apertura",
+    "https://fashionunited.fr/actualite/retail/gentle-monster-ouvre-a-paris-lune-des-boutiques-les-plus-instagrammables-de-la-capitale/2025102439754",
+    0
+   ],
+   [
+    "superfuture – orari",
+    "https://superfuture.com/2025/10/new-shops/paris-gentle-monster-store-opening",
+    0
+   ]
+  ],
+  "img": null
+ }
+]
