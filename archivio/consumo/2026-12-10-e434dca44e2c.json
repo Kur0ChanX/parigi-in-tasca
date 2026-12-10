@@ -2,34 +2,38 @@
 "account": "cba507",
 "sessione": "e434dca44e2c",
 "giorno": "2026-12-10",
-"turni": 1,
-"peso": 113554,
-"uscita": 3517,
-"contesto_max": 84027,
+"turni": 2,
+"peso": 340950,
+"uscita": 8938,
+"contesto_max": 106839,
 "anomalie": [],
 "remota": "01Rwcxc5yCpY",
 "aiutanti": 0,
-"strumenti": 8,
+"strumenti": 26,
 "motori": {
-"opus": 113554
+"opus": 340950
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-14,
-517740,
-35345,
+50,
+2336785,
+50025,
 0,
-3517
+8938
 ]
 },
-"costo": 0.4567,
+"costo": 1.0465,
 "blocchi": {
-"Stop 7 · Domanda a Mario poco chiara": 1
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 8 · Segno delle domande nel titolo": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": [
 "09:09 · Domanda a Mario poco chiara («❓ **DOMANDE** 🛑 **DOMANDA 4**: nella v64 vanno bene queste c», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+],
+"Stop 8 · Segno delle domande nel titolo": [
+"11:08 · Segno delle domande nel titolo «🟩 🗼 Controllo 46 ❓1 · v64 online» (era «🟩 🗼 Controllo 46 · v64 online»; C454: « ❓N» dopo il numero, N = risposte che Mario deve dare alle domande fatte in chat da QUEST"
 ]
 }
 }
