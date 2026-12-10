@@ -11,7 +11,7 @@
  --m14:#8C4FD6;--rerA:#E8322A;--m1:#FFCD00;--m7:#FA9ABA;--walk:#F4C35A;--r:18px;--safe-b:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.5 Figtree,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(100px + var(--safe-b))}
+body{margin:0;background:var(--bg);color:var(--tx);font:500 16px/1.5 Figtree,system-ui,sans-serif;min-height:100vh;padding-bottom:calc(112px + var(--safe-b))}
 /* C34: aurora che si muove piano dietro a tutto (oro e blu) */
 body::after{content:"";position:fixed;left:-20%;right:-20%;top:-15%;height:75vh;z-index:-1;pointer-events:none;background:radial-gradient(40% 50% at 30% 40%,rgb(244 195 90 / .10),transparent 70%),radial-gradient(45% 55% at 75% 30%,rgb(90 120 255 / .17),transparent 70%);animation:aur 18s ease-in-out infinite alternate}
 @keyframes aur{to{transform:translate3d(6%,5%,0) scale(1.1)}}
@@ -262,12 +262,16 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .malf{position:relative;margin:0 0 14px;border-radius:22px;overflow:hidden;border:1px solid rgb(255 255 255 / .14);box-shadow:0 18px 40px -22px rgb(0 0 0 / .9)}.malf>img{display:block;width:100%;height:auto;aspect-ratio:12/5;object-fit:cover}
 #neve{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 /* barra in basso */
-nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:#0F183D;/* pieno, = rgb(16 26 64 / .8) fuso sul blu --bg (Mario 10/12: niente neve attraverso i tasti) */backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(255 255 255 / .16);border-radius:26px;padding:5px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),inset 0 1px 0 rgb(255 255 255 / .15)}
+nav.bar{position:fixed;left:10px;right:10px;bottom:calc(8px + var(--safe-b));z-index:1000;max-width:42rem;margin:0 auto;background:#0F183D;/* pieno, = rgb(16 26 64 / .8) fuso sul blu --bg (Mario 10/12: niente neve attraverso i tasti) */backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgb(244 195 90 / .35);border-radius:28px;padding:5px 4px 4px;box-shadow:0 12px 30px -8px rgb(0 0 0 / .7),0 0 0 3px rgb(244 195 90 / .07),inset 0 1px 0 rgb(255 255 255 / .1)}
 nav.bar .wrap{display:flex;padding:0}
-nav.bar a{flex:1;min-width:0;text-align:center;text-decoration:none;color:var(--mut);font:700 .68rem Figtree;padding:5px 0 4px;border-radius:21px;white-space:nowrap}
-nav.bar a i{display:block;font-style:normal;font-size:1.35rem;line-height:1.3}
-nav.bar a.on{color:var(--gold);background:rgb(244 195 90 / .13)}
-nav.bar a.on i{animation:pop .35s ease}
+nav.bar a{position:relative;flex:1;min-width:0;text-align:center;text-decoration:none;color:var(--mut);font:700 .66rem Figtree;padding:3px 0 3px;border-radius:21px;white-space:nowrap}
+nav.bar a i{display:block;position:relative;height:44px}
+/* v62: personaggi Disney INTERI (Mario 10/12), dentro una casella 56x44 al centro del tasto */
+nav.bar a i img{position:relative;z-index:1;display:block;width:56px;height:44px;margin:0 auto;object-fit:contain;filter:drop-shadow(0 2px 2px rgb(0 0 0 / .45));opacity:.85;transition:transform .25s}
+nav.bar a.on{color:var(--gold)}
+nav.bar a.on i img{opacity:1;transform:scale(1.1) translateY(-1px);animation:pop .35s ease}
+/* orecchie d'oro di Topolino dietro il tasto scelto */
+nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;transform:translate(-50%,-46%);background:radial-gradient(circle at 50% 62%,rgb(244 195 90 / .5) 0 13px,transparent 13.5px),radial-gradient(circle at 18% 22%,rgb(244 195 90 / .5) 0 8px,transparent 8.5px),radial-gradient(circle at 82% 22%,rgb(244 195 90 / .5) 0 8px,transparent 8.5px)}
 @keyframes pop{40%{transform:scale(1.22)}}
 @media (min-width:900px){body{font-size:17px}#map{height:520px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}path.drawn{stroke-dashoffset:0}}
@@ -438,7 +442,7 @@ nav.bar a.on i{animation:pop .35s ease}
    <li>Metro 14 per Orly: <a href="https://www.bonjour-ratp.fr/stations-metro/aeroport-d-orly/" target="_blank" rel="noopener">RATP</a>; ticket e prezzi: <a href="https://www.iledefrance-mobilites.fr/titres-et-tarifs" target="_blank" rel="noopener">Île-de-France Mobilités</a>.</li>
    <li>Mercatini: <a href="https://www.paris.fr/" target="_blank" rel="noopener">paris.fr</a>, <a href="https://www.parisjetaime.com/" target="_blank" rel="noopener">Office de tourisme</a>, <a href="https://www.notredamedeparis.fr/" target="_blank" rel="noopener">Notre-Dame</a>, <a href="https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246" target="_blank" rel="noopener">mairie del 6° (Saint-Michel, Saint-Germain)</a>, <a href="https://haussmann.galerieslafayette.com/" target="_blank" rel="noopener">Galeries Lafayette</a>.</li>
    <li>Disney: <a href="https://www.disneylandparis.com/" target="_blank" rel="noopener">disneylandparis.com</a>. Volo: Volotea. Sciopero aeroporti: Air Journal 29/11 e AFP 28/11 <span class="bd nu">non ufficiale</span>.</li>
-   <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, e Lumière dell'icona, presi da Disney Wiki; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
+   <li>Foto: <a href="https://disneyparksblog.com/dlp/holidays-at-disneyland-paris/" target="_blank" rel="noopener">Disney Parks Blog</a> (parata del Natale 2026, ufficiale); Jack, Rémy, Up e Malefica dai film, e Lumière dell'icona, presi da Disney Wiki; barra in basso: Tockins, Jack vestito da Babbo Natale e Topolino da Disney Wiki, Rémy, Dumbo e il Genio dalle immagini di Mario; Harry Potter da Harry Potter Wiki <span class="bd nu">non ufficiale</span>. Solo per voi: i diritti sono di Disney, Pixar e Warner Bros.</li>
    <li>Meteo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Mappa: <a href="https://geoservices.ign.fr/" target="_blank" rel="noopener">Plan IGN</a>, libreria Leaflet.</li>
   </ul>
   <p class="small"><a href="completa.html">📖 La guida di prima, con tutti i dettagli ›</a></p>
@@ -464,17 +468,18 @@ nav.bar a.on i{animation:pop .35s ease}
 </div>
 
 <nav class="bar" aria-label="Schermate"><div class="wrap">
- <a href="#adesso" data-s="adesso"><i>⏱️</i>Adesso</a>
- <a href="#domenica" data-s="domenica"><i>🎄</i>Domenica</a>
- <a href="#mangiare" data-s="mangiare"><i>🍽️</i>Mangiare</a>
- <a href="#disney" data-s="disney"><i>🏰</i>Disney</a>
- <a href="#ritorno" data-s="ritorno"><i>✈️</i>Ritorno</a>
- <a href="#info" data-s="info"><i>🧳</i>Info</a>
+ <a href="#adesso" data-s="adesso"><i><img src="foto/nav-adesso.webp" alt="" width="56" height="44" decoding="async"></i>Adesso</a>
+ <a href="#domenica" data-s="domenica"><i><img src="foto/nav-domenica.webp" alt="" width="56" height="44" decoding="async"></i>Domenica</a>
+ <a href="#mangiare" data-s="mangiare"><i><img src="foto/nav-mangiare.webp" alt="" width="56" height="44" decoding="async"></i>Mangiare</a>
+ <a href="#disney" data-s="disney"><i><img src="foto/nav-disney.webp" alt="" width="56" height="44" decoding="async"></i>Disney</a>
+ <a href="#ritorno" data-s="ritorno"><i><img src="foto/nav-ritorno.webp" alt="" width="56" height="44" decoding="async"></i>Ritorno</a>
+ <a href="#info" data-s="info"><i><img src="foto/nav-info.webp" alt="" width="56" height="44" decoding="async"></i>Info</a>
 </div></nav>
 
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
+ {v:62,d:'10/12',n:['🐭 Barra in basso tutta Disney: Tockins, Jack vestito da Babbo Natale, Rémy col cucchiaio, Topolino, Dumbo e il Genio, interi. Dietro il tasto scelto le orecchie d\'oro di Topolino.']},
  {v:61,d:'10/12',n:['❄️ Tasti pieni: anche nei tasti, nella barra in basso e in quella in alto fiocchi e facce di Jack non si vedono più attraverso.']},
  {v:60,d:'10/12',n:['🕯️ Icona nuova: Lumière, il candelabro della Bella e la Bestia, sul blu della notte. Anche nell\'anteprima del link.','📍 Giorni: l\'icona di ogni tappa ora è in riga col titolo.','❄️ Schede piene: fiocchi e facce di Jack non si vedono più attraverso, solo negli spazi.']},
  {v:59,d:'9/12',n:['❄️ Più Natale: neve sopra le schede, lucine colorate e fiocchi a ricciolo che cadono, stile Nightmare Before Christmas.','🏰 Disney più corto: via gli spettacoli della sera (sono nella Guida Disneyland). Malefica resta, solo la foto.']},
