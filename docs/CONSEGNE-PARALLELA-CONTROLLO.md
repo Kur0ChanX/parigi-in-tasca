@@ -62,7 +62,7 @@ Testo da incollare:
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-10 00:50 · [AVVIO] Sei la chat parallela Controllo 44 di Parigi in tasca, linea «Controllo»… → avvio
+- 2026-12-10 00:50 · [AVVIO] Sei la chat parallela Controllo 44 di Parigi in tasca, linea «Controllo»… → avvio fatto: scorta unita, consegne lette, DOMANDA 1 ricordata
 - 2026-12-10 08:09 · B secondo me → Jack col cappello, v62
 - 2026-12-10 08:10 · altre scelte per tasto ora altri personaggi più famosi cosa proponi? → foto 9 (superata da Malefica)
 - 2026-12-10 08:11 · prima publica → v62 online (PR 64)
