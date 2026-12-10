@@ -32,3 +32,8 @@
 - D3: sì, ma solo cose aperte nei giorni del viaggio e fonti attendibili: eventi in diretta SOLO dal Comune di Parigi (open data «Que faire à Paris», ufficiale). Wikipedia vicina: NO (troppi posti a caso, niente orari).
 - Ricerca: 4 aiutanti (Parigi est, Parigi ovest, Natale/eventi/negozi/mercati di Parigi, Val d'Europe); blog e forum per scoprire, fatti dalle pagine ufficiali. Mangiare = i 168 ristoranti già nella guida.
 - Foto: Wikimedia Commons (licenza libera, autore citato), miniature webp in `dicembre/foto/intorno/`.
+
+## Stato (10/12 pomeriggio)
+- Codice fatto (tasto ✨, mappa, filtri, lista, scheda, eventi del Comune, foto per «📥 Mappa senza rete», mappa offline allargata fino a Eiffel); prove C44 in `tools/prova-web-app.js`; novità v65 scritte.
+- Dati: `research_notes/intorno/` parigi-est (31), parigi-ovest (30), parigi-natale (29: tolto il doppione Shakespeare and Company); Val d'Europe in arrivo. Foto: `python3 -I tools/fai-intorno.py` (Wikimedia risponde spesso 429: rilanciarlo finché le prende tutte).
+- Scoperte degli aiutanti (da controllare sulla guida): metro 4 Saint-Michel chiusa fino al 19/12 (RATP; nelle schede dei ristoranti «fe» è citata 8 volte); villaggio di Natale dell'Hôtel de Ville confermato dal Comune (4/12–3/1, 11–21); Marché des Enfants Rouges bruciato (già scritto nella guida).

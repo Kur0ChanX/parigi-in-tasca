@@ -1,0 +1,1033 @@
+[
+ {
+  "id": "notre-dame",
+  "n": "Cattedrale di Notre-Dame",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.85308,
+  "lo": 2.34923,
+  "d": "Riaperta nel 2024 dopo l'incendio, è più luminosa che mai: pietra chiara, vetrate pulite e la guglia rifatta. Novità: dal 7/12/2026, nelle cappelle della navata sul lato destro (lato sud), ci sono 6 nuove vetrate colorate di Claire Tabouret sulla Pentecoste. Trucco: prenota gratis un orario sul sito per fare meno coda; la foto della facciata viene meglio dal fondo del sagrato.",
+  "o": "Dom 13/12: 8:15–19:30 (ultima entrata 19:00). Ingresso gratis.",
+  "p": "gratis",
+  "t": 45,
+  "nota": "Domenica ci sono molte messe: entra in silenzio e segui le indicazioni del personale. Controllo borse all'ingresso.",
+  "f": [
+   [
+    "Sito ufficiale – orari",
+    "https://www.notredamedeparis.fr/faq/horaires-ouverture-notre-dame",
+    1
+   ],
+   [
+    "Sito ufficiale – prenotazione gratuita",
+    "https://www.notredamedeparis.fr/visiter/reserver-gratuitement/",
+    1
+   ],
+   [
+    "Eliseo – inaugurazione nuove vetrate (7/12/2026)",
+    "https://www.elysee.fr/emmanuel-macron/2026/12/07/inauguration-des-nouveaux-vitraux-de-notre-dame-de-paris",
+    1
+   ],
+   [
+    "Beaux Arts Magazine",
+    "https://www.beauxarts.com/grand-format/les-vitraux-de-claire-tabouret-inaugures-par-emmanuel-macron-a-la-cathedrale-notre-dame-de-paris/",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Notre Dame west facade 2025-09-02 - 06.jpg",
+   "autore": "The wub",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "torri-notre-dame",
+  "n": "Torri di Notre-Dame (salita)",
+  "cat": "fare",
+  "tag": [
+   "novita"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.85291,
+  "lo": 2.34914,
+  "d": "Riaperte il 20/09/2025 con un percorso nuovo: si sale nella torre sud fino a 69 metri, tra le chimere, con vista a 360° su Parigi e sulla guglia. Poi le grandi campane e, dall'alto, la «foresta», il tetto di legno rifatto. Trucco: prendi un orario verso le 15:30–16:00 per vedere la luce del tramonto (a metà dicembre il sole cala verso le 17).",
+  "o": "Dom 13/12: 9:00–17:30 (ultima entrata 16:30).",
+  "p": "16 €",
+  "t": 50,
+  "nota": "Prenotazione online obbligatoria: niente biglietti sul posto. 424 gradini, passaggi larghi 45 cm, niente ascensore né bagni. In cima si resta 5 minuti. Con brutto tempo può chiudere.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.tours-notre-dame-de-paris.fr/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Centre des monuments nationaux – riapertura 2025",
+    "https://www.monuments-nationaux.fr/actualites-du-cmn/les-tours-de-notre-dame-de-paris-rouvrent-au-public",
+    1
+   ],
+   [
+    "Sito ufficiale – il nuovo percorso",
+    "https://www.tours-notre-dame-de-paris.fr/actualites/le-nouveau-circuit-des-tours-de-notre-dame-de-paris",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Chimera of Notre-Dame de Paris-2604936086.jpg",
+   "autore": "Brian Jeffery Beggerly",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "sainte-chapelle",
+  "n": "Sainte-Chapelle",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.85465,
+  "lo": 2.34494,
+  "d": "La cappella dei re di Francia, del 1248, è quasi tutta di vetro: 15 grandi vetrate raccontano la Bibbia in più di mille scene. Sali al piano alto: sembra di entrare in uno scrigno di luce. Vai con il sole e prima delle 15, perché a dicembre la luce cala presto.",
+  "o": "Dom 13/12: 9:00–17:00 (ultima entrata 16:30).",
+  "p": "16 € (cittadini UE; 22 € per gli altri). Biglietto con la Conciergerie: 23 €",
+  "t": 45,
+  "nota": "Prenota l'orario online. Si entra dal Palazzo di Giustizia con controlli di sicurezza: arriva 15–20 minuti prima. Se fa molto freddo (0 °C o meno) può chiudere.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.sainte-chapelle.fr/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime – biglietto combinato",
+    "https://parisjetaime.com/eng/tickets/the-sainte-chapelle-independent-visit-m9000587",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Sainte-Chapelle, Paris, upper chapel windows.jpg",
+   "autore": "Gerda Arendt",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "conciergerie",
+  "n": "Conciergerie",
+  "cat": "fare",
+  "tag": [],
+  "z": "Île de la Cité",
+  "la": 48.855681,
+  "lo": 2.34592,
+  "d": "Prima palazzo dei re, poi prigione della Rivoluzione: qui Maria Antonietta passò gli ultimi giorni. Da vedere l'enorme Sala dei Gendarmi, gotica, e la cappella con la cella della regina. Il tablet HistoPad mostra le sale com'erano nel Medioevo. Si abbina bene alla Sainte-Chapelle, a 100 metri.",
+  "o": "Dom 13/12: 9:30–18:00 (ultima entrata 17:30; tablet HistoPad fino alle 16:15).",
+  "p": "13 € (con la Sainte-Chapelle: 23 € per cittadini UE)",
+  "t": 60,
+  "nota": "Il sito ufficiale avvisa che, per scavi archeologici, la Salle des gardes non è visitabile.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.paris-conciergerie.fr/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime",
+    "https://ticket.parisjetaime.com/monuments-c8/la-conciergerie-68",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris, Conciergerie -- 2014 -- 1320.jpg",
+   "autore": "Dietmar Rabich",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "crypte-archeologique",
+  "n": "Cripta archeologica dell'Île de la Cité",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.85345,
+  "lo": 2.34805,
+  "d": "Sotto il sagrato di Notre-Dame c'è la Parigi di 2000 anni fa: resti del porto romano, mura, terme e cantine medievali. Poco conosciuta e quasi mai affollata. Perfetta se piove o fa freddo, a due passi dalla cattedrale.",
+  "o": "Dom 13/12: 10:00–18:00 (ultima entrata 17:30).",
+  "p": "11 €",
+  "t": 40,
+  "nota": "Non accessibile a chi usa la sedia a rotelle.",
+  "f": [
+   [
+    "Sito ufficiale – orari",
+    "https://www.crypte.paris.fr/visiter/acces-et-horaires",
+    1
+   ],
+   [
+    "Sito ufficiale – prezzi",
+    "https://www.crypte.paris.fr/visiter/tarifs",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Archeological crypt of the Île de la Cité in Paris - 14.jpg",
+   "autore": "APK",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "memoriale-deportazione",
+  "n": "Memoriale dei martiri della Deportazione",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.85174,
+  "lo": 2.352366,
+  "d": "Sulla punta dell'isola, dietro Notre-Dame: una scala stretta scende verso la Senna e porta a una cripta piena di piccole luci, in ricordo dei deportati nei campi nazisti. Architettura sobria e molto toccante. Gratis e di solito senza coda.",
+  "o": "Dom 13/12: 9:30–18:00 (ultima entrata 17:45).",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Il giardino intorno è in lavori, ma il memoriale resta aperto. Chiude durante le vacanze scolastiche di Natale (in Francia iniziano sabato 19/12): il 13/12 dovrebbe essere aperto.",
+  "f": [
+   [
+    "ONAC-VG – sito ufficiale",
+    "https://www.onac-vg.fr/hauts-lieux-memoire-necropoles/memorial-des-martyrs-de-la-deportation",
+    1
+   ],
+   [
+    "Chemins de mémoire (Ministero)",
+    "https://www.cheminsdememoire.gouv.fr/fr/memorial-des-martyrs-de-la-deportation",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Mémorial des Martyrs de la Déportation, Paris, April 2018 (03).jpg",
+   "autore": "Ardfern",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "pont-neuf-vert-galant",
+  "n": "Pont Neuf, Square du Vert-Galant e Place Dauphine",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Île de la Cité",
+  "la": 48.857255,
+  "lo": 2.340695,
+  "d": "Il ponte di pietra più antico di Parigi (lavori iniziati nel 1578), con la statua a cavallo di Enrico IV. Dietro la statua una scala scende al Square du Vert-Galant, la «prua» dell'isola a pelo d'acqua: tra i punti più romantici per guardare la Senna e il Louvre. Davanti alla statua c'è la tranquilla Place Dauphine, piazza triangolare del Seicento.",
+  "o": "Sempre aperto (ponte, giardino e piazza 24 ore su 24).",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Pont Neuf",
+    "https://parisjetaime.com/eng/transport/pont-neuf-p1877",
+    1
+   ],
+   [
+    "Ville de Paris – Square du Vert-Galant",
+    "https://www.paris.fr/lieux/square-du-vert-galant-2825",
+    1
+   ],
+   [
+    "Ville de Paris – Place Dauphine",
+    "https://www.paris.fr/lieux/square-de-la-place-dauphine-2406",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Square du Vert-Galant and Pont Neuf, Paris 11 July 2014 002.jpg",
+   "autore": "Connie Ma",
+   "licenza": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "id": "ile-saint-louis",
+  "n": "Île Saint-Louis e Pont Saint-Louis",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Île Saint-Louis",
+  "la": 48.85276,
+  "lo": 2.352762,
+  "d": "L'isola più tranquilla di Parigi: palazzi del Seicento, vie strette e lungosenna alberati. Dal Pont Saint-Louis (solo pedoni) e dal Quai d'Orléans vedi il retro di Notre-Dame con gli archi rampanti: uno degli scorci più belli della città. Poi percorri la Rue Saint-Louis-en-l'Île fino alla chiesa con l'orologio sporgente.",
+  "o": "Sempre accessibile (strade e ponte).",
+  "p": "gratis",
+  "t": 40,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – passeggiata sulle isole",
+    "https://parisjetaime.com/eng/article/discovering-the-islands-of-paris-a702",
+    1
+   ],
+   [
+    "Paris je t'aime – chiesa Saint-Louis-en-l'Île",
+    "https://parisjetaime.com/eng/culture/eglise-saint-louis-en-l-ile-p965",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Île Saint-Louis Quai d'Orléans(4471369233).jpg",
+   "autore": "KimonBerlin",
+   "licenza": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "id": "hotel-de-ville",
+  "n": "Hôtel de Ville (municipio di Parigi)",
+  "cat": "vedere",
+  "tag": [],
+  "z": "Hôtel de Ville",
+  "la": 48.8565,
+  "lo": 2.35175,
+  "d": "Il municipio di Parigi, in stile rinascimentale, ricostruito dopo l'incendio della Comune del 1871: la facciata è piena di statue. Bello da fuori, soprattutto la sera quando è illuminato. È a 5 minuti a piedi da Notre-Dame, sull'altra riva.",
+  "o": "Esterno sempre visibile. Le mostre gratuite all'interno sono chiuse la domenica.",
+  "p": "gratis",
+  "t": 15,
+  "nota": "Le visite individuali all'interno sono sospese.",
+  "f": [
+   [
+    "Paris je t'aime – Hôtel de Ville",
+    "https://parisjetaime.com/eng/culture/hotel-de-ville-de-paris-p1859",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris, Hôtel de Ville -- 2014 -- 1714.jpg",
+   "autore": "Dietmar Rabich",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "place-des-vosges",
+  "n": "Place des Vosges",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Marais",
+  "la": 48.8556,
+  "lo": 2.3655,
+  "d": "Una delle piazze più antiche di Parigi, di inizio Seicento: palazzi tutti uguali in mattoni rossi e pietra, portici tutto intorno e un giardino con la statua di Luigi XIII. Fai il giro sotto i portici: gallerie d'arte, caffè e spesso musicisti. Al numero 6 la casa di Victor Hugo.",
+  "o": "Portici sempre aperti. Giardino (Square Louis XIII): dom 13/12 9:00–17:45.",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – Square Louis XIII",
+    "https://www.paris.fr/lieux/square-louis-xiii-36",
+    1
+   ],
+   [
+    "Paris je t'aime – Place des Vosges",
+    "https://parisjetaime.com/transport/place-des-vosges-p1907",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris 3e Place des Vosges Pavillon de la Reine 585.jpg",
+   "autore": "GFreihalter",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "maison-victor-hugo",
+  "n": "Casa di Victor Hugo",
+  "cat": "fare",
+  "tag": [],
+  "z": "Marais",
+  "la": 48.854821,
+  "lo": 2.366132,
+  "d": "L'appartamento dove Victor Hugo visse dal 1832 al 1848, sotto i portici di Place des Vosges. Stanze arredate come allora, compreso il salone cinese disegnato da lui, e finestre sulla piazza. Il 13/12 è l'ultimo giorno della mostra «Hugo et l'architecture», con i suoi disegni di chiese, castelli e Notre-Dame.",
+  "o": "Dom 13/12: 10:00–18:00 (ultima entrata 17:15).",
+  "p": "11 € (stima: il 13/12 si paga per la mostra; di solito la casa è gratis)",
+  "t": 45,
+  "nota": "Il sito ufficiale scrive che l'ingresso è a pagamento fino al 13/12/2026 (un'altra pagina dice fino al 22/11): chiedi alla cassa. Deposito borse obbligatorio (gratis).",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.maisonsvictorhugo.paris.fr/paris/votre-visite/informations-pratiques",
+    1
+   ],
+   [
+    "Ville de Paris – orari",
+    "https://www.paris.fr/lieux/maison-de-victor-hugo-62",
+    1
+   ],
+   [
+    "L'Officiel des spectacles – prezzo mostra",
+    "https://www.offi.fr/expositions-musees/maison-de-victor-hugo-3366/hugo-et-larchitecture-105902.html",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Maison de Victor Hugo Salon chinois Miroir 271220120.jpg",
+   "autore": "Vassil",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "hotel-de-sully",
+  "n": "Hôtel de Sully (passaggio segreto)",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Marais",
+  "la": 48.85441,
+  "lo": 2.363701,
+  "d": "Un passaggio nascosto: entri al 62 di Rue Saint-Antoine, attraversi il cortile con le statue delle stagioni e un giardino tranquillo con l'aranciera. In fondo a destra una porticina sbuca sotto i portici di Place des Vosges. Gratis e poco conosciuto.",
+  "o": "Dom 13/12: cortile e giardino 9:00–19:00; libreria 13:00–19:00.",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.hotel-de-sully.fr/visit/informations-pratiques",
+    1
+   ],
+   [
+    "Sito ufficiale – il passaggio",
+    "https://www.hotel-de-sully.fr/decouvrir/un-passage-secret-vers-la-place-des-vosges",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Hôtel de Sully and garden, Paris 17 December 2016.jpg",
+   "autore": "Guilhem Vellut",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "musee-carnavalet",
+  "n": "Museo Carnavalet – Storia di Parigi",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Marais",
+  "la": 48.857057,
+  "lo": 2.36285,
+  "d": "Il museo della storia di Parigi, in due palazzi del Marais con cortili e giardini: insegne antiche dei negozi, la gioielleria Art Nouveau di Fouquet, la camera di Proust, ricordi della Rivoluzione. Le collezioni sono gratis e senza prenotazione. Fino al 14/02/2027 c'è anche la mostra sui manifesti strappati di Jacques Villeglé (a pagamento).",
+  "o": "Dom 13/12: 10:00–18:00 (ultima entrata 17:15).",
+  "p": "gratis (mostra «Paris à l'arraché»: 15 €)",
+  "t": 75,
+  "nota": "Niente valigie: solo borse piccole, con controllo all'ingresso.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.carnavalet.paris.fr/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Sito ufficiale – mostra Villeglé",
+    "https://www.carnavalet.paris.fr/expositions/paris-larrache",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris 3e Musée Carnavalet Cour Louis XIV 660.jpg",
+   "autore": "GFreihalter",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "musee-picasso",
+  "n": "Museo Picasso",
+  "cat": "fare",
+  "tag": [],
+  "z": "Marais",
+  "la": 48.859604,
+  "lo": 2.362517,
+  "d": "Nel grande Hôtel Salé del Seicento, una delle collezioni di Picasso più grandi al mondo: quadri, sculture e disegni di tutte le sue epoche. Il biglietto comprende anche le mostre in corso. Pausa al caffè sul tetto.",
+  "o": "Dom 13/12: 9:30–18:00 (ultima entrata 17:15). Caffè sul tetto 10:00–17:30.",
+  "p": "16 €",
+  "t": 90,
+  "nota": "Prenota l'orario online per passare prima. La domenica, secondo il museo, c'è più gente tra 10:30–11:30 e tra 14:30–16:30.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.museepicassoparis.fr/fr/visiter/",
+    1
+   ],
+   [
+    "Sito ufficiale – prezzi",
+    "https://www.museepicassoparis.fr/fr/visiter/tarifs",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Musée Picasso Paris - Hôtel Salé - Mai 2015 02.JPG",
+   "autore": "Arthur Crbz",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "archives-nationales",
+  "n": "Archives nationales: Hôtel de Soubise e giardini",
+  "cat": "vedere",
+  "tag": [
+   "chicca",
+   "novita"
+  ],
+  "z": "Haut-Marais",
+  "la": 48.859963,
+  "lo": 2.357272,
+  "d": "Un palazzo principesco del Settecento con cortile a colonne e saloni rococò dorati, tutto gratis. Novità: il 6/06/2026 hanno riaperto, dopo 7 anni di lavori, i giardini nascosti (10.000 m²) tra Rue des Francs-Bourgeois e Rue des Quatre-Fils, con un giardino romantico e la prospettiva verso l'Hôtel de Rohan. Un'oasi di calma nel Marais affollato.",
+  "o": "Dom 13/12: giardini 8:00–18:00; saloni del museo 14:00–17:30.",
+  "p": "gratis",
+  "t": 45,
+  "nota": "Controllo borse all'ingresso; niente bagagli più grandi di 55×35×20 cm.",
+  "f": [
+   [
+    "Archives nationales – i giardini",
+    "https://www.archives-nationales.culture.gouv.fr/infos-pratiques/les-jardins",
+    1
+   ],
+   [
+    "Archives nationales – museo Hôtel de Soubise",
+    "https://www.archives-nationales.culture.gouv.fr/le-musee-des-archives-nationales-lhotel-de-soubise-informations-pratiques",
+    1
+   ],
+   [
+    "Archives nationales – riapertura giardini 2026",
+    "https://www.archives-nationales.culture.gouv.fr/actualites/un-site-ouvert-et-vert",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Garden of the Hôtel de Soubise.jpg",
+   "autore": "Neoclassicism Enthusiast",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "musee-chasse-nature",
+  "n": "Museo della Caccia e della Natura",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Haut-Marais",
+  "la": 48.861498,
+  "lo": 2.358616,
+  "d": "Il museo più strano e poetico del Marais: in due palazzi storici, quadri, armi antiche e animali impagliati mescolati con arte contemporanea. Stanze piene di sorprese, come un salotto da collezionista con cassetti da aprire. Piace anche a chi non ama la caccia.",
+  "o": "Dom 13/12: 11:00–18:00 (ultima entrata 17:00).",
+  "p": "13 €",
+  "t": 60,
+  "nota": "Si paga solo con carta, niente contanti. Passeggini non ammessi nelle sale.",
+  "f": [
+   [
+    "Sito ufficiale – accesso e orari",
+    "https://www.chassenature.org/acces-horaires",
+    1
+   ],
+   [
+    "Paris je t'aime – prezzi",
+    "https://parisjetaime.com/eng/culture/musee-de-la-chasse-et-de-la-nature-p997",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Musée de la Chasse et de la Nature Paris Aug 2026 03.jpg",
+   "autore": "Heidi Meudt",
+   "licenza": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "musee-cognacq-jay",
+  "n": "Museo Cognacq-Jay",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Marais",
+  "la": 48.858202,
+  "lo": 2.361468,
+  "d": "Piccolo gioiello gratuito in un palazzo del Cinquecento: l'arte del Settecento raccolta dai fondatori dei grandi magazzini La Samaritaine. Salotti con boiserie, quadri di Boucher e Fragonard, tabacchiere e oggetti preziosi. Quasi mai affollato.",
+  "o": "Dom 13/12: 10:00–18:00.",
+  "p": "gratis (a pagamento solo durante le mostre)",
+  "t": 45,
+  "nota": "Non accessibile in sedia a rotelle.",
+  "f": [
+   [
+    "Sito ufficiale – prezzi",
+    "https://www.museecognacqjay.paris.fr/infos-pratiques/tarifs",
+    1
+   ],
+   [
+    "Ville de Paris – orari",
+    "https://www.paris.fr/lieux/musee-cognacq-jay-1519",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Cognacq-Jay musée intérieur XVIIIe.jpg",
+   "autore": "Siren-Com",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "shakespeare-and-company",
+  "n": "Shakespeare and Company",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.852589,
+  "lo": 2.347107,
+  "d": "La libreria in inglese più famosa di Parigi, davanti a Notre-Dame, aperta nel 1951: scaffali fino al soffitto, scale strette e angoli per leggere. Al piano di sopra c'è la biblioteca dove si sfoglia in pace. Compra un libro e chiedi il timbro della libreria: un ricordo perfetto.",
+  "o": "Dom 13/12: libreria 12:00–19:00; caffè accanto 9:00–19:00.",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Entrano poche persone alla volta: spesso c'è coda, ma scorre veloce. A volte chiude prima per eventi.",
+  "f": [
+   [
+    "Sito ufficiale – prepara la visita",
+    "https://www.shakespeareandcompany.com/prepare-your-visit",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Shakespeare and Company, Paris.jpg",
+   "autore": "Mike Peel",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "square-viviani",
+  "n": "Square René-Viviani e Saint-Julien-le-Pauvre",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.851905,
+  "lo": 2.347842,
+  "d": "Piccolo giardino con una delle viste più belle su Notre-Dame, poco noto ai turisti. Qui c'è l'albero più vecchio di Parigi, una robinia piantata nel 1601 e sorretta da stampelle. Accanto, la chiesetta Saint-Julien-le-Pauvre, una delle più antiche della città.",
+  "o": "Dom 13/12: 9:00–17:00.",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – Square René-Viviani",
+    "https://www.paris.fr/lieux/square-rene-viviani-2441",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Robinia pseudoacacia @ Square René-Viviani Paris 01.jpg",
+   "autore": "Rémih",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "saint-severin",
+  "n": "Chiesa di Saint-Séverin",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.852161,
+  "lo": 2.345353,
+  "d": "Chiesa gotica nel cuore del Quartiere Latino, tra viuzze piene di gente. Dietro l'altare il deambulatorio sembra una foresta di palme di pietra, con la famosa colonna a spirale; vetrate antiche e moderne. A due passi c'è la Rue du Chat-qui-Pêche, una delle vie più strette di Parigi.",
+  "o": "Dom 13/12: 9:00–20:30. Messe alle 10:00, 12:00, 18:00 e 19:30: durante le funzioni non si gira.",
+  "p": "gratis",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Saint-Séverin",
+    "https://parisjetaime.com/eng/paris-museum-monument/71119/Paroisse-Saint-Severin",
+    1
+   ],
+   [
+    "Paris Authority",
+    "https://parisauthority.com/en/attractions/eglise-saint-severin-paris",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Intérieur Église Saint Séverin - Paris V (FR75) - 2026-09-17 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "fontaine-saint-michel",
+  "n": "Fontana di Saint-Michel",
+  "cat": "vedere",
+  "tag": [
+   "novita"
+  ],
+  "z": "Saint-Michel",
+  "la": 48.853206,
+  "lo": 2.343734,
+  "d": "La grande fontana dell'arcangelo Michele che sconfigge il demonio, il punto d'incontro storico del Quartiere Latino. Novità 2026: dopo un anno e mezzo di restauro ha ritrovato i colori originali, i bronzi puliti e la cascata d'acqua; la sera ha una nuova illuminazione. Bella da fotografare anche al buio.",
+  "o": "Sempre visibile (piazza pubblica).",
+  "p": "gratis",
+  "t": 10,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – restauro",
+    "https://www.paris.fr/pages/la-fontaine-saint-michel-comme-neuve-36203",
+    1
+   ],
+   [
+    "Le Parisien – remise en eau (11/10/2026)",
+    "https://www.leparisien.fr/paris-75/le-lieu-de-rendez-vous-des-copains-a-paris-la-fontaine-saint-michel-renait-apres-un-an-et-demi-de-travaux-11-10-2026-2EDU5WDQONC7LCP6NXJ574VEGM.php",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Fuente de Saint-Michel, París, Francia, 2022-10-29, DD 141.jpg",
+   "autore": "Diego Delso",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "musee-cluny",
+  "n": "Museo di Cluny – Museo del Medioevo",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.850525,
+  "lo": 2.343227,
+  "d": "Il museo del Medioevo, in un palazzo gotico costruito sopra terme romane: si cammina nel frigidarium di 2000 anni fa. Il capolavoro sono i sei arazzi «La Dama e l'Unicorno», in una sala rotonda tutta per loro. Ci sono anche le teste dei re di Giuda staccate da Notre-Dame durante la Rivoluzione.",
+  "o": "Dom 13/12: 9:30–18:15 (cassa fino alle 17:30).",
+  "p": "14 €",
+  "t": 75,
+  "nota": "Prenotazione consigliata, non obbligatoria. Il giardino medievale è chiuso per sicurezza. Il frigidarium chiude dal 20/12 per lavori: il 13/12 è ancora aperto.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.musee-moyenage.fr/informations-pratiques",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Hôtel de Cluny (porte) Paris 5e.jpg",
+   "autore": "Moonik",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "pantheon",
+  "n": "Panthéon",
+  "cat": "fare",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.8464,
+  "lo": 2.34522,
+  "d": "Il grande tempio neoclassico dove riposano i «grandi» di Francia: Voltaire, Rousseau, Victor Hugo, Marie Curie, Simone Veil. Nella navata oscilla il pendolo di Foucault. Novità: Robert Badinter (ottobre 2025) e lo storico Marc Bloch (giugno 2026) sono entrati al Panthéon; fino al 10/01/2027 c'è una mostra su Marc Bloch, compresa nel biglietto.",
+  "o": "Dom 13/12: 10:00–18:00 (ultima entrata 17:15).",
+  "p": "13 €",
+  "t": 60,
+  "nota": "La terrazza panoramica della cupola è chiusa. Con molta gente può chiudere prima.",
+  "f": [
+   [
+    "Sito ufficiale – info pratiche",
+    "https://www.paris-pantheon.fr/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Sito ufficiale – mostra Marc Bloch",
+    "https://www.paris-pantheon.fr/agenda/marc-bloch-l-esprit-de-l-histoire",
+    1
+   ],
+   [
+    "Ville de Paris – Badinter al Panthéon",
+    "https://www.paris.fr/pages/un-parvis-robert-badinter-devant-le-tribunal-de-paris-30986",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Façade Panthéon Paris 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "saint-etienne-du-mont",
+  "n": "Chiesa di Saint-Étienne-du-Mont",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.84676,
+  "lo": 2.34778,
+  "d": "Accanto al Panthéon, una chiesa sorprendente: ha l'unico jubé rimasto a Parigi, un ponte di pietra traforata con due scale a chiocciola leggere come pizzi. Qui c'è il santuario di Santa Genoveffa, patrona di Parigi, e le tombe di Pascal e Racine. Sui suoi gradini, a mezzanotte, comincia il film «Midnight in Paris».",
+  "o": "Dom 13/12: 8:00–20:00. Messe alle 9:00, 11:00 e 18:45: durante le funzioni non si gira.",
+  "p": "gratis",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Sito ufficiale – visitare la chiesa",
+    "https://www.saintetiennedumont.fr/a-propos/visiter-leglise",
+    1
+   ],
+   [
+    "Sito ufficiale – orari e messe",
+    "https://www.saintetiennedumont.fr/horaires-douverture/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:St-Etienne-du-Mont Interior 1, Paris, France - Diliff.jpg",
+   "autore": "Diliff",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "arenes-de-lutece",
+  "n": "Arènes de Lutèce (anfiteatro romano)",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.845665,
+  "lo": 2.355653,
+  "d": "Un anfiteatro romano del I–II secolo nascosto tra i palazzi: poteva accogliere circa 15.000 persone. Oggi è un giardino tranquillo dove i parigini giocano a bocce. Ci si entra da Rue des Arènes o da un passaggio in Rue Monge: sembra un segreto.",
+  "o": "Dom 13/12: 9:00–17:45.",
+  "p": "gratis",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Ville de Paris – orari",
+    "https://www.paris.fr/lieux/square-des-arenes-de-lutece-et-square-capitan-1760",
+    1
+   ],
+   [
+    "Paris je t'aime",
+    "https://parisjetaime.com/eng/culture/arenes-de-lutece-et-square-capitan-p1094",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Arènes de Lutèce, Paris 15 August 2013 001.jpg",
+   "autore": "Shadowgate",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "ima-terrazza",
+  "n": "Institut du monde arabe: terrazza panoramica",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Quartiere Latino",
+  "la": 48.849172,
+  "lo": 2.356212,
+  "d": "Sali gratis al 9° piano di questo edificio di vetro e acciaio di Jean Nouvel: dalla terrazza vedi l'abside di Notre-Dame, l'Île Saint-Louis e la Senna. Al piano terra guarda la facciata sud: pannelli di metallo che si aprono come l'obiettivo di una macchina fotografica, ispirati alle grate arabe.",
+  "o": "Dom 13/12: terrazza 10:00–18:00 (una pagina del sito dice fino alle 19 nel weekend). Museo 10:00–19:00.",
+  "p": "gratis (museo: 10 €)",
+  "t": 30,
+  "nota": "La terrazza chiude in caso di brutto tempo.",
+  "f": [
+   [
+    "Sito ufficiale – orari e prezzi",
+    "https://www.imarabe.org/fr/horaires-tarifs",
+    1
+   ],
+   [
+    "Sito ufficiale – terrazza",
+    "https://www.imarabe.org/fr/terrasse",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Notre-Dame de Paris et le pont de la Tournelle depuis la terrasse de l'Institut du monde arabe.jpg",
+   "autore": "Romainbehar",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "saint-germain-des-pres",
+  "n": "Chiesa di Saint-Germain-des-Prés",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.854032,
+  "lo": 2.33367,
+  "d": "Una delle chiese più antiche di Parigi: il campanile è dell'anno Mille, la navata è romanica, il coro del XII secolo. Dopo il restauro sono tornati a splendere i colori dipinti dell'Ottocento: volte blu con stelle d'oro e pitture di Flandrin. Un effetto sorprendente, gratis.",
+  "o": "Dom 13/12: 9:30–20:00. Messe alle 11:00, 17:00 (in spagnolo) e 19:00.",
+  "p": "gratis",
+  "t": 20,
+  "nota": "",
+  "f": [
+   [
+    "Sito ufficiale – orari",
+    "https://eglise-saintgermaindespres.fr/l_eglise/horaires",
+    1
+   ],
+   [
+    "Diocesi di Parigi",
+    "https://dioceseparis.fr/Saint-Germain-des-Pres-6e.html",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Église Saint-Germain-des-Prés - Nef - Février 2025 -3.jpg",
+   "autore": "ZeusUpsistos",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "cour-commerce-saint-andre",
+  "n": "Cour du Commerce-Saint-André",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.85248,
+  "lo": 2.339349,
+  "d": "Un vicolo lastricato del Settecento tra Boulevard Saint-Germain e Rue Saint-André-des-Arts, con vecchie botteghe e il retro del Procope, il caffè più antico di Parigi. Qui vivevano e lavoravano rivoluzionari come Danton e Marat; dentro il locale al n. 4 resta una torre delle mura medievali di Filippo Augusto. Sbircia nella vicina Cour de Rohan, se il cancello è aperto.",
+  "o": "Sempre accessibile (è una via pubblica).",
+  "p": "gratis",
+  "t": 15,
+  "nota": "La Cour de Rohan è privata: il cancello spesso è chiuso.",
+  "f": [
+   [
+    "Paris Promeneurs (non ufficiale)",
+    "https://paris-promeneurs.com/la-cour-du-commerce-saint-andre/",
+    0
+   ],
+   [
+    "Secret Parisien (non ufficiale)",
+    "https://secretparisien.com/en/lieux/cour-du-commerce-saint-andre",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Cour du Commerce-Saint-André, Paris 6e 1.jpg",
+   "autore": "Celette",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "place-furstemberg-delacroix",
+  "n": "Place de Furstemberg e Museo Delacroix",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.854445,
+  "lo": 2.335642,
+  "d": "Una piazzetta nascosta con alberi e un lampione a cinque globi, tra le più fotografate di Saint-Germain. Al n. 6 c'è l'ultimo appartamento del pittore Eugène Delacroix, con l'atelier e un piccolo giardino segreto. Museo intimo e tranquillo.",
+  "o": "Dom 13/12: museo 10:00–17:30. Piazza sempre aperta.",
+  "p": "9 € (gratis sotto i 26 anni per chi vive nell'UE)",
+  "t": 45,
+  "nota": "Prenotazione dell'orario consigliata. Il museo è chiuso il martedì.",
+  "f": [
+   [
+    "Sito ufficiale – orari e prezzi",
+    "https://www.musee-delacroix.fr/horaires-et-tarifs-122",
+    1
+   ],
+   [
+    "Secret Parisien (non ufficiale)",
+    "https://secretparisien.com/en/lieux/place-de-furstemberg",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Place de Furstemberg, Paris.jpg",
+   "autore": "Britchi Mirela",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "saint-sulpice",
+  "n": "Chiesa di Saint-Sulpice",
+  "cat": "vedere",
+  "tag": [],
+  "z": "Saint-Germain-des-Prés",
+  "la": 48.85099,
+  "lo": 2.33415,
+  "d": "Una delle chiese più grandi di Parigi, con due torri diverse tra loro. Dentro: tre grandi dipinti di Delacroix nella Cappella degli Angeli, due acquasantiere fatte con conchiglie giganti e la meridiana di ottone sul pavimento, resa famosa dal «Codice da Vinci». Fuori, la grande fontana dei Quattro Vescovi.",
+  "o": "Dom 13/12: 8:00–19:45. Messe alle 9:00, 11:00 e 18:30.",
+  "p": "gratis",
+  "t": 25,
+  "nota": "Il 13/12 è la seconda domenica del mese: secondo Paris je t'aime alle 13:00 c'è una visita guidata (in francese) della Cappella degli Angeli con i Delacroix.",
+  "f": [
+   [
+    "Sito ufficiale – orari",
+    "https://www.paroissesaintsulpice.paris/les-horaires/",
+    1
+   ],
+   [
+    "Paris je t'aime – visite guidate",
+    "https://parisjetaime.com/eng/culture/eglise-saint-sulpice-p1572",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Église Saint-Sulpice - Façade - Février 2025.jpg",
+   "autore": "ZeusUpsistos",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "jardin-du-luxembourg",
+  "n": "Jardin du Luxembourg",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Luxembourg",
+  "la": 48.847715,
+  "lo": 2.340443,
+  "d": "Il giardino più amato dai parigini, davanti al palazzo voluto da Maria de' Medici (oggi il Senato): grande vasca, più di 100 statue e le famose sedie verdi. Non perdere la Fontana dei Medici, romantica e un po' nascosta. Nel giardino c'è anche il Musée du Luxembourg: fino al 10/01/2027 la mostra sui disegni di Andy Warhol (14 €, 10:30–19:00).",
+  "o": "Dom 13/12: giardino 8:15–16:30 (in inverno chiude presto).",
+  "p": "gratis (mostra Warhol: 14 €)",
+  "t": 45,
+  "nota": "Il giardino chiude alle 16:30: vai prima del tramonto. Per la mostra di Warhol meglio prenotare.",
+  "f": [
+   [
+    "Sénat – orari del giardino",
+    "https://jardin.senat.fr/infos-pratiques/horaires-douverture.html",
+    1
+   ],
+   [
+    "Musée du Luxembourg – mostra Warhol",
+    "https://museeduluxembourg.fr/fr/agenda/evenement/andy-warhol",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Jardin du Luxembourg, Paris (26305841636).jpg",
+   "autore": "Ninara",
+   "licenza": "CC BY 2.0"
+  }
+ }
+]
