@@ -1,0 +1,57 @@
+{
+"account": "cba507",
+"sessione": "ad65fbc1e42d",
+"giorno": "2026-12-10",
+"turni": 5,
+"peso": 706402,
+"uscita": 21485,
+"contesto_max": 181168,
+"anomalie": [
+"3 uscite di strumento enormi (304 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+],
+"remota": "01Rwcxc5igh1",
+"aiutanti": 0,
+"strumenti": 55,
+"motori": {
+"opus": 706402
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+92,
+4597654,
+111296,
+0,
+21485
+]
+},
+"costo": 2.2399,
+"blocchi": {
+"Stop 7 · Foto e video (E240, E247;": 1,
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 8 · Segno delle domande nel titolo": 1,
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 11 · 📸 Foto o video di": 1,
+"Stop 14 · Ti fermi ad aspettare Mario": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Foto e video (E240, E247;": [
+"00:19 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): foto o video da rimandare con lo strumento dei file, nello stesso messaggio: archivio/2026-12-09-icona-lu"
+],
+"Stop 8 · Il turno finisce con una": [
+"00:22 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 8 · Segno delle domande nel titolo": [
+"00:39 · Segno delle domande nel titolo «🟨 🗼 Controllo 43 ❓1 · guarda la v61» (era «🟨 🗼 Controllo 43 · guarda la v61»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 43 ❓1 · guarda la v61» (set_session_"
+],
+"Stop 7 · Domanda a Mario poco chiara": [
+"00:45 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 1** 🛑 · La barra Disney va bene? 1. Sì, », C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+],
+"Stop 11 · 📸 Foto o video di": [
+"00:45 · 📸 Foto o video di questa sessione in archivio/, non mandati a Mario e senza riga in «## 0. Aspetta Mario» (C516, E498): archivio/2026-12-10-barra-in-basso/icone/ (6 file). Per Mario → mandali ORA con "
+],
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"00:48 · Ti fermi ad aspettare Mario con il contesto a 181k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
+]
+}
+}
