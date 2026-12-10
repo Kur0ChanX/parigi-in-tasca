@@ -2,38 +2,75 @@
 "account": "cba507",
 "sessione": "e434dca44e2c",
 "giorno": "2026-12-10",
-"turni": 2,
-"peso": 340950,
-"uscita": 8938,
-"contesto_max": 106839,
-"anomalie": [],
+"turni": 16,
+"peso": 1576866,
+"uscita": 28394,
+"contesto_max": 302169,
+"anomalie": [
+"avvio pesante: 218k token dopo le letture d'avvio (tetto 130k)",
+"2 uscite di strumento enormi (610 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"1 uscite di strumento enormi (514 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+],
 "remota": "01Rwcxc5yCpY",
 "aiutanti": 0,
-"strumenti": 26,
+"strumenti": 64,
 "motori": {
-"opus": 340950
+"opus": 1576866
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-50,
-2336785,
-50025,
+147,
+11900433,
+195764,
 0,
-8938
+28394
 ]
 },
-"costo": 1.0465,
+"costo": 4.5145,
 "blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": 1,
-"Stop 8 · Segno delle domande nel titolo": 1
+"Stop 8 · Segno delle domande nel titolo": 3,
+"Stop 15 · There are uncommitted changes in": 4,
+"Stop 10 · Promessa a Mario senza voce": 2,
+"Stop 15 · There are untracked files in": 4,
+"Stop 14 · Ti fermi ad aspettare Mario": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": [
 "09:09 · Domanda a Mario poco chiara («❓ **DOMANDE** 🛑 **DOMANDA 4**: nella v64 vanno bene queste c», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
 ],
 "Stop 8 · Segno delle domande nel titolo": [
-"11:08 · Segno delle domande nel titolo «🟩 🗼 Controllo 46 ❓1 · v64 online» (era «🟩 🗼 Controllo 46 · v64 online»; C454: « ❓N» dopo il numero, N = risposte che Mario deve dare alle domande fatte in chat da QUEST"
+"11:08 · Segno delle domande nel titolo «🟩 🗼 Controllo 46 ❓1 · v64 online» (era «🟩 🗼 Controllo 46 · v64 online»; C454: « ❓N» dopo il numero, N = risposte che Mario deve dare alle domande fatte in chat da QUEST",
+"12:40 · Segno delle domande nel titolo «🟨 🗼 Controllo 46 ❓2 · Intorno a me» (era «🟨 🗼 Controllo 46 ❓4 · Intorno a me»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 46 ❓2 · Intorno a me» (set_session_",
+"14:24 · Segno delle domande nel titolo «🟨 🗼 Controllo 46 ❓2 · v65 da guardare» (era «🟨 🗼 Controllo 46 ❓1 · v65 da guardare»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 46 ❓2 · v65 da guardare» (set"
+],
+"Stop 15 · There are uncommitted changes in": [
+"13:17 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch.",
+"13:56 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch.",
+"14:14 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"12:53 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «In «» ne metto solo 8, i più belli e vicini.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o lettur",
+"14:24 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Nelle schede dei ristoranti è citata 8 volte: la sistemo dopo.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · pro"
+],
+"Stop 15 · There are untracked files in": [
+"13:33 · There are untracked files in the repository. Please commit and push these changes to the remote branch.",
+"13:51 · There are untracked files in the repository. Please commit and push these changes to the remote branch.",
+"14:08 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"14:24 · Ti fermi ad aspettare Mario con il contesto a 302k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
 ]
-}
+},
+"costo_fredde": 0.886,
+"memoria_scaduta": 1,
+"ricreati": 110749,
+"fredde": [
+[
+110,
+89,
+0
+]
+]
 }
