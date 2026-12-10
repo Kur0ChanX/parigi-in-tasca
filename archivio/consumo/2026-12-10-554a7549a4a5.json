@@ -1,0 +1,22 @@
+{
+"account": "cba507",
+"sessione": "554a7549a4a5",
+"giorno": "2026-12-10",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 92084,
+"anomalie": [],
+"blocchi": {
+"Stop 7 · Foto e video (E240, E247;": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Foto e video (E240, E247;": [
+"08:40 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): la domanda parla di una cosa che si muove ma nel turno non hai mandato un video: fallo con `tests/e2e/vid"
+]
+},
+"remota": "01Rwcxc6zEM7",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
