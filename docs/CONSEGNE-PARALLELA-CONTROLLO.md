@@ -6,6 +6,8 @@
 - **v66 PRONTA, NON pubblicata** (sul ramo; verifica: la pagina contiene `{v:66` e `#orologio`; `dicembre/versione.json` = 66): Mario 11/12 02:22 «la banda in alto vuota a cosa serve è inutile» → `header.top` da sticky a `position:relative` (scorre via), `#orologio` fisso alto `env(safe-area-inset-top)` col fondo, così il testo non va sotto l'orologio. Prove locali verdi: fai-dicembre --controlla, prova-web-app 55 VERO (C34 aggiornata: `top === 'relative'`), prova-scritte verde. Foto: `archivio/2026-12-11-banda/2-dopo-senza-banda.png` (mandata) → DOMANDA 1 🛑 in «## 0».
 - `tools/prova-scritte.js`: i pezzi IGN (data.geopf.fr) serviti vuoti con `p.route` (rossa una volta per goto > 30 s; ERRORI 10/12).
 - **Già deciso da Mario (non richiedere):** v65 ok e online; via la banda in alto.
+- **Da non rifare:** ricerca della chiusura metro 4 (fatta, fonti RATP); la ricerca dei 110 posti di «Intorno a te».
+- **Cosa preme a Mario adesso:** guida pulita e utile, pubblicata prima della partenza (domenica 13 alle 6:05); ultima versione nuova sabato 12 entro le 18.
 - Controllo Da fare: 2 righe in «## 0» (guarda v65; DOMANDA 1 v66), nastro «⏳ Dopo: v66». `docs/DA-FARE.md` sopra 40 KB: da sfoltire (righe vecchie di «## 0» già viste e voci finite → DA-FARE-FATTE).
 
 ## Strade provate e scartate (perché; così la prossima non le rifà)
