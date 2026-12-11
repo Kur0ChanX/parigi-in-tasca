@@ -1,0 +1,12 @@
+# C46 · Foto a tutti i posti di «Intorno a te» e «Mangiare» (Controllo 48)
+
+Mario 11/12 17:24, con foto `archivio/2026-12-11-intorno-foto/da-mario/1-ristorante-senza-foto.jpg` (La Belle Hortense con 🍽️ al posto della foto):
+> mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc
+
+## Scelte
+- Mancano: 151 ristoranti di «Intorno a te» e 14 posti curati (negozi, mercatini, parchi giochi).
+- Fonte: solo Wikimedia Commons con licenza libera, come le altre foto: la pagina è pubblica, le foto dei siti dei locali o di Google non si possono usare.
+- Prima la foto del locale stesso; se non c'è, la foto del piatto o della cosa tipica, scritta «esempio: …» nella didascalia (onesto: non è quel locale).
+- 4 aiutanti cercano (3 sui ristoranti, 1 sui posti curati); risultati in `research_notes/ristoranti/foto-11-12.json` e campo `img` in `research_notes/intorno/*.json`.
+- Strumenti: `fai-mangiare.py` scarica in `dicembre/foto/mangiare/` (480×320 webp), `fai-intorno.py` come prima.
+- Dove si vedono: scheda e lista di «Intorno a te», schede di «Mangiare».

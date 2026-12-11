@@ -227,6 +227,10 @@ table.tr td.r{text-align:right;white-space:nowrap;font-weight:700}
 .eatbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
 .eatbar select{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 .92rem Figtree;padding:0 .7em}
 .rc{padding:14px}
+/* C46: foto del locale o del piatto tipico (Wikimedia Commons) in cima alla scheda */
+.rc .rimg{margin:-4px -4px 10px;border-radius:12px;overflow:hidden;background:var(--card2);position:relative}
+.rc .rimg img{width:100%;aspect-ratio:3/1.4;object-fit:cover;display:block}
+.rc .rimg figcaption{position:absolute;right:0;bottom:0;max-width:100%;font-size:.62rem;padding:3px 7px;background:rgb(0 0 0 / .55);color:#fff;border-top-left-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rh{display:flex;gap:10px;align-items:flex-start}
 .rh .ce{font-size:1.6rem;line-height:1;flex:none;margin-top:2px}
 .rh .rn{flex:1;min-width:0}.rh .rn b{display:block;font:800 1.08rem/1.2 "Bricolage Grotesque",sans-serif}.rh .rn small{display:block;color:var(--mut);font-size:.82rem;margin-top:2px}
@@ -868,7 +872,7 @@ const scheda=r=>{const k=CUC[r.c],m=daQui(r),piedi=m!==null?Math.max(1,Math.roun
  const vt=r.v.map(v=>`<a class="${v[0]==='Google'?'g':''}" href="${v[4]||r.mp}" target="_blank" rel="noopener">${v[0]==='Google'?'⭐':v[0]==='TripAdvisor'?'🦉':v[0]==='TheFork'?'🍴':'⭐'} ${v[1]}${v[2]!=='5'?'/'+v[2]:''} ${v[0]}${v[3]?` <small>(${Number(v[3]).toLocaleString('it-IT')})</small>`:''}</a>`).join('');
  const tg=(r.top?'<span class="tg top">⭐ Da non perdere</span>':'')+(r.bb?'<span class="tg">👍 Best buy</span>':'')+(r.ni?'<span class="tg ni">💎 Nicchia</span>':'')+(r.dq&&eat.z==='p'?'<span class="tg ch">❓ Dom 13 incerto</span>':r.d13===0&&eat.z==='p'?'<span class="tg ch">Chiuso dom 13</span>':'')+(r.hy?'<span class="tg ch">🤔 Più fama che gusto</span>':'')+(r.o70?'<span class="tg ch">💶 oltre 70 € a testa</span>':'');
  const go=m!==null&&eat.me?gm([r.la,r.lo],eat.me,m<2000?'walking':'transit'):gm([r.la,r.lo],null,'transit');
- return`<article class="card rc"><div class="rh"><span class="ce" aria-hidden="true">${k[0]}</span><div class="rn"><b>${r.n}</b><small>${[k[1],r.z].filter(Boolean).join(' · ')}</small></div><span class="rf">${r.f}</span></div>
+ return`<article class="card rc">${r.img?`<figure class="rimg"><img src="${r.img}" alt="" loading="lazy" decoding="async"><figcaption>📷 ${r.cr||''}</figcaption></figure>`:''}<div class="rh"><span class="ce" aria-hidden="true">${k[0]}</span><div class="rn"><b>${r.n}</b><small>${[k[1],r.z].filter(Boolean).join(' · ')}</small></div><span class="rf">${r.f}</span></div>
  ${r.sp?`<p class="sp">🍴 ${r.sp}</p>`:''}<div class="rv">${vt}${tg}</div>
  ${r.pe?`<p>${r.pe}</p>`:''}${r.gd?`<p class="gd">🗣️ Chi c'è stato: ${r.gd}</p>`:''}${r.as?`<p class="as">👉 Cosa ordinare: ${r.as}</p>`:''}
  ${m!==null?`<p class="km">📍 ${metri(m)} ${da} · ${m<2500?piedi+' min a piedi':'coi mezzi'}</p>`:''}
@@ -1113,7 +1117,7 @@ const mn=m=>Math.max(1,Math.round(m*1.3/75));
 const portami=(to,from)=>`https://www.google.com/maps/dir/?api=1${from?`&origin=${from[0]},${from[1]}`:''}&destination=${to[0]},${to[1]}&travelmode=walking`;
 
 /* tutti i posti: curati + ristoranti (a Parigi solo quelli aperti domenica 13: lì siete solo quel giorno) */
-const POSTI=INTORNO.map(x=>({...x,k:'c',p:[x.la,x.lo]})).concat((typeof MANGIARE!=='undefined'?MANGIARE:[]).filter(r=>r.ve||r.d13).map((r,i)=>({k:'m',id:'m'+i,n:r.n,cat:'mangiare',tag:[r.top?'imperdibile':'',r.ni?'chicca':''].filter(Boolean),z:r.z,p:[r.la,r.lo],r})));
+const POSTI=INTORNO.map(x=>({...x,k:'c',p:[x.la,x.lo]})).concat((typeof MANGIARE!=='undefined'?MANGIARE:[]).filter(r=>r.ve||r.d13).map((r,i)=>({k:'m',id:'m'+i,n:r.n,cat:'mangiare',tag:[r.top?'imperdibile':'',r.ni?'chicca':''].filter(Boolean),z:r.z,p:[r.la,r.lo],img:r.img,cr:r.cr,r})));
 let ev=[],evChiave='',evStato='';
 let mp=null,strato=null,meMk=null,quiMk=null,io=null,punto=null,manuale=false,filtro='tutto',sel=null,watch=null,mk={};
 /* «Tutto» senza riempire la mappa: posti curati, ristoranti da non perdere o chicche, eventi belli (Natale, concerti, spettacoli, mercati) */
@@ -1145,9 +1149,9 @@ const scheda=x=>{sel=x;segna();if(!box.classList.contains('sk')){box.classList.a
   `<dl class="int-dl">${x.o?`<dt>🕒 Orari</dt><dd>${E(x.o)}</dd>`:''}${x.pz?`<dt>💶 Prezzo</dt><dd>${E(x.pz)}</dd>`:''}${x.t?`<dt>⏱️ Tempo</dt><dd>circa ${x.t} min</dd>`:''}<dt>📍 Zona</dt><dd>${E(x.z)}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd>${x.nota?`<dt>⚠️ Nota</dt><dd>${E(x.nota)}</dd>`:''}</dl>`+
   `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a><button type="button" data-c="1">🗺️ Sulla mappa</button></div>`+
   `<p class="int-fonti">Fonti: ${(x.f||[]).map(([t,u,o])=>`<a href="${E(u)}" target="_blank" rel="noopener">${E(t)}</a> <span class="int-bd ${o?'uff':'nou'}">${o?'ufficiale':'non ufficiale'}</span>`).join(' · ')}${x.img?` · foto: ${E(x.cr||'')}, Wikimedia Commons`:''}</p>`}
- else if(x.k==='m'){const r=x.r,v=(r.v||[])[0];h=`<div class="int-emoji" aria-hidden="true">🍽️</div><h3>${E(x.n)}</h3><div>${badge(x)}<span class="int-bd nou">${E(r.st)}</span></div><p>${E(r.pe)}</p>${r.as?`<p>😋 <b>Da prendere:</b> ${E(r.as)}</p>`:''}`+
+ else if(x.k==='m'){const r=x.r,v=(r.v||[])[0];h=(x.img?`<figure class="int-foto"><img src="${E(x.img)}" alt="${E(x.n)}" decoding="async"><figcaption>📷 ${E(x.cr||'')}</figcaption></figure>`:`<div class="int-emoji" aria-hidden="true">🍽️</div>`)+`<h3>${E(x.n)}</h3><div>${badge(x)}<span class="int-bd nou">${E(r.st)}</span></div><p>${E(r.pe)}</p>${r.as?`<p>😋 <b>Da prendere:</b> ${E(r.as)}</p>`:''}`+
   `<dl class="int-dl"><dt>🕒 Aperto</dt><dd>${E(r.ap)}</dd><dt>💶 Prezzo</dt><dd>${E(r.pr)}</dd>${v?`<dt>⭐ Voto</dt><dd>${E(v[0])} ${E(v[1])}/${E(v[2])} (${E(v[3])} recensioni)</dd>`:''}<dt>📍 Zona</dt><dd>${E(r.z)}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd>${r.ds?`<dt>ℹ️ Da sapere</dt><dd>${E(r.ds)}</dd>`:''}</dl>`+
-  `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a>${r.tf?`<a target="_blank" rel="noopener" href="${E(r.tf)}">TheFork</a>`:''}${r.si?`<a target="_blank" rel="noopener" href="${E(r.si)}">Sito</a>`:''}<button type="button" data-c="1">🗺️ Sulla mappa</button></div><p class="int-fonti">Scheda completa nella schermata «Mangiare».</p>`}
+  `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a>${r.tf?`<a target="_blank" rel="noopener" href="${E(r.tf)}">TheFork</a>`:''}${r.si?`<a target="_blank" rel="noopener" href="${E(r.si)}">Sito</a>`:''}<button type="button" data-c="1">🗺️ Sulla mappa</button></div><p class="int-fonti">Scheda completa nella schermata «Mangiare».${x.img?' Foto: Wikimedia Commons.':''}</p>`}
  else{h=(x.cover?`<figure class="int-foto"><img src="${E(x.cover)}" alt="" decoding="async" referrerpolicy="no-referrer">${x.credit?`<figcaption>📷 ${E(x.credit)}</figcaption>`:''}</figure>`:'<div class="int-emoji" aria-hidden="true">📅</div>')+
   `<h3>${E(x.n)}</h3><div><span class="int-bd uff">📅 Comune di Parigi</span><span class="int-bd nou">testo in francese</span></div>${x.lead?`<p lang="fr">${E(x.lead)}</p>`:''}<dl class="int-dl"><dt>🕒 Quando</dt><dd lang="fr">${E(x.quando)}</dd>${x.prezzo?`<dt>💶 Prezzo</dt><dd>${E(x.prezzo)}</dd>`:''}<dt>📍 Dove</dt><dd>${E(x.luogo||'')}${punto?` · ${mt(m)}, ~${mn(m)} min a piedi (stima)`:''}</dd></dl>`+
   `<div class="int-bt"><a class="pri" target="_blank" rel="noopener" href="${portami(x.p,io&&!manuale?io:null)}">🚶 Portami</a><a target="_blank" rel="noopener" href="${E(x.url)}">Pagina dell'evento</a><button type="button" data-c="1">🗺️ Sulla mappa</button></div><p class="int-fonti">Fonte: <a href="${E(x.url)}" target="_blank" rel="noopener">paris.fr · Que faire à Paris</a> <span class="int-bd uff">ufficiale</span>. Prima di andare guardate la pagina: alcuni eventi vanno prenotati.</p>`}
