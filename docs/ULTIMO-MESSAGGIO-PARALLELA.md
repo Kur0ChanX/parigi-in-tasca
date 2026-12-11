@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (11/12/2026 16:50 ora italiana)
+# Ultimo messaggio di Mario (11/12/2026 17:25 ora italiana)
 
-Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo poterli vedere, invece non me li fa vedere.
+mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc

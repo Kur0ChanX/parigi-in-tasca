@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (11/12/2026 17:06 ora italiana)
+# Ultima risposta di Claude (11/12/2026 17:28 ora italiana)
 
-Ho rinominato la sessione e tolto dalla cartella del progetto una foto di lavoro rimasta per sbaglio. Niente da salvare su GitHub: è tutto già lì.
+Ho scritto la promessa della v68 nella lista delle cose da fare: si chiude solo quando vedi le foto.
