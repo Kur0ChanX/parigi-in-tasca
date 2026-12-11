@@ -4,13 +4,14 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v64 · 🟩 Controllo 46 · 10/12 11:10 · abbellimenti Disney (PR 66; prove locali verdi)
-🧪 In prova: v65 · 🟩 Controllo 47 · Intorno a te
+🚀 Online: v65 · 🟩 Controllo 47 · 11/12 02:17 · Intorno a te (PR 67; prove locali verdi)
+🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
 - 10/12 · 🟡 Principale 23 · chiave del kit: il modulo per la chiave «Kit RVC lettura» (sola lettura su RVC) è stato chiuso; senza chiave il kit resta al 53. Se lo vuoi: aggiungila nelle impostazioni dell'ambiente (menù dell'ambiente nel titolo della sessione → Edit → Network secrets, host raw.githubusercontent.com) o scrivi «chiave» e riapro il modulo. Mario 10/12: «non me lo ricordo … non generarne uno nuovo, ma riprendere quello» → salvata col modulo il 10/12 (2 volte: 12:01 e 12:55) ma GitHub la rifiuta (anche un file pubblico dà 404): serve rifare il modulo con la parte `github_pat_…` intera. Passi per copiarla dall'ambiente della catena Magic (`docs/GUIDA-CHIAVE-KIT-RVC.md`, «Ritrovare»). Stesso tema della DOMANDA 1 di Controllo 31.
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
+- 11/12 · 🟨 Controllo 47 · guarda la v65 sul telefono (/dicembre/, numerino «v65»; se c'è ancora v64: toccalo → «Aggiorna»): tasto ✨ in basso a destra «Intorno a te», mappa, filtri, scheda di un posto; in Mangiare le schede vicino a Saint-Michel dicono «metro 4 chiusa fino al 19/12» · 👁 Lo vedi: toccando ✨ · prova: foto dal telefono
 - 10/12 · 🟨 Controllo 46 · guarda la v64 sul telefono (/dicembre/, numerino «v64»; se c'è ancora v63: toccalo → «Aggiorna»): saluti con Malefica e Jack interi, polvere, fuochi, conto alla rovescia, tasto neve · 👁 Lo vedi: aprendo le sezioni · prova: foto dal telefono
 - 10/12 · 🟨 Controllo 44 · guarda la v62 sul telefono (/dicembre/, numerino «v62»; se c'è ancora v61: toccalo → «Aggiorna»): barra in basso con Malefica, Jack col cappello, Rémy, Topolino, Dumbo e Genio interi · 👁 Lo vedi: barra in basso · prova: foto dal telefono
 - 09/12 · 🟨 Controllo 37 · guarda la v57 sul telefono (/dicembre/, numerino «v57»): icona e nome «Lumière» (se resta l'icona con le casette: tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home»), «🧳 Valigia» in Info, «🛍️ Per voi due» in Domenica, «😋 Da assaggiare» in Mangiare: va tutto? (C34)
