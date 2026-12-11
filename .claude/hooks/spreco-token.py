@@ -248,7 +248,7 @@ def conti_turno(tutte):
         'ctx_avvio': ctx(usi[min(len(usi), AVVIO_CHIAMATE) - 1]) if usi else ctx_prima,
         'uscita': sum(int(u.get('output_tokens') or 0) for u in usi), 'peso': round(peso),
         'ripetuti': [k for k, n in chiamate.items() if n >= RIPETUTO], 'grandi': grandi, 'aiutanti': aiutanti,
-        'primo_turno': primo_turno, 'motore': motore, 'strumenti': strumenti, 'errori': errori, 'scritti': scritti,
+        'primo_turno': primo_turno, 'chiamate': len(usi), 'motore': motore, 'strumenti': strumenti, 'errori': errori, 'scritti': scritti,
         'scadute': len(rifatte), 'ricreati': sum(rifatte),
         'grezzi': grezzi_turno(usi), 'costo': costo_usd(grezzi_turno(usi), motore), 'fredde': fredde,
     }
@@ -354,6 +354,14 @@ def nome_blocco(a):
 STOP_FEEDBACK = re.compile(r'\[command hook (\d+)\]:\s*([^\n]*)')
 
 
+def testo_blocco(a):
+    """Risparmio 41 (C455): le prime 200 lettere del testo di un blocco in allegato (PreToolUse, PostToolUse), per gli
+    esempi: prima solo l'ora, e le 82 fermate «PostToolUse:Edit» del 26/11-04/12 non dicevano quale hook né perché."""
+    e = a.get('blockingError')
+    t = e.get('blockingError') if isinstance(e, dict) else e
+    return ' '.join(t.split())[:200] if isinstance(t, str) else ''
+
+
 def ora_italiana(v):
     """«HH:MM» italiana dal timestamp UTC della voce («??» se manca): per leggere un blocco accanto ai messaggi."""
     try:
@@ -404,7 +412,8 @@ def conta_blocchi(dati, tutte):
         visti.append(chiave)
         n = nome_blocco(a)
         nuovi[n] = nuovi.get(n, 0) + 1
-        esempi.setdefault(n, []).append(ora_italiana(v))
+        t = testo_blocco(a)
+        esempi.setdefault(n, []).append(ora_italiana(v) + (f' · {t}' if t else ''))
     if not nuovi:
         return
     st['blocchi_visti'] = visti[-500:]
@@ -417,6 +426,16 @@ def conta_blocchi(dati, tutte):
     for n, righe in esempi.items():
         tutti_es[n] = (tutti_es.get(n, []) + righe)[-3:]
     scrivi_totale(nome, tot)
+
+
+def avviso_handoff(dati):
+    """C575 F6: True se handoff-check ha già dato l'avviso della soglia a questa sessione (stesso file e stesso nome che usa lui)."""
+    sid = str(dati.get('session_id') or 'x').replace('/', '_')
+    try:
+        with open(os.path.join(os.path.expanduser('~'), '.claude', 'handoff-check', sid + '.json'), encoding='utf-8') as f:
+            return bool(json.load(f).get('avvisato'))
+    except Exception:
+        return False
 
 
 def salva_consumo(dati, c, nuove):
@@ -448,6 +467,16 @@ def salva_consumo(dati, c, nuove):
         tot['memoria_scaduta'] = tot.get('memoria_scaduta', 0) + c['scadute']
         tot['ricreati'] = tot.get('ricreati', 0) + c['ricreati']
         tot['fredde'] = ((tot.get('fredde') or []) + (c.get('fredde') or []))[-20:]
+    # C575 F6: costo vero delle consegne, misurato da solo. `avvio` = primo turno della sessione (una volta);
+    # `passaggio` = turni dopo l'avviso della soglia di handoff-check (fino al riassunto, che lo rimette a 0).
+    if c.get('primo_turno') and 'avvio' not in tot:
+        tot['avvio'] = {'peso': c['peso'], 'costo': c.get('costo'), 'chiamate': c.get('chiamate', 0), 'contesto': c.get('ctx_avvio', 0), 'grezzi': list(c.get('grezzi') or [0] * 5)}
+    if avviso_handoff(dati):
+        pa = tot.setdefault('passaggio', {'peso': 0, 'costo': 0, 'turni': 0})
+        pa['peso'] += c['peso']
+        pa['costo'] = round(pa['costo'] + (c.get('costo') or 0), 4)
+        pa['turni'] += 1
+        pa['grezzi'] = [x + y for x, y in zip(pa.get('grezzi') or [0] * 5, c.get('grezzi') or [0] * 5)]  # per il contatore stimato
     tot['uscita'] += c['uscita']
     tot['contesto_max'] = max(tot['contesto_max'], c['ctx_fine'])
     tot['anomalie'] = (tot['anomalie'] + nuove)[-10:]
@@ -625,6 +654,8 @@ def peso_uscita(r):
 
 
 def tool(dati):
+    if str(dati.get('tool_use_id') or '').startswith('toolu_plugin_'):
+        return 0  # C560: chiamate di un mod (pannello «Sessioni»): uguali per natura, fuori dal contesto, zero token
     # C469 fase 2 (rapporto 13 M6): ogni aiutante conta i suoi comandi (aiutanti lanciati insieme fanno lo stesso primo Glob)
     k = (str(dati.get('agent_id') or '') + str(dati.get('tool_name', ''))
          + json.dumps(dati.get('tool_input'), sort_keys=True, ensure_ascii=False))

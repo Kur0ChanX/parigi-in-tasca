@@ -72,8 +72,9 @@ class Registro:
                 {"type": "tool_result", "tool_use_id": ident, "is_error": fallito, "content": "x"}]}}) + "\n")
 
 
-def hook(progetto, registro, secondo_giro=False, grezzo=None, argomenti=()):
-    env = dict(os.environ, CLAUDE_PROJECT_DIR=progetto)
+def hook(progetto, registro, secondo_giro=False, grezzo=None, argomenti=(), oggi="01/01"):
+    # «Oggi» fisso (E52): le righe «18/11» delle altre prove non sono mai di oggi, qualunque giorno giri la prova.
+    env = dict(os.environ, CLAUDE_PROJECT_DIR=progetto, FOTO_CHIESTE_OGGI_PROVA=oggi)
     entrata = grezzo if grezzo is not None else json.dumps(
         {"transcript_path": registro.file if registro else "", "stop_hook_active": secondo_giro})
     r = subprocess.run([sys.executable, "-I", HOOK, *argomenti], input=entrata, capture_output=True, text=True,
@@ -259,6 +260,26 @@ try:
     codice, _, uscita = hook(prog, None, argomenti=("--arretrati", "14"))
     controlla("archivio/C9/nuova/ · 1 file" in uscita and "5 cartelle su 5" in uscita and "storia corta" not in uscita,
               f"--arretrati su copia intera: 5 cartelle, il file aggiunto due volte conta una ({uscita[-160:]})")
+
+    # 13 · Domande nella pagina (C572, Kit 75; prima `bacheca.mjs --controlla`): riga di OGGI senza «📮 B<n>».
+    prog, reg = progetto_nuovo(base, "pagina")
+    controlla(hook(prog, reg, oggi="18/11")[0] == 0, "pagina: nessuna riga → silenzio")
+    da_fare(prog, ["📮 B9 · 📌 Di cosa parliamo: con la scheda", "📌 Di cosa parliamo: senza scheda"])
+    salva(prog, "righe")
+    codice, errore, _ = hook(prog, reg, oggi="18/11")
+    controlla(codice == 2 and errore.startswith("📮 1 righe di oggi") and "senza scheda" in errore
+              and len(errore.splitlines()) == 1, f"pagina: riga di oggi senza «📮 B<n>» → ferma con una riga ({errore[:120]})")
+    controlla(hook(prog, reg, secondo_giro=True, oggi="18/11")[0] == 0, "pagina: secondo giro → silenzio")
+    controlla(hook(prog, reg, oggi="17/11")[0] == 0, "pagina: riga di un altro giorno → passa (la rivede la scrematura)")
+    da_fare(prog, ["📮 B9 · 📌 Di cosa parliamo: con la scheda", "📮B10 · 📌 Di cosa parliamo: attaccato"])
+    salva(prog, "schede")
+    controlla(hook(prog, reg, oggi="18/11")[0] == 0, "pagina: tutte con «📮 B<n>» → passa")
+    da_fare(prog, ["📌 Di cosa parliamo: senza scheda"])
+    scrivi(prog, "archivio/C9/foto/a.png", nato=ADESSO - 900)
+    salva(prog, "foto C9")
+    codice, errore, _ = hook(prog, reg, oggi="18/11")
+    controlla(codice == 2 and "📮" in errore and "📸" in errore and len(errore.splitlines()) == 2,
+              "pagina e foto insieme → una fermata, due righe")
 
     # 10 · Tempo: l'hook gira a ogni fine turno (E224).
     prog, reg = progetto_nuovo(base, "f")
