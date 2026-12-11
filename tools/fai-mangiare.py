@@ -20,6 +20,16 @@ SPEC = json.load(open(_SP, encoding='utf-8'))['specialita'] if os.path.exists(_S
 _RD = os.path.join(DIR, 'reddit-9-12.json')
 REDDIT = json.load(open(_RD, encoding='utf-8')) if os.path.exists(_RD) else {}
 RD = {x['nome']: x for x in REDDIT.get('controllo', [])}
+# foto dei posti (C46, Mario 11/12 17:24 «mancano foto e metti foto attinenti»): file di Wikimedia Commons, del locale
+# vero (tipo «locale»); scaricate piccole in dicembre/foto/mangiare/<slug>.webp. Mario 11/12 ~21:25 «se fanno i
+# croissant non è che devi farmi la foto del croissant, devi farmi una foto del locale»: le foto «piatto» (esempio) no.
+_FT = os.path.join(DIR, 'foto-11-12.json')
+FOTO_R = ({x['n']: x for x in json.load(open(_FT, encoding='utf-8')) if x.get('file') and x.get('tipo') == 'locale'}
+          if os.path.exists(_FT) else {})
+CARTELLA_FOTO = os.path.join(RADICE, 'dicembre', 'foto', 'mangiare')
+_YT = os.path.join(DIR, 'foto-youtube-11-12.json')
+YT_R = ({v['n']: {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['canale'], 'licenza': 'YouTube'}
+         for v in json.load(open(_YT, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_YT) else {})
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 
 
@@ -118,6 +128,34 @@ def leggi():
     return out
 
 
+def slug(nome):
+    import unicodedata
+    t = unicodedata.normalize('NFKD', nome).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-')[:60] or 'posto'
+
+
+def foto(dati, scarica):
+    """Aggiunge img e cr ai posti con una foto scelta; con `scarica` prende quelle che mancano (serve internet)."""
+    import pathlib
+    cartella = pathlib.Path(CARTELLA_FOTO)
+    for d in dati:
+        f = FOTO_R.get(d['n'])
+        if not f and d['n'] in YT_R:  # C46: copertina YouTube del locale (Mario 11/12 22:02)
+            f = YT_R[d['n']]
+        if not f:
+            continue
+        x = {'id': slug(d['n']), 'img': f}
+        if scarica and not (cartella / f"{x['id']}.webp").exists():
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import importlib
+            importlib.import_module('fai-intorno').scarica_foto(x, cartella)
+        if (cartella / f"{x['id']}.webp").exists():
+            d['img'] = f"foto/mangiare/{x['id']}.webp"
+            d['cr'] = re.sub(r'[<>"&]', '', ' · '.join(t for t in (f.get('cosa'), f.get('autore'), f.get('licenza')) if t))[:120]
+            if f.get('yt'):
+                d['yl'] = f['yt']
+
+
 def assaggia(dati):
     """«😋 Da assaggiare a Parigi»: cose tipiche → i posti della lista che le fanno (solo quelli che ci sono)."""
     nomi = {d['n'] for d in dati}
@@ -136,6 +174,7 @@ def blocco(dati):
 
 def main():
     dati = leggi()
+    foto(dati, '--controlla' not in sys.argv)
     s = open(PAGINA, encoding='utf-8').read()
     i, j = s.find(INIZIO), s.find(FINE)
     if i < 0 or j < 0:

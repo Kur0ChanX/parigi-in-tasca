@@ -2,39 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
-
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-Domanda 2, vai su 1, sì.
-
-## 2026-12-09 19:23 · 01Rwcxc5UXeG
-E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
-
-## 2026-12-09 19:28 · 01Rwcxc5UXeG
-mandami il link del programma
-
-## 2026-12-09 19:34 · 01Rwcxc5UXeG
-Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
-
-## 2026-12-09 19:39 · 01Rwcxc4Xtmm
-Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
-
-## 2026-12-09 23:00 · 01Rwcxc4Xtmm
-Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
-
-## 2026-12-09 23:00 · 01Rwcxc4Xtmm
-e poi publica
-
-## 2026-12-09 23:17 · 01Rwcxc2mciK
-No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
-
-## 2026-12-09 23:24 · 01Rwcxc2mciK
-Falle tutte di grandezza diverse, principalmente piccole, che scendono, che si muovono, che girano un po', insomma.
-
-## 2026-12-09 23:24 · 01Rwcxc2mciK
-e poi pubblica.
-
 ## 2026-12-09 23:56 · 01Rwcxc5de5S
 1 poi publica
 
@@ -110,6 +77,9 @@ publica
 ## 2026-12-10 12:38 · 01Rwcxc5yCpY
 Vorrei una funzione super smart che ti dice io clicco dove siamo e mi fa vedere intorno tutti i punti di interesse più belli, che sia da mangiare, da guardare, da visitare, eventi o qualsiasi cosa. Nel punto dove sono io clicco, lui mi fa vedere nella mappa dove sono e mi fa vedere cosa c'è vicino, e se clicco mi esce l'immagine di quello che c'è con la descrizione, ecco. Cose da non perdere, nicchie o cose mainstream, qualsiasi cosa, cose però belle da non perdere, di qualsiasi cosa, sia da mangiare o da guardare o da fare o qualsiasi. super curata e utile
 
+## 2026-12-10 12:43 · 01Rwcxc5yCpY
+1 Fai un tasto magari sempre presente ma che non rovini la pagina, che non sia troppo impegnativo, che oscuri troppo la pagina, però un tasto magari sempre presente. La facciamo solo in tutto nei pressi di Parigi, se no diventa troppo impegnativo. No, sarò a Parigi la domenica. Dalla domanda 3 ovviamente i posti devono essere magari aperti e che siano delle fonti abbastanza attendibili. Controllare i forum, siti, eccetera, eccetera. Magari i blogger, cose che magari nuove che sono uscite, negozi, eventi, mercati, cose da vedere, da mangiare, da fare, eccetera, eccetera.
+
 ## 2026-12-11 02:15 · 01Rwcxc51QkC
 1
 
@@ -121,3 +91,33 @@ va bene
 
 ## 2026-12-11 16:46 · 01Rwcxc4Z7wK
 Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa vedere i luoghi e le cose da fare, da non perdere, da mangiare eccetera, perché non mi fa vedere i posti, mi fa spariscono tutti i punti di interesse.
+
+## 2026-12-11 16:50 · 01Rwcxc4Z7wK
+@"/root/.claude/uploads/[segreto tolto dalla scorta]/[segreto tolto dalla scorta].mp4"
+
+## 2026-12-11 16:50 · 01Rwcxc4Z7wK
+Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo poterli vedere, invece non me li fa vedere.
+
+## 2026-12-11 17:23 · 01Rwcxc5yCpY
+publica
+
+## 2026-12-11 17:25 · 01Rwcxc4Z7wK
+mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc
+
+## 2026-12-11 17:31 · 01Rwcxc5yCpY
+attenzione attiva il kit e comoattazione ynoy
+
+## 2026-12-11 17:36 · 01Rwcxc4Z7wK
+mandami la pagina pop up che ti dò il segreto per il kit Ynoy
+
+## 2026-12-11 21:27 · 01Rwcxc5fM26
+No, ma che cosa cambio di sezione? Devi fare la compattazione. Ma tu sei pazzo.
+
+## 2026-12-11 21:27 · 01Rwcxc5fM26
+Il kit compattazioni noi, lo devi installare. Mi avevi detto che l'avevi fatto, ma non mi posso proprio fidare di te.
+
+## 2026-12-11 22:02 · 01Rwcxc5fM26
+No, le foto da locandina che trovi su YouTube se cerchi il posto, ecco. Niente di più, niente di meno. Se è un locale. Insomma, vedi tu.
+
+## 2026-12-11 22:45 · 01Rwcxc5fM26
+1

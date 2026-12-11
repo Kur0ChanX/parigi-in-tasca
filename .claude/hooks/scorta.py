@@ -66,8 +66,7 @@ ARCHIVIO = "archivio/messaggi-mario"
 TESTA_ARCHIVIO = ("# Archivio dei messaggi di Mario · {mese} (tutte le chat, ora italiana)\n\n"
                   "Scritto da `.claude/hooks/scorta.py` (C469), senza tetto: non si legge all'avvio, si cerca con "
                   "`git grep`. Non si modifica a mano.\n")
-DRIVER = {"scorta": "python3 -I .claude/hooks/scorta.py unisci-ultimo %O %A %B",  # ERRORI 09/12 (prima cp %B %A)
-          "registro": "python3 -I .claude/hooks/scorta.py unisci-registro %O %A %B",
+DRIVER = {"registro": "python3 -I .claude/hooks/scorta.py unisci-registro %O %A %B",
           "archivio": "python3 -I .claude/hooks/scorta.py unisci-archivio %O %A %B",
           "impostazioni": "python3 -I tools/unisci-json.py %O %A %B"}  # E325: settings.json sempre valido
 
@@ -80,7 +79,7 @@ def file_archivio(quando):
 def configura_driver():
     # C469 B6 e fase 1: i driver vanno detti a ogni contenitore (git config locale), anche a quelli avviati prima
     for nome, comando in DRIVER.items():
-        if git("config", "--get", f"merge.{nome}.driver") in ("", "cp %B %A"):  # ERRORI 09/12: anche il «cp» vecchio
+        if not git("config", "--get", f"merge.{nome}.driver"):
             run("config", f"merge.{nome}.driver", comando)
 
 
@@ -492,30 +491,6 @@ def unisci_registri(*testi):
     return scrivi_voci(unisci_voci(*testi))
 
 
-def data_in_testa(percorso):
-    """ERRORI 09/12 (Controllo 39): la data della prima riga di ULTIMO-MESSAGGIO*/ULTIMA-RISPOSTA* («… (09/12/2026 11:04
-    ora italiana)») come (aaaa, mm, gg, hh, mm) confrontabile; None se manca o non si legge."""
-    try:
-        with open(percorso, encoding="utf-8") as f:
-            riga = f.readline()
-    except OSError:
-        return None
-    m = re.search(r"\((\d{2})/(\d{2})/(\d{4}) (\d{2}):(\d{2})", riga)
-    return (m.group(3), m.group(2), m.group(1), m.group(4), m.group(5)) if m else None
-
-
-def driver_piu_nuovo(base, nostro, loro):
-    """Driver «scorta» di .gitattributes (ERRORI 09/12, Mario 9/12 19:2x DOMANDA 2 = 1): prima era «cp %B %A» (vince sempre
-    la scorta) e unendo la scorta di una sessione PIÙ VECCHIA della catena, dopo una più nuova, ultimo messaggio e ultima
-    risposta tornavano indietro. Ora vince il file con la data più nuova nella prima riga; a pari data o data che non si
-    legge, la scorta (come prima). Uscita 0: niente conflitti."""
-    d_nostro, d_loro = data_in_testa(nostro), data_in_testa(loro)
-    if d_nostro and d_loro and d_nostro > d_loro:
-        return 0  # il nostro è più nuovo: resta
-    shutil.copyfile(loro, nostro)
-    return 0
-
-
 def driver_registro(base, nostro, loro, archivio=False):
     """git merge, driver «registro» (%O %A %B): scrive l'unione in %A. Uscita 0 = unito; 1 = git lascia il conflitto
     (mai un'unione a metà che perde voci). archivio=True: driver «archivio», senza tetto."""
@@ -531,6 +506,38 @@ def driver_registro(base, nostro, loro, archivio=False):
             return 1
         with open(nostro, "w", encoding="utf-8") as f:
             f.write(unito)
+        return 0
+    except Exception:
+        return 1
+
+
+DATA_PRIMA_RIGA = re.compile(r"\((\d\d)/(\d\d)/(\d{4}) (\d\d):(\d\d) ora italiana\)")
+
+
+def data_prima_riga(testo):
+    """E623: «(04/12/2026 02:14 ora italiana)» nella prima riga → (anno, mese, giorno, ora, minuto); sennò None."""
+    m = DATA_PRIMA_RIGA.search(testo.split("\n", 1)[0])
+    if not m:
+        return None
+    giorno, mese, anno, ora, minuto = (int(x) for x in m.groups())
+    return (anno, mese, giorno, ora, minuto)
+
+
+def driver_scorta_file(base, nostro, loro):
+    """C469 D1 (E623), driver «scorta» (%O %A %B): resta il nostro (%A) solo se la data della sua prima riga è più nuova
+    di quella della scorta (%B); in ogni altro caso (scorta più nuova, date uguali, una data che non si legge) la scorta
+    su %A, come il «cp %B %A» di prima. Uscita 0; 1 solo se la copia non riesce (git lascia il conflitto)."""
+    try:
+        with open(nostro, encoding="utf-8") as f:
+            d_nostro = data_prima_riga(f.read())
+        with open(loro, encoding="utf-8") as f:
+            d_loro = data_prima_riga(f.read())
+        if d_nostro and d_loro and d_nostro > d_loro:
+            return 0
+    except Exception:
+        pass
+    try:
+        shutil.copyfile(loro, nostro)
         return 0
     except Exception:
         return 1
@@ -977,10 +984,10 @@ def main():
 if __name__ == "__main__":  # C352: avvio-check.py importa lavoro_della_scorta, senza far partire la scorta
     if sys.argv[1:2] == ["unisci-registro"] and len(sys.argv) == 5:  # C469 B6: driver di git, l'uscita conta
         sys.exit(driver_registro(*sys.argv[2:5]))
-    if sys.argv[1:2] == ["unisci-ultimo"] and len(sys.argv) == 5:  # ERRORI 09/12: driver «scorta», vince il più nuovo
-        sys.exit(driver_piu_nuovo(*sys.argv[2:5]))
     if sys.argv[1:2] == ["unisci-archivio"] and len(sys.argv) == 5:  # C469 fase 1: driver «archivio», senza tetto
         sys.exit(driver_registro(*sys.argv[2:5], archivio=True))
+    if sys.argv[1:2] == ["unisci-scorta"] and len(sys.argv) == 5:  # C469 D1 (E623): driver «scorta», vince la data più nuova
+        sys.exit(driver_scorta_file(*sys.argv[2:5]))
     try:
         main()
     except Exception:

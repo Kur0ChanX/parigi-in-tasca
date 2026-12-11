@@ -1,1 +1,4 @@
 __pycache__/
+
+# solo in questo contenitore (kit 76, handoff-check.py)
+.claude/settings.local.json

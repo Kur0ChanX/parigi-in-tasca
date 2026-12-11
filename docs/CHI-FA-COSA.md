@@ -6,7 +6,7 @@ Catene di sessioni e lavori in corso di ogni chat (skill `chat-parallela`). Prim
 | Catena | Forma | Segni | Numero | Sessione | Chiusa il |
 |---|---|---|---|---|---|
 | Principale | cerchi | 🟢 🟡 🔴 ⚫ | 23 | session_01WTjqUxDzyXzhmKPc6GNMRN | — |
-| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 48 | session_01Rwcxc4Z7wK1x9u2i44Ldaq | — |
+| Controllo | quadrati | 🟩 🟨 🟥 ⬛ | 48 | session_01Rwcxc4Z7wK1x9u2i44Ldaq | C46 foto ai posti: `dicembre/parigi-disney-natale.html`, `tools/fai-mangiare.py`, `tools/fai-intorno.py` |
 
 ## Lavori in corso
 | Codice | Chat | Cosa | File principali | Dal |
