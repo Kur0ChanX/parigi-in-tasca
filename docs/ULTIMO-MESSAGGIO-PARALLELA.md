@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (11/12/2026 17:31 ora italiana)
+# Ultimo messaggio di Mario (11/12/2026 17:25 ora italiana)
 
-attenzione attiva il kit e comoattazione ynoy
+mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc
