@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (10/12/2026 14:44 ora italiana)
+# Ultima risposta di Claude (11/12/2026 08:51 ora italiana)
 
-Ti ho rimandato il video e le foto 1-5 di «Intorno a te» per la DOMANDA 1: rispondi «1» e pubblico la v65.
+La pubblicazione della v66 c'è già nella lista «Da fare»: la chiude la Controllo 48 quando la vedi sul telefono.
