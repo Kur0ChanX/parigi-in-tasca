@@ -58,12 +58,12 @@ Testo da incollare:
 
 ## Messaggi di Mario di questa sessione
 Scritti dallo script (C469): dopo «→» cosa ne è stato (C…, file, commit o «risposta alla domanda N»).
-- 2026-12-11 02:31 · [AVVIO] Sei la chat parallela Controllo 48 di Parigi in tasca, linea «Controllo»… → 
-- 2026-12-11 16:46 · Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa … → 
-- 2026-12-11 16:50 · @"/root/.claude/uploads/[segreto tolto dalla scorta]/[segreto tolto dalla scorta… → 
-- 2026-12-11 16:50 · Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo … → 
-- 2026-12-11 17:25 · mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere … → 
-- 2026-12-11 17:36 · mandami la pagina pop up che ti dò il segreto per il kit Ynoy → 
+- 2026-12-11 02:31 · [AVVIO] Sei la chat parallela Controllo 48 di Parigi in tasca, linea «Controllo»… → avvio fatto; Da fare sfoltito; v66 pubblicata (PR 68) col «va bene» delle 08:51
+- 2026-12-11 16:46 · Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa … → C45 corretto, v67 online (PR 69)
+- 2026-12-11 16:50 · @"/root/.claude/uploads/[segreto tolto dalla scorta]/[segreto tolto dalla scorta… → video in `archivio/2026-12-11-intorno-punti/da-mario/`, C45
+- 2026-12-11 16:50 · Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo … → C45: lontano da Parigi la mappa resta sulla zona del giorno, v67
+- 2026-12-11 17:25 · mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere … → C46, v68 pronta, DOMANDA 1
+- 2026-12-11 17:36 · mandami la pagina pop up che ti dò il segreto per il kit Ynoy → modulo della chiave: salvata, Kit 76 letto; aggiornamento dopo la v68
 
 Ultimo, intero:
 > mandami la pagina pop up che ti dò il segreto per il kit Ynoy
