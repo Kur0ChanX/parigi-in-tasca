@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:23 · 01Rwcxc5UXeG
-E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
-
 ## 2026-12-09 19:28 · 01Rwcxc5UXeG
 mandami il link del programma
 
@@ -121,3 +118,6 @@ Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa 
 
 ## 2026-12-11 16:50 · 01Rwcxc4Z7wK
 Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo poterli vedere, invece non me li fa vedere.
+
+## 2026-12-11 17:25 · 01Rwcxc4Z7wK
+mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc
