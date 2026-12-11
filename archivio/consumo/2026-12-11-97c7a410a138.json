@@ -1,0 +1,22 @@
+{
+"account": "cba507",
+"sessione": "97c7a410a138",
+"giorno": "2026-12-11",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 133725,
+"anomalie": [],
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"21:27 · Domanda a Mario poco chiara («❓ DOMANDE 🛑 DOMANDA 2: d'ora in poi, quando la chat è piena,», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+]
+},
+"remota": "01Rwcxc5fM26",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
