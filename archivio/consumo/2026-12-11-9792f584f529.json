@@ -2,28 +2,28 @@
 "account": "cba507",
 "sessione": "9792f584f529",
 "giorno": "2026-12-11",
-"turni": 2,
-"peso": 955397,
-"uscita": 17731,
-"contesto_max": 194656,
+"turni": 4,
+"peso": 999695,
+"uscita": 17821,
+"contesto_max": 212754,
 "anomalie": [],
 "remota": "01Rwcxc51QkC",
 "aiutanti": 0,
-"strumenti": 44,
+"strumenti": 45,
 "motori": {
-"opus": 955397
+"opus": 999695
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-80,
-6777787,
-151106,
+84,
+7195876,
+152734,
 0,
-17731
+17821
 ]
 },
-"costo": 2.9193,
+"costo": 3.0178,
 "costo_fredde": 0.9354,
 "memoria_scaduta": 1,
 "ricreati": 116929,
@@ -33,5 +33,25 @@
 690,
 0
 ]
+],
+"blocchi": {
+"Stop 14 · Ti fermi ad aspettare Mario": 1,
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 10 · Promessa a Mario senza voce": 1
+},
+"esempi_blocchi": {
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"02:30 · Ti fermi ad aspettare Mario con il contesto a 194k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
+],
+"Stop 7 · Domanda a Mario poco chiara": [
+"02:30 · Domanda a Mario poco chiara («❓ DOMANDE 🛑 DOMANDA 1: guarda la foto «DOPO · v66». Scorrend», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+],
+"Stop 8 · Il turno finisce con una": [
+"02:30 · Il turno finisce con una domanda o un passo a mano per Mario: rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Mario («<🟡|🟨|💛|✴️|📒> "
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"08:51 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Ho passato il tuo «» alla Controllo 48: pubblicherà lei la v66.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · pr"
 ]
+}
 }
