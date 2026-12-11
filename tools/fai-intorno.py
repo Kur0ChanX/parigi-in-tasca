@@ -66,9 +66,11 @@ def leggi():
     return posti, errori
 
 
-def scarica_foto(x):
-    """Miniatura di Commons → webp 480×320 (ritaglio al centro). Torna False se non riesce."""
-    dest = FOTO / f"{x['id']}.webp"
+def scarica_foto(x, cartella=None):
+    """Miniatura di Commons → webp 480×320 (ritaglio al centro). Torna False se non riesce.
+    `cartella`: dove salvarla (di base dicembre/foto/intorno; fai-mangiare.py usa dicembre/foto/mangiare)."""
+    cartella = cartella or FOTO
+    dest = cartella / f"{x['id']}.webp"
     if dest.exists():
         return True
     img = x.get('img') or {}
@@ -105,7 +107,7 @@ def scarica_foto(x):
         nh = int(w / 1.5)
         im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     im = im.resize((480, 320), Image.LANCZOS)
-    FOTO.mkdir(parents=True, exist_ok=True)
+    cartella.mkdir(parents=True, exist_ok=True)
     im.save(dest, 'WEBP', quality=55, method=6)
     time.sleep(1)
     return True
@@ -123,7 +125,8 @@ def compatti(posti, con_foto):
         c['f'] = [[s[0], s[1], 1 if s[2] else 0] for s in x['f']]
         if x['id'] in con_foto:
             c['img'] = f"foto/intorno/{x['id']}.webp"
-            c['cr'] = ' · '.join(t for t in (img.get('autore'), img.get('licenza')) if t)
+            # «cosa» (C46): foto d'esempio quando il posto stesso non ha foto libere (es. «esempio: casette di un mercatino»)
+            c['cr'] = ' · '.join(t for t in (img.get('cosa'), img.get('autore'), img.get('licenza')) if t)
         out.append(c)
     return out
 
