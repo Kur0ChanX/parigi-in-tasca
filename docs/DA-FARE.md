@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 11/12 · 🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 1: foto `archivio/2026-12-11-intorno-foto/4-intorno-solo-locali.png`, `5-mangiare-solo-locali.png`. 📌 Di cosa parliamo: la v68 rifatta come hai chiesto: solo foto del locale vero (34 ristoranti, 98 posti su 110); gli altri restano con l'icona, perché foto libere dei loro locali non ce ne sono. Scelte: 1 · pubblica così (consiglio) · 2 · prima metto le foto dai siti dei locali, con il link (non sono libere: rischio di diritti, la pagina è pubblica) (C46)
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)
 - 11/12 · 🟨 Controllo 47 · guarda la v65 sul telefono (/dicembre/, numerino «v65»; se c'è ancora v64: toccalo → «Aggiorna»): tasto ✨ in basso a destra «Intorno a te», mappa, filtri, scheda di un posto; in Mangiare le schede vicino a Saint-Michel dicono «metro 4 chiusa fino al 19/12» · 👁 Lo vedi: toccando ✨ · prova: foto dal telefono

@@ -21,9 +21,11 @@ _RD = os.path.join(DIR, 'reddit-9-12.json')
 REDDIT = json.load(open(_RD, encoding='utf-8')) if os.path.exists(_RD) else {}
 RD = {x['nome']: x for x in REDDIT.get('controllo', [])}
 # foto dei posti (C46, Mario 11/12 17:24 «mancano foto e metti foto attinenti»): file di Wikimedia Commons, del locale
-# o, se non c'è, del piatto tipico («esempio: …»); scaricate piccole in dicembre/foto/mangiare/<slug>.webp
+# vero (tipo «locale»); scaricate piccole in dicembre/foto/mangiare/<slug>.webp. Mario 11/12 ~21:25 «se fanno i
+# croissant non è che devi farmi la foto del croissant, devi farmi una foto del locale»: le foto «piatto» (esempio) no.
 _FT = os.path.join(DIR, 'foto-11-12.json')
-FOTO_R = {x['n']: x for x in json.load(open(_FT, encoding='utf-8')) if x.get('file')} if os.path.exists(_FT) else {}
+FOTO_R = ({x['n']: x for x in json.load(open(_FT, encoding='utf-8')) if x.get('file') and x.get('tipo') == 'locale'}
+          if os.path.exists(_FT) else {})
 CARTELLA_FOTO = os.path.join(RADICE, 'dicembre', 'foto', 'mangiare')
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 

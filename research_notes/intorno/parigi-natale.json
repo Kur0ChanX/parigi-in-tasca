@@ -631,11 +631,12 @@
     0
    ]
   ],
-  "img": {
+  "img_scartata": {
    "file": "File:Red_is_glamour_-_Flickr_-_XcBiker.jpg",
    "autore": "Sergio Russo",
    "licenza": "CC BY-SA 2.0",
-   "cosa": "esempio: la Fiat 500 rossa"
+   "cosa": "esempio: la Fiat 500 rossa",
+   "scartata": "Mario 11/12 ~21:25: solo foto del locale vero, niente esempi"
   }
  },
  {
@@ -691,11 +692,12 @@
     0
    ]
   ],
-  "img": {
+  "img_scartata": {
    "file": "File:Lamps_EM_Belysning_Viborg_Denmark_2016-12-30-.jpg",
    "autore": "Slaunger",
    "licenza": "CC BY-SA 4.0",
-   "cosa": "esempio: lampade di design"
+   "cosa": "esempio: lampade di design",
+   "scartata": "Mario 11/12 ~21:25: solo foto del locale vero, niente esempi"
   }
  },
  {
@@ -915,11 +917,12 @@
     0
    ]
   ],
-  "img": {
+  "img_scartata": {
    "file": "File:20041202262DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
    "autore": "Jörg Blobelt",
    "licenza": "CC BY-SA 4.0",
-   "cosa": "esempio: palline di vetro dipinte"
+   "cosa": "esempio: palline di vetro dipinte",
+   "scartata": "Mario 11/12 ~21:25: solo foto del locale vero, niente esempi"
   }
  },
  {
@@ -944,11 +947,12 @@
     1
    ]
   ],
-  "img": {
+  "img_scartata": {
    "file": "File:15-11-2026_Marché_de_l'industrie_à_l'artisanat_d'Art_et_de_l'Artisanat_Local.jpg",
    "autore": "René Dinkel",
    "licenza": "CC0",
-   "cosa": "esempio: banchi di artigiani"
+   "cosa": "esempio: banchi di artigiani",
+   "scartata": "Mario 11/12 ~21:25: solo foto del locale vero, niente esempi"
   }
  },
  {
@@ -984,11 +988,12 @@
     0
    ]
   ],
-  "img": {
+  "img_scartata": {
    "file": "File:Gentlemonster_2020.jpg",
    "autore": "gentlemonster",
    "licenza": "CC BY-SA 4.0",
-   "cosa": "esempio: Gentle Monster (Seul)"
+   "cosa": "esempio: Gentle Monster (Seul)",
+   "scartata": "Mario 11/12 ~21:25: solo foto del locale vero, niente esempi"
   }
  }
 ]
