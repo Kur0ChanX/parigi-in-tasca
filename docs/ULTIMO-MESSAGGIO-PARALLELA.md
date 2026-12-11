@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (11/12/2026 17:36 ora italiana)
+# Ultimo messaggio di Mario (11/12/2026 22:02 ora italiana)
 
-mandami la pagina pop up che ti dò il segreto per il kit Ynoy
+No, le foto da locandina che trovi su YouTube se cerchi il posto, ecco. Niente di più, niente di meno. Se è un locale. Insomma, vedi tu.
