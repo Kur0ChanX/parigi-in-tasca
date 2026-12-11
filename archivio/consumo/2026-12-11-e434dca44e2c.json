@@ -2,28 +2,28 @@
 "account": "cba507",
 "sessione": "e434dca44e2c",
 "giorno": "2026-12-11",
-"turni": 1,
-"peso": 525915,
-"uscita": 893,
-"contesto_max": 336546,
+"turni": 2,
+"peso": 640893,
+"uscita": 2007,
+"contesto_max": 342545,
 "anomalie": [],
 "remota": "01Rwcxc5yCpY",
 "aiutanti": 0,
-"strumenti": 3,
+"strumenti": 5,
 "motori": {
-"opus": 525915
+"opus": 640893
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-8,
-1007623,
-336544,
+14,
+2028001,
+342435,
 0,
-893
+2007
 ]
 },
-"costo": 2.9118,
+"costo": 3.1853,
 "costo_fredde": 2.6829,
 "memoria_scaduta": 1,
 "ricreati": 335357,
@@ -33,5 +33,13 @@
 1616,
 0
 ]
+],
+"blocchi": {
+"Stop 11 · 📸 Foto o video di": 1
+},
+"esempi_blocchi": {
+"Stop 11 · 📸 Foto o video di": [
+"17:31 · 📸 Foto o video di questa sessione in archivio/, non mandati a Mario e senza riga in «## 0. Aspetta Mario» (C516, E498): archivio/2026-12-11-utilizzo/ (1 file). Per Mario → mandali ORA con la domanda, "
 ]
+}
 }

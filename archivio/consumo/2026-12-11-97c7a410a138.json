@@ -1,0 +1,43 @@
+{
+"account": "cba507",
+"sessione": "97c7a410a138",
+"giorno": "2026-12-11",
+"turni": 2,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 199013,
+"anomalie": [],
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 2,
+"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 3 · Consegne non su GitHub (C226,": 1,
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 16 · There are untracked files in": 1,
+"Stop 11 · 📮 3 righe di oggi": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"21:27 · Domanda a Mario poco chiara («❓ DOMANDE 🛑 DOMANDA 2: d'ora in poi, quando la chat è piena,», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce",
+"21:39 · Domanda a Mario poco chiara («❓ DOMANDE 🛑 **DOMANDA 1**: foto sopra. 📌 Di cosa parliamo: è», C233, E145): mancano le scelte numerate «1 · … · 2 · …». NON riscrivere la domanda intera: Mario l'ha già l"
+],
+"Stop 5 · Notifica non letta (in coda": [
+"21:27 · Notifica non letta (in coda dalle 21:24: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+],
+"Stop 3 · Consegne non su GitHub (C226,": [
+"21:31 · Consegne non su GitHub (C226, blocco 1/3): docs/ERRORI.md fuori dal commit. Fai commit e push adesso (`git push -u origin claude/parigi-ramo-definitivo`), controlla `git rev-parse HEAD origin/claude/p"
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"21:39 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Il kit va sul sito insieme alla v68: lo pubblico con lei, così non si fa un passaggio in più.». Nella sua voce (o in una nuova) scrivi «👁 Lo v"
+],
+"Stop 16 · There are untracked files in": [
+"21:39 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 11 · 📮 3 righe di oggi": [
+"21:39 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 1: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+]
+},
+"remota": "01Rwcxc5fM26",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
