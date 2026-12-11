@@ -220,6 +220,17 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
   await qe.click('#intChiudi'); await qe.waitForTimeout(400);
   ok('C44: ✕ chiude e lascia la pagina dov\'era', await qe.evaluate(() => document.getElementById('intorno').hidden && location.hash === '#adesso' && document.documentElement.style.overflow === ''));
   await qe.close();
+  // C45 (Mario 11/12 16:46): lontani da Parigi i punti di «Intorno a te» sparivano al secondo segnale del GPS
+  { const cg = await b.newContext({ viewport: { width: 390, height: 844 } }); const qg = await cg.newPage();
+    await qg.addInitScript(() => { navigator.geolocation.watchPosition = (f) => { window.__gps = f; setTimeout(() => f({ coords: { latitude: 39.2238, longitude: 9.1217 } }), 300); return 1; }; navigator.geolocation.clearWatch = () => {}; });
+    await qg.goto(B + 'dicembre/?ora=2026-12-11T16:00#adesso'); await qg.waitForTimeout(700); await qg.click('#intBtn');
+    await qg.waitForFunction(() => document.querySelectorAll('.int-pin').length > 4, null, { timeout: 15000 }).catch(() => {});
+    const pin = () => qg.evaluate(() => document.querySelectorAll('.int-pin').length);
+    const g1 = await pin(); await qg.evaluate(() => window.__gps({ coords: { latitude: 39.2245, longitude: 9.123 } })); await qg.waitForTimeout(800); const g2 = await pin();
+    ok('C45: lontani da Parigi i punti restano anche al secondo segnale del GPS', g1 > 4 && g2 === g1); if (!(g1 > 4 && g2 === g1)) console.log({ g1, g2 });
+    await qg.evaluate(() => window.__gps({ coords: { latitude: 48.8546, longitude: 2.3477 } })); await qg.waitForTimeout(800);
+    ok('C45: arrivati a Parigi la mappa segue il GPS', await qg.evaluate(() => document.getElementById('intSub').textContent === 'Da dove siete adesso' && document.querySelectorAll('.int-pin').length > 4));
+    await cg.close(); }
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);
   process.exit(falsi ? 1 : 0);
