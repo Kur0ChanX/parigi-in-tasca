@@ -52,7 +52,9 @@ h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.15;m
 .bd{display:inline-block;font:700 .68rem/1 Figtree,sans-serif;letter-spacing:.02em;padding:.28em .5em;border-radius:99px;vertical-align:.12em;white-space:nowrap}
 .bd.ok{background:#1E5B3E;color:#C9F7DC}.bd.nu{background:#5B3B16;color:#FFE1B5}.bd.es{background:#2B3B78;color:#D5DDFF}
 /* testata */
-header.top{position:sticky;top:0;z-index:900;padding:max(12px,env(safe-area-inset-top)) 0 8px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
+/* Mario 11/12 «la banda in alto vuota è inutile»: la testata scorre via con la pagina; resta solo il fondo sotto l'orologio del telefono */
+#orologio{position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top);background:var(--bg);z-index:900;pointer-events:none}
+header.top{position:relative;z-index:900;padding:max(12px,env(safe-area-inset-top)) 0 8px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
 /* C34: come le app dell'iPhone: scorrendo, la testata diventa di vetro e mostra il nome della schermata */
 header.top.sc{background:var(--bg);/* pieno: la neve non si vede attraverso (Mario 10/12) */backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--line)}
 .top .t2{display:none}.top.sc .t1{display:none}.top.sc .t2{display:block;font-size:1.05rem;padding:.35em 0;animation:in .25s ease}
@@ -332,6 +334,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 .fuochi{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 </style>
 
+<div id="orologio" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
  <h1><span class="t1">✨ Lumière<small>Parigi e Disneyland · 13–17 dicembre</small></span><span class="t2" id="topSec"></span></h1>
  <button class="ver" id="ver" type="button" aria-label="Versione e novità"></button>
@@ -537,7 +540,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
- {v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.','🚇 Mangiare: vicino a Saint-Michel la metro 4 non si ferma fino al 19/12; le schede dicono RER B/C o Odéon.']},
+ {v:66,d:'11/12',n:['🧹 Via la banda vuota in alto: scorrendo, la pagina usa tutto lo schermo.']},{v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.','🚇 Mangiare: vicino a Saint-Michel la metro 4 non si ferma fino al 19/12; le schede dicono RER B/C o Odéon.']},
 {v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
  {v:63,d:'10/12',n:['🌦️ Meteo più preciso: sotto le previsioni scegliete la fonte fra Météo-France (ufficiale francese, la più precisa nei primi 4 giorni), Europa (ECMWF) e Germania (DWD).']},
  {v:62,d:'10/12',n:['🐭 Barra in basso tutta Disney: Malefica, Jack col cappello da Babbo Natale, Rémy col cucchiaio, Topolino, Dumbo e il Genio, interi. Dietro il tasto scelto le orecchie d\'oro di Topolino.']},
