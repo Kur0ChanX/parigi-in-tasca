@@ -420,5 +420,8 @@
     "ricerca-aggiornata": "name-only",
     "fable-opus": "name-only"
   },
-  "effortLevel": "medium"
+  "effortLevel": "medium",
+  "env": {
+    "RVC_KIT_TOKEN": "proxy-injected"
+  }
 }
