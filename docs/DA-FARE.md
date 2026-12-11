@@ -4,7 +4,7 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v68 · 🟩 Controllo r2 · 11/12 23:40 · foto locali veri (PR 70; prove locali verdi)
+🚀 Online: v68 · 🟩 Controllo r2 · 11/12 23:02 · foto locali veri (PR 70; prove locali verdi)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
