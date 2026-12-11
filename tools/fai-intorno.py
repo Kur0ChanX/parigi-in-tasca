@@ -25,6 +25,15 @@ RADICE = pathlib.Path(__file__).resolve().parent.parent
 DATI = RADICE / 'research_notes' / 'intorno'
 PAGINA = RADICE / 'dicembre' / 'parigi-disney-natale.html'
 FOTO = RADICE / 'dicembre' / 'foto' / 'intorno'
+# C46 (Mario 11/12 22:02 «le foto da locandina che trovi su YouTube se cerchi il posto»): per i posti senza foto libera
+# del locale, la copertina di un video YouTube sul posto, scelta a vista (tipo, id, yt, titolo, canale)
+_YT = RADICE / 'research_notes' / 'ristoranti' / 'foto-youtube-11-12.json'
+YOUTUBE = json.loads(_YT.read_text(encoding='utf-8')) if _YT.exists() else []
+
+
+def img_youtube(v):
+    """Il campo `img` di una copertina YouTube: si scarica come le altre, la didascalia dice da dove viene."""
+    return {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['canale'], 'licenza': 'YouTube'}
 # Nome del programma per Wikimedia (lo chiede: senza, risponde 429). Niente intestazioni da browser.
 UA = 'ParigiInTascaGuide/1.0 (personal travel guide)'
 CATEGORIE = {'vedere', 'fare', 'natale', 'negozi'}
@@ -74,10 +83,10 @@ def scarica_foto(x, cartella=None):
     if dest.exists():
         return True
     img = x.get('img') or {}
-    if not img.get('file'):
+    if not img.get('file') and not img.get('yt'):
         return False
     from PIL import Image  # solo qui: il resto dello strumento gira anche senza
-    q = urllib.parse.urlencode({'action': 'query', 'titles': img['file'], 'prop': 'imageinfo',
+    q = urllib.parse.urlencode({'action': 'query', 'titles': img.get('file', ''), 'prop': 'imageinfo',
                                 'iiprop': 'url', 'iiurlwidth': 500, 'format': 'json'})
     def prendi(url):
         # Wikimedia a volte risponde 429 (troppe richieste): si aspetta e si riprova, al massimo 5 volte
@@ -89,12 +98,24 @@ def scarica_foto(x, cartella=None):
                     raise
                 time.sleep(8 * (prova + 1))
     try:
-        pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
-        info = next(iter(pagine.values())).get('imageinfo')
-        if not info:
-            print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
-            return False
-        dati = prendi(info[0]['thumburl'])
+        if img.get('yt'):  # C46 (Mario 11/12 22:02): copertina del video YouTube del posto, 480×360 con bande nere
+            dati = prendi(f"https://i.ytimg.com/vi/{img['yt']}/hqdefault.jpg")
+            im = Image.open(io.BytesIO(dati)).convert('RGB')
+            dati = None
+            w, h = im.size
+            if abs(w / h - 4 / 3) < 0.02:  # 4:3 con dentro il 16:9: via le bande sopra e sotto
+                nh = int(w * 9 / 16)
+                im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+            buf = io.BytesIO()
+            im.save(buf, 'PNG')
+            dati = buf.getvalue()
+        else:
+            pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
+            info = next(iter(pagine.values())).get('imageinfo')
+            if not info:
+                print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
+                return False
+            dati = prendi(info[0]['thumburl'])
     except (urllib.error.URLError, OSError, KeyError, ValueError) as e:
         print(f"  ⚠️ {x['id']}: foto non scaricata ({e})")
         return False
@@ -110,6 +131,7 @@ def scarica_foto(x, cartella=None):
     cartella.mkdir(parents=True, exist_ok=True)
     im.save(dest, 'WEBP', quality=55, method=6)
     time.sleep(1)
+    return True  # prima mancava: la foto appena scaricata entrava nella pagina solo al giro dopo
     return True
 
 
@@ -127,6 +149,8 @@ def compatti(posti, con_foto):
             c['img'] = f"foto/intorno/{x['id']}.webp"
             # «cosa» (C46): foto d'esempio quando il posto stesso non ha foto libere (es. «esempio: casette di un mercatino»)
             c['cr'] = ' · '.join(t for t in (img.get('cosa'), img.get('autore'), img.get('licenza')) if t)
+            if img.get('yt'):
+                c['yl'] = img['yt']
         out.append(c)
     return out
 
@@ -140,6 +164,10 @@ def main():
     posti, errori = leggi()
     for e in errori:
         print('❌', e)
+    yt = {v['id']: v for v in YOUTUBE if v['tipo'] == 'intorno'}
+    for x in posti:
+        if not x.get('img') and x['id'] in yt:
+            x['img'] = img_youtube(yt[x['id']])
     con_foto = {x['id'] for x in posti if (FOTO / f"{x['id']}.webp").exists()}
     if not controlla:
         for x in posti:
