@@ -94,6 +94,11 @@ uscite = [lancia("tool", sessione="s4", tool_name="Glob", tool_input={"pattern":
 controlla(uscite == ["", "", "", ""], "tool: stesso comando in 4 aiutanti diversi = muto", uscite)
 uscite = [lancia("tool", sessione="s4", tool_name="Glob", tool_input={"pattern": "**/*.md"}, agent_id="ag9")[1] for _ in range(4)]
 controlla("4 volte" in uscite[3], "tool: 4 volte nello stesso aiutante = avviso", uscite)
+# C560: il pannello «Sessioni» (mod) rilegge le sessioni sempre uguale, ogni 15 s: non è spreco del modello.
+lancia("inizio", sessione="s5")
+uscite = [lancia("tool", sessione="s5", tool_name="mcp__claude-code-remote__list_sessions", tool_input={"limit": 100, "mine": True},
+                 tool_use_id=f"toolu_plugin_{i}")[1] for i in range(6)]
+controlla(uscite == [""] * 6, "C560: 6 letture uguali di un mod = muto", uscite)
 # Totale del giorno della sessione.
 # C434: il totale sta in .git/consumo (la scorta lo copia nel ramo), mai fra i file del progetto.
 with open(os.path.join(TMP, ".git", "consumo", "2026-11-03-s1.json"), encoding="utf-8") as f:
@@ -429,6 +434,10 @@ with open(os.path.join(TMP, ".git", "consumo", "2026-11-03-bk1.json"), encoding=
 b = tot.get("blocchi") or {}
 controlla(b.get("promesse.py") == 1 and b.get("PostToolUse:Bash") == 1 and b.get("UserPromptSubmit 2 · tempo scaduto") == 1
           and len(b) == 3, "blocchi contati una volta sola, anche col secondo giro (per hook; tempo scaduto a parte)", b)
+es = tot.get("esempi_blocchi") or {}
+controlla(any("testo senza comando" in x for x in es.get("PostToolUse:Bash", []))
+          and any("Promessa a Mario senza voce" in x for x in es.get("promesse.py", [])),
+          "esempi dei blocchi in allegato col loro testo (Risparmio 41, C455)", es)
 # C469 fase 2 (rapporto 14 voce 8): hook andato in errore (uscita 1, Traceback) contato a parte
 er = allegato("e1", {"type": "hook_non_blocking_error", "hookName": "Stop", "hookEvent": "Stop", "exitCode": 1,
                      "stderr": "Traceback ...", "command": 'python3 -I "$CLAUDE_PROJECT_DIR/.claude/hooks/lingua-check.py"'})
@@ -529,4 +538,55 @@ r = subprocess.run([sys.executable, "-I", HOOK, "fine"], input=json.dumps({"sess
                    capture_output=True, text=True, timeout=30, env=amb, cwd=MANO)
 scritti = [os.path.relpath(os.path.join(d, n), MANO) for d, _, ff in os.walk(MANO) for n in ff if n != "t.jsonl"]
 controlla(r.returncode == 0 and scritti == [], "C511 p.10: a mano (senza CLAUDE_PROJECT_DIR) non scrive nel registro", scritti)
+# C575 F6: costo vero delle consegne, misurato da solo. Casa finta: lo stato dell'avviso di handoff-check sta in ~/.claude/handoff-check/.
+CASA = tempfile.mkdtemp()
+
+
+def fine_f6(sess, voci, avvisato=None):
+    stato = os.path.join(CASA, ".claude", "handoff-check")
+    os.makedirs(stato, exist_ok=True)
+    if avvisato is not None:
+        with open(os.path.join(stato, sess + ".json"), "w") as f:
+            json.dump({"n": 3, "avvisato": avvisato}, f)
+    with open(os.path.join(TMP, "f6.jsonl"), "w", encoding="utf-8") as f:
+        for v in voci:
+            f.write(json.dumps(v) + "\n")
+    amb = dict(os.environ, HOME=CASA, CLAUDE_PROJECT_DIR=TMP, CLAUDE_CODE_ACCOUNT_UUID="conto-A", SPRECO_OGGI="2026-11-03", SPRECO_NO_GIT="1")
+    subprocess.run([sys.executable, "-I", HOOK, "fine"], input=json.dumps({"session_id": sess, "transcript_path": os.path.join(TMP, "f6.jsonl")}),
+                   capture_output=True, text=True, timeout=30, env=amb)
+    with open(os.path.join(TMP, ".git", "consumo", f"2026-11-03-{sess}.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+PRIMO = [utente("avvio"), claude("p1", 60_000, motore="claude-opus-5-5"), claude("p2", 61_000, motore="claude-opus-5-5"), claude("p3", 62_000, motore="claude-opus-5-5")]
+t1 = fine_f6("f6a", PRIMO)
+av = t1.get("avvio") or {}
+controlla(av.get("chiamate") == 3 and av.get("peso") == t1.get("peso") and av.get("peso", 0) > 0 and "costo" in av and av.get("grezzi", [0])[1] == 3 * 60_000 + 3_000 - 30 and av.get("contesto") == 62_000,
+          "F6: primo turno → avvio con peso, costo e 3 chiamate", t1)
+t2 = fine_f6("f6a", PRIMO + [utente("fai x"), claude("p4", 90_000, motore="claude-opus-5-5")])
+controlla(t2.get("avvio") == av and t2.get("turni") == 2 and "passaggio" not in t2,
+          "F6: secondo turno → avvio scritto una volta, niente passaggio senza avviso", t2)
+TURNO_A = [utente("ciao"), claude("q1", 360_000, motore="claude-opus-5-5"), utente("consegne"), claude("q2", 361_000, motore="claude-opus-5-5")]
+t3 = fine_f6("f6b", TURNO_A, avvisato=1)
+t4 = fine_f6("f6b", TURNO_A + [utente("chiudi"), claude("q3", 362_000, motore="claude-opus-5-5"), claude("q4", 363_000, motore="claude-opus-5-5")], avvisato=1)
+pa = t4.get("passaggio") or {}
+controlla(pa.get("turni") == 2 and pa.get("peso") == t4.get("peso") - t3.get("peso") + (t3.get("passaggio") or {}).get("peso", -1)
+          and pa.get("peso", 0) > 0 and "costo" in pa and pa.get("grezzi", [0, 0])[1] == 361_000 + 362_000 + 363_000 - 30, "F6: avviso dato → passaggio sommato turno per turno", t4)
+t5 = fine_f6("f6c", TURNO_A, avvisato=0)
+controlla("passaggio" not in t5, "F6: avvisato 0 (dopo un riassunto) → niente passaggio", t5)
+# C575 F6: lo script della misura su 3 file finti di consumo → medie attese; --escludi toglie una sessione. Lo script sta solo nel progetto della prova (docs/misure/), non nel kit: altrove si salta.
+MISURA = os.path.join(QUI, "..", "docs", "misure", "c575-misura-passaggio.py")
+if os.path.exists(MISURA):
+    FINTI = tempfile.mkdtemp()
+    for nome, av, pa in [("a", (1.0, 50_000), (3.0, 1000)), ("b", (2.0, 70_000), None), ("c", (6.0, 90_000), (5.0, 3000))]:
+        tt = {"sessione": nome, "avvio": {"peso": 10, "costo": av[0], "chiamate": 5, "contesto": av[1], "grezzi": [0] * 5}}
+        if pa:
+            tt["passaggio"] = {"peso": 20, "costo": pa[0], "turni": 2, "grezzi": [pa[1], 0, 0, 0, 0]}
+        with open(os.path.join(FINTI, nome + ".json"), "w") as f:
+            json.dump(tt, f)
+    r = subprocess.run([sys.executable, "-I", MISURA, "--cartella", FINTI], capture_output=True, text=True, timeout=30)
+    controlla("avvio: 3 · $ media 3.00 mediana 2.00" in r.stdout and "passaggio: 2 · $ media 4.00 mediana 4.00" in r.stdout
+              and "--consegne 4.00 2.00 70000 2000 0" in r.stdout, "F6: misura su 3 file finti → medie e mediane attese", r.stdout + r.stderr)
+    r = subprocess.run([sys.executable, "-I", MISURA, "--cartella", FINTI, "--escludi", "c"], capture_output=True, text=True, timeout=30)
+    controlla("avvio: 2 · $ media 1.50" in r.stdout and "passaggio: 1 · $ media 3.00" in r.stdout, "F6: --escludi toglie la sessione", r.stdout)
 print(f"ok {ok_n} controlli · ERRORI: 0")

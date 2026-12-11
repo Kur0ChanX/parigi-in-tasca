@@ -330,7 +330,7 @@ def numeri_liberi(ramo):
             nomi = git("ls-tree", "--name-only", f"origin/{ramo}", "docs/lavori-in-corso/")
             cartella = os.path.join(CWD, "docs/lavori-in-corso")
             nomi += "\n" + "\n".join(os.listdir(cartella)) if os.path.isdir(cartella) else ""
-            nums += [int(n) for n in re.findall(rf"(?:^|/){re.escape(sigla)}(\d+)-", nomi, re.M)]
+            nums += [int(n) for n in re.findall(rf"(?:^|/){re.escape(sigla)}(\d+)-", nomi, re.M | re.I)]  # PT E152: anche «c215-»
         out.append((sigla, (max(nums) + 1) if nums else 1))
     return out
 
@@ -342,7 +342,10 @@ def riga_liberi(liberi):
     return testo[:1].upper() + testo[1:]
 
 
-def messaggi_dopo_consegne(registro=REGISTRO, consegne=CONSEGNE):
+def messaggi_dopo_consegne(registro=REGISTRO, consegne=CONSEGNE, sessione=""):
+    """Messaggi di Mario nel registro dopo l'ultimo commit delle consegne. Con `sessione` (id corto) solo i suoi: il
+    registro delle parallele è comune a tutte le chat (Risparmio 34, passo 1b: un messaggio di un'altra chat dava
+    FALSO a «ultimo messaggio di Mario dentro le consegne»)."""
     quando = git("log", "-1", "--format=%ct", "HEAD", "--", consegne)
     if not quando:
         return []
@@ -363,7 +366,8 @@ def messaggi_dopo_consegne(registro=REGISTRO, consegne=CONSEGNE):
     for riga in testo.splitlines():
         m = VOCE.match(riga)
         if m:
-            corrente = [m.group(1), ""] if ora_voce(m.group(1)) >= dal else None
+            di_chi = (m.group(2).split() or [""])[0]
+            corrente = [m.group(1), ""] if ora_voce(m.group(1)) >= dal and (not sessione or di_chi == sessione) else None
             if corrente:
                 voci.append(corrente)
         elif corrente is not None and riga.strip():
@@ -388,6 +392,26 @@ def _scorta():
     return scorta
 
 
+def catena_titolo(nome, nuovo):
+    """B311 dalla radice (Mario 10/12 «perché ti chiami ancora con il numero»): con la Compattazione Ynoy la chat nuova si
+    chiama «<Nome> r<N>» (versione riservata nel contatore di ponte-riassunto.py, la stessa che vuole titolo-forma.py);
+    catena coi numeri o qualunque errore → «<Nome> <numero>»."""
+    try:
+        import importlib.util
+        radice = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        spec = importlib.util.spec_from_file_location("ponte_consegne", os.path.join(radice, ".claude", "hooks", "ponte-riassunto.py"))
+        pr = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pr)
+        pr.DIR = CWD  # il progetto di adesso (anche nelle prove), come gli altri file delle consegne
+        if pr.metodo_riassunto(nome):
+            v = pr.riserva_prossima(nome, pr.mia_firma(), nome)
+            if v:
+                return f"{nome} r{v[0]}"
+    except Exception:  # noqa: BLE001
+        pass
+    return f"{nome} {nuovo}"
+
+
 def sessione_mia():
     """Id corto di questa sessione: variabile del cloud, sennò quella salvata dalla scorta ('' se non si sa)."""
     try:
@@ -396,7 +420,20 @@ def sessione_mia():
         return id_corto_mio()
 
 
-def miei_messaggi(mio, con_domanda=False):
+def dopo_le(quando, dal):
+    """C575 E3: sì se la voce (ora italiana «AAAA-MM-GG ~HH:MM», «x» nei minuti = 0) è dopo `dal` (ISO, UTC se senza fuso).
+    Confronto fra due datetime col fuso, mai fra stringhe; voce illeggibile o fuso che manca → sì (lato sicuro)."""
+    import datetime
+    try:
+        from zoneinfo import ZoneInfo
+        q = datetime.datetime.strptime(str(quando).replace("~", "").replace("x", "0"), "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo("Europe/Rome"))
+        d = datetime.datetime.fromisoformat(str(dal).replace("Z", "+00:00"))
+    except Exception:
+        return True
+    return q > (d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc))
+
+
+def miei_messaggi(mio, con_domanda=False, dal=None):
     """C469 fase 1 (rapporto 12 voce 3): TUTTI i messaggi di Mario di questa sessione, non solo quelli dopo l'ultimo
     commit delle consegne: archivio e registro locali della scorta, registri e archivio del ramo. [(quando, testo)]."""
     if not mio:
@@ -416,14 +453,14 @@ def miei_messaggi(mio, con_domanda=False):
     # l'avvio sì (Mario a volte ci aggiunge parole sue), i messaggi girati da un'altra sessione no (voce 8: non sono
     # di Mario; le sue parole stanno già nell'archivio della sessione dove le ha scritte)
     return [(q, t if con_domanda else sc.senza_domanda(t)) for q, s, t in sc.unisci_voci(*testi)
-            if (s.split() or [""])[0] == mio and "(girato da " not in s]
+            if (s.split() or [""])[0] == mio and "(girato da " not in s and (not dal or dopo_le(q, dal))]
 
 
-def stampa_miei(domanda_max=300):
+def stampa_miei(domanda_max=300, sessione=None, dal=None):
     """C469 rapporto 12 voce 11: dopo una compressione, TUTTI i messaggi di Mario di questa sessione, interi (la
     compressione li riassume e i dettagli si perdono); per le risposte, l'inizio della domanda a cui rispondevano."""
     sc = _scorta()
-    msgs = miei_messaggi(sessione_mia(), con_domanda=True)
+    msgs = miei_messaggi(sessione or sessione_mia(), con_domanda=True, dal=dal)  # C575 E3: un'altra sessione, da un'ora
     if not msgs:
         print("Nessun messaggio di Mario trovato per questa sessione (id non noto o nessun messaggio).")
     for q, t in msgs:
@@ -587,9 +624,10 @@ def fatti(args):
     aspetta = aspetta_mario()
     sue = [r for r in aspetta if della_principale(r)]
     # E245 (Mario 1/11 01:45): la sessione nuova parte sempre verde (lavora), anche con righe sue in «Aspetta Mario».
-    titolo = titolo_breve("🟢", ICONA, f"Principale {nuovo}", args.prossimo or "(scrivilo)")
+    nome_titolo = catena_titolo("Principale", nuovo)  # B311: «Principale r<N>» con la Compattazione Ynoy
+    titolo = titolo_breve("🟢", ICONA, nome_titolo, args.prossimo or "(scrivilo)")
     if "fable" in motore.lower():  # C472: la nuova aspetta Mario (Fable) → giallo
-        titolo = titolo_breve("🟡", ICONA, f"Principale {nuovo}", f"metti Fable {liv_nome}".rstrip(" ?"))
+        titolo = titolo_breve("🟡", ICONA, nome_titolo, f"metti Fable {liv_nome}".rstrip(" ?"))
     prossima = f"""# Prossima sessione
 
 La scrive la sessione che chiude, nello stesso commit delle consegne (skill `consegne`, fase 5; righe di fatto da `tools/consegne.py`). Di solito la apre Claude con `create_session`; Mario la apre da qui solo a 8 della catena o al cambio account (i suoi passi: `docs/kit-progetto/CAMBIO-ACCOUNT.md`).
@@ -718,7 +756,8 @@ def fatti_parallela(args):
                   "la sessione nuova nasce con questi (C474, `create_session` con `model` ed `effort`), mai chiesti a Mario (E277).")
     testo = sostituisci_sezione(testo, "Motore e forza di pensiero", motore_sez)
     segno = (c["segni"][0] if c and c.get("segni") else "📗")
-    titolo = titolo_breve(segno, ICONA, f"{nome} {nuovo}", args.prossimo or "(scrivilo)")
+    nome_titolo = catena_titolo(nome, nuovo)  # B311: «<Nome> r<N>» con la Compattazione Ynoy
+    titolo = titolo_breve(segno, ICONA, nome_titolo, args.prossimo or "(scrivilo)")
     testo_avvio = (f"[AVVIO] Sei la chat parallela {nome} {nuovo} di {NOME}, linea «{nome}» (ramo {ramo}). git fetch origin {ramo} && "
                    f"git merge --ff-only origin/{ramo} (se «HEAD detached» prima git checkout {ramo}). Leggi CLAUDE.md, docs/ERRORI.md e "
                    f"le tue consegne {file} (leggi i file solo a blocchi con grep -n e sed -n, mai interi); continua da sola dai «Prossimi passi».")
@@ -731,7 +770,7 @@ def fatti_parallela(args):
     testo_avvio = con_fermo_fable(testo_avvio, motore, liv_nome, perche_fable(args))
     if "fable" in motore.lower():  # C472: la nuova aspetta Mario (Fable) → segno giallo della catena
         giallo = c["segni"][1] if c and len(c.get("segni") or []) > 1 else "📒"
-        titolo = titolo_breve(giallo, ICONA, f"{nome} {nuovo}", f"metti Fable {liv_nome}".rstrip(" ?"))
+        titolo = titolo_breve(giallo, ICONA, nome_titolo, f"metti Fable {liv_nome}".rstrip(" ?"))
     apertura = (f"{chi_apre}. Scritto da {nome} {n} il {adesso.strftime('%d/%m/%Y')} (righe di fatto da `tools/consegne.py fatti --parallela`).\n\n"
                 f"Titolo: `{titolo}`\n\nTesto da incollare:\n```\n{testo_avvio}\n```")
     testo = sostituisci_sezione(testo, "Testo per aprire la", apertura)
@@ -741,7 +780,7 @@ def fatti_parallela(args):
     scrivi(file, testo)
     print(f"Scritto: {file} (blocco «## Stato ({nome} {n} …)» in cima con la riga di fatto, Motore, «Testo per aprire la {nome} {nuovo}»; titolo: {titolo}).")
     print(riga_liberi(numeri_liberi(ramo)))
-    aspetta = [r for r in aspetta_mario() if re.search(rf"\b{re.escape(nome)} \d+\b", r)]
+    aspetta = [r for r in aspetta_mario() if re.search(rf"\b{re.escape(nome)} (?:\d+|r[1-9]\d*)\b", r)]
     print(f"Aspetta Mario: {len(aspetta)} righe della catena «{nome}» in «{SEZIONE_0}» (la nuova parte comunque 🟢, E245).")
     msg = messaggi_dopo_consegne(args.registro, file)
     print(f"Messaggi di Mario (chat parallela) dopo l'ultimo commit di {file}: {len(msg)} (confrontali con docs/DA-FARE.md, C291).")
@@ -942,7 +981,7 @@ def controlla(args):
     esiti.append((f"consegne entro {MAX_PAROLE} parole ({parole})", parole <= MAX_PAROLE))
     esiti.append(("3 righe fisse presenti", all(k in testo for k in ("Già deciso da Mario", "Da non rifare", "Cosa preme a Mario"))))
     esiti.append(("impegno noto (registro della sessione o .claude/settings.json)", bool(impegno()[0])))
-    msg = messaggi_dopo_consegne(args.registro, consegne)
+    msg = messaggi_dopo_consegne(args.registro, consegne, sessione_mia() if parallela else "")
     compatto = lambda s: re.sub(r"\s+", " ", s).strip().lower()
     ultimo = compatto(msg[-1][1])[:60] if msg else ""
     # parola per parola, ma un refuso corretto («ka» → «la») non deve fermare l'handoff: somiglianza ≥ 85%
@@ -981,12 +1020,14 @@ def main(argv=None):
     c = sub.add_parser("controlla")
     c.add_argument("--registro", default="")
     c.add_argument("--parallela", default="")
-    sub.add_parser("miei", help="C469: tutti i messaggi di Mario di questa sessione, interi (dopo una compressione)")
+    pm = sub.add_parser("miei", help="C469: tutti i messaggi di Mario di questa sessione, interi (dopo una compressione)")
+    pm.add_argument("--sessione", help="C575 E3: id di un'altra sessione (come nelle voci dell'archivio)")
+    pm.add_argument("--dal", help="C575 E3: solo i messaggi dopo quest'ora (ISO; senza fuso = UTC)")
     a = sub.add_parser("avvio", help="C469 fase 3: scheda d'avvio di una catena parallela (quali: .claude/progetto.json)")
     a.add_argument("--parallela", required=True)
     args = p.parse_args(argv)
     if args.cosa == "miei":
-        return stampa_miei()
+        return stampa_miei(sessione=args.sessione, dal=args.dal)
     if args.cosa == "avvio":
         return scheda_avvio(args)
     args.registro = args.registro or (REGISTRO_PAR if args.parallela else REGISTRO)

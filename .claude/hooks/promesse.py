@@ -61,6 +61,14 @@ VOCE_ELENCO = re.compile(r'^[ \t]*[-·•]')
 SE_MARIO = re.compile(r'\bse\s+(?:mi\s+)?(?:dici|rispondi|scegli|confermi|vuoi|preferisci|dai|approvi)\b', re.I)
 CONDIZIONE = re.compile(r'^[\s>*_]*se\s', re.I)  # Risparmio 29 (C455 P3): «Se succede, lo correggo» è una condizione
 NEGATA = re.compile(r'\bnon\b[^.!?\n]{0,18}$', re.I)
+# Risparmio 41 (C455, B236 = 1; 31 dei 79 blocchi del 26/11-04/12): «te lo mando», «ti mostro le foto», «ti scrivo» =
+# una consegna in chat, non una cosa che Mario vede nell'app (la 👁 si chiude solo lì): niente voce. Foto e video non
+# mandati li ferma già foto-chieste.py alle consegne. Con un segno dell'app (vedrai, versione, online…) o un tempo oltre la
+# sessione (stasera, domani, entro…) blocca come prima.
+IN_CHAT = re.compile(r'\b(?:ti|te\s+(?:lo|la|li|le|ne))\s+(?:mando|mostro|porto|scrivo|rimetto|mander[òo]|mostrer[òo]|porter[òo]|scriver[òo])\b', re.I)
+DELL_APP = re.compile(r"\b(?:vedrai|vedrete|troverai|potrai|versione|online|pubblic\w*|nell'app|stasera|stanotte|domani|dopodomani|settimana|entro)\b|\bv\d+\b", re.I)
+PERCORSO_DA = 558  # E574: le promesse dalla C558 col percorso passo passo; le vecchie si riscrivono via via
+FACILI_DA = 591  # E682: dalla C591 ogni voce 🔴 o 🟠 ha la sua frase in atlante/atlante.json › lavoriFacili
 LO_VEDI = re.compile(r'👁\s*Lo vedi:\s*(?P<dove>[^|]+?)\s*·\s*prova:\s*(?P<prova>[^|]+)', re.I)
 VISTO = re.compile(r'👁\s*Visto da Mario:[^|]*?(?:archivio/\S+|\blettura\b|\b[0-9a-f]{8,40}\b)', re.I)
 TITOLO = re.compile(r'\*\*(.+?)\*\*')
@@ -116,6 +124,29 @@ def controlla(progetto):
         return [f'manca {DA_FARE}']
     difetti = [f'{v["n"]}: con 👁 servono «Lo vedi: <dove la vede Mario> · prova: <foto o lettura>»'
                for v in aperte(progetto) if not v['dove'] or not v['prova']]
+    # 🧭 E574 (Mario 29/11 12:10 «non mi trovo»): dalla C558 «Lo vedi» è un percorso dall'apertura, almeno 2 passi «→»
+    # coi nomi scritti sullo schermo (es. «Apri l'app → in basso «Gruppi» → ⚙️ → «Minuti per tipo di camera»»).
+    difetti += [f'{v["n"]}: «Lo vedi» senza percorso: almeno 2 passi «→» dall\'apertura, coi nomi dello schermo (E574)'
+                for v in aperte(progetto) if v['dove'] and numero_voce(v) < 10**9 and numero_voce(v) >= PERCORSO_DA
+                and v['dove'].count('→') + v['dove'].count('›') < 2]
+    # 🧭 E682 (C590 Concierge 152, C591 Principale 678, prima E333): voce nuova 🔴 o 🟠 senza la sua frase semplice in
+    # `atlante/atlante.json` › `lavoriFacili` = `tests/atlante.test.js` «lavori per stato» rossa sul ramo. Solo dalla
+    # C591 in su (le vecchie le giudica la prova, che sa quali servono); solo nei progetti con l'Atlante.
+    facili = os.path.join(progetto, 'atlante', 'atlante.json')
+    if os.path.isfile(facili):
+        try:
+            with open(facili, encoding='utf-8') as f:
+                chiavi = json.load(f).get('lavoriFacili', {})
+        except Exception:  # noqa: BLE001
+            chiavi = None
+        if chiavi is not None:
+            for c in righe_tabelle(leggi(progetto, DA_FARE)):
+                n = c[0].strip()
+                cifre = ''.join(ch for ch in n if ch.isdigit())
+                if (n.startswith('C') and cifre and int(cifre) >= FACILI_DA and len(c) > 1
+                        and c[1].lstrip().startswith(('🔴', '🟠')) and n not in chiavi):
+                    difetti.append(f'{n}: manca la frase semplice in atlante/atlante.json › lavoriFacili '
+                                   f'(sennò tests/atlante.test.js «lavori per stato» è rossa, E682)')
     for c in righe_tabelle(leggi(progetto, FATTE)):
         cosa = ' '.join(c[1:2])
         if SEGNO_FINITA.search(cosa) and not VISTO.search(cosa):
@@ -157,7 +188,7 @@ def frasi_promesse(testo):
                 inizio = inizio + 2 if inizio >= 0 else 0
                 fine = riga.find('. ', m.end())
                 f = riga[inizio:fine if fine > 0 else len(riga)].strip(' *_>-·|')
-                if not CONDIZIONE.match(f):
+                if not CONDIZIONE.match(f) and not (IN_CHAT.search(f) and not DELL_APP.search(f)):
                     frase = f[:140]
                     break
             if frase:

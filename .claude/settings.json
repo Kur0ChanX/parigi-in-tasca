@@ -59,6 +59,11 @@
             "type": "command",
             "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/spreco-token.py\" avvio 2>/dev/null || true",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/riquadro-sessioni.py\" >/dev/null 2>&1 || true",
+            "timeout": 10
           }
         ]
       },
@@ -69,6 +74,27 @@
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/handoff-check.py\" compact 2>/dev/null || true",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/ponte-riassunto.py\" dopo 2>/dev/null || true",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/ponte-riassunto.py\" dopo2 2>/dev/null || true",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/ponte-riassunto.py\" prima 2>/dev/null || true",
+            "timeout": 30
           }
         ]
       }
@@ -154,6 +180,11 @@
           },
           {
             "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/riquadro-sessioni.py\" >/dev/null 2>&1 || true",
+            "timeout": 10
+          },
+          {
+            "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/handoff-check.py\" stop"
           }
         ]
@@ -186,6 +217,36 @@
           {
             "type": "command",
             "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/controlla-nuova-sessione.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude-code-remote__send_later",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/handoff-check.py\" sveglia 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude-code-remote__request_credential",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/chiave-ambiente.py\" 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Artifact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/artifact-salva.py\" 2>/dev/null || true",
             "timeout": 10
           }
         ]
@@ -339,6 +400,16 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "matcher": "mcp__claude-code-remote__set_session_title",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/uscite-corte.py\" 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
       }
     ]
   },
@@ -421,6 +492,7 @@
     "fable-opus": "name-only"
   },
   "effortLevel": "medium",
+  "autoCompactWindow": 395000,
   "env": {
     "RVC_KIT_TOKEN": "proxy-injected"
   }

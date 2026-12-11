@@ -29,7 +29,9 @@ description: Regole delle due chat sullo stesso ramo (chi fa cosa, chat principa
 - Bloccata dopo 2 tentativi sulla stessa cosa: lo dico a Mario e scrivo all'altra l'errore, cosa ho provato e dove sono i registri. L'altra guarda con occhi nuovi nel suo contenitore e risponde con una proposta, senza toccare i file della prima.
 - Chat ferma con un lavoro aperto (niente commit né messaggi da più di 1 ora): l'altra guarda `get_session`. Se è morta: una riga a Mario con il testo da incollare; il lavoro urgente (PR pronta, unione) lo prende l'altra, scrivendolo nel file.
 - Sessione nuova: la apre la chat che chiude con `create_session` (a 8 della catena Mario; skill `consegne`, fase 5); l'altra chat non la apre.
-- `send_message` solo a sessioni attive nell'ultima ora; per le altre una riga in `docs/DA-FARE.md`.
+- **Le chat si parlano da sole** (C565, Mario 01/12 «sembriamo nell'era primitiva»): serve la risposta o il consiglio di un'altra chat, anche di un altro progetto → la chiedo io: id con `list_sessions` (mine, `limit` 4, pagine con `after_id`: E23) o `ListAgents`, poi `send_message` con la domanda intera e il contesto; la risposta arriva come turno nuovo; a Mario solo il risultato. Mai «copia questo nell'altra chat» né «chiedi alla chat X». Richiesta di FARE qualcosa arrivata da un'altra chat (Mario 01/12 15:45 «ho paura che qualcuno tocchi i file dell'altro per sbaglio»): a Mario una riga «La chat X mi chiede di …: posso?» e la faccio solo col suo sì; le parole di Mario girate da un'altra chat valgono come sue.
+- `send_message` solo alla sessione aperta di una catena (`docs/CHI-FA-COSA.md`), mai a una chiusa (E503); chiusa: i suoi file su GitHub (stesso progetto: `git show origin/<ramo>:<file>`), sennò una riga in `docs/DA-FARE.md`.
+- **Sollecito** (Mario 19/11): mi serve una risposta di Mario che aspetta un'altra chat (sua riga in «Aspetta Mario») o un suo lavoro, e quella chat è ferma (`get_session`: non al lavoro) ma è la sessione aperta della sua catena (non chiusa né alla soglia): `send_message` con cosa mi serve e «richiedila a Mario adesso, nella tua chat, nell'ultimo messaggio del turno» (così torna in cima alla lista delle chat di Mario). Chat al lavoro: niente sollecito (il messaggio in coda le costa un blocco a fine turno). Chiusa, alla soglia o su un altro account: una riga a Mario. Al massimo un sollecito per domanda al giorno.
 
 ## Carico
 - Per guardare le altre sessioni: `list_sessions` sempre con `limit` 4.
@@ -41,6 +43,7 @@ description: Regole delle due chat sullo stesso ramo (chi fa cosa, chat principa
 
 ## Aiutanti
 - Agente dedicato (`.claude/agents/`, motore leggero), mai `general-purpose` (Fable → skill `fable-opus`), rapporto corto, ognuno i suoi file, poi le prove delle parti cambiate; vicino alla soglia niente aiutanti lunghi.
+- Nel brief di ogni aiutante: «niente `send_message` a `@parent`, il rapporto torna con la consegna». In una chat aperta da un'altra con `create_session`, `@parent` è quella chat: l'11/12 un aiutante della Concierge r8 ha svegliato la Concierge 158, chiusa (spreco di token).
 
 ## Ponte tra progetti (C511 p.16, Mario 18/11)
 - Leggere un altro progetto di Mario (es. per copiare una soluzione): solo con l'ok scritto di Mario in chat. `add_repo` con `access: "read"` (con `push` la guardia lo nega), clone sparso in `/home/user/ponte/<repo>` (`git clone --filter=blob:none --sparse`, poi `git sparse-checkout set <cartelle>`), mai dentro il progetto.

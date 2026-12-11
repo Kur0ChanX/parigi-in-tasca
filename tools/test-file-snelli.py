@@ -105,6 +105,17 @@ try:
     with open(os.path.join(prog, "docs/DA-FARE.md"), "a", encoding="utf-8") as f:
         f.write("| C9 | corta |\n")
     controlla(hook(prog, mem2) == "", "elenco di base: file piccolo con voci corte, zitto")
+    # 10. C469 B3: Edit di un file del kit (elenco in docs/kit-progetto/INSTALLATO.txt) → avviso; file suo o Write → niente
+    scrivi(prog, "docs/kit-progetto/INSTALLATO.txt", "0123456789abcdef  0123456789abcdef  .claude/hooks/guardia.py\n")
+    def strumento(nome, rel):
+        env = dict(os.environ, CLAUDE_PROJECT_DIR=prog, FILE_SNELLI_TMP=mem2)
+        dati = {"tool_name": nome, "tool_input": {"file_path": os.path.join(prog, rel)}}
+        r = subprocess.run([sys.executable, "-I", HOOK], input=json.dumps(dati), capture_output=True, text=True, env=env, cwd=prog)
+        return json.loads(r.stdout)["hookSpecificOutput"]["additionalContext"] if r.stdout.strip() else ""
+    a = strumento("Edit", ".claude/hooks/guardia.py")
+    controlla(a.startswith("🧩 File del kit (C469): .claude/hooks/guardia.py") and "progetto.json" in a, "B3: Edit di un file del kit → avviso")
+    controlla(strumento("Edit", "docs/DA-FARE.md") == "", "B3: Edit di un file del progetto → niente")
+    controlla(strumento("Write", ".claude/hooks/guardia.py") == "", "B3: Write di un file del kit → niente")
 finally:
     shutil.rmtree(base, ignore_errors=True)
 
