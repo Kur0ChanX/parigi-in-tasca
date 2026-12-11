@@ -10,3 +10,10 @@ Mario 11/12 17:24, con foto `archivio/2026-12-11-intorno-foto/da-mario/1-ristora
 - 4 aiutanti cercano (3 sui ristoranti, 1 sui posti curati); risultati in `research_notes/ristoranti/foto-11-12.json` e campo `img` in `research_notes/intorno/*.json`.
 - Strumenti: `fai-mangiare.py` scarica in `dicembre/foto/mangiare/` (480×320 webp), `fai-intorno.py` come prima.
 - Dove si vedono: scheda e lista di «Intorno a te», schede di «Mangiare».
+
+## Cambio (Controllo 49): solo foto del locale vero
+Mario 11/12 ~21:25 (alla Controllo 48 dopo l'handoff), parola per parola:
+> No, no, ma che non devi, se fanno i croissant non è che devi farmi la foto del croissant, devi farmi una foto del locale. E anche, cioè, non è che se vendono vino mi fai la foto al bicchiere di vino, cioè.
+- Tolte 125 foto «esempio»: 113 ristoranti (tipo «piatto») e 12 posti curati (`img` → `img_scartata` col motivo, anche «il vero Fort Boyard» che non è il locale di Val d'Europe). `fai-mangiare.py` usa solo `tipo == "locale"`.
+- Restano: 34 ristoranti, 98 posti su 110. Nuova ricerca dei locali: Commons per coordinate (geosearch 120 m, nome nel titolo del file).
+- Foto dai siti dei locali (senza licenza libera): solo con l'ok di Mario.

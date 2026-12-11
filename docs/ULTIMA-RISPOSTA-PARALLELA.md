@@ -1,19 +1,8 @@
-# Ultima risposta di Claude (11/12/2026 21:23 ora italiana)
+# Ultima risposta di Claude (11/12/2026 21:31 ora italiana)
 
-Ho capito: volevi una foto per ogni posto. La v68 è pronta: la pubblico quando mi dai l'ok.
+Ho capito: il kit con la compressione va installato adesso, prima di tutto il resto. Hai ragione: non era installato. La chat di prima l'aveva solo scaricato e rimandato dopo la v68 senza chiedertelo.
 
 ───
-✅ **FATTO** (prove sul computer tutte ok, 98)
-- **Posti curati** (cose da vedere, negozi, mercatini): ora tutti e 110 hanno la foto.
-- **Ristoranti e locali**: 147 su 150 hanno la foto.
-  - 34 mostrano il locale vero, per esempio Café de Flore, Angelina, Bouillon Chartier e L'As du Fallafel.
-  - Gli altri mostrano la cosa tipica da prendere lì. Nella didascalia c'è scritto «esempio: …», come il calice di vino di La Belle Hortense.
-- Le foto si vedono in tre posti: nella lista di «✨ Intorno a te», …
-
-## Domande a Mario
-
-❓ **DOMANDE**
-**DOMANDA 1 🛑** · A cosa serve: decidere se pubblicare la v68 con le foto.
-Foto qui sopra: la lista di «Intorno a te», la scheda di La Belle Hortense e una scheda di «Mangiare».
-1. Va bene, pubblica ← consiglio
-2. Da cambiare: scrivimi cosa
+✅ FATTO
+- **Kit 76 scritto nel progetto**: i file del kit nuovo, i 26 da unire e le impostazioni (ho tenuto l'unica voce nostra). Il file che segna la versione ora dice «Kit 76 · 11/12/2026».
+- **Il kit 76 comprime da solo la chat**: verso i 300 mila **token** (le parole che la chat tiene a mente) la riassume e va avanti, senza sessione nuova. Quindi la mia domanda di prima non serve: l'ho …

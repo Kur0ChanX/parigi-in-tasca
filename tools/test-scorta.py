@@ -773,6 +773,22 @@ with tempfile.TemporaryDirectory() as t17:
     controlla(e2 == "nuovo", f"B6: scorta col solo messaggio di Mario non ancora nel ramo = da unire ({e2})")
     controlla(e3 == "niente", f"B6: scorta con le sole voci vecchie uscite per il tetto = niente ({e3})")
 
+# 17 bis. C469 D1 (E623): driver «scorta» = resta la data più nuova della prima riga (con «cp %B %A» vinceva la scorta vecchia)
+def testa(q):
+    return f"# Ultima risposta ({q} ora italiana)\n\ntesto {q}\n" if q else "# Ultima risposta\n\nsenza data\n"
+with tempfile.TemporaryDirectory() as t17b:
+    pa, pb = os.path.join(t17b, "A.md"), os.path.join(t17b, "B.md")
+    for nostro, loro, vince, nome in (("04/12/2026 00:48", "03/12/2026 18:39", 1, "nostro più nuovo"),
+                                      ("03/12/2026 18:19", "03/12/2026 18:27", 0, "scorta più nuova"),
+                                      ("", "03/12/2026 18:27", 0, "nostro senza data"), ("03/12/2026 18:27", "03/12/2026 18:27", 0, "date uguali"),
+                                      ("01/01/2027 00:05", "31/12/2026 23:50", 1, "nostro più nuovo a cavallo dell'anno")):
+        open(pa, "w", encoding="utf-8").write(testa(nostro)); open(pb, "w", encoding="utf-8").write(testa(loro))
+        u = sc9.driver_scorta_file("O", pa, pb)
+        controlla(u == 0 and open(pa, encoding="utf-8").read() == testa(nostro if vince else loro), f"D1: {nome} → vince {'il nostro' if vince else 'la scorta'}")
+    open(pa, "w", encoding="utf-8").write(testa("04/12/2026 01:59")); open(pb, "w", encoding="utf-8").write(testa("04/12/2026 02:14"))
+    r = subprocess.run([sys.executable, "-I", os.path.join(HOOKS, "scorta.py"), "unisci-scorta", "O", pa, pb], capture_output=True, stdin=subprocess.DEVNULL, timeout=20)
+    controlla(r.returncode == 0 and "02:14" in open(pa, encoding="utf-8").read(), "D1: comando unisci-scorta del driver: copia la scorta più nuova")
+
 # 18. C469 rapporto 12 voce 10: scorta non arrivata su GitHub (invio fallito) riparte al giro dopo, anche senza modifiche
 with tempfile.TemporaryDirectory() as t18:
     sh("git", "init", "-q", "--bare", os.path.join(t18, "origin.git"), cwd=t18)

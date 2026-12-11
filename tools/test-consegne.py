@@ -112,7 +112,7 @@ def prova_scheda(tmp, repo, altro, env):
     scrivi(repo, "docs/CONSEGNE-PARALLELA-RISPARMIO.md", "# Consegne Risparmio\n\n## Stato (Risparmio 12 `session_01RISPVECCH12xyz`, "
            f"{passaggio:%d/%m %H:%M} ora italiana, chiusa alla soglia)\n- fatto.\n\n## Prossimi passi\n1. fase 3.\n")
     scrivi(repo, "docs/DA-FARE.md", "# Da fare\n\n## 0. Aspetta Mario\n- 10/11 · 📒 Risparmio 12 · 🛑 file vecchi: accendo? RIGA-ASPETTA-MIA\n"
-           "- 10/11 · 🟡 Principale 9 · foto RIGA-ASPETTA-ALTRA\n\n## 1. Lavori\n| C469 | Kit 👁 Lo vedi: x · prova: y | Claude | RIGA-DAFARE-C469 |\n"
+           "- 10/11 · 🟡 Principale 9 · 📌 Di cosa parliamo: foto RIGA-ASPETTA-ALTRA " + "parole " * 30 + "CODA-ALTRA\n\n## 1. Lavori\n| C469 | Kit 👁 Lo vedi: x · prova: y | Claude | RIGA-DAFARE-C469 |\n"
            "| C1 | altro | Claude | RIGA-DAFARE-C1 |\n")
     scrivi(repo, ".claude/skills/consegne/SKILL.md", "# Consegne\n\n## Avvio della sessione nuova (prova)\n- PASSI-DI-AVVIO interi.\n\n## Altro\n- no.\n")
     arch = (f"# Archivio\n\n" + voce(adesso - datetime.timedelta(hours=3), "01PRINCIPALE", "PRIMA-DEL-PASSAGGIO")
@@ -155,7 +155,10 @@ def prova_scheda(tmp, repo, altro, env):
     controlla("Principale" in out.split("MSG-ARCHIVIO")[0].splitlines()[-1], "scheda: ogni messaggio con la sua chat")
     controlla(out.index("RIGA-ASPETTA-MIA") < out.index("RIGA-ASPETTA-ALTRA") and "RIGA-DAFARE-C469" in out
               and "RIGA-DAFARE-C1" not in out and "PASSI-DI-AVVIO interi" in out and "| C1 Altro | **Principale 9**" in out,
-              "scheda: Aspetta Mario intera (prima la catena), righe di Da fare della catena, Lavori in corso, passi della skill")
+              "scheda: Aspetta Mario (prima la catena), righe di Da fare della catena, Lavori in corso, passi della skill")
+    # Risparmio 41 (scheda della 40 a 41 KB, avvio a 131k): le righe della catena intere, quelle delle altre corte
+    controlla("🛑 file vecchi: accendo? RIGA-ASPETTA-MIA" in out and "- 10/11 · 🟡 Principale 9 · foto RIGA-ASPETTA-ALTRA" in out
+              and "CODA-ALTRA" not in out, "scheda: righe della catena intere, delle altre corte (data, chat, inizio)")
     # sessione nuova aperta a mano, riga di CHI-FA-COSA ancora della vecchia (Risparmio 13 dal vivo, 10/11): numero +1
     chi_r = open(os.path.join(repo, "docs/CHI-FA-COSA.md"), encoding="utf-8").read()
     scrivi(repo, "docs/CHI-FA-COSA.md", chi_r.replace("| 13 | `session_01RISPNUOVA13xyz` (aperta dalla 12); 12 = `session_01RISPVECCH12xyz`",
@@ -177,9 +180,28 @@ def prova_scheda(tmp, repo, altro, env):
     os.environ["CLAUDE_CODE_REMOTE_SESSION_ID"] = "session_01RISPVECCH12xyz"
     controlla(cons.numero_catena("Risparmio", "")[0] == 29 and cons.numero_nuovo("Risparmio", 29) == 32,
               "fatti: chi chiude è la 29, la nuova prende 32 (30 e 31 già scritti nella riga)")
+    # B311 dalla radice (Mario 10/12 «perché ti chiami ancora con il numero»): con la Compattazione Ynoy il titolo della
+    # chat nuova ha la versione «r<N>» (chi chiude r1, la nuova r2), coi numeri resta «Nome <numero>»
+    controlla(cons.catena_titolo("Risparmio", 32) == "Risparmio 32", "B311: catena coi numeri (niente riassunto.json) → «Risparmio 32»")
+    scrivi(repo, ".claude/riassunto.json", json.dumps({"metodo": "riassunto"}))
+    v1, v2 = cons.catena_titolo("Risparmio", 32), cons.catena_titolo("Risparmio", 32)
+    cont = json.load(open(os.path.join(repo, ".claude", "riassunti", "Risparmio.json"), encoding="utf-8"))
+    controlla(v1 == v2 == "Risparmio r2" and cont.get("sessioni", {}).get("01RISPVECCH12xyz", {}).get("r") == 1 and cont.get("prossima") == 2,
+              f"B311: Compattazione Ynoy → chi chiude r1, la nuova «Risparmio r2» riservata, rifatto uguale ({v1}, {cont})")
+    os.remove(os.path.join(repo, ".claude", "riassunto.json"))
+    os.remove(os.path.join(repo, ".claude", "riassunti", "Risparmio.json"))
+    os.rmdir(os.path.join(repo, ".claude", "riassunti"))
     os.environ.pop("CLAUDE_CODE_REMOTE_SESSION_ID")
     if prima_env:
         os.environ["CLAUDE_CODE_REMOTE_SESSION_ID"] = prima_env
+    # PT E152 (Pronti in Tavola 20/11, nel kit 03/12): file dei lavori con la sigla minuscola («c215-x.md») contano.
+    minu = tempfile.mkdtemp()
+    scrivi(minu, ".claude/progetto.json", json.dumps({"numeri": [{"sigla": "C", "modello": r"^\| C(\d+) \|", "lavori": True}]}))
+    scrivi(minu, "docs/lavori-in-corso/c215-x.md", "x\n")
+    cons.CWD = minu
+    controlla(dict(cons.numeri_liberi("ramo-che-non-c-e")).get("C", 0) >= 216, "PT E152: «c215-x.md» → prossimo C libero almeno 216")
+    cons.CWD = repo
+    shutil.rmtree(minu)
     scrivi(repo, "docs/CHI-FA-COSA.md", chi_r)
     # oltre 40 messaggi e oltre 6.000 caratteri: tutti in un file da leggere intero, nessun taglio
     scrivi(repo, mese, arch + "".join(voce(dopo, "01PRINCIPALE", f"MOLTI-{i:02d} " + "parola " * 25) for i in range(41)))
@@ -416,6 +438,20 @@ def main():
         sh(["git", "push", "-q", "origin", "claude/prova"], repo)
         rc, out = sh([sys.executable, "-I", SCRIPT, "controlla", "--parallela", "Prova"], repo, env)
         controlla(rc == 0 and "VERO : chiave del quiz Prova 5" in out, "controlla --parallela: chiave corretta → VERO " + out[-300:])
+        # Risparmio 34, passo 1b: il registro delle parallele è comune; conta solo l'ultimo messaggio di QUESTA sessione.
+        reg = os.path.join(repo, "docs/MESSAGGI-MARIO-PARALLELA.md")
+        env_mia = dict(env, CLAUDE_CODE_REMOTE_SESSION_ID="session_01MIACHAT0012")
+        with open(reg, "a", encoding="utf-8") as f:
+            f.write("\n## 2099-01-01 10:00 · 01ALTRACHAT1 · Altra\nMSG-DI-UN-ALTRA-CHAT\n")
+        rc, out = sh([sys.executable, "-I", SCRIPT, "controlla", "--parallela", "Prova"], repo, env_mia)
+        controlla("VERO : ultimo messaggio di Mario dentro le consegne (nessuno nuovo)" in out,
+                  "controlla --parallela: il messaggio di un'altra chat nel registro comune non conta " + out[-300:])
+        with open(reg, "a", encoding="utf-8") as f:
+            f.write("\n## 2099-01-01 10:01 · 01MIACHAT001 · Prova\nMSG-MIO-NON-SCRITTO\n")
+        rc, out = sh([sys.executable, "-I", SCRIPT, "controlla", "--parallela", "Prova"], repo, env_mia)
+        controlla("FALSO: ultimo messaggio di Mario dentro le consegne" in out,
+                  "controlla --parallela: il mio messaggio nuovo fuori dalle consegne → FALSO " + out[-300:])
+        sh(["git", "checkout", "-q", "--", "docs/MESSAGGI-MARIO-PARALLELA.md"], repo)
         # C516 B2: hook delle foto assente nel repo → il controllo delle foto è VERO (qui sopra il repo non l'ha).
         controlla("VERO : nessuna foto o video di questa sessione" in out, "C516: senza l'hook delle foto → VERO")
         # Con l'hook vero e una foto di questa sessione in archivio/, non mandata e senza riga in «Aspetta Mario» → FALSO.
@@ -514,6 +550,30 @@ def main():
             sh(["git", "remote", "add", "origin", url], altro_progetto)
             controlla(c.progetto() == ("Bottega Due", "🧵", "Ditta/bottega"), "nome e icona dal titolo di CLAUDE.md, repo da " + url)
         c.CWD = cwd_prima
+    # E532: le voci M di «3. Mario a mano» possono essere righe a elenco («- M24 🔴 …»), non di tabella: prima «M24 libero» con M24 aperta.
+    vero = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".claude", "progetto.json")
+    if os.path.exists(vero):
+        for n in json.load(open(vero, encoding="utf-8")).get("numeri", []):
+            if n.get("sigla") == "M":
+                righe = ("- M24 🔴 (10/11, Giri 13) testo", "| M9 | testo |", "- M4: chiusa 19/11")
+                controlla(all(re.search(n["modello"], r, re.M) for r in righe), "E532: il modello delle M legge anche le righe a elenco «- M24»")
+                controlla(not re.search(n["modello"], "- Mario a mano", re.M), "E532: «- Mario» non è una voce M")
+    # C575 E3: «miei --sessione» (un'altra chat) e «--dal» (ora UTC; il «quando» delle voci è l'ora italiana)
+    with tempfile.TemporaryDirectory() as t3:
+        sh(["git", "init", "-q", t3], t3)
+        scrivi(t3, "docs/MESSAGGI-MARIO.md", "# Messaggi\n\n## 2026-12-08 20:00 · ALTRA0000001\nMSG-2000\n\n## 2026-12-08 23:50 · ALTRA0000001\nMSG-2350\n\n"
+               "## 2026-12-09 ~00:1x · ALTRA0000001\nMSG-0010\n\n## 2026-12-09 00:20 · MIA000000001\nMSG-MIO\n\n")
+        env3 = {**os.environ, "CLAUDE_PROJECT_DIR": t3}
+
+        def miei(*a):
+            r = subprocess.run([sys.executable, "-I", SCRIPT, "miei", *a], cwd=t3, env=env3, capture_output=True, text=True, timeout=60)
+            return r.stdout + r.stderr
+        o = miei("--sessione", "ALTRA0000001")
+        controlla(all(x in o for x in ("MSG-2000", "MSG-2350", "MSG-0010")) and "MSG-MIO" not in o, "E3: --sessione di un'altra chat → i suoi messaggi: " + o[-120:])
+        o = miei("--sessione", "ALTRA0000001", "--dal", "2026-12-08T22:30:00Z")
+        controlla("MSG-2350" in o and "MSG-0010" in o and "MSG-2000" not in o, "E3: --dal (23:30 italiane) → solo i messaggi dopo: " + o[-120:])
+        o = miei("--sessione", "ALTRA0000001", "--dal", "2026-12-08T23:00:00Z")
+        controlla("MSG-0010" in o and "MSG-2350" not in o, "E3: --dal a mezzanotte italiana → resta solo quello delle 00:10: " + o[-120:])
     print("ERRORI:", ERRORI)
     return 1 if ERRORI else 0
 

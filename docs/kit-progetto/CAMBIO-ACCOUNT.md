@@ -6,10 +6,10 @@ Nomi dei pulsanti presi dalle pagine di aiuto di Claude (lette il 23/10/2026): l
 
 ## 1. Preferenze nel profilo
 Perché: arrivano in tutte le chat e in tutte le sessioni di quell'account (come parlarti, domande, prove).
-1. Apri https://claude.ai/settings/general
-2. Trova il riquadro delle preferenze personali e cancella tutto quello che c'è.
+1. Apri https://claude.ai/settings/general (oppure: le tue iniziali in basso a sinistra › «Impostazioni»). Nomi controllati il 09/12/2026: il sito sta cambiando aspetto.
+2. Trova il riquadro delle istruzioni: nell'aspetto nuovo «Your Claude» › «Instructions» (Istruzioni per Claude); nel vecchio, in «General», «What personal preferences should Claude consider in responses?». Cancella tutto quello che c'è.
 3. Incolla il testo INTERO di `docs/kit-progetto/PREFERENZE-CHAT.txt` (su GitHub, o dal riquadro che ti dà la sessione).
-4. Salva. La prima riga deve dire la versione (es. «v27 · 23/10/2026 · …»).
+4. Tocca «Save changes» (Salva). La prima riga deve dire la versione (es. «v27 · 23/10/2026 · …»).
 
 ## 2. Parallel Search nella chat (ricerca sul web aggiornata, gratis, senza chiave)
 Perché: Claude cerca con Parallel, nelle chat normali e nelle sessioni dei progetti (da kit 38.3 non è più in `.mcp.json`: senza connettore nei progetti resta solo la ricerca di serie).

@@ -67,8 +67,8 @@ def modo(*argomenti, **kw):
 
 
 # Promesse vere senza voce con 👁 → blocco
-for frase in ("Caricherò l'inventario attuale della biancheria.", "Te lo mando appena finisce il giro.",
-              "Ti mando la fattura con la v100.", "Domani vedrai il riquadro nuovo.",
+for frase in ("Caricherò l'inventario attuale della biancheria.", "Te lo mando appena finisce il giro e lo vedrai nell'app.",
+              "Ti mando la fattura con la v100.", "Ti mostro le foto: domani la trovi online.", "Domani vedrai il riquadro nuovo.",
               "I riquadri diventano uguali appena finisce la prova.", "Stasera pubblico la versione."):
     rc, err = stop("✅ FATTO\n" + frase)
     controlla(rc == 2 and "DA-FARE.md" in err and "👁" in err, "promessa bloccata: " + frase, err)
@@ -94,7 +94,13 @@ for nome, testo in (
         ("condizione (P3)", "Se succede, lo correggo."),
         ("condizione dopo un punto (P3)", "Prove verdi. Se viene rosso, prima lo correggo (circa 2 ore, stima)."),
         ("«frase» non è «fra» (P2)", "Alle ragazze arriva una frase generica che si adatta a qualsiasi cosa scriva."),
-        ("«fra» non di tempo (P2)", "Il testo arriva da Drive stesso, cioè dal ponte fra Claude e Drive.")):
+        ("«fra» non di tempo (P2)", "Il testo arriva da Drive stesso, cioè dal ponte fra Claude e Drive."),
+        # Risparmio 41 (C455, B236 = 1): consegna in chat, niente da vedere nell'app (31 dei 79 blocchi del 26/11-04/12)
+        ("consegna in chat", "Te lo mando appena finisce il giro."),
+        ("foto in chat", "Poi ti mando le foto nuove a confronto con le vecchie."),
+        ("domanda dopo", "Dopo la tua risposta te le porto una per messaggio."),
+        ("disegno prima del codice", "Prima di scrivere il codice ti mostro un disegno."),
+        ("foto appena finisce l'aiutante (era «vera» dal 12/11)", "Le foto te le mando appena l'aiutante finisce.")):
     rc, err = stop(testo)
     controlla(rc == 0, "non bloccata: " + nome, err)
 
@@ -168,7 +174,7 @@ for nome, testo in (
          "- 🛑 Principale 602 · Camere scelte con l'aiuto dell'app")):
     rc, err = stop(testo)
     controlla(rc == 0, "non bloccata (falso del 12/11): " + nome, err)
-for frase in ("La v5 arriva da sola entro le 18:41.", "Le foto te le mando appena l'aiutante finisce.",
+for frase in ("La v5 arriva da sola entro le 18:41.",
               "| Cosa | Quando |\n|---|---|\n| Turni | arriva con la v152 |", "Appena finisce ti arriva l'avviso.",
               "Caricherò l'inventario domani.", "Aspettano te le foto: te le mando stasera.", "⚠ Aspettano te: 1\n- Principale 602\nCaricherò l'inventario domani.", "Ti arriverà l'avviso appena finisce.",
               "Ho capito: vuoi i turni nuovi. Li metto stasera nella v153.",
@@ -177,5 +183,20 @@ for frase in ("La v5 arriva da sola entro le 18:41.", "Le foto te le mando appen
               "Se viene rosso lo correggo. Domani vedrai il riquadro nuovo.", "⚠️ Aspettano te: 1\n- Principale 602 · Camere\n\nLe foto te le mando stasera."):
     rc, err = stop("✅ FATTO\n" + frase)
     controlla(rc == 2, "promessa vera bloccata ancora: " + frase, err)
+
+# E682: voce nuova 🔴/🟠 (dalla C591) senza frase in atlante/atlante.json › lavoriFacili → difetto; con la frase, o vecchia, no.
+VOCE = "| C700 | 🟠 **Nuova** cosa. | Claude | 🟠 |\n| C500 | 🔴 **Vecchia** cosa. | Claude | 🔴 |\n"
+for facili, atteso in (({}, True), ({"C700": "frase"}, False), (None, False)):
+    p = progetto(da_fare=VOCE)
+    try:
+        if facili is not None:
+            os.makedirs(os.path.join(p, "atlante"))
+            with open(os.path.join(p, "atlante", "atlante.json"), "w", encoding="utf-8") as fh:
+                json.dump({"lavoriFacili": facili}, fh)
+        r = lancia(p, "--controlla")
+        controlla(("C700: manca la frase semplice" in r.stdout) == atteso and "C500: manca" not in r.stdout,
+                  f"E682 lavoriFacili {facili}", r.stdout)
+    finally:
+        shutil.rmtree(p)
 
 print(f"test-promesse: {ok_n} controlli ok")
