@@ -1,0 +1,41 @@
+{
+"account": "cba507",
+"sessione": "9792f584f529",
+"giorno": "2026-12-10",
+"turni": 1,
+"peso": 934674,
+"uscita": 29259,
+"contesto_max": 149306,
+"anomalie": [
+"29k token scritti in un turno"
+],
+"remota": "01Rwcxc51QkC",
+"aiutanti": 0,
+"strumenti": 60,
+"motori": {
+"opus": 934674
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+111,
+6624866,
+100625,
+0,
+29259
+]
+},
+"costo": 2.7156,
+"blocchi": {
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 7 · Foto e video (E240, E247;": 1
+},
+"esempi_blocchi": {
+"Stop 10 · Promessa a Mario senza voce": [
+"14:44 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «La v65 è pronta: appena rispondi «» la pubblico, e in circa mezz'ora la vedi sul telefono». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi:"
+],
+"Stop 7 · Foto e video (E240, E247;": [
+"14:44 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): la domanda parla di una cosa che si muove ma nel turno non hai mandato un video: fallo con `tests/e2e/vid"
+]
+}
+}
