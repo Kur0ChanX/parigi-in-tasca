@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 23:24 · 01Rwcxc2mciK
-e poi pubblica.
-
 ## 2026-12-09 23:56 · 01Rwcxc5de5S
 1 poi publica
 
@@ -121,3 +118,6 @@ Il kit compattazioni noi, lo devi installare. Mi avevi detto che l'avevi fatto, 
 
 ## 2026-12-11 22:02 · 01Rwcxc5fM26
 No, le foto da locandina che trovi su YouTube se cerchi il posto, ecco. Niente di più, niente di meno. Se è un locale. Insomma, vedi tu.
+
+## 2026-12-11 22:45 · 01Rwcxc5fM26
+1
