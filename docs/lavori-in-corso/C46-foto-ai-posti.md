@@ -19,3 +19,7 @@ Mario 11/12 ~21:25 (alla Controllo 48 dopo l'handoff), parola per parola:
 - Foto dai siti dei locali (senza licenza libera): solo con l'ok di Mario.
 - **Punto (11/12 ~21:45, Controllo r1)**: v68 «solo locali» sul ramo, prove verdi, foto 4-5 a Mario, DOMANDA 1 🛑 aperta. Prossimo: risposta 1 → pubblica v68 + kit 76 su main (skill `pr`); 2 → chiedere quali locali, foto dai siti con link.
 - Pagina «Da fare per Mario» (VKEQsDXECH91eVxZmdEhHy): da questo account 404 → schede 📮 non scritte, detto a Mario.
+
+Mario 11/12 22:02 (risposta alla DOMANDA 1 della Controllo r1):
+> No, le foto da locandina che trovi su YouTube se cerchi il posto, ecco. Niente di più, niente di meno. Se è un locale. Insomma, vedi tu.
+- Scelta: per i locali senza foto libera, la copertina di un video YouTube sul posto (che mostri il locale), con link al video e nome del canale.
