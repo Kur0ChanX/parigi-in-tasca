@@ -1,0 +1,1054 @@
+[
+ {
+  "id": "louvre",
+  "n": "Museo del Louvre",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Louvre (1°)",
+  "la": 48.861033,
+  "lo": 2.33581,
+  "d": "Il museo più grande del mondo: Gioconda, Venere di Milo, Nike di Samotracia. Scegli 2-3 ali e non provare a vedere tutto. La Piramide e la Cour Napoléon sono belle anche da fuori, e la sera sono illuminate.",
+  "o": "Dom 13/12: 9:00–18:00 (ultimo ingresso 17:00, sale svuotate dalle 17:30). Cour Napoléon (Piramide) aperta 7:30–21:00.",
+  "p": "22 € (residenti e cittadini UE/SEE; gratis sotto i 26 anni UE)",
+  "t": 180,
+  "nota": "Prenota online un orario (consigliato a tutti). Ogni uscita è definitiva. Il sito ufficiale a volte avvisa di aperture in ritardo: controllalo la mattina.",
+  "f": [
+   [
+    "Louvre – orari e prezzi",
+    "https://www.louvre.fr/visiter/horaires-tarifs",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Louvre Museum Wikimedia Commons.jpg",
+   "autore": "Benh LIEU SONG (Flickr)",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "tour-eiffel",
+  "n": "Torre Eiffel",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Tour Eiffel (7°)",
+  "la": 48.858296,
+  "lo": 2.294479,
+  "d": "Il simbolo di Parigi: dal 2° piano (116 m) la città sembra un plastico, dalla cima (276 m) si vede lontanissimo. Sali verso il tramonto (il sole cala verso le 17, stima) per vedere Parigi sia di giorno sia accesa. Ogni ora piena, dopo il buio, la torre scintilla per 5 minuti.",
+  "o": "Dom 13/12: ascensori 9:30–23:00 (calendario ufficiale); la torre chiude alle 23:45.",
+  "p": "36,70 € cima in ascensore; 23,50 € 2° piano in ascensore; 14,80 € 2° piano a piedi (674 gradini)",
+  "t": 120,
+  "nota": "Compra online il biglietto con orario (fino a 90 giorni prima). In cima fa freddo e c'è sempre vento. La cima può chiudere col maltempo. Le scale di solito chiudono alle 17:30 in questo periodo (fonte non ufficiale).",
+  "f": [
+   [
+    "Tour Eiffel – prezzi e orari",
+    "https://www.toureiffel.paris/fr/tarifs-horaires",
+    1
+   ],
+   [
+    "Tour Eiffel – luci e scintillio",
+    "https://www.toureiffel.paris/fr/le-monument/illuminations",
+    1
+   ],
+   [
+    "Ticketglide (orari scale)",
+    "https://ticketglide.com/fr/paris/eiffel-tower",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Tour Eiffel Wikimedia Commons.jpg",
+   "autore": "Benh LIEU SONG",
+   "licenza": "Public domain"
+  }
+ },
+ {
+  "id": "arc-de-triomphe",
+  "n": "Arco di Trionfo (terrazza)",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Étoile (8°)",
+  "la": 48.873759,
+  "lo": 2.295862,
+  "d": "Dalla terrazza vedi le 12 avenue che partono a stella e gli Champs-Élysées dritti fino al Louvre. Al buio la vista sui viali illuminati è bellissima. Sotto l'arco c'è la Tomba del Milite Ignoto, visibile gratis.",
+  "o": "Dom 13/12: 10:00–22:30 (ultimo ingresso 21:45).",
+  "p": "16 € (gratis 18–25 anni cittadini UE)",
+  "t": 60,
+  "nota": "L'ascensore è in lavori: si sale solo a piedi, 284 gradini. Si arriva dal sottopassaggio pedonale: non attraversare mai la rotonda. Chiusure possibili per cerimonie.",
+  "f": [
+   [
+    "Arc de Triomphe – informazioni pratiche",
+    "https://www.paris-arc-de-triomphe.fr/visiter/informations-pratiques",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Arc de Triomphe - Août 2026.jpg",
+   "autore": "ZeusUpsistos",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "palais-garnier",
+  "n": "Opéra Garnier (visita)",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Opéra (9°)",
+  "la": 48.871882,
+  "lo": 2.331212,
+  "d": "Il teatro dell'opera più sfarzoso di Parigi: scalone di marmo, Grand Foyer tutto oro e specchi. Il biglietto comprende la mostra su Wagner (fino al 20/2/2027). Dal 2027 il palazzo chiuderà per anni di lavori: è una delle ultime occasioni.",
+  "o": "Dom 13/12: ingresso 10:00–16:00, l'edificio chiude alle 17:00, salvo chiusure eccezionali (vedi calendario sul sito).",
+  "p": "15 € (residenti e cittadini UE/SEE, con documento)",
+  "t": 75,
+  "nota": "Prenotazione online obbligatoria: niente biglietti sul posto. La sala con il soffitto di Chagall spesso è chiusa per le prove: nessun biglietto la garantisce. Ingresso visite: angolo rue Scribe / rue Auber.",
+  "f": [
+   [
+    "Opéra de Paris – visitare il Palais Garnier",
+    "https://www.operadeparis.fr/visites/palais-garnier",
+    1
+   ],
+   [
+    "Opéra de Paris – orari delle visite",
+    "https://www.operadeparis.fr/visites/venir-et-visiter/visites",
+    1
+   ],
+   [
+    "Opéra de Paris – mostra Wagner",
+    "https://www.operadeparis.fr/visites/expositions/richard-wagner-les-revolutions-du-ring",
+    1
+   ],
+   [
+    "Paris je t'aime – lavori 2027-2032",
+    "https://parisjetaime.com/convention/article/ouvertures-a-paris-a1420",
+    1
+   ],
+   [
+    "Pixidia (soffitto di Chagall)",
+    "https://pixidia.com/en/palais-garnier-stage-closed-2027/",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Paris Palais Garnier 2010-04-06 16.55.07.jpg",
+   "autore": "Alexander Hoernigk",
+   "licenza": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "tuileries",
+  "n": "Giardino delle Tuileries",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Tuileries (1°)",
+  "la": 48.863611,
+  "lo": 2.326667,
+  "d": "Il grande giardino reale tra il Louvre e Place de la Concorde, con statue, vasche e sedie per riposare. Cammina lungo il viale centrale: hai il Louvre alle spalle e l'Arco di Trionfo davanti. Bello al tramonto.",
+  "o": "Dom 13/12: 7:30–19:30 (orario di dicembre; si esce 30 min prima).",
+  "p": "gratis",
+  "t": 30,
+  "nota": "Bagni gratuiti all'ingresso lato Concorde e lato rue de Rivoli.",
+  "f": [
+   [
+    "Louvre – orari del giardino delle Tuileries",
+    "https://www.louvre.fr/visiter/horaires-tarifs?tab=jardin-des-tuileries",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Jardin des Tuileries - panoramio - Javier B.jpg",
+   "autore": "Javier B",
+   "licenza": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "orangerie",
+  "n": "Musée de l'Orangerie (Ninfee di Monet)",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Tuileries (1°)",
+  "la": 48.863766,
+  "lo": 2.32266,
+  "d": "Le grandi Ninfee di Monet in due sale ovali pensate dal pittore: sembra di stare dentro lo stagno. Fino al 25/1/2027 c'è anche la mostra 'Monet, peindre le temps' per i 100 anni dalla morte. Visita breve e piena di emozione.",
+  "o": "Dom 13/12: 9:00–18:00 (sale svuotate 30 min prima).",
+  "p": "12,50 € online con orario (gratis sotto i 26 anni UE)",
+  "t": 75,
+  "nota": "Prenota l'orario online. L'accesso alla mostra può essere regolato in base alla folla.",
+  "f": [
+   [
+    "Orangerie – mostra, orari e prezzi",
+    "https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Orangerie Tuileries.jpg",
+   "autore": "Jebulon",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "concorde",
+  "n": "Place de la Concorde e l'Obelisco",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Concorde (8°)",
+  "la": 48.8655,
+  "lo": 2.3211,
+  "d": "La piazza più grande di Parigi, con l'obelisco egizio di Luxor e due fontane monumentali. Qui furono ghigliottinati Luigi XVI e Maria Antonietta. Dal centro vedi in fila Tuileries, Champs-Élysées e Arco di Trionfo.",
+  "o": "Sempre accessibile (piazza pubblica).",
+  "p": "gratis",
+  "t": 15,
+  "nota": "C'è molto traffico: attraversa solo sulle strisce.",
+  "f": [
+   [
+    "Paris je t'aime – Place de la Concorde",
+    "https://parisjetaime.com/transport/place-de-la-concorde-p1981",
+    1
+   ],
+   [
+    "Ville de Paris – storia della Concorde",
+    "https://www.paris.fr/pages/la-concorde-une-place-aux-multiples-facettes-22106",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Place de la Concorde from the Eiffel Tower, Paris April 2011.jpg",
+   "autore": "Cristian Bortes",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "vendome",
+  "n": "Place Vendôme",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Vendôme (1°)",
+  "la": 48.867453,
+  "lo": 2.329508,
+  "d": "Piazza ottagonale elegantissima voluta da Luigi XIV. Al centro la colonna di Napoleone, rivestita col bronzo di 1.200 cannoni nemici. Intorno le vetrine dei grandi gioiellieri: un salotto di lusso a cielo aperto.",
+  "o": "Sempre accessibile (piazza pubblica).",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Place Vendôme",
+    "https://parisjetaime.com/transport/place-vendome-p1970",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:The Place Vendôme Column-Paris.jpg",
+   "autore": "Yair Haklai",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "pont-alexandre-iii",
+  "n": "Pont Alexandre III",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Champs-Élysées / Invalides (8°)",
+  "la": 48.863611,
+  "lo": 2.313611,
+  "d": "Il ponte più sontuoso di Parigi, nato per l'Esposizione del 1900: lampioni, statue e cavalli alati dorati. Dal centro vedi gli Invalides, il Grand Palais e la Torre Eiffel. Molto bello quando si accendono i lampioni.",
+  "o": "Sempre accessibile (ponte pubblico).",
+  "p": "gratis",
+  "t": 15,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Pont Alexandre III",
+    "https://parisjetaime.com/transport/pont-alexandre-iii-p1875",
+    1
+   ],
+   [
+    "Ville de Paris – i ponti di Parigi",
+    "https://www.paris.fr/pages/paris-et-ses-ponts-toute-une-histoire-7466",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Pont Alexandre III from pont de la Concorde, Paris 17 May 2012.jpg",
+   "autore": "Jebulon",
+   "licenza": "CC0"
+  }
+ },
+ {
+  "id": "trocadero",
+  "n": "Trocadéro: la vista sulla Torre Eiffel",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Trocadéro (16°)",
+  "la": 48.862,
+  "lo": 2.288,
+  "d": "La terrazza tra le due ali del Palais de Chaillot: la classica foto della Torre Eiffel intera, oltre la Senna. Dopo il buio, a ogni ora piena, la torre scintilla per 5 minuti (la prima volta verso le 17 o le 18, stima). Scendi nei giardini verso la Senna per una vista più tranquilla.",
+  "o": "Sempre aperto (giardini del Trocadéro 24 ore su 24).",
+  "p": "gratis",
+  "t": 20,
+  "nota": "Zona molto affollata: attenzione ai borseggiatori e ai venditori insistenti.",
+  "f": [
+   [
+    "Ville de Paris – Jardins du Trocadéro (orari)",
+    "https://www.paris.fr/lieux/jardins-du-trocadero-1789",
+    1
+   ],
+   [
+    "Tour Eiffel – quando si accende e scintilla",
+    "https://www.toureiffel.paris/fr/actualites/visite/quelle-heure-la-tour-eiffel-seclaire-et-scintille",
+    1
+   ],
+   [
+    "Paris je t'aime – l'esplanade del Trocadéro",
+    "https://parisjetaime.com/transport/le-trocadero-et-son-esplanade-p1900",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Trocadero 2016 (4).jpg",
+   "autore": "Ibex73",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "grand-palais",
+  "n": "Grand Palais",
+  "cat": "fare",
+  "tag": [
+   "imperdibile",
+   "novita"
+  ],
+  "z": "Champs-Élysées (8°)",
+  "la": 48.8669,
+  "lo": 2.3129,
+  "d": "Il palazzo di ferro e vetro del 1900, riaperto del tutto a giugno 2025 dopo 4 anni di restauri. Il 13/12 ci sono 'Cezanne et nous' (fino al 17/1/2027), 'Girls' (moda e adolescenza) e 'Le Musée Imaginaire d'Oli'. Trucco: la Rotonde d'Antin, con mosaici e dorature, si visita gratis senza prenotare.",
+  "o": "Dom 13/12: mostre 10:00–19:30 (ultimo ingresso 45 min prima); monumento 9:30–20:00.",
+  "p": "Cezanne et nous 19 €; Girls 15 €; Oli 22 €",
+  "t": 90,
+  "nota": "Prenota online: senza prenotazione l'ingresso non è garantito. Ingresso per 'Cezanne et nous': square Jean-Perrin (17 av. du Général-Eisenhower).",
+  "f": [
+   [
+    "Grand Palais – info pratiche e prezzi",
+    "https://www.grandpalais.fr/fr/informations-pratiques",
+    1
+   ],
+   [
+    "Grand Palais – Cezanne et nous",
+    "https://grandpalais.fr/fr/programme/cezanne-et-nous",
+    1
+   ],
+   [
+    "Grand Palais – riapertura completa giugno 2025",
+    "https://www.grandpalais.fr/fr/lieux/grand-palais-ephemere",
+    1
+   ],
+   [
+    "Grand Palais – Rotonde d'Antin libera (brochure)",
+    "https://www.grandpalais.fr/fr/media/document/brochure-location-des-espaces-2026",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:PanoramiqueGrandPalais Cropped.jpg",
+   "autore": "sanchezn",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "petit-palais",
+  "n": "Petit Palais",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Champs-Élysées (8°)",
+  "la": 48.866,
+  "lo": 2.3138,
+  "d": "Il museo di belle arti della città di Parigi, con collezione gratis: Courbet, Cézanne, Renoir in un palazzo dorato. Dentro c'è un giardino a semicerchio con colonne e un caffè, perfetto per una pausa al riparo. Mostre a pagamento: 'Eva Gonzalès' e 'Bruxelles 1900'.",
+  "o": "Dom 13/12: 10:00–18:00 (ultimo ingresso collezioni 17:15, mostre 16:45). Caffè 10:00–17:45.",
+  "p": "gratis (collezioni); mostre a pagamento",
+  "t": 60,
+  "nota": "Valigie vietate; armadietti per le borse.",
+  "f": [
+   [
+    "Petit Palais – preparare la visita",
+    "https://www.petitpalais.paris.fr/visiter/preparer-votre-visite",
+    1
+   ],
+   [
+    "Petit Palais – mostre",
+    "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions",
+    1
+   ],
+   [
+    "Iconotheca (opere in collezione)",
+    "https://iconotheca.com/museums/petit-palais-paris",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Petit-Palais-Paris-02-2018.jpg",
+   "autore": "Gunnar Klack",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "palais-royal",
+  "n": "Giardino del Palais-Royal e colonne di Buren",
+  "cat": "vedere",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Palais-Royal (1°)",
+  "la": 48.863611,
+  "lo": 2.337778,
+  "d": "Un giardino tranquillo chiuso da portici, a due passi dal Louvre. Nel cortile d'onore ci sono le colonne a righe bianche e nere di Daniel Buren: tutti ci salgono per la foto. Sotto i portici, botteghe d'altri tempi.",
+  "o": "Dom 13/12: 8:00–20:30 (orario da ottobre a marzo).",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Domaine national du Palais-Royal – info pratiche",
+    "https://www.domaine-palais-royal.fr/visiter/informations-pratiques",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Palais Royal et les Colonnes de Buren.jpg",
+   "autore": "ros k @ getfunky_paris",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "bateaux-mouches",
+  "n": "Crociera sulla Senna (Bateaux-Mouches)",
+  "cat": "fare",
+  "tag": [
+   "imperdibile"
+  ],
+  "z": "Alma (8°)",
+  "la": 48.863978,
+  "lo": 2.305826,
+  "d": "Un'ora sulla Senna dal Pont de l'Alma: Torre Eiffel, Louvre, Notre-Dame e i ponti visti dall'acqua. Prendi una partenza verso le 17, quando fa buio e i monumenti si accendono. C'è un ponte all'aperto e una parte coperta.",
+  "o": "Dom 13/12: partenze ogni 45 min dalle 10:15, ogni 30 min dalle 16:00; ultima alle 21:30.",
+  "p": "20 € sul posto, 17 € online",
+  "t": 60,
+  "nota": "Il biglietto online vale per tutte le partenze del giorno, senza orario. Il percorso può cambiare se la Senna è alta.",
+  "f": [
+   [
+    "Bateaux-Mouches – biglietti, orari e prezzi",
+    "https://www.bateaux-mouches.fr/fr/reservation/billets",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Bateaux Mouches on the Seine, Paris July 2013.jpg",
+   "autore": "Joe deSousa",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "fondation-cartier",
+  "n": "Fondation Cartier (nuova sede)",
+  "cat": "fare",
+  "tag": [
+   "chicca",
+   "novita"
+  ],
+  "z": "Palais-Royal (1°)",
+  "la": 48.8626,
+  "lo": 2.3367,
+  "d": "Nuova sede aperta il 25/10/2025 davanti al Louvre, in un palazzo storico ridisegnato da Jean Nouvel con piattaforme mobili. Fino al 28/2/2027 l'artista ghanese Ibrahim Mahama riempie tutti gli spazi con 'Le Temps des récoltes': un'intera fabbrica rimontata e grandi tele di juta.",
+  "o": "Dom 13/12: 11:00–19:00 (chiuso il lunedì).",
+  "p": "15 €",
+  "t": 75,
+  "nota": "Biglietto online consigliato.",
+  "f": [
+   [
+    "Fondation Cartier – info pratiche",
+    "https://www.fondationcartier.com/informations-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime – la nuova sede (apertura 25/10/2025)",
+    "https://parisjetaime.com/eng/article/fondation-cartier-contemporary-art-paris-a1911",
+    1
+   ],
+   [
+    "Arts in the City (parere sulla mostra)",
+    "https://www.arts-in-the-city.com/270228-exposition-ibrahim-mahama-le-temps-des-recoltes-a-la-fondation-cartier",
+    0
+   ],
+   [
+    "evous (piattaforme mobili)",
+    "https://paris.evous.fr/musees/la-fondation-cartier-pour-l-art-contemporain",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Bâtiment 2 Place Palais Royal - Paris I (FR75) - 2025-09-03 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "hotel-de-la-marine",
+  "n": "Hôtel de la Marine",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Concorde (8°)",
+  "la": 48.866679,
+  "lo": 2.322897,
+  "d": "Gli appartamenti del Settecento dove si custodivano i mobili e i gioielli della Corona, con saloni dorati. Il premio finale è la loggia: un balcone su tutta Place de la Concorde. Si visita con una cuffia audio (c'è anche l'italiano).",
+  "o": "Dom 13/12: 10:30–19:00 (ultimo accesso 45 min prima).",
+  "p": "17 € percorso completo; 13 € mostra 'Animalia' + saloni + loggia",
+  "t": 75,
+  "nota": "Mostra 'Animalia' della Collezione Al Thani fino al 24/1/2027. Passeggini, borse grandi e valigie non ammessi nelle sale.",
+  "f": [
+   [
+    "Hôtel de la Marine – info pratiche",
+    "https://www.hotel-de-la-marine.paris/visiter/informations-pratiques",
+    1
+   ],
+   [
+    "Hôtel de la Marine – visite e mostra Animalia",
+    "https://www.hotel-de-la-marine.paris/en/visit/visits-and-activities",
+    1
+   ],
+   [
+    "Paris je t'aime – biglietti (regole di visita)",
+    "https://ticket.parisjetaime.com/en/monuments-c8/hotel-de-la-marine-34",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:L'Hôtel de la Marine (Paris) (51346237676).jpg",
+   "autore": "Jean-Pierre Dalbéra",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "galerie-vivienne",
+  "n": "Galerie Vivienne",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Bourse (2°)",
+  "la": 48.86621,
+  "lo": 2.339464,
+  "d": "Il passaggio coperto più elegante di Parigi (1823): pavimento a mosaico, tetto di vetro e una cupola. Dentro negozi raffinati e saloni da tè. Ottimo riparo se piove, a 5 minuti dal Palais-Royal.",
+  "o": "Dom 13/12: 8:30–20:00 (tutti i giorni).",
+  "p": "gratis",
+  "t": 20,
+  "nota": "Dentro non ci sono bagni pubblici.",
+  "f": [
+   [
+    "Galerie Vivienne – sito dei commercianti",
+    "https://www.galerie-vivienne.com/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:GalerieVivienne1.jpg",
+   "autore": "David Pendery",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "passages-grands-boulevards",
+  "n": "Passages des Panoramas, Jouffroy e Verdeau",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Grands Boulevards (2°/9°)",
+  "la": 48.871515,
+  "lo": 2.341922,
+  "d": "Tre passaggi coperti in fila: Panoramas, il più antico di Parigi (1799), con francobolli e cartoline; Jouffroy, col tetto di ferro e vetro e negozi curiosi; Verdeau, con antiquari e libri vecchi. Atmosfera dell'Ottocento, bella al calare della sera.",
+  "o": "Dom 13/12: Panoramas 6:00–24:00; Jouffroy 7:00–21:30; Verdeau 7:30–20:30.",
+  "p": "gratis",
+  "t": 45,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Passage des Panoramas",
+    "https://parisjetaime.com/culture/passage-des-panoramas-p1582",
+    1
+   ],
+   [
+    "Paris je t'aime – Passage Jouffroy",
+    "https://parisjetaime.com/culture/passage-jouffroy-p1581",
+    1
+   ],
+   [
+    "Paris je t'aime – Passage Verdeau",
+    "https://parisjetaime.com/culture/passage-verdeau-p1578",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Passage Jouffroy 1.jpg",
+   "autore": "ZeusUpsistos",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "bnf-richelieu",
+  "n": "BnF Richelieu: Salle Ovale",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Bourse (2°)",
+  "la": 48.867022,
+  "lo": 2.338923,
+  "d": "Nella storica Biblioteca nazionale c'è la Salle Ovale: un'enorme sala di lettura ovale sotto una volta di vetro, aperta a tutti e gratis. Accanto il museo della BnF con la Galleria Mazarin barocca e la mostra 'Louise Bourgeois. Extrême tension'.",
+  "o": "Dom 13/12: Salle Ovale 10:00–18:00; museo 10:00–18:00 (casse chiuse 1 h prima).",
+  "p": "gratis (Salle Ovale); museo 15 €, con mostra 18 €",
+  "t": 45,
+  "nota": "Ingresso al 5, rue Vivienne. È una sala di lettura: si parla a bassa voce.",
+  "f": [
+   [
+    "BnF – Richelieu: orari e prezzi",
+    "https://www.bnf.fr/fr/richelieu",
+    1
+   ],
+   [
+    "BnF – Salle Ovale, info pratiche",
+    "https://salleovale.bnf.fr/fr/salle-ovale-informations-pratiques",
+    1
+   ],
+   [
+    "BnF – il museo",
+    "https://www.bnf.fr/fr/le-musee-de-la-bnf",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:BNF Richelieu Salle Ovale.jpg",
+   "autore": "ZeusUpsistos",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "bourse-de-commerce",
+  "n": "Bourse de Commerce – Pinault Collection",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Les Halles (1°)",
+  "la": 48.862817,
+  "lo": 2.342836,
+  "d": "L'antica Borsa del grano, con la cupola dipinta, trasformata da Tadao Ando in museo d'arte contemporanea: un cilindro di cemento dentro il palazzo storico. Fino al 18/1/2027 c'è 'Remember Me', circa 700 fotografie (Irving Penn, Depardon e altri), e Barbara Kruger nella rotonda.",
+  "o": "Dom 13/12: 11:00–19:00 (chiuso il martedì).",
+  "p": "15 €",
+  "t": 75,
+  "nota": "Nella galleria di Depardon i posti sono limitati: possibile attesa. Zaini più grandi di 40×18×30 cm non ammessi.",
+  "f": [
+   [
+    "Bourse de Commerce – Remember Me",
+    "https://www.pinaultcollection.com/fr/boursedecommerce/remember-me",
+    1
+   ],
+   [
+    "Bourse de Commerce – info pratiche",
+    "https://www.pinaultcollection.com/fr/boursedecommerce/infos-pratiques",
+    1
+   ],
+   [
+    "Paris je t'aime – biglietti (regole bagagli)",
+    "https://ticket.parisjetaime.com/autres-activites-and-experiences-c11/billet-bourse-de-commerce-pinault-collection-29",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Bourse Commerce - Paris I (FR75) - 2021-06-05 - 1.jpg",
+   "autore": "Chabe01",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "arts-decoratifs",
+  "n": "Musée des Arts Décoratifs",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Louvre (1°)",
+  "la": 48.863169,
+  "lo": 2.332951,
+  "d": "Otto secoli di mobili, gioielli, giocattoli e moda nell'ala del Louvre su rue de Rivoli, molto meno affollata del Louvre. Fino al 4/4/2027 la mostra 'LOOK! 40 ans de mode au musée' con 40 abiti iconici. Splendida la galleria dei gioielli.",
+  "o": "Dom 13/12: 11:00–18:00 (biglietteria chiusa alle 17:15).",
+  "p": "18 € mostre + collezioni; 15 € solo collezioni",
+  "t": 90,
+  "nota": "Prenotazione online fortemente consigliata nel weekend.",
+  "f": [
+   [
+    "MAD – orari e prezzi",
+    "https://madparis.fr/Opening-hours-and-admission-fees-1534",
+    1
+   ],
+   [
+    "MAD – mostra LOOK!",
+    "https://madparis.fr/Look-40-ans-de-mode-au-musee",
+    1
+   ],
+   [
+    "MAD – biglietteria (regole weekend)",
+    "https://billetterie.madparis.fr/",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Musée des Arts Décoratifs at sunset, Paris 9 April 2017.jpg",
+   "autore": "Bobo Boom",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "jacquemart-andre",
+  "n": "Musée Jacquemart-André",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Haussmann (8°)",
+  "la": 48.875253,
+  "lo": 2.310789,
+  "d": "Un palazzo dell'Ottocento con saloni sontuosi e quadri di grandi maestri (Botticelli, Rembrandt): come entrare nella casa di due collezionisti. Fino al 24/1/2027 la mostra 'Éternel Tintoret' su Tintoretto. La sala da tè 'Le Nélie' è nella vecchia sala da pranzo.",
+  "o": "Dom 13/12: 10:00–19:00 (ultimo ingresso 18:30).",
+  "p": "19 €",
+  "t": 90,
+  "nota": "Biglietto online con orario (fasce ogni 15 minuti).",
+  "f": [
+   [
+    "Jacquemart-André – orari",
+    "https://www.musee-jacquemart-andre.com/fr/visiter/horaires-et-acces",
+    1
+   ],
+   [
+    "Jacquemart-André – prezzi",
+    "https://www.musee-jacquemart-andre.com/fr/visiter/tarifs",
+    1
+   ],
+   [
+    "Paris je t'aime – collezioni",
+    "https://ticket.parisjetaime.com/en/museums-c1/musee-jacquemart-andre-41",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Musée Jacquemart André 2007 - Recoura.jpg",
+   "autore": "Christophe Recoura",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "cite-architecture",
+  "n": "Cité de l'architecture et du patrimoine",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Trocadéro (16°)",
+  "la": 48.86315,
+  "lo": 2.2891,
+  "d": "Nel Palais de Chaillot, davanti alla Torre Eiffel: la galleria dei calchi mostra a grandezza vera portali di cattedrali e sculture gotiche di tutta la Francia. Sorprende anche chi non ama i musei. Mostra 'Patrimoines en résistance' fino a inizio gennaio 2027.",
+  "o": "Dom 13/12: 11:00–19:00 (biglietteria chiusa alle 18:20; chiuso il martedì).",
+  "p": "13 €",
+  "t": 75,
+  "nota": "Alcuni ascensori sono fuori servizio. Il 2° livello della galleria delle pitture murali è chiuso per lavori.",
+  "f": [
+   [
+    "Cité – info pratiche",
+    "https://www.citedelarchitecture.fr/fr/informations-pratiques",
+    1
+   ],
+   [
+    "Cité – biglietti e prezzi",
+    "https://www.citedelarchitecture.fr/fr/article/billets-et-tarifs",
+    1
+   ],
+   [
+    "Paris je t'aime – collezioni e mostra",
+    "https://ticket.parisjetaime.com/en/other-activities-and-experiences-c11/cite-de-larchitecture-and-du-patrimoine-9",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Cite de l'architecture et du patrimoine.jpg",
+   "autore": "Architecture Patrimoine",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "mam-paris",
+  "n": "Musée d'Art Moderne de Paris",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Alma / Chaillot (16°)",
+  "la": 48.864313,
+  "lo": 2.29786,
+  "d": "Collezione gratuita di arte del Novecento: da non perdere 'La Danse' di Matisse e 'La Fée Électricité' di Dufy, un'intera sala di colori. Mostre a pagamento: Kerry James Marshall e Simone Fattal (fino al 24/1/2027). Dalla terrazza si vede la Senna.",
+  "o": "Dom 13/12: 10:00–18:00 (casse chiuse alle 17:15; chiuso il lunedì).",
+  "p": "gratis (collezioni); mostre a pagamento",
+  "t": 60,
+  "nota": "Bagagli più grandi di 40×40×40 cm vietati.",
+  "f": [
+   [
+    "MAM – info pratiche",
+    "https://www.mam.paris.fr/fr/informations-pratiques",
+    1
+   ],
+   [
+    "MAM – mostre in corso",
+    "https://www.mam.paris.fr/",
+    1
+   ],
+   [
+    "Centre Pompidou – il MAM (Matisse, Dufy)",
+    "https://www.centrepompidou.fr/fr/lieu/musee-dart-moderne",
+    1
+   ],
+   [
+    "Paris Authority (terrazza)",
+    "https://parisauthority.com/en/articles/musee-d-art-moderne-de-paris",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Musée d'Art moderne de la Ville de Paris.jpg",
+   "autore": "Maciej Zgadzaj",
+   "licenza": "CC BY 2.0"
+  }
+ },
+ {
+  "id": "palais-de-tokyo",
+  "n": "Palais de Tokyo",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Alma / Chaillot (16°)",
+  "la": 48.864631,
+  "lo": 2.29647,
+  "d": "Arte contemporanea in spazi enormi e grezzi, con mostre sorprendenti e una libreria. È aperto fino alle 22: perfetto per la fine della giornata, quando gli altri musei sono chiusi. Dal 2027 chiude per lavori fino al 2029.",
+  "o": "Dom 13/12: 12:00–22:00 (chiuso il martedì).",
+  "p": "13 €",
+  "t": 75,
+  "nota": "Un'altra pagina del sito ufficiale indica chiusura alle 20:00: meglio controllare il giorno stesso.",
+  "f": [
+   [
+    "Palais de Tokyo – orari e accesso",
+    "https://palaisdetokyo.com/horaires-acces",
+    1
+   ],
+   [
+    "Palais de Tokyo – prezzi",
+    "https://palaisdetokyo.com/tarifs/",
+    1
+   ],
+   [
+    "Paris je t'aime – chiusura 2027-2029",
+    "https://parisjetaime.com/convention/article/ouvertures-a-paris-a1420",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Palais de Tokyo 20030101w.JPG",
+   "autore": "Strobilomyces",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "quai-branly",
+  "n": "Musée du quai Branly e il muro vegetale",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Tour Eiffel (7°)",
+  "la": 48.860994,
+  "lo": 2.29797,
+  "d": "Arti di Africa, Asia, Oceania e Americhe in un museo di Jean Nouvel, a due passi dalla Torre Eiffel. Da vedere anche gratis: il muro vegetale di Patrick Blanc (15.000 piante, 22 m di altezza) sul lungosenna e il giardino. Mostre: 'Premières Nations' (fino al 17/1/2027) e 'Voir Tahiti'.",
+  "o": "Dom 13/12: museo 10:30–19:00 (casse chiuse alle 18:00); giardino 9:15–19:30.",
+  "p": "14 € (giardino gratis)",
+  "t": 90,
+  "nota": "Valigie e zaini grandi vietati: solo zainetti piccoli (formato A3).",
+  "f": [
+   [
+    "Quai Branly – info pratiche",
+    "https://www.quaibranly.fr/fr/infos-pratiques",
+    1
+   ],
+   [
+    "Quai Branly – giardino e muro vegetale",
+    "https://www.quaibranly.fr/fr/visite/le-jardin-du-musee",
+    1
+   ],
+   [
+    "Quai Branly – mostre",
+    "https://www.quaibranly.fr/fr/expositions/en-cours-et-a-venir",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Musée du quai Branly - 20150801 16h07 (10629).jpg",
+   "autore": "William Crochot (Medium69)",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "avenue-camoens",
+  "n": "Avenue de Camoëns (vista segreta sulla Torre)",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Passy (16°)",
+  "la": 48.859732,
+  "lo": 2.285966,
+  "d": "Una piccola via senza auto che finisce con una scalinata e la Torre Eiffel proprio in mezzo. Molto meno affollata del Trocadéro, a 5 minuti a piedi: ideale per una foto tranquilla.",
+  "o": "Sempre accessibile (strada pubblica).",
+  "p": "gratis",
+  "t": 15,
+  "nota": "È una via residenziale: niente rumore.",
+  "f": [
+   [
+    "Tour Eiffel – i punti di vista",
+    "https://www.toureiffel.paris/en/news/visit/what-see-around-eiffel-tower",
+    1
+   ],
+   [
+    "Secret Parisien",
+    "https://secretparisien.com/lieux/avenue-de-camoens",
+    0
+   ]
+  ],
+  "img": {
+   "file": "File:Avenue de Camoens.jpg",
+   "autore": "Siren-Com",
+   "licenza": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "id": "pont-bir-hakeim",
+  "n": "Pont de Bir-Hakeim e Allée des Cygnes",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Passy / Grenelle (15°-16°)",
+  "la": 48.855556,
+  "lo": 2.287778,
+  "d": "Un ponte a due piani, col metrò che passa sopra tra colonne di ferro: set di molti film. Bella vista sulla Torre Eiffel con la Senna davanti. Da metà ponte scendi sull'Allée des Cygnes, un'isola-passeggiata che porta alla piccola Statua della Libertà.",
+  "o": "Sempre accessibile (ponte pubblico).",
+  "p": "gratis",
+  "t": 30,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Pont de Bir-Hakeim",
+    "https://parisjetaime.com/transport/pont-de-bir-hakeim-p1880",
+    1
+   ],
+   [
+    "Tour Eiffel – i punti di vista",
+    "https://www.toureiffel.paris/en/news/visit/what-see-around-eiffel-tower",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:P1080370 Paris VII-XV-XVI pont de Bir Hakeim rwk.JPG",
+   "autore": "Mbzt",
+   "licenza": "CC BY 3.0"
+  }
+ },
+ {
+  "id": "flamme-liberte",
+  "n": "Flamme de la Liberté",
+  "cat": "vedere",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Alma (8°)",
+  "la": 48.86417,
+  "lo": 2.30083,
+  "d": "Copia a grandezza vera della fiamma della Statua della Libertà, dono del 1987 per l'amicizia tra Francia e Stati Uniti. Sta sopra il tunnel dell'Alma dove morì la principessa Diana nel 1997: è diventata il suo memoriale spontaneo, con fiori e messaggi.",
+  "o": "Sempre accessibile.",
+  "p": "gratis",
+  "t": 10,
+  "nota": "",
+  "f": [
+   [
+    "Paris je t'aime – Flamme de la Liberté",
+    "https://parisjetaime.com/eng/culture/flamme-de-la-liberte-stele-commemorative-a-la-princesse-diana-p1091",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Paris Flamme de la Liberté 1.jpg",
+   "autore": "Zairon",
+   "licenza": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "id": "galerie-dior",
+  "n": "La Galerie Dior",
+  "cat": "fare",
+  "tag": [
+   "chicca"
+  ],
+  "z": "Avenue Montaigne (8°)",
+  "la": 48.866446,
+  "lo": 2.307002,
+  "d": "Il museo della maison Dior nell'edificio storico di avenue Montaigne: abiti, bozzetti e archivi di Christian Dior e dei suoi successori, con allestimenti rinnovati due volte l'anno. Un sogno per chi ama la moda.",
+  "o": "Dom 13/12: 11:00–19:00 (ultimo ingresso 17:30; chiuso il martedì).",
+  "p": "16 €",
+  "t": 75,
+  "nota": "Prenotazione online consigliata: solo i biglietti del sito ufficiale garantiscono l'ingresso. Entrata al 11, rue François-Ier (non dal negozio).",
+  "f": [
+   [
+    "La Galerie Dior – info pratiche",
+    "https://www.galeriedior.com/informations-pratiques",
+    1
+   ],
+   [
+    "La Galerie Dior – regolamento di visita",
+    "https://www.galeriedior.com/reglement-de-visite",
+    1
+   ]
+  ],
+  "img": {
+   "file": "File:Christian Dior, 30 Avenue Montaigne, Paris 2009.jpg",
+   "autore": "Thomas van de Weerd",
+   "licenza": "CC BY 2.0"
+  }
+ }
+]

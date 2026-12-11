@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""«Intorno a te» (C44): scrive i posti curati nella pagina di dicembre e prepara le loro foto.
+
+Dati: research_notes/intorno/*.json (ricerca del 10/12/2026: fatti dalle pagine ufficiali, blog e forum segnati
+come non ufficiali; foto da Wikimedia Commons con autore e licenza). Lo strumento:
+  1. controlla ogni posto (campi, categoria, coordinate nelle zone del viaggio, almeno una fonte ufficiale);
+  2. scarica le foto che mancano (miniatura di Commons) e le salva piccole in dicembre/foto/intorno/<id>.webp (3:2, 480 px);
+  3. riscrive la riga fra /*INTORNO-INIZIO*/ e /*INTORNO-FINE*/ in dicembre/parigi-disney-natale.html.
+Uso:
+  python3 -I tools/fai-intorno.py              rifà dati e foto
+  python3 -I tools/fai-intorno.py --controlla  esce con 1 se la pagina non è allineata ai dati (prima di pubblicare)
+Poi, come sempre: python3 -I tools/fai-dicembre.py
+"""
+import io
+import json
+import pathlib
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+RADICE = pathlib.Path(__file__).resolve().parent.parent
+DATI = RADICE / 'research_notes' / 'intorno'
+PAGINA = RADICE / 'dicembre' / 'parigi-disney-natale.html'
+FOTO = RADICE / 'dicembre' / 'foto' / 'intorno'
+# Nome del programma per Wikimedia (lo chiede: senza, risponde 429). Niente intestazioni da browser.
+UA = 'ParigiInTascaGuide/1.0 (personal travel guide)'
+CATEGORIE = {'vedere', 'fare', 'natale', 'negozi'}
+ETICHETTE = {'imperdibile', 'chicca', 'novita'}
+# Zone del viaggio (Mario 10/12, risposta 2): centro di Parigi e dintorni di Serris / Val d'Europe
+ZONE = {'Parigi': (48.82, 2.25, 48.90, 2.42), "Val d'Europe": (48.80, 2.66, 48.90, 2.86)}
+SEGNO = re.compile(r'/\*INTORNO-INIZIO\*/.*?/\*INTORNO-FINE\*/', re.S)
+
+
+def leggi():
+    posti, visti, errori = [], set(), []
+    for f in sorted(DATI.glob('*.json')):
+        for x in json.loads(f.read_text(encoding='utf-8')):
+            nome = f"{f.name}: {x.get('id', '?')}"
+            for k in ('id', 'n', 'cat', 'z', 'la', 'lo', 'd', 'f'):
+                if not x.get(k) and x.get(k) != 0:
+                    errori.append(f'{nome}: manca «{k}»')
+            if x.get('cat') not in CATEGORIE:
+                errori.append(f"{nome}: categoria «{x.get('cat')}» sconosciuta")
+            if set(x.get('tag') or []) - ETICHETTE:
+                errori.append(f"{nome}: etichette sconosciute {set(x['tag']) - ETICHETTE}")
+            if not re.fullmatch(r'[a-z0-9-]+', str(x.get('id', ''))):
+                errori.append(f'{nome}: id solo minuscole, cifre e trattini')
+            if x.get('id') in visti:
+                errori.append(f'{nome}: id doppio')
+            visti.add(x.get('id'))
+            try:
+                la, lo = float(x['la']), float(x['lo'])
+                if not any(a <= la <= c and b <= lo <= d for a, b, c, d in ZONE.values()):
+                    errori.append(f'{nome}: coordinate fuori dalle zone del viaggio ({la}, {lo})')
+            except (KeyError, TypeError, ValueError):
+                errori.append(f'{nome}: coordinate non valide')
+            if any(len(s) != 3 or not str(s[1]).startswith('https://') for s in x.get('f') or []):
+                errori.append(f'{nome}: fonte senza [nome, https://…, 1|0]')
+            elif not any(s[2] == 1 for s in x.get('f') or []):
+                # ammesso solo per luoghi pubblici senza orari né prezzi da verificare: la scheda mostra «non ufficiale»
+                print(f'  ℹ️ {nome}: solo fonti non ufficiali (segnate nella scheda)')
+            posti.append(x)
+    return posti, errori
+
+
+def scarica_foto(x):
+    """Miniatura di Commons → webp 480×320 (ritaglio al centro). Torna False se non riesce."""
+    dest = FOTO / f"{x['id']}.webp"
+    if dest.exists():
+        return True
+    img = x.get('img') or {}
+    if not img.get('file'):
+        return False
+    from PIL import Image  # solo qui: il resto dello strumento gira anche senza
+    q = urllib.parse.urlencode({'action': 'query', 'titles': img['file'], 'prop': 'imageinfo',
+                                'iiprop': 'url', 'iiurlwidth': 500, 'format': 'json'})
+    def prendi(url):
+        # Wikimedia a volte risponde 429 (troppe richieste): si aspetta e si riprova, al massimo 5 volte
+        for prova in range(5):
+            try:
+                return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30).read()
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or prova == 4:
+                    raise
+                time.sleep(8 * (prova + 1))
+    try:
+        pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
+        info = next(iter(pagine.values())).get('imageinfo')
+        if not info:
+            print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
+            return False
+        dati = prendi(info[0]['thumburl'])
+    except (urllib.error.URLError, OSError, KeyError, ValueError) as e:
+        print(f"  ⚠️ {x['id']}: foto non scaricata ({e})")
+        return False
+    im = Image.open(io.BytesIO(dati)).convert('RGB')
+    w, h = im.size
+    if w / h > 1.5:
+        nw = int(h * 1.5)
+        im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else:
+        nh = int(w / 1.5)
+        im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    im = im.resize((480, 320), Image.LANCZOS)
+    FOTO.mkdir(parents=True, exist_ok=True)
+    im.save(dest, 'WEBP', quality=55, method=6)
+    time.sleep(1)
+    return True
+
+
+def compatti(posti, con_foto):
+    out = []
+    for x in sorted(posti, key=lambda p: p['id']):
+        img = x.get('img') or {}
+        c = {'id': x['id'], 'n': x['n'], 'cat': x['cat'], 'tag': x.get('tag') or [], 'z': x['z'],
+             'la': round(float(x['la']), 6), 'lo': round(float(x['lo']), 6), 'd': x['d']}
+        for k, k2 in (('o', 'o'), ('p', 'pz'), ('t', 't'), ('nota', 'nota')):
+            if x.get(k):
+                c[k2] = x[k]
+        c['f'] = [[s[0], s[1], 1 if s[2] else 0] for s in x['f']]
+        if x['id'] in con_foto:
+            c['img'] = f"foto/intorno/{x['id']}.webp"
+            c['cr'] = ' · '.join(t for t in (img.get('autore'), img.get('licenza')) if t)
+        out.append(c)
+    return out
+
+
+def riga(dati):
+    return '/*INTORNO-INIZIO*/const INTORNO=' + json.dumps(dati, ensure_ascii=False, separators=(',', ':')) + ';/*INTORNO-FINE*/'
+
+
+def main():
+    controlla = '--controlla' in sys.argv
+    posti, errori = leggi()
+    for e in errori:
+        print('❌', e)
+    con_foto = {x['id'] for x in posti if (FOTO / f"{x['id']}.webp").exists()}
+    if not controlla:
+        for x in posti:
+            if x['id'] not in con_foto and scarica_foto(x):
+                con_foto.add(x['id'])
+    nuova = riga(compatti(posti, con_foto))
+    testo = PAGINA.read_text(encoding='utf-8')
+    if not SEGNO.search(testo):
+        print('❌ segni /*INTORNO-INIZIO*/ … /*INTORNO-FINE*/ non trovati nella pagina')
+        return 1
+    attuale = SEGNO.search(testo).group(0)
+    usate = set(re.findall(r'foto/intorno/([a-z0-9-]+)\.webp', attuale))
+    mancanti = [i for i in usate if not (FOTO / f'{i}.webp').exists()]
+    if controlla:
+        ok = attuale == nuova and not errori and not mancanti
+        print(f"{'VERO ' if ok else 'FALSO'} «Intorno a te»: {len(posti)} posti, {len(con_foto)} foto, pagina allineata"
+              + ('' if not mancanti else f' (foto mancanti: {mancanti})'))
+        return 0 if ok else 1
+    if errori:
+        print('Correggi i dati prima: niente scritto.')
+        return 1
+    PAGINA.write_text(testo.replace(attuale, nuova), encoding='utf-8')
+    print(f'✅ {len(posti)} posti scritti nella pagina, {len(con_foto)} con foto. Ora: python3 -I tools/fai-dicembre.py')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -2,37 +2,41 @@
 "account": "cba507",
 "sessione": "ebfdf3601492",
 "giorno": "2026-12-09",
-"turni": 2,
-"peso": 1587485,
-"uscita": 54483,
-"contesto_max": 188188,
+"turni": 3,
+"peso": 1672766,
+"uscita": 57818,
+"contesto_max": 214923,
 "anomalie": [
 "1 uscite di strumento enormi (41 KB la più grande): leggere a pezzi (grep -n, sed -n)",
 "32k token scritti in un turno"
 ],
 "remota": "01Rwcxc5UXeG",
 "aiutanti": 1,
-"strumenti": 89,
+"strumenti": 91,
 "motori": {
-"opus": 1587485
+"opus": 1672766
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-155,
-10348390,
-224061,
+161,
+10985444,
+227977,
 0,
-54483
+57818
 ]
 },
-"costo": 4.9525,
+"costo": 5.178,
 "blocchi": {
-"Stop 7 · Domanda a Mario poco chiara": 1
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 14 · Ti fermi ad aspettare Mario": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": [
 "11:39 · Domanda a Mario poco chiara («❓ DOMANDE **DOMANDA 1** (foto sopra): nella v58 la scheda Di», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso). NON riscrivere"
+],
+"Stop 14 · Ti fermi ad aspettare Mario": [
+"19:30 · Ti fermi ad aspettare Mario con il contesto a 188k (oltre 180k, C455): fai PRIMA le consegne (skill consegne, tutte le fasi; nella sessione nuova la riga in «Aspetta Mario» e le sue domande). NON risc"
 ]
 },
 "costo_fredde": 0.71,

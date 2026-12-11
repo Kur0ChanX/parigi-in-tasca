@@ -202,6 +202,23 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
         if (!ok) out.push(z + ': ' + e.tagName + '.' + e.className + ' «' + (e.textContent || '').trim().slice(0, 20) + '»'); }
       return out; }, z)); }
   ok('v61: tasti, barra in basso e barra in alto pieni (fiocchi e facce non si vedono attraverso)', v61.length === 0); if (v61.length) console.log(v61.slice(0, 8));
+  // C44: «Intorno a te» (Mario 10/12: tasto sempre presente che non copre, mappa dei posti belli vicini, scheda con foto e descrizione)
+  { const { execSync } = require('child_process'); let v = ''; try { v = execSync('python3 -I ' + path.join(__dirname, 'fai-intorno.py') + ' --controlla').toString(); } catch (e) { v = String(e.stdout || e); }
+    ok('C44: posti di «Intorno a te» nella pagina uguali alle ricerche, foto presenti (fai-intorno.py --controlla)', /^VERO /m.test(v)); if (!/^VERO /m.test(v)) console.log(v); }
+  await qe.goto(B + 'dicembre/?ora=2026-12-13T12:40#adesso'); await qe.waitForTimeout(900);
+  const i0 = await qe.evaluate(() => { const b = document.getElementById('intBtn').getBoundingClientRect(), n = document.querySelector('nav.bar').getBoundingClientRect(); return b.width >= 44 && b.bottom <= n.top - 4 && b.right <= innerWidth - 8; });
+  ok('C44: tasto «Intorno» visibile sopra la barra in basso, senza toccarla', i0);
+  await qe.click('#intBtn'); await qe.waitForFunction(() => document.querySelectorAll('.int-row').length > 4, null, { timeout: 15000 }).catch(() => {});
+  const i1 = await qe.evaluate(() => ({ aperta: !document.getElementById('intorno').hidden, righe: document.querySelectorAll('.int-row').length, curati: [...document.querySelectorAll('.int-row')].filter((r) => INTORNO.some((x) => x.id === r.dataset.id)).length }));
+  ok('C44: si apre la mappa con i posti vicini in lista (anche quelli curati)', i1.aperta && i1.righe >= 5 && i1.curati >= 3); if (!i1.righe) console.log(i1);
+  await qe.waitForTimeout(2500); // eventi del Comune (con internet) e GPS arrivano dopo: la scheda aperta deve restare
+  const conFoto = await qe.$('.int-row img[src^="foto/intorno/"]'); await (conFoto || await qe.$('.int-row')).click(); await qe.waitForTimeout(2500);
+  const i2 = await qe.evaluate(() => { const im = document.querySelector('.int-foto img'); return { h: !!document.querySelector('.int-sk h3'), foto: !!im && im.complete && im.naturalWidth > 0, fonte: !!document.querySelector('.int-fonti a[href^="https://"]'), via: !!document.querySelector('.int-bt a.pri[href*="travelmode=walking"]') }; });
+  ok('C44: tocco su un posto → scheda con foto caricata, fonte e «Portami»', i2.h && i2.foto && i2.fonte && i2.via); if (!(i2.h && i2.foto)) console.log(i2);
+  await qe.click('#intBack'); await qe.click('#intChips [data-f="vedere"]'); await qe.waitForTimeout(300);
+  ok('C44: filtro «Da vedere» mostra solo cose da vedere', await qe.evaluate(() => { const r = [...document.querySelectorAll('.int-row')]; return r.length > 0 && r.every((x) => (INTORNO.find((y) => y.id === x.dataset.id) || {}).cat === 'vedere'); }));
+  await qe.click('#intChiudi'); await qe.waitForTimeout(400);
+  ok('C44: ✕ chiude e lascia la pagina dov\'era', await qe.evaluate(() => document.getElementById('intorno').hidden && location.hash === '#adesso' && document.documentElement.style.overflow === ''));
   await qe.close();
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);

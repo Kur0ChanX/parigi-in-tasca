@@ -2,15 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 10:09 · 01Rwcxc5im9Y
-Ok, va bene come consiglio. Poi nella parte dei ristoranti metti c'è la loro specialità, ecco, almeno capisco nella scheda prima di entrare qual è la loro specialità. Sicuramente mi aiuterebbe molto nella parte delle sfiziosità, delle bancarelle dove magari fanno le cose tipiche, come ad esempio i posti che ci sono a Napoli, che ci sono delle bancarelle che fanno delle cose super buone, proprio in strada. La stessa cosa vorrei vederla anche a Parigi, insomma le cose proprio da non perdere. Come ti avevo detto, verifica i forum, Reddit, i recensori che fanno recensioni di viaggi, tutti attuali, metti anche attuali, verifica se sono ancora, magari se non sono chiusi in quei posti, se non è preso database troppo vecchio. Niente, così vedo già nella scheda qual è cioè vado lì per mangiare che cosa? Che solo da quelle icone che mi ha messo da quell'emoticon non si capisce bene, e poi me li dividi per filtri eccetera, e poi migliora un po' l'applicazione. Vedi tu, ti do carta bianca, mi deve dare proprio una mano quando sono in viaggio per non perdermi cose, per vedere cose piacevoli, non lo so. Comunque alla fine andiamo lì per i mercatini, per mangiare qualcosa, far vedere i posti belli in compagnia, sono con un'amica, quindi magari da vedere in due, magari che non impegna tutta la giornata, perché non abbiamo poco tempo, abbiamo solo un giorno per girare Parigi. Magari se c'è qualche negozio bello, imperdibile, tipo come se fosse tipo, cosa ne so, ti faccio un esempio più stupido, magari a me interessano i videogiochi, qualcosa che magari qui a Olbia non si trova, capito? Magari qualcosa che qui in Sardegna non c'è. La mia amica magari gli piace la Disney, gli piace Harry Potter, fanatica di Harry Potter, Disney, Harry Potter, Pixar, anime, manga, quello anche a me, anime, manga, io videogiochi, anime, manga, roba di chitarristi, nel senso che magari l'hard rock, forse se ne vale la pena, sono posti veramente wow, ecco. Insomma, questo è quanto. Magari mi ricordo che c'era forse un posto di Stranger Things, ma ci eravamo già andati, qualcosa del genere. La mia amica gli piace Stranger Things, Harry Potter, detto Pixar, Disney, e tanto altro. Fai tu, dato giusto una dritta ti ho dato.
-
-## 2026-12-09 10:13 · 01Rwcxc5im9Y
-metti poi una piccola sezione, magari non lo so, in un bottoncino. Non la voglio in primo piano perché la pagina è molto bella e non la voglio rovinare. Per la preparazione della valigia accurata per i giorni che ci siamo, non mettendo magari le cose contate, cosa ne so, se rimango 4 giorni non è che mi metto 4 mutande, ecco, quindi almeno un paio di mutande, un paio di calze in più, un paio di magliette in più, la roba per dormire, tipo la maglietta di sotto per dormire, che quella magari la posso usare un paio di giorni, quindi magari 2 magliette in più per dormire, più il pigiama, un paio di calze in più, un paio di mutande in più, magari non lo so, ti dico così a occhio, magari un 5 maglioncini forse, il giubbotto, lo zainetto da portare a Parigi, uno zainetto, i power bank, insomma, poi lo sai le cose utili da portare, fai tu. Comunque era giusto per dirti di non mettere le calze, ad esempio le giuste, ecco, perché può succedere un'evenienza, quindi ne devo avere qualcuna in più di scorta. Insomma, controlla nelle app Gold Standard per fare la valigia e implementiamola.
-
-## 2026-12-09 10:17 · 01Rwcxc5im9Y
-vai avanti come consiglio e pubblica direttamente. Mi fido delle tue scelte, falli in modo accurato e pubblica. Magari stavo pensando, senza rovinare la pagina, che è bellissima esteticamente, è molto moderna, puoi renderla un pochino più Disney senza rovinarla. Conta che magari a me piace Nightmare Before Christmas e a lei piace Malefica. Insomma, tema un pochino Disney, Pixar. Anche Up gli piace tanto Up, Malefica, Harry Potter, e a me piace Nightmare Before Christmas.
-
 ## 2026-12-09 10:18 · 01Rwcxc5im9Y
 Se devi fare qualcosa, non farle tu in vettoriale di immagini che fanno veramente schifo, prendile da internet, tanto è a uso interno, non devo pubblicarla da nessuna parte. Prendi immagini vere, fatte bene.
 
@@ -107,6 +98,9 @@ metti meteo per fonte
 ## 2026-12-10 08:30 · 01Rwcxc4d36R
 magari sotto posso selezionare 3 fonti le più beritiere e attendibili in piccolo che non sporchino la bella pagina
 
+## 2026-12-10 08:43 · 01Rwcxc4d36R
+va bene
+
 ## 2026-12-10 08:44 · 01Rwcxc6zEM7 (con 2 immagini: archivio/2026-12-10-abbellimenti/da-mario/jack-corpo-intero.png, malefica-corpo-intero.png)
 animati metti questi corpo intero
 
@@ -121,3 +115,9 @@ Tutto il resto, poi saluti, fuochi e polvere, va bene. E anche il meteo va bene.
 
 ## 2026-12-10 10:59 · 01Rwcxc5yCpY
 publica
+
+## 2026-12-10 12:38 · 01Rwcxc5yCpY
+Vorrei una funzione super smart che ti dice io clicco dove siamo e mi fa vedere intorno tutti i punti di interesse più belli, che sia da mangiare, da guardare, da visitare, eventi o qualsiasi cosa. Nel punto dove sono io clicco, lui mi fa vedere nella mappa dove sono e mi fa vedere cosa c'è vicino, e se clicco mi esce l'immagine di quello che c'è con la descrizione, ecco. Cose da non perdere, nicchie o cose mainstream, qualsiasi cosa, cose però belle da non perdere, di qualsiasi cosa, sia da mangiare o da guardare o da fare o qualsiasi. super curata e utile
+
+## 2026-12-11 02:15 · 01Rwcxc51QkC
+1
