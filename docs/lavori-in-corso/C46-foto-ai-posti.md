@@ -17,3 +17,5 @@ Mario 11/12 ~21:25 (alla Controllo 48 dopo l'handoff), parola per parola:
 - Tolte 125 foto «esempio»: 113 ristoranti (tipo «piatto») e 12 posti curati (`img` → `img_scartata` col motivo, anche «il vero Fort Boyard» che non è il locale di Val d'Europe). `fai-mangiare.py` usa solo `tipo == "locale"`.
 - Restano: 34 ristoranti, 98 posti su 110. Nuova ricerca dei locali: Commons per coordinate (geosearch 120 m, nome nel titolo del file).
 - Foto dai siti dei locali (senza licenza libera): solo con l'ok di Mario.
+- **Punto (11/12 ~21:45, Controllo r1)**: v68 «solo locali» sul ramo, prove verdi, foto 4-5 a Mario, DOMANDA 1 🛑 aperta. Prossimo: risposta 1 → pubblica v68 + kit 76 su main (skill `pr`); 2 → chiedere quali locali, foto dai siti con link.
+- Pagina «Da fare per Mario» (VKEQsDXECH91eVxZmdEhHy): da questo account 404 → schede 📮 non scritte, detto a Mario.
