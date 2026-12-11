@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
-
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-Domanda 2, vai su 1, sì.
-
 ## 2026-12-09 19:23 · 01Rwcxc5UXeG
 E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
 
@@ -121,3 +115,9 @@ va bene
 
 ## 2026-12-11 16:46 · 01Rwcxc4Z7wK
 Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa vedere i luoghi e le cose da fare, da non perdere, da mangiare eccetera, perché non mi fa vedere i posti, mi fa spariscono tutti i punti di interesse.
+
+## 2026-12-11 16:50 · 01Rwcxc4Z7wK
+@"/root/.claude/uploads/[segreto tolto dalla scorta]/[segreto tolto dalla scorta].mp4"
+
+## 2026-12-11 16:50 · 01Rwcxc4Z7wK
+Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo poterli vedere, invece non me li fa vedere.
