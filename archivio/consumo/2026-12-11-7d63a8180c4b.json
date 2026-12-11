@@ -2,45 +2,61 @@
 "account": "cba507",
 "sessione": "7d63a8180c4b",
 "giorno": "2026-12-11",
-"turni": 3,
-"peso": 1025189,
-"uscita": 25711,
-"contesto_max": 158565,
+"turni": 8,
+"peso": 2111230,
+"uscita": 52488,
+"contesto_max": 224493,
 "anomalie": [
-"2 uscite di strumento enormi (485 KB la più grande): leggere a pezzi (grep -n, sed -n)"
+"2 uscite di strumento enormi (485 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"4 aiutanti in un turno"
 ],
 "remota": "01Rwcxc4Z7wK",
-"aiutanti": 0,
-"strumenti": 54,
+"aiutanti": 4,
+"strumenti": 101,
 "motori": {
-"opus": 1025189
+"opus": 2111230
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-104,
-6338145,
-210172,
+198,
+15234321,
+260128,
 0,
-25711
+52488
 ]
 },
-"costo": 3.4637,
+"costo": 6.1784,
 "blocchi": {
-"Stop 7 · Foto e video (E240, E247;": 1,
-"Stop 8 · Segno delle domande nel titolo": 2,
-"Stop 15 · There are untracked files in": 1
+"Stop 7 · Foto e video (E240, E247;": 2,
+"Stop 8 · Segno delle domande nel titolo": 5,
+"Stop 15 · There are untracked files in": 2,
+"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 15 · There are uncommitted changes in": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Foto e video (E240, E247;": [
+"02:33 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): foto o video da rimandare con lo strumento dei file, nello stesso messaggio: archivio/2026-12-11-banda/2-",
 "02:33 · Foto e video (E240, E247; Mario 1/11 «mandami un video se mi devi mostrare qualcosa animata»): foto o video da rimandare con lo strumento dei file, nello stesso messaggio: archivio/2026-12-11-banda/2-"
 ],
 "Stop 8 · Segno delle domande nel titolo": [
 "08:59 · Segno delle domande nel titolo «🟨 🗼 Controllo 48 ❓1 · guarda v66» (era «🟨 🗼 Controllo 48 · guarda v66»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 48 ❓1 · guarda v66» (set_session_title). N",
-"17:06 · Segno delle domande nel titolo «🟨 🗼 Controllo 48 ❓1 · guarda v67» (era «🟨 🗼 Controllo 48 · guarda v67»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 48 ❓1 · guarda v67» (set_session_title). N"
+"17:06 · Segno delle domande nel titolo «🟨 🗼 Controllo 48 ❓1 · guarda v67» (era «🟨 🗼 Controllo 48 · guarda v67»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo 48 ❓1 · guarda v67» (set_session_title). N",
+"17:28 · Segno delle domande nel titolo «🟩 🗼 Controllo 48 ❓1 · foto ai posti» (era «🟩 🗼 Controllo 48 · foto ai posti»; C454: « ❓N» dopo il numero, N = risposte che Mario deve dare alle domande fatte in chat da"
 ],
 "Stop 15 · There are untracked files in": [
+"17:06 · There are untracked files in the repository. Please commit and push these changes to the remote branch.",
 "17:06 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 10 · Promessa a Mario senza voce": [
+"17:28 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «La versione nuova (v68) la pubblico quando arrivano le foto.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova"
+],
+"Stop 5 · Notifica non letta (in coda": [
+"17:31 · Notifica non letta (in coda dalle 17:31: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+],
+"Stop 15 · There are uncommitted changes in": [
+"18:06 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch."
 ]
 },
 "costo_fredde": 0.9492,
