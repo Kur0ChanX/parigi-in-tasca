@@ -4,7 +4,7 @@
 #     stesso comando (E20), prove + push nello stesso comando (E310), script + commit mentre un merge è a metà (E286),
 #     «-- …» dopo `npm run prove:e2e` (E58), «playwright install», variabile
 #     CLAUDE_CODE_EFFORT_LEVEL.
-#   - list_sessions senza limit o con limit oltre 4 (E23).
+#   - list_sessions senza limit o con limit oltre 4 (E23); non le chiamate di un mod, che non spendono token (C560).
 #   - add_repo di un repo diverso da questo: chiede conferma a Mario (spegne gli hook, E28).
 #   - merge_pull_request senza commit_message o con «[skip ci]» (E132: GitHub incolla i messaggi di tutti i
 #     commit nello squash; un «[skip ci]» di un commit di documenti ferma la pubblicazione su main).
@@ -16,9 +16,12 @@
 #     Mario #295: «toglila … se no sporca o ci dimentichiamo»).
 #   - 5stelle Pocket (C97 A): comandi di rete verso Pocket fuori dal lettore guardato, utente/password di Pocket,
 #     stampa di tutte le variabili (env, printenv, set), WebFetch verso Pocket; «sblocca» del lettore chiede conferma a Mario.
+#   - Difese di QUESTO progetto (C469 B1, Kit 73): voci di .claude/progetto.json › "difese" (dati, mai codice; non viaggiano
+#     col kit), solo su Bash e WebFetch, lette DOPO le regole del kit e solo per AGGIUNGERE un blocco («deny» o «ask»).
+#     Voce rotta: saltata (le altre valgono); regex lenta: fermata dopo 0,3 s. Lo dicono kit-check.py e test-guardia.py.
 # Se qualcosa va storto la guardia lascia passare (|| true nelle impostazioni): non blocca mai il lavoro per un suo errore.
 # Prova: python3 -I tools/test-guardia.py
-import json, os, re, subprocess, sys
+import json, os, re, signal, subprocess, sys
 from urllib.parse import quote
 
 INIZIO = (r"(?:^|[;&|(`\n]|\$\()\s*(?:sudo\s+)?(?:env\s+\S+=\S*\s+)*"
@@ -29,6 +32,20 @@ VIETATI = [
     (INIZIO + r"git\s+clean\s+(?:[^;&|\n]*\s)?-[a-zA-Z]*f", "git clean -f"),
     (INIZIO + r"rm\b(?=[^;&|\n]*(?:\s-[a-zA-Z]*[rR]|\s--recursive\b))(?=[^;&|\n]*(?:\s-[a-zA-Z]*f|\s--force\b))", "rm ricorsivo forzato"),
     (INIZIO + r"(?:kill|pkill|killall)\b", "kill / pkill / killall"),
+]
+# E627 (B233, Mario 04/12 «1»): file di sistema del contenitore. Cancellarli o scriverci lo guasta (E153: un
+# `rm -f /dev/null`, sessione persa). Leggerli resta libero, come mandare l'uscita in /dev/null; /usr/local è degli strumenti.
+SISTEMA = r"/(?:dev|etc|proc|sys|boot|bin|sbin|lib|lib32|lib64|usr(?!/local/))(?=[/'\"\s;&|)]|$)"
+DEV_LIBERI = r"(?:(?:null|zero|stdout|stderr|tty|fd/\d+)(?![\w./-])|shm/)"
+SISTEMA_SCRITTO = r"/(?!dev/" + DEV_LIBERI + r")" + SISTEMA[1:]
+FILE_DI_SISTEMA = [
+    (INIZIO + r"(?:rm|rmdir|unlink|mv|shred|truncate|chmod|chown|chgrp|chattr)\b(?:[^;&|\n]*[^<>\s])?\s+['\"]?" + SISTEMA,
+     "cancellarli, spostarli o cambiarli"),
+    (INIZIO + r"(?:cp|install|ln)\b[^;&|\n]*\s['\"]?" + SISTEMA_SCRITTO + r"[^\s;&|)]*['\"]?\s*(?:$|[;&|)\n]|\d?>)",
+     "copiarci sopra"),
+    (INIZIO + r"dd\b[^;&|\n]*\bof=['\"]?" + SISTEMA_SCRITTO, "scriverci con dd"),
+    (INIZIO + r"tee\b[^;&|\n]*\s['\"]?" + SISTEMA_SCRITTO, "scriverci con tee"),
+    (r"(?<![-=])>>?\|?\s*['\"]?" + SISTEMA_SCRITTO, "scriverci con «>»"),
 ]
 PROVE = INIZIO + (r"(?:npm\s+(?:run\s+)?(?:prove|test)\b|npx\s+(?:vitest|playwright\s+test|firebase\s+emulators:exec)\b"
                   r"|vitest\b|playwright\s+test\b|firebase\s+emulators:exec\b)")
@@ -142,6 +159,12 @@ def controlla_bash(cmd):
     for schema, nome in VIETATI:
         if re.search(schema, cmd):
             esito("deny", f"comando vietato ({nome}). Regola «DIVIETO ASSOLUTO» di CLAUDE.md: usa un modo normale e sicuro o fermati e spiega a Mario.")
+    for schema, nome in FILE_DI_SISTEMA:
+        if re.search(schema, cmd):
+            esito("deny", f"file di sistema del contenitore (E627: {nome}). Guasta il contenitore e la sessione si perde (E153). "
+                          "Leggerli va bene, e anche mandare l'uscita in /dev/null; strumenti in /usr/local/bin o ~/.local/bin; "
+                          "file temporanei nella scratchpad. Se è solo testo (grep, documenti): Grep, Read o Edit. Se serve davvero: "
+                          "fermati e chiedi a Mario.")
     controlla_pocket(cmd)
     controlla_cloudflare(cmd)
     if re.search(PROVE, cmd) and re.search(COMMIT, cmd):
@@ -164,6 +187,109 @@ def controlla_bash(cmd):
         esito("deny", "mai la variabile CLAUDE_CODE_EFFORT_LEVEL: l'impegno va in .claude/settings.json (\"effortLevel\").")
 
 
+# C469 B1 (G6–G9): difese del progetto. Voce: {"id", "schema" (regex Python), "messaggio", "strumento" (Bash · WebFetch),
+# "decisione" (deny · ask), "blocca": [esempi], "passa": [esempi]}; gli esempi li prova tools/test-guardia.py.
+STRUMENTI_DIFESE = {"Bash": "command", "WebFetch": "url"}  # testo guardato: i primi 20.000 caratteri
+DECISIONI_DIFESE = ("deny", "ask")
+TEMPO_DIFESE = 0.3  # secondi: oltre, la guardia lascia passare (timer provato il 04/12 su «(a+)+$»)
+PROVE_LENTE = ("a" * 40 + "!", " " * 5000 + "x", "ab" * 2500 + "!")
+
+
+class DifesaLenta(Exception):
+    pass
+
+
+def _scaduto(*_):
+    raise DifesaLenta()
+
+
+def difese_del_progetto(radice=None):
+    """→ (buone, errori): le voci valide di .claude/progetto.json › "difese" (con «re» compilata e «n» = posizione) e
+    una riga per ogni voce saltata. File assente o senza "difese" → ([], [])."""
+    radice = radice or os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd()
+    percorso = os.path.join(radice, ".claude", "progetto.json")
+    if not os.path.exists(percorso):
+        return [], []
+    try:
+        with open(percorso, encoding="utf-8") as f:
+            dati = json.load(f)
+    except Exception:
+        return [], [".claude/progetto.json non si legge (JSON rotto): nessuna difesa del progetto è attiva"]
+    if not isinstance(dati, dict) or "difese" not in dati:
+        return [], []
+    if not isinstance(dati["difese"], list):
+        return [], ["«difese» non è un elenco: nessuna difesa del progetto è attiva"]
+    buone, errori = [], []
+    for n, voce in enumerate(dati["difese"], 1):
+        if not isinstance(voce, dict):
+            errori.append(f"difesa {n}: non è un oggetto {{…}}")
+            continue
+        ident = voce["id"] if isinstance(voce.get("id"), str) and voce["id"].strip() else "?"
+        mancano = [c for c in ("id", "schema", "messaggio") if not (isinstance(voce.get(c), str) and voce[c].strip())]
+        strumento, decisione = voce.get("strumento", "Bash"), voce.get("decisione", "deny")
+        perche, regex = "", None
+        if mancano:
+            perche = "manca " + ", ".join(mancano)
+        elif not isinstance(strumento, str) or strumento not in STRUMENTI_DIFESE:  # collaudo E2: una lista qui spegneva tutte le difese
+            perche = f"strumento «{strumento}» non ammesso (solo Bash o WebFetch)"
+        elif decisione not in DECISIONI_DIFESE:
+            perche = f"decisione «{decisione}» non ammessa (solo deny o ask)"
+        else:
+            try:
+                regex = re.compile(voce["schema"])
+            except Exception as e:
+                perche = f"schema che non si compila ({e})"
+        if perche:
+            errori.append(f"difesa {n} ({ident}): {perche}")
+            continue
+        buone.append({**voce, "strumento": strumento, "decisione": decisione, "re": regex, "n": n})
+    return buone, errori
+
+
+def difese_lente(buone):
+    """→ righe d'errore per gli schemi lenti: ognuno provato sotto il timer su PROVE_LENTE. Senza timer (Windows) niente
+    prova: una regex lenta lì non si fermerebbe."""
+    if not hasattr(signal, "setitimer"):
+        return []
+    errori = []
+    for voce in buone:
+        try:
+            signal.signal(signal.SIGALRM, _scaduto)
+            signal.setitimer(signal.ITIMER_REAL, TEMPO_DIFESE)
+            for testo in PROVE_LENTE:
+                voce["re"].search(testo)
+        except DifesaLenta:
+            errori.append(f"difesa {voce['n']} ({voce['id']}): schema lento, la guardia lo salta dopo 0,3 secondi a ogni "
+                          "comando: riscrivilo")
+        except Exception:
+            pass
+        finally:
+            signal.setitimer(signal.ITIMER_REAL, 0)
+    return errori
+
+
+def controlla_progetto(nome, ingresso):
+    """Difese del progetto per Bash e WebFetch, DOPO le regole del kit: la prima voce che trova lo schema decide. Ogni
+    errore o il timer scaduto → lascia passare (G8)."""
+    timer = hasattr(signal, "setitimer")
+    try:
+        buone, _ = difese_del_progetto()
+        testo = str(ingresso.get(STRUMENTI_DIFESE.get(nome, "")) or "")[:20000]
+        if timer:
+            signal.signal(signal.SIGALRM, _scaduto)
+            signal.setitimer(signal.ITIMER_REAL, TEMPO_DIFESE)
+        for voce in buone:
+            if voce["strumento"] == nome and voce["re"].search(testo):
+                esito(voce["decisione"], f"difesa del progetto {voce['id']}: {voce['messaggio']}")
+    except SystemExit:
+        raise
+    except Exception:
+        return
+    finally:
+        if timer:
+            signal.setitimer(signal.ITIMER_REAL, 0)
+
+
 def main():
     try:
         dati = json.load(sys.stdin)
@@ -173,12 +299,18 @@ def main():
     ingresso = dati.get("tool_input") or {}
     if nome == "Bash":
         controlla_bash(str(ingresso.get("command") or ""))
+        controlla_progetto(nome, ingresso)  # C469 B1: dopo le regole del kit
     elif nome == "WebFetch":
         if re.search(POCKET, str(ingresso.get("url") or ""), re.I):
             esito("deny", "5stelle Pocket solo dal lettore guardato (tools/pocket/lettore.mjs), mai con WebFetch.")
+        controlla_progetto(nome, ingresso)  # C469 B1: dopo le regole del kit
     elif nome.endswith("__list_sessions"):
         limite = ingresso.get("limit")
-        if not isinstance(limite, int) or limite > 4:
+        # C560: il mod «sessioni» (pannello sul PC) chiama con limit 100; la sua risposta non entra nel contesto,
+        # quindi niente token. Le chiamate di un mod hanno tool_use_id «toolu_plugin_…» (provato il 30/11, Colonna 2);
+        # quelle del modello «toolu_01…», assegnate dall'API: il modello non può fingersi un mod.
+        da_un_mod = str(dati.get("tool_use_id") or "").startswith("toolu_plugin_")
+        if not da_un_mod and (not isinstance(limite, int) or limite > 4):
             esito("deny", "list_sessions solo con limit 4 o meno (E23: ogni riga è un JSON enorme).")
     elif nome.endswith("__merge_pull_request"):
         testo = f"{ingresso.get('commit_title') or ''}\n{ingresso.get('commit_message') or ''}"

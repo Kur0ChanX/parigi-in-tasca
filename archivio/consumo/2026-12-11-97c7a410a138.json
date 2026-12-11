@@ -1,0 +1,30 @@
+{
+"account": "cba507",
+"sessione": "97c7a410a138",
+"giorno": "2026-12-11",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 133725,
+"anomalie": [],
+"blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": 1,
+"Stop 5 · Notifica non letta (in coda": 1,
+"Stop 3 · Consegne non su GitHub (C226,": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Domanda a Mario poco chiara": [
+"21:27 · Domanda a Mario poco chiara («❓ DOMANDE 🛑 DOMANDA 2: d'ora in poi, quando la chat è piena,», C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+],
+"Stop 5 · Notifica non letta (in coda": [
+"21:27 · Notifica non letta (in coda dalle 21:24: messaggio di un'altra chat, GitHub o sveglia, E357): chiama ReadNotifications finché dice 0; se cambia qualcosa per Mario (domanda già risposta, lavoro già fat"
+],
+"Stop 3 · Consegne non su GitHub (C226,": [
+"21:31 · Consegne non su GitHub (C226, blocco 1/3): docs/ERRORI.md fuori dal commit. Fai commit e push adesso (`git push -u origin claude/parigi-ramo-definitivo`), controlla `git rev-parse HEAD origin/claude/p"
+]
+},
+"remota": "01Rwcxc5fM26",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
