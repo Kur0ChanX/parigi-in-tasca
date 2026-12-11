@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:39 · 01Rwcxc4Xtmm
-Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
-
-## 2026-12-09 23:00 · 01Rwcxc4Xtmm
-Allora, la neve deve essere collegata meglio alla cornice, che è collegata male, e i fiocchi devono essere più piccoli. Ti mando un fiocco adesso. Molto più piccoli, e poi magari voglio che passino dietro le schermate, non davanti, se no intralcia la lettura. Magari puoi ritagliare le facce di Jack come queste e farle cadere tipo fiocchi di neve, tutti diversi.
-
 ## 2026-12-09 23:00 · 01Rwcxc4Xtmm
 e poi publica
 
@@ -119,5 +113,11 @@ Perché ad esempio se io sono in Italia però mi metto la mappa francese, io dev
 ## 2026-12-11 17:23 · 01Rwcxc5yCpY
 publica
 
+## 2026-12-11 17:25 · 01Rwcxc4Z7wK
+mancano foto e metti foto attinenti a quello che è il servizio o cose da vedere provare mangiare comprare ecc ecc ecc ecc
+
 ## 2026-12-11 17:31 · 01Rwcxc5yCpY
 attenzione attiva il kit e comoattazione ynoy
+
+## 2026-12-11 17:36 · 01Rwcxc4Z7wK
+mandami la pagina pop up che ti dò il segreto per il kit Ynoy
