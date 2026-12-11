@@ -2,10 +2,10 @@
 "account": "cba507",
 "sessione": "97c7a410a138",
 "giorno": "2026-12-11",
-"turni": 2,
-"peso": 0,
-"uscita": 0,
-"contesto_max": 199013,
+"turni": 3,
+"peso": 377670,
+"uscita": 9674,
+"contesto_max": 239032,
 "anomalie": [],
 "blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": 2,
@@ -38,6 +38,19 @@
 },
 "remota": "01Rwcxc5fM26",
 "aiutanti": 0,
-"strumenti": 0,
-"bilancia": 2
+"strumenti": 12,
+"bilancia": 2,
+"motori": {
+"opus": 377670
+},
+"grezzi": {
+"opus": [
+25,
+3019578,
+21854,
+0,
+9674
+]
+},
+"costo": 0.9723
 }
