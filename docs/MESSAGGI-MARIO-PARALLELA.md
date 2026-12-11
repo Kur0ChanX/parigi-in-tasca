@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 10:37 · 01Rwcxc7M2WV
-non mettere per lui e per lei. Boh, non ha molto senso, perché magari le cose che interessano a me interessano anche a lei. L'icona non mi piace molto che è rimasta, l'icona dell'app. Falla in modo professionale, ma stile Parigi e Disneyland. E poi si chiama Natale, non ha molto senso l'icona della guida che si chiama Natale. Magari la chiamiamo guida, non so come si chiamano i nomi delle app, guide così. Boh, guida Parigi mi sembra un po' scontato, non lo so, inventati qualcosa di carino e pubblica.
-
 ## 2026-12-09 11:04 · 01Rwcxc7M2WV
 No, no, metti le foto con proprio quelle della Disney, tanto lo devo utilizzare solo io. L'abbiamo fatto anche altre volte, tranquillo. Ti do l'autorizzazione io. Cerca su internet foto Disney proprio. Ridammi il link della pagina che ricarico la nuova icona.
 
@@ -121,3 +118,6 @@ Vorrei una funzione super smart che ti dice io clicco dove siamo e mi fa vedere 
 
 ## 2026-12-11 02:22 · 01Rwcxc51QkC
 la banda in alto vuota a cosa serve è inutile
+
+## 2026-12-11 08:51 · 01Rwcxc51QkC
+va bene
