@@ -1,5 +1,5 @@
-# Ultima risposta di Claude (11/12/2026 17:23 ora italiana)
+# Ultima risposta di Claude (11/12/2026 19:07 ora italiana)
 
-Ho passato il tuo «publica» alla chat attiva, la Controllo 48. Questa chat è chiusa.
+Anche il secondo gruppo è pronto: 50 foto su 50, 16 sono del locale vero. Manca il terzo gruppo.
 
-Non c'è niente da pubblicare: «Intorno a te» (v65) è già online da ieri. Il sito oggi è alla v67, la versione con i punti di «Intorno» che restano.
+⚠️ Un aiutante, nelle sue prime chiamate a Wikimedia, ha mandato l'indirizzo pubblico della guida come firma. Non è un dato privato, ma la regola dice di non farlo: poi l'ha corretto.
