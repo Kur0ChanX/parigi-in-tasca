@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (11/12/2026 17:31 ora italiana)
+# Ultimo messaggio di Mario (11/12/2026 17:36 ora italiana)
 
-attenzione attiva il kit e comoattazione ynoy
+mandami la pagina pop up che ti dò il segreto per il kit Ynoy
