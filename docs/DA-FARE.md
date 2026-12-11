@@ -5,7 +5,7 @@
 
 ## Nastro delle versioni
 🚀 Online: v66 · 🟩 Controllo 48 · 11/12 09:00 · niente banda (PR 68; prove locali verdi)
-🧪 In prova: nessuna
+🧪 In prova: v67 · 🟩 Controllo 48 · punti Intorno restano
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
@@ -26,6 +26,7 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
+- 🐞 · 🟩 Controllo 48 · C45 «Intorno a te»: in Italia i punti sparivano al 2° segnale GPS (video di Mario 11/12 16:49, `archivio/2026-12-11-intorno-punti/`); corretto nella v67, prova C45 · 👁 Lo vedi: sul telefono, «✨ Intorno a te» da casa: i posti restano su Parigi · prova: Mario lo guarda
 - 🐞 · 🟩 Controllo 42 · tappe: icona 3 px più bassa del titolo e titoli oro piccoli dalla v57 (causa: classe «tt» usata anche per «Da assaggiare»); online con la v60 (scarto 0 su 21 tappe) · 👁 Lo vedi: /dicembre/ v60, tappe di Domenica: icona e titolo in riga, titoli bianchi
 - C44 «Intorno a te» (Controllo 46): tasto ✨, mappa dei posti vicini, filtri, scheda con foto; ricerca dei posti con 4 aiutanti; v65 pronta e provata: la pubblico appena rispondi «1» alla DOMANDA 1, in circa mezz'ora sul telefono (entro sabato 12 ore 18) · 👁 Lo vedi: /dicembre/ tasto ✨ sopra la barra (v65) · prova: foto dal telefono
 - 🟩 Controllo 47 · metro 4 Saint-Michel chiusa fino al 19/12 (ratp.fr 16/11, bonjour-ratp.fr 30/11): 8 righe «come arrivare» corrette sul ramo (+ novità della v65), escono con la v65 · 👁 Lo vedi: Mangiare, schede vicino a Saint-Michel dicono «chiusa fino al 19/12» · prova: lettura della pagina online
