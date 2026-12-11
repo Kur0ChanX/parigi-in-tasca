@@ -1,19 +1,18 @@
-# Ultima risposta di Claude (11/12/2026 21:23 ora italiana)
+# Ultima risposta di Claude (11/12/2026 21:39 ora italiana)
 
-Ho capito: volevi una foto per ogni posto. La v68 è pronta: la pubblico quando mi dai l'ok.
+Il kit 76 è installato e salvato su GitHub. La v68 è rifatta con solo le foto dei locali veri: aspetta il tuo ok per andare online.
 
 ───
-✅ **FATTO** (prove sul computer tutte ok, 98)
-- **Posti curati** (cose da vedere, negozi, mercatini): ora tutti e 110 hanno la foto.
-- **Ristoranti e locali**: 147 su 150 hanno la foto.
-  - 34 mostrano il locale vero, per esempio Café de Flore, Angelina, Bouillon Chartier e L'As du Fallafel.
-  - Gli altri mostrano la cosa tipica da prendere lì. Nella didascalia c'è scritto «esempio: …», come il calice di vino di La Belle Hortense.
-- Le foto si vedono in tre posti: nella lista di «✨ Intorno a te», …
+✅ FATTO
+- **Kit 76 installato**: 51 prove su 51 verdi, salvato su GitHub (salvataggio `4c45b65`). Da adesso la chat si comprime da sola e va avanti, senza aprirne una nuova. Per questo il mio nome ora è «Controllo r1»: il numero di sessione non cambia più.
+- **v68 rifatta**: niente più foto «esempio» (piatti, bicchieri, negozi Disney di altri Paesi).
+  - Hanno la foto vera 34 ristoranti e 98 posti su 110. Gli altri hanno l'icona, come prima.
+  - Prove della …
 
 ## Domande a Mario
 
-❓ **DOMANDE**
-**DOMANDA 1 🛑** · A cosa serve: decidere se pubblicare la v68 con le foto.
-Foto qui sopra: la lista di «Intorno a te», la scheda di La Belle Hortense e una scheda di «Mangiare».
-1. Va bene, pubblica ← consiglio
-2. Da cambiare: scrivimi cosa
+❓ DOMANDE
+🛑 **DOMANDA 1**: foto sopra.
+📌 Di cosa parliamo: è la v68 della guida di dicembre con solo le foto dei locali veri, in «✨ Intorno a te» e in «Mangiare». Senza il tuo ok non la pubblico.
+1. Pubblica così (consiglio)
+2. Prima metto le foto prese dai siti dei locali, con il link alla fonte. Non sono libere: rischio sui diritti.
