@@ -25,13 +25,18 @@ CHI = """# Chi fa cosa
 errori = 0
 
 
-def prova(nome, titolo, giusto, strumento='mcp__claude-code-remote__set_session_title', cartella=None):
+def prova(nome, titolo, giusto, strumento='mcp__claude-code-remote__set_session_title', cartella=None, sid=None, dice='',
+          bersaglio=None):
     global errori
-    dati = {'tool_name': strumento, 'tool_input': {'title': titolo}, 'cwd': cartella or QUI}
+    dati = {'tool_name': strumento, 'tool_input': {'title': titolo, **({'session_id': bersaglio} if bersaglio else {})},
+            'cwd': cartella or QUI}
     env = dict(os.environ, CLAUDE_PROJECT_DIR=cartella or QUI)
+    env.pop('CLAUDE_CODE_REMOTE_SESSION_ID', None)
+    if sid:
+        env['CLAUDE_CODE_REMOTE_SESSION_ID'] = sid
     r = subprocess.run([sys.executable, '-I', HOOK], input=json.dumps(dati), capture_output=True, text=True, env=env)
     negato = '"deny"' in r.stdout
-    ok = (not negato) if giusto else negato
+    ok = ((not negato) if giusto else negato) and dice in r.stdout
     if not ok:
         errori += 1
     print(('ok  ' if ok else 'NO  ') + nome + ('' if ok else f' → {r.stdout or r.stderr}'))
@@ -82,6 +87,39 @@ with tempfile.TemporaryDirectory() as d:
     os.makedirs(vuota)
     prova('senza tabella, catena nuova coi libri', '📒 🧪 Cantina 1 · scegli vini', True, cartella=vuota)
     prova('senza tabella, cerchi a una catena nuova', '🟢 🧪 Cantina 1 · scegli vini', False, cartella=vuota)
+    # B311 (Mario 10/12 «solo concierge e r», «diamogli un nome e una versione»): dopo un riassunto «Nome r<N>»
+    prova('B311 versione dopo il riassunto', '📗 🧪 Risparmio r3 · rapporto 12', True, cartella=d)
+    prova('B311 versione con domande', '📒 🧪 Risparmio r12 ❓2 · rapporto 12', True, cartella=d)
+    prova('B311 principale coi cerchi', '🟢 🧪 Principale r1 · colori', True, cartella=d)
+    prova('B311 numero e versione insieme (no: solo la versione)', '📗 🧪 Risparmio 11 r3 · rapporto', False, cartella=d)
+    prova('B311 r0', '📗 🧪 Risparmio r0 · rapporto', False, cartella=d)
+    prova('B311 r senza numero', '📗 🧪 Risparmio r · rapporto', False, cartella=d)
+    prova('B311 sessione nuova con la versione', '📗 🧪 Risparmio r3 · rapporto', False, 'mcp__claude-code-remote__create_session', d)
+    # B311 dalla radice (Mario 10/12 «perché ti chiami ancora con il numero correggi il problema dalla radice»): catena
+    # con la Compattazione Ynoy → mai il numero, la versione «r<N>» del contatore (.claude/riassunti/<Nome>.json)
+    y = os.path.join(d, 'ynoy')
+    os.makedirs(os.path.join(y, '.claude'))
+    os.makedirs(os.path.join(y, 'docs'))
+    with open(os.path.join(y, 'docs', 'CHI-FA-COSA.md'), 'w', encoding='utf-8') as f:
+        f.write(CHI.replace('| 466 | x |', '| 466 | `session_S1` |'))
+    with open(os.path.join(y, '.claude', 'riassunto.json'), 'w', encoding='utf-8') as f:
+        json.dump({'metodo': 'riassunto', 'catene': {'Risparmio': {'metodo': 'consegne'}}}, f)
+    cs = 'mcp__claude-code-remote__create_session'
+    prova('Compattazione Ynoy: numero della sessione → no, dice la versione', '🟢 🧪 Principale 467 · colori', False, cartella=y, sid='cse_S1',
+          dice='Principale r1')
+    prova('Compattazione Ynoy: la versione giusta r1', '🟢 🧪 Principale r1 · colori', True, cartella=y, sid='cse_S1')
+    prova('Compattazione Ynoy: versione sbagliata r2', '🟡 🧪 Principale r2 · colori', False, cartella=y, sid='cse_S1', dice='Principale r1')
+    prova('Compattazione Ynoy: chat nuova col numero → no', '🟢 🧪 Principale 467 · nuova', False, cs, y, sid='cse_S1', dice='Principale r2')
+    prova('Compattazione Ynoy: chat nuova con la versione riservata r2', '🟢 🧪 Principale r2 · nuova', True, cs, y, sid='cse_S1')
+    prova('Compattazione Ynoy: chi l\'ha aperta resta r1', '🔴 🧪 Principale r1 · consegne', True, cartella=y, sid='cse_S1')
+    prova('Compattazione Ynoy: la chat nuova si rinomina r2', '🟢 🧪 Principale r2 · lavoro', True, cartella=y, sid='cse_S2')
+    prova('Compattazione Ynoy: titolo di un\'altra sessione (session_id) → non controllato', '🔴 🧪 Principale 465 · chiusa', True, cartella=y,
+          sid='cse_S2', bersaglio='session_VECCHIA')
+    prova('Compattazione Ynoy: catena tornata alle consegne → numero', '📗 🧪 Risparmio 12 · rapporto', True, cartella=y, sid='cse_S3')
+    with open(os.path.join(y, '.claude', 'riassunti', 'Principale.json'), encoding='utf-8') as f:
+        cont = json.load(f)
+    prova('Compattazione Ynoy: contatore r2, nessuna riservata' if cont.get('r') == 2 and not cont.get('prossima') else f'Compattazione Ynoy: contatore {cont}',
+          '🟢 🧪 Principale r2 · lavoro', cont.get('r') == 2 and not cont.get('prossima'), cartella=y, sid='cse_S2')
 
 print('Tutto verde' if not errori else f'ERRORI: {errori}')
 sys.exit(1 if errori else 0)

@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (11/12/2026 17:36 ora italiana)
+# Ultimo messaggio di Mario (11/12/2026 21:27 ora italiana)
 
-mandami la pagina pop up che ti dò il segreto per il kit Ynoy
+Il kit compattazioni noi, lo devi installare. Mi avevi detto che l'avevi fatto, ma non mi posso proprio fidare di te.

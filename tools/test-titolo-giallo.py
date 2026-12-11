@@ -81,8 +81,10 @@ c, _ = stop(DOMANDA, [utente("ciao"), titolo("🟢 ⭐ Lavoro · #1"), esito(), 
 controlla(c == 0, "ultimo titolo 🟡 nel turno: passa")
 c, _ = stop(DOMANDA, [utente("ciao"), titolo("🟡 ⭐ Planner · #1", nome="set_session_title"), esito()])
 controlla(c == 0, "nome dello strumento senza prefisso: passa")
-c, _ = stop(DOMANDA, [titolo("🟡 ⭐ Vecchio · #1"), esito(), utente("1"), esito()])
+c, err = stop(DOMANDA, [titolo("🟡 ⭐ Vecchio · #1"), esito(), utente("1"), esito()])
 controlla(c == 2, "🟡 del turno PRIMA (Mario ha risposto dopo): blocca")
+# Risparmio 41 (C455): il titolo di adesso nei primi 200 caratteri del blocco, per il riconto
+controlla("(titolo adesso «🟡 ⭐ Vecchio · #1»)" in err[:200], "blocco col titolo di adesso all'inizio", err[:200])
 c, _ = stop(DOMANDA, [utente("x"), titolo("🟡 ⭐ A · #1"), esito(), titolo("🟢 ⭐ B · #1"), esito()])
 controlla(c == 0, "🟡 poi di nuovo 🟢 nel turno (riparte a lavorare): passa")
 c, _ = stop(SOLO, [utente("ciao"), esito()])
@@ -168,6 +170,12 @@ c, err = stop(DECISA, [utente("ciao"), titolo("🟡 🧪 Principale 1 ❓1 · de
 controlla(c == 0, "domanda 🛑 con 🛑 nella riga di oggi: passa", err)
 c, err = stop("❓ DOMANDE\n```\n🛑\n```\n1. colore? 1 · blu", [utente("ciao"), titolo("🟡 🧪 Principale 1 ❓2 · decidi"), esito()])
 controlla(c == 0, "🛑 dentro un blocco di codice: non conta", err)
+# C527: le «🛑» del blocco «⚠️ Aspettano te» sono domande di altre chat: non chiedono la riga 🛑 di oggi.
+ALTRE = ("❓ DOMANDE\n1. colore? 1 · blu\n───\n⚠️ **ASPETTANO TE** (le prime 3)\n- 🛑 Concierge 37: pagina degli ospiti")
+c, err = stop(ALTRE, [utente("ciao"), titolo("🟡 🧪 Principale 1 · decidi"), esito()])
+controlla("C422" not in err, "C527: 🛑 solo nel blocco «⚠️ Aspettano te»: non chiede la riga 🛑", err)
+c, err = stop(ALTRE.replace("1. colore?", "1. 🛑 colore?"), [utente("ciao"), titolo("🟡 🧪 Principale 1 · decidi"), esito()])
+controlla(c == 2 and "C422" in err, "C527: 🛑 nella mia domanda, prima del blocco: chiede ancora la riga 🛑", err)
 
 # C454 (prima C423): « ❓N» nel titolo, N dalle righe della catena in «Aspetta Mario» (CON_RIGA: 2 righe).
 c, err = stop(SOLO, [CHIESTA, utente("x"), titolo("🟢 🧪 Principale 1 · lavoro"), esito()])
@@ -188,6 +196,15 @@ c, err = stop(SOLO, [CHIESTA, utente("x"), titolo("🟢 🧪 Principale 1 · lav
 controlla(c == 2 and "Principale 1 ❓4 · lavoro" in err, "una riga con «3 domande» conta 3 (3 + 1 = 4), le altre catene no", err)
 c, err = stop(SOLO, [titolo("🟢 🧪 Scorte 3 · lavoro"), esito(), utente("1"), esito()])
 controlla(c == 0, "altra catena senza righe sue: niente segno, passa", err)
+# B311 (Mario 10/12): dopo il riassunto il titolo ha la versione «r<N>» al posto del numero; contano le righe «Nome r<N>».
+VERS = os.path.join(TMP, "versione")
+os.makedirs(os.path.join(VERS, "docs"), exist_ok=True)
+with open(os.path.join(VERS, "docs", "DA-FARE.md"), "w", encoding="utf-8") as f:
+    f.write("# Da fare\n\n## 0. Aspetta Mario\n- 10/12 · 💛 Concierge r3 · 📮 B9 · colore\n- 10/12 · 💛 Concierge 157 · 📮 B8 · vecchia\n- 10/12 · 💛 Concierge r13 · 📮 B7 · altra versione\n\n## 1. Claude da solo\n")
+c, err = stop(SOLO, [CHIESTA, utente("x"), titolo("💚 🧪 Concierge r3 · lavoro"), esito()], progetto=VERS)
+controlla(c == 2 and "Concierge r3 ❓1 · lavoro" in err, "B311: versione r3, una riga sua (non la 157 né la r13): blocca con ❓1", err)
+c, err = stop(SOLO, [CHIESTA, utente("x"), titolo("💚 🧪 Concierge r3 ❓1 · lavoro"), esito()], progetto=VERS)
+controlla(c == 0, "B311: versione r3 con ❓1 giusto: passa", err)
 # B48 (Mario 20/11 00:22, Codice 33): contano solo le righe di QUESTA sessione (nome E numero), mai quelle ereditate.
 EREDI = os.path.join(TMP, "ereditate")
 os.makedirs(os.path.join(EREDI, "docs"), exist_ok=True)
@@ -212,6 +229,26 @@ c, err = stop(SOLO, [titolo("📗 🧪 Giri 93 ❓3 · lavoro"), esito(), utente
 controlla(c == 2 and "«📗 🧪 Giri 93 · lavoro»" in err, "❓ falso ereditato: blocca per toglierlo", err)
 c, err = stop(SOLO, [titolo("📗 🧪 Risparmio 34 · lavoro"), esito(), utente("1"), esito()], progetto=EREDI)
 controlla(c == 0, "«Risparmio 33 → 34»: la 34 non l'ha fatta, niente ❓", err)
+# C561 (Mario 30/11 13:44, B170 = 1): un controllo 🔎 non è una domanda: fuori dal « ❓N» (righe vere del 30/11).
+CTL = os.path.join(TMP, "controlli")
+os.makedirs(os.path.join(CTL, "docs"), exist_ok=True)
+with open(os.path.join(CTL, "docs", "DA-FARE.md"), "w", encoding="utf-8") as f:
+    f.write("# Da fare\n\n## 0. Aspetta Mario\n"
+            "- 30/11 · 🔎 · 📒 Bacheca 24 · 📌 Di cosa parliamo: le domande della Bacheca ora hanno la storia. Apri la Bacheca, tocca 🔄: si capiscono? 1 · Sì · 2 · No\n"
+            "- 30/11 · 🔴 · 🔎 · 📒 Bacheca 24 · v169 online: apri l'app e guarda se c'è. 1 · sì · 2 · no\n"
+            "- 30/11 · 📒 Bacheca 24 · Disegno nuovo (foto): va bene così? 1 · Sì · 2 · No\n"
+            "- 30/11 · 📒 Bacheca 24 · Nella foto 🔎 la lente: va bene? 1 · Sì · 2 · No\n\n## 1. Claude da solo\n")
+c, err = stop(SOLO, [CHIESTA, titolo("📗 🧪 Bacheca 24 · lavoro"), esito(), utente("1"), esito()], progetto=CTL)
+controlla(c == 2 and "Bacheca 24 ❓2 · lavoro" in err, "2 controlli 🔎 (anche dopo 🔴) e 2 domande: ❓2, i controlli non contano", err)
+c, err = stop(SOLO, [CHIESTA, titolo("📗 🧪 Bacheca 24 ❓4 · lavoro"), esito(), utente("1"), esito()], progetto=CTL)
+controlla(c == 2 and "Bacheca 24 ❓2 · lavoro" in err, "❓4 coi controlli contati: blocca col ❓2", err)
+c, err = stop(SOLO, [CHIESTA, titolo("📗 🧪 Bacheca 24 ❓2 · lavoro"), esito(), utente("1"), esito()], progetto=CTL)
+controlla(c == 0, "❓2 giusto (🔎 nel testo dopo la chat non fa controllo): passa", err)
+PROVA = "✅ FATTO\n- cosa\n───\n🔎 DA PROVARE\n1. Apri l'app e guarda se c'è · 1 · sì · 2 · no"
+c, err = stop(PROVA, [utente("x"), esito()], progetto=SENZA_RIGA)
+controlla(c == 2 and "rinomina" in err and "Aspetta Mario" in err, "blocco «🔎 DA PROVARE»: vuole titolo e riga di oggi come una domanda", err)
+c, err = stop(SOLO, [detto(PROVA), titolo("📗 🧪 Giri 92 · lavoro"), esito(), utente("1"), esito()], progetto=EREDI)
+controlla(c == 2 and "Giri 92 ❓1 · lavoro" in err, "controllo chiesto prima e una domanda vera aperta: ❓1", err)
 c, err = stop(SOLO, [titolo("Regola nuova"), esito(), utente("1"), esito()])
 controlla(c == 0, "titolo senza catena: silenzio", err)
 c, err = stop(SOLO, [titolo("🟢 🧪 Principale 1 · lavoro"), esito(), utente("1"), esito()], attivo=True)

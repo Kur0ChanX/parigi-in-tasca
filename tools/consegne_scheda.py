@@ -5,7 +5,35 @@
 # Si usa solo da consegne.py: python3 -I tools/consegne.py avvio --parallela <Nome>
 import os
 import re
+import subprocess
 import sys
+
+CORTA_MAX = 110  # lettere del testo di una riga corta senza scheda della Bacheca
+
+
+def titoli_bacheca(cwd):
+    """→ [(B…, titolo, riga intera)] da `tools/atlante/bacheca.mjs --titoli` (la stessa regola del blocco «Aspettano
+    te» di avvio-check.py, E158); [] senza lo script o senza Node (progetto appena installato)."""
+    script = os.path.join(cwd, "tools", "atlante", "bacheca.mjs")
+    if not os.path.isfile(script):
+        return []
+    try:
+        uscita = subprocess.run(["node", script, "--titoli"], capture_output=True, text=True, timeout=10, cwd=cwd).stdout
+    except Exception:  # noqa: BLE001
+        return []
+    return [p for p in (x.split("\t") for x in uscita.splitlines()) if len(p) == 3]
+
+
+def riga_corta(r, titoli):
+    """La riga di «Aspetta Mario» di un'altra catena in una riga: data e chat («03/12 · 🔎 · 💛 Concierge 61»), poi la
+    sua scheda della Bacheca («B223 · titolo») o, senza, le prime CORTA_MAX lettere dopo «📌 Di cosa parliamo:»."""
+    m = re.match(r"- (\d{1,2}/\d{1,2} · (?:🔎 · )?[^·]{1,40}?) · (.*)", r)
+    testa, resto = (m.group(1), m.group(2)) if m else ("", r[2:])
+    scheda = next((f"{n} · {t}" for n, t, riga in titoli if riga.strip() == r.strip()), "")
+    if not scheda:
+        resto = re.sub(r"^📌\s*Di cosa parliamo:\s*", "", resto)
+        scheda = resto if len(resto) <= CORTA_MAX else resto[:CORTA_MAX].rstrip(" ,;:·") + "…"
+    return "- " + " · ".join(x for x in (testa, scheda) if x)
 
 
 def scheda_avvio(args, m):
@@ -77,7 +105,11 @@ def scheda_avvio(args, m):
         righe += [testa + ":", msg] if dopo else [testa + ": nessuno."]
     tutte = m.aspetta_mario()
     mie = [r for r in tutte if re.search(rf"\b{re.escape(nome)} \d+", r)]
-    righe += [f"4. «{m.SEZIONE_0}» intera ({len(tutte)} righe; {len(mie)} della catena, prima loro):"] + mie + [r for r in tutte if r not in mie]
+    altre = [r for r in tutte if r not in mie]
+    titoli = titoli_bacheca(m.CWD)
+    righe += [f"4. «{m.SEZIONE_0}» ({len(tutte)} righe): della catena {len(mie)}, intere; delle altre {len(altre)}, "
+              f"corte (Risparmio 41: intere erano ~25 KB della scheda; intera una riga: pagina «Da fare per Mario» o "
+              f"grep -n -o in {m.DA_FARE}):"] + mie + [riga_corta(r, titoli) for r in altre]
     try:
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".claude", "hooks"))
         import promesse

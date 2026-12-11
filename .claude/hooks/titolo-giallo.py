@@ -36,6 +36,9 @@ risponde, e con lei il segno. Titolo senza catena o rosso/nero: silenzio (le chi
 C536 (Mario 22/11: «il ❓N solo se in QUESTA sessione c'è una domanda nuova o ancora in sospeso»; la Controllo 12 appena
 aperta aveva «❓1» senza domande, con una riga a suo nome scritta dalla sessione di prima): le righe contano solo se in
 questa sessione un messaggio di Claude ha chiesto qualcosa a Mario (blocco «❓» o «👉 DA FARE TU», in tutta la trascrizione).
+C561 (Mario 30/11 13:44, B170 = 1: «togliele da domande … di tutti i progetti, … di kit»): un controllo (riga con «🔎»
+subito dopo la data, `CONTROLLO`) non è una domanda: non conta nel « ❓N». Il blocco «🔎 DA PROVARE» del messaggio vuole
+lo stesso la riga di oggi e il titolo, come «❓» e «👉 DA FARE TU» (un controllo aspetta Mario e non si deve perdere).
 Prova: python3 -I tools/test-titolo-giallo.py
 """
 import datetime
@@ -48,7 +51,10 @@ import sys
 ALTRI = ' (se un altro avviso di questo Stop chiede di riscrivere una parte, riscrivi solo quella)'
 
 BLOCCHI_CODICE = re.compile(r'```.*?```', re.S)
-TOCCA_A_MARIO = re.compile(r'^[\s>*#_]*(?:❓|👉\s*DA FARE TU)', re.M)
+TOCCA_A_MARIO = re.compile(r'^[\s>*#_]*(?:❓|👉\s*DA FARE TU|🔎\s*DA PROVARE)', re.M)
+# C561: riga di «0. Aspetta Mario» che è un controllo: «🔎» fra i segni subito dopo la data («- 30/11 · 🔎 · 📒 Bacheca 24 · …»,
+# anche dopo 🔴 · 🛑 · 📨). Stessa regola in avvio-check.py e in tools/atlante/bacheca.mjs (SEGNI_INIZIO), E158.
+CONTROLLO = re.compile(r'^\s*(?:-\s*)?(?:\d{1,2}/\d{1,2}\s*·\s*)?(?:(?:🛑|📨|🔴)\s*·\s*)*🔎')
 TITOLO = re.compile(r'(?:^|__)set_session_title$')
 GIALLI = ('🟡', '🟨', '💛', '✴️', '📒')
 ROSSI = ('🔴', '❤️', '❌', '🟥', '📕')  # sessione chiusa: non si rinomina più (skill consegne, fase 6)
@@ -59,8 +65,12 @@ SEZIONE_0 = '## 0. Aspetta Mario'
 DECISIVA = '🛑'
 
 
+# C527 (Codice 33-34): il blocco «⚠️ Aspettano te» elenca domande di ALTRE chat (anche 🛑): fino al prossimo «───» non conta.
+ASPETTANO_TE = re.compile(r'^.*⚠️\W*aspettano te.*$(?:\n(?!───).*)*', re.I | re.M)
+
+
 def decisiva(testo):
-    return DECISIVA in BLOCCHI_CODICE.sub(' ', testo)
+    return DECISIVA in ASPETTANO_TE.sub(' ', BLOCCHI_CODICE.sub(' ', testo))
 
 
 def tocca_a_mario(testo):
@@ -68,7 +78,7 @@ def tocca_a_mario(testo):
 
 
 def chiesto(percorso):
-    """→ True se in QUESTA sessione un messaggio di Claude ha già chiesto qualcosa a Mario (blocco «❓» o «👉 DA FARE TU»
+    """→ True se in QUESTA sessione un messaggio di Claude ha già chiesto qualcosa a Mario (blocco «❓», «👉 DA FARE TU» o «🔎 DA PROVARE»
     fuori dai blocchi di codice), in tutta la trascrizione (C536); trascrizione illeggibile: True (conta le righe come prima)."""
     try:
         f = open(percorso, 'rb')
@@ -76,7 +86,7 @@ def chiesto(percorso):
         return True
     with f:
         for grezza in f:
-            if b'assistant' not in grezza or not any(s in grezza for s in (b'\xe2\x9d\x93', b'\\u2753', b'DA FARE TU')):
+            if b'assistant' not in grezza or not any(s in grezza for s in (b'\xe2\x9d\x93', b'\\u2753', b'DA FARE TU', b'DA PROVARE')):
                 continue
             try:
                 voce = json.loads(grezza)
@@ -159,7 +169,7 @@ def righe_aspetta(progetto):
     return righe
 
 
-CATENA = re.compile(r"^\S+ \S+ ([^\W\d_][\w'’]*) (\d+)( ❓\d+(?: → \d+)?| [❔❓])? · ")
+CATENA = re.compile(r"^\S+ \S+ ([^\W\d_][\w'’]*) (\d+|r[1-9]\d*)( ❓\d+(?: → \d+)?| [❔❓])? · ")
 DOMANDE_NELLA_RIGA = re.compile(r'(\d+) domande')
 VERDI = ('🟢', '🟩', '💚', '✳️', '📗')
 
@@ -179,7 +189,7 @@ def segno_domande(titolo, righe, ha_chiesto=lambda: True):
     giro = rf"(?:^|[\s·]){re.escape(nome)} {numero}\b" + (rf"|(?:^|[\s·])[#⭐]{numero}\b" if nome.lower() == 'principale' else '')
     aperte = 0
     for r in righe:
-        if re.search(giro, r):
+        if re.search(giro, r) and not CONTROLLO.match(r):  # C561: un controllo 🔎 non è una domanda
             q = DOMANDE_NELLA_RIGA.search(r)
             aperte += int(q.group(1)) if q else 1
     if aperte and not ha_chiesto():
@@ -257,7 +267,10 @@ def main():
     if manca_stop:
         cosa.append(f'il messaggio ha una domanda decisiva (🛑): metti «🛑» nella sua riga di oggi in «{SEZIONE_0}» '
                     '(«- gg/mm · 🛑 · <segno giallo> <Nome> <numero> · …»), poi commit e push (C422)')
-    print(('Il turno finisce con una domanda o un passo a mano per Mario: ' if domanda else 'Titolo giallo in questo turno: ') + '; poi '.join(cosa) + '. NON riscrivere il '
+    # Risparmio 41 (C455): il titolo di adesso nei primi 200 caratteri (esempi di spreco-token.py): al riconto si vede quante
+    # «rinomina» avevano già il giallo del turno prima (voluto: le 3 parole devono dire la domanda nuova) e quante il verde.
+    print(('Il turno finisce con una domanda o un passo a mano per Mario' if domanda else 'Titolo giallo in questo turno')
+          + f' (titolo adesso «{(titoli or ultimo)[-1][:40]}»): ' + '; poi '.join(cosa) + '. NON riscrivere il '
           'messaggio: Mario l\'ha già letto (E255, «3 messaggi di fila uguali»); chiudi con una riga di 3-5 parole' + ALTRI + '. La '
           'prossima volta: PRIMA del messaggio finale.', file=sys.stderr)
     return 2
