@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-No, non voglio abbellimenti così, non voglio abbellimenti così, con foto del genere. No, no, non mi piacciono foto così grandi, volevo delle cose veramente piccole, di contorno, scontornate, e poi non Malefica del film, ma Malefica del cartone animato, eh, messa magari, non so, di contorno per abbellire la pagina, non queste immagini così non le voglio proprio.
-
-## 2026-12-09 19:22 · 01Rwcxc5UXeG
-Domanda 2, vai su 1, sì.
-
 ## 2026-12-09 19:23 · 01Rwcxc5UXeG
 E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
 
@@ -110,6 +104,9 @@ publica
 ## 2026-12-10 12:38 · 01Rwcxc5yCpY
 Vorrei una funzione super smart che ti dice io clicco dove siamo e mi fa vedere intorno tutti i punti di interesse più belli, che sia da mangiare, da guardare, da visitare, eventi o qualsiasi cosa. Nel punto dove sono io clicco, lui mi fa vedere nella mappa dove sono e mi fa vedere cosa c'è vicino, e se clicco mi esce l'immagine di quello che c'è con la descrizione, ecco. Cose da non perdere, nicchie o cose mainstream, qualsiasi cosa, cose però belle da non perdere, di qualsiasi cosa, sia da mangiare o da guardare o da fare o qualsiasi. super curata e utile
 
+## 2026-12-10 12:43 · 01Rwcxc5yCpY
+1 Fai un tasto magari sempre presente ma che non rovini la pagina, che non sia troppo impegnativo, che oscuri troppo la pagina, però un tasto magari sempre presente. La facciamo solo in tutto nei pressi di Parigi, se no diventa troppo impegnativo. No, sarò a Parigi la domenica. Dalla domanda 3 ovviamente i posti devono essere magari aperti e che siano delle fonti abbastanza attendibili. Controllare i forum, siti, eccetera, eccetera. Magari i blogger, cose che magari nuove che sono uscite, negozi, eventi, mercati, cose da vedere, da mangiare, da fare, eccetera, eccetera.
+
 ## 2026-12-11 02:15 · 01Rwcxc51QkC
 1
 
@@ -121,3 +118,6 @@ va bene
 
 ## 2026-12-11 16:46 · 01Rwcxc4Z7wK
 Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa vedere i luoghi e le cose da fare, da non perdere, da mangiare eccetera, perché non mi fa vedere i posti, mi fa spariscono tutti i punti di interesse.
+
+## 2026-12-11 17:23 · 01Rwcxc5yCpY
+publica
