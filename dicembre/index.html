@@ -540,7 +540,8 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
- {v:66,d:'11/12',n:['🧹 Via la banda vuota in alto: scorrendo, la pagina usa tutto lo schermo.']},{v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.','🚇 Mangiare: vicino a Saint-Michel la metro 4 non si ferma fino al 19/12; le schede dicono RER B/C o Odéon.']},
+ {v:67,d:'11/12',n:['🗺️ «Intorno a te»: lontani da Parigi i posti restano sulla mappa e non spariscono più.']},
+{v:66,d:'11/12',n:['🧹 Via la banda vuota in alto: scorrendo, la pagina usa tutto lo schermo.']},{v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.','🚇 Mangiare: vicino a Saint-Michel la metro 4 non si ferma fino al 19/12; le schede dicono RER B/C o Odéon.']},
 {v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
  {v:63,d:'10/12',n:['🌦️ Meteo più preciso: sotto le previsioni scegliete la fonte fra Météo-France (ufficiale francese, la più precisa nei primi 4 giorni), Europa (ECMWF) e Germania (DWD).']},
  {v:62,d:'10/12',n:['🐭 Barra in basso tutta Disney: Malefica, Jack col cappello da Babbo Natale, Rémy col cucchiaio, Topolino, Dumbo e il Genio, interi. Dietro il tasto scelto le orecchie d\'oro di Topolino.']},
@@ -1193,7 +1194,7 @@ const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;if(strato)mp.removeLayer(
 
 const mettiPunto=(p,man)=>{punto=p;manuale=man;sel=null;
  if(mp){if(quiMk){mp.removeLayer(quiMk);quiMk=null}if(man)quiMk=L.marker(p,{icon:L.divIcon({className:'',html:'<div class="int-qui">🎯</div>',iconSize:[28,28],iconAnchor:[14,26]}),interactive:false}).addTo(mp)}
- $i('intSub').textContent=man?'Dal punto che hai scelto · tocca «📍 Io» per tornare a te':io?'Da dove siete adesso':'Posizione non disponibile: centro della zona';
+ $i('intSub').textContent=man?'Dal punto che hai scelto · tocca «📍 Io» per tornare a te':io&&!fuoriZona(io)?'Da dove siete adesso':io?'Siete lontani: vi mostro la zona del giorno':'Posizione non disponibile: centro della zona';
  caricaEventi();disegna(true)};
 
 /* eventi del giorno dal Comune di Parigi: solo con internet, solo a Parigi, solo quelli che hanno davvero una data quel giorno */
@@ -1223,11 +1224,13 @@ const mappaInt=()=>{if(mp){mp.invalidateSize();return Promise.resolve()}
 const mettiMe=()=>{if(!mp||!io)return;if(!meMk)meMk=L.marker(io,{icon:L.divIcon({className:'',html:'<div class="int-me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),interactive:false,zIndexOffset:900}).addTo(mp);else meMk.setLatLng(io)};
 
 const zonaBase=()=>oggi()==='2026-12-13'?PARIGI:VDE;
+/* C45 (Mario 11/12 16:46, punti spariti): lontani da tutti i posti (es. ancora a casa) la mappa resta sulla zona del giorno e non segue il GPS */
+const fuoriZona=p=>POSTI.every(x=>dm(p,x.p)>8000);
 const cercaMe=()=>{if(!('geolocation' in navigator)){if(!punto)mettiPunto(zonaBase(),false);return}
  if(watch!==null)return;
  watch=navigator.geolocation.watchPosition(p=>{const primo=!io;io=[p.coords.latitude,p.coords.longitude];mettiMe();
-   if(primo&&!manuale){const lontano=POSTI.every(x=>dm(io,x.p)>8000);mettiPunto(lontano?zonaBase():io,false)}
-   else if(!manuale&&punto&&dm(punto,io)>150)mettiPunto(io,false)},
+   if(manuale)return;if(fuoriZona(io)){if(primo||!punto)mettiPunto(zonaBase(),false);return}
+   if(primo||!punto||dm(punto,io)>150)mettiPunto(io,false)},
   e=>{navigator.geolocation.clearWatch(watch);watch=null;if(!punto)mettiPunto(zonaBase(),false);
    $i('intSub').textContent=e.code===1?'Posizione non consentita: vi mostro il centro della zona. Tieni premuto sulla mappa per scegliere un punto.':'Posizione non trovata: vi mostro il centro della zona.'},
   {enableHighAccuracy:true,maximumAge:15000,timeout:15000})};
@@ -1244,7 +1247,7 @@ const chiudi=(daIndietro)=>{if(box.hidden)return;box.hidden=true;document.docume
 btn.onclick=apri;$i('intChiudi').onclick=()=>chiudi(false);
 addEventListener('popstate',()=>chiudi(true));
 addEventListener('keydown',e=>{if(e.key==='Escape')chiudi(false)});
-$i('intIo').onclick=()=>{if(io){mettiPunto(POSTI.every(x=>dm(io,x.p)>8000)?zonaBase():io,false);if(mp&&meMk)mp.flyTo(io,16)}else{cercaMe();$i('intSub').textContent='📡 Cerco dove siete…'}};
+$i('intIo').onclick=()=>{if(io){const fuori=fuoriZona(io);mettiPunto(fuori?zonaBase():io,false);if(mp&&meMk&&!fuori)mp.flyTo(io,16)}else{cercaMe();$i('intSub').textContent='📡 Cerco dove siete…'}};
 $i('intQui').onclick=()=>{if(mp){const c=mp.getCenter();mettiPunto([c.lat,c.lng],true)}};
 
 /* il tasto sta sopra la barra in basso (ne misuro l'altezza) e si fa trasparente mentre si scorre, per non coprire i testi */
