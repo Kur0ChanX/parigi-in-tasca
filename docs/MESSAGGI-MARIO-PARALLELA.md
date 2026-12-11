@@ -2,15 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 19:23 · 01Rwcxc5UXeG
-E anche l'icona la voglio creata tipo in stile Disney, però presa da immagini vere, non che la crei tu in vettoriale.
-
-## 2026-12-09 19:28 · 01Rwcxc5UXeG
-mandami il link del programma
-
-## 2026-12-09 19:34 · 01Rwcxc5UXeG
-Lo sai che le foto che hai messo sono abbastanza sensate, non mi dispiacciono. Non mi dispiacciono le foto che hai messo. Io volevo più che altro anche aggiungere magari degli abbellimenti, magari nei contorni delle finestre, farlo un po' più natalizio, magari che fai piovere fiocchi di neve di Jack Skeleton, qualcosa del genere, di abbellimenti. Per le foto non sono male, Puoi fare di meglio però secondo me per renderla più natalizia e più Disney pixariana. I consigli per Disneyland, diciamo che c'è già la guida di Disneyland, quindi non li avrei messi. Cioè che cosa andare a vedere a Disneyland? C'è già la guida, che è un altro programma, che hai messo anche tu il link per andare direttamente sul programma.
-
 ## 2026-12-09 19:39 · 01Rwcxc4Xtmm
 Ma guarda, ti dirò che anche Malefica messa così non è per niente male. L'unica cosa è che magari il contesto, nel senso che magari dirmi che di andare a vedere nel castello di Disneyland che c'è questo e quell'altro, insomma, ci siamo andati più volte a Disney, quindi la conosciamo bene e poi c'è già una guida. Magari si può inserire da qualche altra parte. Remi per il cibo, tipo, mi piace molto.
 
@@ -104,6 +95,9 @@ publica
 ## 2026-12-10 12:38 · 01Rwcxc5yCpY
 Vorrei una funzione super smart che ti dice io clicco dove siamo e mi fa vedere intorno tutti i punti di interesse più belli, che sia da mangiare, da guardare, da visitare, eventi o qualsiasi cosa. Nel punto dove sono io clicco, lui mi fa vedere nella mappa dove sono e mi fa vedere cosa c'è vicino, e se clicco mi esce l'immagine di quello che c'è con la descrizione, ecco. Cose da non perdere, nicchie o cose mainstream, qualsiasi cosa, cose però belle da non perdere, di qualsiasi cosa, sia da mangiare o da guardare o da fare o qualsiasi. super curata e utile
 
+## 2026-12-10 12:43 · 01Rwcxc5yCpY
+1 Fai un tasto magari sempre presente ma che non rovini la pagina, che non sia troppo impegnativo, che oscuri troppo la pagina, però un tasto magari sempre presente. La facciamo solo in tutto nei pressi di Parigi, se no diventa troppo impegnativo. No, sarò a Parigi la domenica. Dalla domanda 3 ovviamente i posti devono essere magari aperti e che siano delle fonti abbastanza attendibili. Controllare i forum, siti, eccetera, eccetera. Magari i blogger, cose che magari nuove che sono uscite, negozi, eventi, mercati, cose da vedere, da mangiare, da fare, eccetera, eccetera.
+
 ## 2026-12-11 02:15 · 01Rwcxc51QkC
 1
 
@@ -121,3 +115,9 @@ Controlla bene nella mappa, quella l'ultima che abbiamo messo, quella che ti fa 
 
 ## 2026-12-11 16:50 · 01Rwcxc4Z7wK
 Perché ad esempio se io sono in Italia però mi metto la mappa francese, io devo poterli vedere, invece non me li fa vedere.
+
+## 2026-12-11 17:23 · 01Rwcxc5yCpY
+publica
+
+## 2026-12-11 17:31 · 01Rwcxc5yCpY
+attenzione attiva il kit e comoattazione ynoy

@@ -1,3 +1,5 @@
-# Ultima risposta di Claude (11/12/2026 17:06 ora italiana)
+# Ultima risposta di Claude (11/12/2026 17:23 ora italiana)
 
-Ho rinominato la sessione e tolto dalla cartella del progetto una foto di lavoro rimasta per sbaglio. Niente da salvare su GitHub: è tutto già lì.
+Ho passato il tuo «publica» alla chat attiva, la Controllo 48. Questa chat è chiusa.
+
+Non c'è niente da pubblicare: «Intorno a te» (v65) è già online da ieri. Il sito oggi è alla v67, la versione con i punti di «Intorno» che restano.
