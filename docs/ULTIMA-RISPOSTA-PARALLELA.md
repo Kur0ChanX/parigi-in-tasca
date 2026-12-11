@@ -1,5 +1,3 @@
-# Ultima risposta di Claude (11/12/2026 17:23 ora italiana)
+# Ultima risposta di Claude (11/12/2026 20:29 ora italiana)
 
-Ho passato il tuo «publica» alla chat attiva, la Controllo 48. Questa chat è chiusa.
-
-Non c'è niente da pubblicare: «Intorno a te» (v65) è già online da ieri. Il sito oggi è alla v67, la versione con i punti di «Intorno» che restano.
+Il primo scaricamento si è fermato dopo un'ora, al suo limite di tempo: aveva preso 95 foto su 150, già salvate su GitHub. Ho fatto ripartire le altre 55.
