@@ -74,7 +74,7 @@ def scarica_foto(x, cartella=None):
     if dest.exists():
         return True
     img = x.get('img') or {}
-    if not img.get('file'):
+    if not img.get('file') and not img.get('yt'):
         return False
     from PIL import Image  # solo qui: il resto dello strumento gira anche senza
     q = urllib.parse.urlencode({'action': 'query', 'titles': img['file'], 'prop': 'imageinfo',
@@ -89,12 +89,24 @@ def scarica_foto(x, cartella=None):
                     raise
                 time.sleep(8 * (prova + 1))
     try:
-        pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
-        info = next(iter(pagine.values())).get('imageinfo')
-        if not info:
-            print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
-            return False
-        dati = prendi(info[0]['thumburl'])
+        if img.get('yt'):  # C46 (Mario 11/12 22:02): copertina del video YouTube del posto, 480×360 con bande nere
+            dati = prendi(f"https://i.ytimg.com/vi/{img['yt']}/hqdefault.jpg")
+            im = Image.open(io.BytesIO(dati)).convert('RGB')
+            dati = None
+            w, h = im.size
+            if abs(w / h - 4 / 3) < 0.02:  # 4:3 con dentro il 16:9: via le bande sopra e sotto
+                nh = int(w * 9 / 16)
+                im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+            buf = io.BytesIO()
+            im.save(buf, 'PNG')
+            dati = buf.getvalue()
+        else:
+            pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
+            info = next(iter(pagine.values())).get('imageinfo')
+            if not info:
+                print(f"  ⚠️ {x['id']}: file Commons non trovato ({img['file']})")
+                return False
+            dati = prendi(info[0]['thumburl'])
     except (urllib.error.URLError, OSError, KeyError, ValueError) as e:
         print(f"  ⚠️ {x['id']}: foto non scaricata ({e})")
         return False
@@ -110,6 +122,7 @@ def scarica_foto(x, cartella=None):
     cartella.mkdir(parents=True, exist_ok=True)
     im.save(dest, 'WEBP', quality=55, method=6)
     time.sleep(1)
+    return True  # prima mancava: la foto appena scaricata entrava nella pagina solo al giro dopo
     return True
 
 

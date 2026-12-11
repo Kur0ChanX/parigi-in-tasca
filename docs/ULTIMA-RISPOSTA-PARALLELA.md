@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (11/12/2026 21:40 ora italiana)
+# Ultima risposta di Claude (11/12/2026 22:04 ora italiana)
 
-Per rispondere alla DOMANDA 1 bastano «1» (pubblica così) o «2» (prima le foto dai siti). ⚠️ Non riesco ad aprire la tua pagina «Da fare per Mario» (https://claude.ai/artifact/VKEQsDXECH91eVxZmdEhHy) da questo account: le schede delle domande di oggi non ci sono, rispondi qui in chat.
+Le schede di quelle 2 righe non posso farle: la pagina «Da fare per Mario» da questo account risponde «non trovata», come ti ho scritto prima.
