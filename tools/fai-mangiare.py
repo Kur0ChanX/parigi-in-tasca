@@ -27,6 +27,9 @@ _FT = os.path.join(DIR, 'foto-11-12.json')
 FOTO_R = ({x['n']: x for x in json.load(open(_FT, encoding='utf-8')) if x.get('file') and x.get('tipo') == 'locale'}
           if os.path.exists(_FT) else {})
 CARTELLA_FOTO = os.path.join(RADICE, 'dicembre', 'foto', 'mangiare')
+_YT = os.path.join(DIR, 'foto-youtube-11-12.json')
+YT_R = ({v['n']: {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['canale'], 'licenza': 'YouTube'}
+         for v in json.load(open(_YT, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_YT) else {})
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 
 
@@ -137,6 +140,8 @@ def foto(dati, scarica):
     cartella = pathlib.Path(CARTELLA_FOTO)
     for d in dati:
         f = FOTO_R.get(d['n'])
+        if not f and d['n'] in YT_R:  # C46: copertina YouTube del locale (Mario 11/12 22:02)
+            f = YT_R[d['n']]
         if not f:
             continue
         x = {'id': slug(d['n']), 'img': f}
@@ -147,6 +152,8 @@ def foto(dati, scarica):
         if (cartella / f"{x['id']}.webp").exists():
             d['img'] = f"foto/mangiare/{x['id']}.webp"
             d['cr'] = re.sub(r'[<>"&]', '', ' · '.join(t for t in (f.get('cosa'), f.get('autore'), f.get('licenza')) if t))[:120]
+            if f.get('yt'):
+                d['yl'] = f['yt']
 
 
 def assaggia(dati):
