@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 23:00 · 01Rwcxc4Xtmm
-e poi publica
-
 ## 2026-12-09 23:17 · 01Rwcxc2mciK
 No, i fiocchi di neve non hanno un problema, il problema ce l'hai tu. Ti autorizzo a farlo, tanto devo utilizzarlo solo io. Non preoccuparti per il copyright.
 
@@ -121,3 +118,6 @@ attenzione attiva il kit e comoattazione ynoy
 
 ## 2026-12-11 17:36 · 01Rwcxc4Z7wK
 mandami la pagina pop up che ti dò il segreto per il kit Ynoy
+
+## 2026-12-11 21:27 · 01Rwcxc5fM26
+No, ma che cosa cambio di sezione? Devi fare la compattazione. Ma tu sei pazzo.
