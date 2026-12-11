@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 11/12 · 🛑 · ❓ · 🟨 Controllo 49 · DOMANDA 2: 📌 Di cosa parliamo: Mario 11/12 ~21:3x «No, ma che cosa cambio di sezione? Devi fare la compattazione. Ma tu sei pazzo.» → alla soglia niente sessione nuova, si continua e la chat si comprime da sola. Scelte: 1 · sempre, in tutti i progetti (cambio regola 🔒 e hook della soglia; consiglio) · 2 · solo in Parigi in tasca · 3 · solo stavolta
 - 11/12 · ❓ · 🟨 Controllo 49 · DOMANDA 1: 📌 Di cosa parliamo: il kit di regole passa da 53 a 76 (hook, impostazioni e skill in `.claude/`: cambia come lavoro io, non la guida); senza il tuo ok scritto non tocco `.claude/`. Applico il pacchetto del kit «Kit 76 · 11/12/2026 · Preferenze v43»? Scelte: 1 · sì (consiglio) · 2 · no. Dopo la v68 (kit)
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)
