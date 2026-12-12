@@ -1164,11 +1164,15 @@ const scheda=x=>{sel=x;segna();if(!box.classList.contains('sk')){box.classList.a
  if(mp&&!mp.getBounds().pad(-.1).contains(x.p))mp.panTo(x.p)};
 
 const ico=x=>L.divIcon({className:'',html:`<div class="int-pin${x.k==='m'?' m':''}${x.k==='e'?' ev':''}${(x.tag||[]).includes('imperdibile')?' imp':''}${sel===x?' sel':''}">${em(x)}</div>`,iconSize:x.k==='m'?[24,24]:[32,32],iconAnchor:x.k==='m'?[12,12]:[16,16]});
-const segna=()=>{Object.values(mk).forEach(o=>o.m.setIcon(ico(o.x)))};
+/* evidenzia il posto scelto: cambio solo il segno di prima e quello nuovo, non tutti */
+let giaSel=null;const segna=()=>{[giaSel,sel].forEach(x=>{if(x&&mk[x.id])mk[x.id].m.setIcon(ico(x))});giaSel=sel};
 /* con una scheda aperta si rifanno solo i segni sulla mappa: la scheda resta (es. quando arrivano gli eventi) */
 /* C46 (Mario 12/12 «non si vede nulla»): sulla mappa TUTTI i posti del filtro, anche lontani (prima solo i vicini al punto: spostandosi, mappa vuota); gli eventi solo quelli in lista */
-const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
- const{l}=vicini(),inL=new Set(l.map(o=>o.x));tuttiOra().filter(x=>tiene(x)&&(x.k!=='e'||inL.has(x))).forEach(x=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}});
+let firma='';/* i segni si rifanno solo se cambiano (filtro, eventi): spostando la mappa sono gli stessi, così non scatta sui telefoni lenti */
+const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;
+ const{l}=vicini(),inL=new Set(l.map(o=>o.x)),vis=tuttiOra().filter(x=>tiene(x)&&(x.k!=='e'||inL.has(x))),f=filtro+'|'+vis.map(x=>x.id).join();
+ if(f!==firma){firma=f;giaSel=sel;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
+  vis.forEach(x=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}})}else segna();
  /* il punto resta al centro: allargo la vista ai 12 posti più vicini e al loro riflesso */
  if(adatta&&punto){const b=L.latLngBounds([punto]);l.slice(0,12).forEach(({x})=>{b.extend(x.p);b.extend([2*punto[0]-x.p[0],2*punto[1]-x.p[1]])});mp.fitBounds(b,{padding:[24,24],maxZoom:16})}};
 
