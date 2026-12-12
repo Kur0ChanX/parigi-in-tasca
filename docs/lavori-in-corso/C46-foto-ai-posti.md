@@ -55,3 +55,4 @@ Mario 12/12 09:04:
 - Misura sul sito vero (v72, telefono simulato in Italia): «Mangiare» 20/20 foto caricate; «Intorno a te» 54 punti all'apertura, **0 punti e 0 righe** dopo «Cerca qui» lontano dai posti; spostando la mappa niente di nuovo.
 - Causa: la mappa disegnava solo i posti vicini al punto (1–4 km); «📍 Io» senza posizione (GPS negato) non toglieva il 🎯.
 - **v73 in prova**: via «Cerca qui» e 🎯; sulla mappa tutti i posti del filtro; spostata col dito, la lista segue il centro (cerchietto rosso); niente entro 4 km → i 8 più vicini; «Io» torna sempre. Prova C46 in `tools/prova-web-app.js`. Prove locali verdi (web app 61 VERO).
+- Giro v73 (2de20d1) 09:2x: colori, fai-dicembre, intorno, mangiare verdi; web app 60 VERO + 1 FALSO (C33: server IGN lento, un pezzo di mappa 131 s con curl). Riprovo quando IGN torna veloce; scritte in corso.
