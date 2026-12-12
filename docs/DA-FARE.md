@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 12/12 · ❓ · 🟩 Controllo r2 · DOMANDA 2: foto `archivio/2026-12-12-foto-mancanti/3-mangiare-guida.png`. 📌 Di cosa parliamo: 40 ristoranti su 169 restano senza foto del locale: i loro siti e le guide mostrano solo piatti o loghi. Scelte: 1 · restano con l'icona del piatto · 2 · metto la foto di un piatto VERO di quel ristorante, presa dal suo sito, scritta «un piatto del locale» · 3 · foto da Google Maps (servono una chiave e un piccolo costo). Consiglio 2.
 - 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v70 sul telefono (chiudi e riapri la guida): in «Mangiare» 129 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
