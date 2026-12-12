@@ -32,7 +32,7 @@ YT_R = ({v['n']: {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['can
          for v in json.load(open(_YT, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_YT) else {})
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
 _SI = os.path.join(DIR, 'foto-siti-12-12.json')  # C46 (Mario 12/12): foto del locale dal suo sito ufficiale
-SITI_R = ({v['n']: {'url': v['url'], 'pagina': v['pagina'], 'cosa': 'foto dal sito ufficiale', 'autore': v['sito']}
+SITI_R = ({v['n']: {'url': v['url'], 'pagina': v['pagina'], 'cosa': v.get('cosa', 'foto dal sito ufficiale'), 'autore': v['sito']}
            for v in json.load(open(_SI, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_SI) else {})
 
 

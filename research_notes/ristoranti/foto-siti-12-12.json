@@ -215,5 +215,149 @@
   "url": "https://prcdn.freetls.fastly.net/release_image/137182/52/137182-52-d35cc4de1f61e6116ed2c9a88570e12d-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "pagina": "https://prtimes.jp/main/html/rd/p/000000052.000137182.html",
   "sito": "prtimes.jp"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Omakase by Goma",
+  "url": "https://rankeat.fr/wp-content/uploads/2025/08/omakase-by-goma-photo-google-1-1755797097.png",
+  "pagina": "https://rankeat.fr/restaurants/omakase-by-goma-chessy",
+  "sito": "rankeat.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Fémèzon",
+  "url": "https://rankeat.fr/wp-content/uploads/2025/08/femezon-photo-google-1-1755797091.jpg",
+  "pagina": "https://rankeat.fr/restaurants/femezon-chessy",
+  "sito": "rankeat.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "L'Emphase",
+  "url": "https://rankeat.fr/wp-content/uploads/2025/08/lemphase-photo-google-1-1755797015.jpg",
+  "pagina": "https://rankeat.fr/restaurants/lemphase-chessy",
+  "sito": "rankeat.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Clamato",
+  "url": "https://media.cntraveler.com/photos/62b9cef3dc1f7d9b948c7863/16:9/w_2560,c_limit/Clamato_Clamatarte%20%C2%AEMickae%CC%88l%20A.%20Bandassak%202.jpg",
+  "pagina": "https://www.cntraveler.com/restaurants/paris/clamato",
+  "sito": "cntraveler.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Duc",
+  "url": "https://media.timeout.com/images/106125997/image.jpg",
+  "pagina": "https://www.timeout.fr/paris/restaurants/le-duc",
+  "sito": "timeout.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Nobisan",
+  "url": "https://www.yonder.fr/sites/default/files/destinations/NOBISAN%20CP%20-%20PHOTO%20MANOUKIAN4.jpg",
+  "pagina": "https://www.yonder.fr/gastronomie/restaurants/nobisan-temakki-japonais-paris",
+  "sito": "yonder.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Savarin",
+  "url": "https://www.parisupdate.com/wp-content/uploads/2026/08/ParisUpdate-Le-Savarin-restaurant.jpg",
+  "pagina": "https://www.parisupdate.com/le-savarin-restaurant/",
+  "sito": "parisupdate.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Frenchie Bar à Vins",
+  "url": "https://media.timeout.com/images/105572085/image.jpg",
+  "pagina": "https://www.timeout.fr/paris/bars/frenchie-bar-a-vins",
+  "sito": "timeout.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Mary Celeste",
+  "url": "https://media.timeout.com/images/105373813/image.jpg",
+  "pagina": "https://www.timeout.fr/paris/bars/le-mary-celeste",
+  "sito": "timeout.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "La Belle Hortense",
+  "url": "https://media.timeout.com/images/105305954/image.jpg",
+  "pagina": "https://www.timeout.fr/paris/bars/la-belle-hortense",
+  "sito": "timeout.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Septime La Cave",
+  "url": "https://starwinelist.com/storage/images/venue/353/640x480/idPKYy6QHrDoN9CnAM8uMm5EHVnIjybQUaX6TubJ.jpeg?signature=aa00a9582bf26bbfda3a8299804b4099b9cc7252adae43ef7453f418cb5f244c",
+  "pagina": "https://starwinelist.com/fr/lieu-du-vin/septime-la-cave",
+  "sito": "starwinelist.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Yann Couvreur (Marais)",
+  "url": "https://media.timeout.com/images/105324075/image.jpg",
+  "pagina": "https://www.timeout.fr/paris/shopping/patisserie-yann-couvreur-marais-1",
+  "sito": "timeout.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Une Glace à Paris",
+  "url": "https://res.cloudinary.com/du5jifpgg/image/upload/t_opengraph_image/Surcharge-APIDAE/Une_Glace_a_Paris.jpg",
+  "pagina": "https://www.visitparisregion.com/fr/une-glace-a-paris",
+  "sito": "visitparisregion.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Banh Mi Angela",
+  "url": "https://cdn.lefooding.com/medias/2021/07/19_37_41_102_restaurant_banh_mi_paris.jpg",
+  "pagina": "https://lefooding.com/restaurants/restaurant-banh-mi-paris-5",
+  "sito": "lefooding.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Chez Copain (Casse-Croûte Grec)",
+  "url": "https://www.kebab-frites.com/assets/img/izr/1200_628/25/12/8720-Nouveau-projet-40-orig.PNG",
+  "pagina": "https://www.kebab-frites.com/kebab/casse-croute-grec-paris-05.html",
+  "sito": "kebab-frites.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "L'Avant Comptoir du Marché",
+  "url": "https://cdn.lefooding.com/medias/2021/03/Restaurant-avant-comptoir-du-marche-Paris.jpeg",
+  "pagina": "https://lefooding.com/restaurants/restaurant-l-avant-comptoir-du-marche-paris-1",
+  "sito": "lefooding.com",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Alfred Burger",
+  "url": "https://rankeat.fr/wp-content/uploads/2025/08/alfred-burger-photo-google-1-1755797141.jpg",
+  "pagina": "https://rankeat.fr/restaurants/alfred-burger-chessy",
+  "sito": "rankeat.fr",
+  "cosa": "foto da una guida (non ufficiale)"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Mama Thaï",
+  "url": "https://www.tourisme-seine-et-marne.fr/wp-content/uploads/apidae/9423829_fr.png",
+  "pagina": "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/5664980-mama-thai/",
+  "sito": "tourisme-seine-et-marne.fr",
+  "cosa": "foto da una guida (non ufficiale)"
  }
 ]

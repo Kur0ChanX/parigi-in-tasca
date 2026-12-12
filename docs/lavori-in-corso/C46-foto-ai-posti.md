@@ -36,3 +36,7 @@ Mario 12/12 04:28 (con 7 foto in `archivio/2026-12-12-foto-mancanti/`):
 - Scartati: siti con solo piatti, loghi, disegni o persone; TheFork 403; 10 ristoranti senza sito.
 - Mancano ancora: 58 ristoranti; Intorno: debeaulieu-noel, home-maison-des-fetes, mercatino-natale-val-deurope.
 - **Prossimo**: DOMANDA 1 🛑 (pubblico v69 sì/no); poi foto dalle guide (Michelin, Time Out, Le Fooding) per i 58, segnate «non ufficiale».
+
+- **v69 online (12/12)**: PR 71, sito verificato. In corso: un aiutante cerca pagine di guide (Michelin, Le Fooding, Time Out, Paris je t’aime) per i 58 ristoranti senza foto → `scratchpad/guide58.json` (elenco in `scratchpad/mancano58.json`). **Prossimo**: `og.py` su quelle pagine, fogli a vista, scegliere solo sala o facciata, aggiungere a `foto-siti-12-12.json` con «non ufficiale» nella didascalia, v70.
+
+- **v70 (12/12)**: guide trovate da un aiutante (55 su 58); a vista tenute 18 foto di sala o facciata (Time Out, Le Fooding, rankeat, ecc.), didascalia «foto da una guida (non ufficiale)». Ristoranti con foto 129/169, ne mancano 40 (siti e guide hanno solo piatti o loghi). Prove verdi 96 VERO. Foto 3 in archivio.
