@@ -2,31 +2,31 @@
 "account": "cba507",
 "sessione": "97c7a410a138",
 "giorno": "2026-12-12",
-"turni": 1,
-"peso": 558255,
-"uscita": 17098,
-"contesto_max": 188022,
+"turni": 2,
+"peso": 805562,
+"uscita": 21778,
+"contesto_max": 198067,
 "anomalie": [
 "4 uscite di strumento enormi (664 KB la più grande): leggere a pezzi (grep -n, sed -n)",
 "avvio pesante: 174k token dopo le letture d'avvio (tetto 130k)"
 ],
 "remota": "01Rwcxc5fM26",
-"aiutanti": 0,
-"strumenti": 27,
+"aiutanti": 1,
+"strumenti": 38,
 "motori": {
-"opus": 558255
+"opus": 805562
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-47,
-4370672,
-28521,
+69,
+6500845,
+37215,
 0,
-17098
+21778
 ]
 },
-"costo": 1.4445,
+"costo": 2.0338,
 "avvio": {
 "peso": 558255,
 "costo": 1.4444503999999998,
@@ -41,11 +41,15 @@
 ]
 },
 "blocchi": {
-"Stop 11 · 📮 1 righe di oggi": 1
+"Stop 11 · 📮 1 righe di oggi": 1,
+"Stop 4 · Messaggio per Mario in inglese": 1
 },
 "esempi_blocchi": {
 "Stop 11 · 📮 1 righe di oggi": [
 "04:41 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟩 Controllo r2 · DOMANDA 1: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+],
+"Stop 4 · Messaggio per Mario in inglese": [
+"05:10 · Messaggio per Mario in inglese (E139): riscrivilo tutto in italiano, frasi corte. Codice, comandi e nomi tecnici possono restare come sono."
 ]
 }
 }

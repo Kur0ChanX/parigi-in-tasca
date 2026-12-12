@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (12/12/2026 04:41 ora italiana)
+# Ultima risposta di Claude (12/12/2026 05:10 ora italiana)
 
-No 📮 card for DOMANDA 1: the «Da fare per Mario» page still can't be opened from this account.
+La v69 è unita e il sito si sta aggiornando. Un aiutante cerca nelle guide le pagine dei 58 ristoranti ancora senza foto.
