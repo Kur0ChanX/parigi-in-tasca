@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-10 00:22 · 01Rwcxc5igh1
-oro
-
 ## 2026-12-10 00:27 · 01Rwcxc5igh1
 Anche nei tasti, quelli trasparenti, falli dietro, non farli vedere i fiocchi di neve e le facce. Se no mi rovina la lettura.
 
@@ -121,3 +118,6 @@ ok, pubblica
 
 ## 2026-12-12 04:28 · 01Rwcxc5fM26
 Che strano, mancano ancora tantissime foto.
+
+## 2026-12-12 05:09 · 01Rwcxc5fM26
+11
