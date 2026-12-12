@@ -48,3 +48,4 @@ Mario 12/12 (dopo la DOMANDA 2 sui 40 senza foto):
 - **v71 online (PR 73)**. Per i 27 rimasti: aiutante → `scratchpad/guide27.json` (27/27 con pagine nuove); `scratchpad/q27.py` → `og27.json` (454 candidate), fogli `og27/p-f-00..08.jpg` (289 foto). **Prossimo**: guardare i 9 fogli, scegliere solo sala/facciata, scartare immagini ripetute fra locali (controllo con Counter sugli URL), aggiungere a `foto-siti-12-12.json` (cosa «foto da una guida (non ufficiale)» se non è il sito del locale), `fai-mangiare.py`, novità v72, prove, PR. Nessun aiutante aperto.
 - Scelte 27 in corso: `scratchpad/scelte27.json` (indice ristorante → indice foto in og27.json), fogli 0-2 guardati.
 - **v72 in prova**: 17 foto in più dai 27 (scelte in `scratchpad/scelte27.json`), ristoranti con foto 159/169; restano 10 (Didon? no: vedi elenco con lo script dei mancanti). Prossimo: prove, PR, sito.
+- **v72 online (PR 74)**: 159/169. Restano 10 (elenco in DA-FARE).
