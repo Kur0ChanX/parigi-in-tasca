@@ -1,0 +1,43 @@
+{
+"account": "cba507",
+"sessione": "97c7a410a138",
+"giorno": "2026-12-12",
+"turni": 1,
+"peso": 558255,
+"uscita": 17098,
+"contesto_max": 188022,
+"anomalie": [
+"4 uscite di strumento enormi (664 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 174k token dopo le letture d'avvio (tetto 130k)"
+],
+"remota": "01Rwcxc5fM26",
+"aiutanti": 0,
+"strumenti": 27,
+"motori": {
+"opus": 558255
+},
+"bilancia": 2,
+"grezzi": {
+"opus": [
+47,
+4370672,
+28521,
+0,
+17098
+]
+},
+"costo": 1.4445,
+"avvio": {
+"peso": 558255,
+"costo": 1.4444503999999998,
+"chiamate": 25,
+"contesto": 174738,
+"grezzi": [
+47,
+4370672,
+28521,
+0,
+17098
+]
+}
+}
