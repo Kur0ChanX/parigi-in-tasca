@@ -56,3 +56,4 @@ Mario 12/12 09:04:
 - Causa: la mappa disegnava solo i posti vicini al punto (1–4 km); «📍 Io» senza posizione (GPS negato) non toglieva il 🎯.
 - **v73 in prova**: via «Cerca qui» e 🎯; sulla mappa tutti i posti del filtro; spostata col dito, la lista segue il centro (cerchietto rosso); niente entro 4 km → i 8 più vicini; «Io» torna sempre. Prova C46 in `tools/prova-web-app.js`. Prove locali verdi (web app 61 VERO).
 - Giro v73 (2de20d1) 09:2x: colori, fai-dicembre, intorno, mangiare verdi; web app 60 VERO + 1 FALSO (C33: server IGN lento, un pezzo di mappa 131 s con curl). Riprovo quando IGN torna veloce; scritte in corso.
+- **v73 online (PR 75, 09:33)**: provata sul sito vero (iPhone simulato in Italia): niente «Cerca qui», 210 punti, mappa spostata → 8 righe dal centro, «Io» → 54 righe. Nel ramo: «ecco i più vicini (N)» per la prossima versione.

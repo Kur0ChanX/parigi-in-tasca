@@ -1141,7 +1141,7 @@ const riga1=x=>x.k==='m'?`${x.r.st} · ${x.r.f}`:x.k==='e'?(x.luogo||'Evento del
 
 const lista=()=>{if(box.classList.contains('sk')){box.classList.remove('sk');if(mp)setTimeout(()=>mp.invalidateSize(),50)}const P=$i('intPanel'),{r,l}=vicini();
  const lontano=io&&!manuale&&fuoriZona(io),dove=manuale?'dal centro della mappa':lontano?'dal centro':'da voi';
- P.innerHTML=`<p class="int-hint">${lontano?`📍 Siete lontani dalle zone della guida: vi mostro ${zonaBase()===PARIGI?'il centro di Parigi':'la zona di Disneyland'}. `:''}${!l.length?'Non ho posti di questo tipo.':r?`<b>${l.length} posti</b> entro ${mt(r)} ${dove}, dal più vicino.`:`Niente entro 4 km ${dove}: ecco i <b>${l.length} posti più vicini</b>.`} Sposta la mappa col dito: la lista segue il centro.</p>`+
+ P.innerHTML=`<p class="int-hint">${lontano?`📍 Siete lontani dalle zone della guida: vi mostro ${zonaBase()===PARIGI?'il centro di Parigi':'la zona di Disneyland'}. `:''}${!l.length?'Non ho posti di questo tipo.':r?`<b>${l.length} posti</b> entro ${mt(r)} ${dove}, dal più vicino.`:`Niente entro 4 km ${dove}: ecco i <b>più vicini</b> (${l.length}).`} Sposta la mappa col dito: la lista segue il centro.</p>`+
   l.map(({x,m})=>`<button type="button" class="int-row${sel===x?' sel':''}" data-id="${E(x.id)}">${fotoMini(x)}<span class="int-tx"><b>${em(x)} ${E(x.n)}</b><span class="int-s">${E(riga1(x))}</span>${badge(x)}</span><span class="int-m">${mt(m)}<br>${mn(m)} min</span></button>`).join('')+
   (filtro==='eventi'||filtro==='tutto'?`<p class="int-hint" style="margin-top:12px">${evStato}</p>`:'');
  P.querySelectorAll('.int-row').forEach(b=>b.onclick=()=>{const x=tuttiOra().find(y=>y.id===b.dataset.id);if(x)scheda(x)})};

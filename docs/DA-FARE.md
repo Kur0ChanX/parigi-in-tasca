@@ -4,7 +4,7 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v72 · 🟩 Controllo r2 · 12/12 09:02 · 159 foto locali (PR 74; prove locali verdi)
+🚀 Online: v73 · 🟩 Controllo r3 · 12/12 09:33 · Intorno a te senza «Cerca qui», la lista segue la mappa (PR 75; prove locali verdi; provata sul sito vero)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
@@ -27,6 +27,7 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
+- 🟩 Controllo r3 · C46 · nel ramo, per la prossima versione: «ecco i 8 posti più vicini» → «ecco i più vicini (8)» (italiano corretto). Prove da rifare con la versione.
 - 🔴 · 🟩 Controllo r3 · pagina «Da fare per Mario» (https://claude.ai/artifact/VKEQsDXECH91eVxZmdEhHy) inaccessibile da questo account (ArtifactData get 12/12 09:25: «no such artifact … or no access»): le righe del 12/12 in «0. Aspetta Mario» restano senza «📮 B<n>»; l'hook `foto-chieste.py` lo ricorda a ogni fine turno. Riprovo alla prossima sessione o a un nuovo accesso.
 - 🟩 Controllo r2 · C46 · v72: 159 ristoranti su 169 con la foto del locale; restano 10 (Sushibar by Goma, Mắm From Hanoï, Bonjour Vietnam, Foodi Jia-Ba-Buay, Chantira, Nino Sandwichs & Caffè, La Droguerie, Saigon Sandwich, PHO 14 Val d'Europe, Les Intouchables) e 3 posti di Intorno (Debeaulieu, Maison des Fêtes, mercatino Val d'Europe): trovate solo foto di piatti, insegne o di un'altra sede · 👁 Lo vedi: in «Mangiare» · prova: conto «X su 169»
 - 🐞 · 🟩 Controllo 48 · C45 «Intorno a te»: in Italia i punti sparivano al 2° segnale GPS (video di Mario 11/12 16:49, `archivio/2026-12-11-intorno-punti/`); corretto nella v67, prova C45 · 👁 Lo vedi: sul telefono, «✨ Intorno a te» da casa: i posti restano su Parigi · prova: Mario lo guarda
