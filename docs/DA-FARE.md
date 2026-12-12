@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 12/12 · 🛑 · ❓ · 🟩 Controllo r2 · DOMANDA 1: foto `archivio/2026-12-12-foto-mancanti/1-intorno-mangiare.png` e `2-mangiare-sito.png`. 📌 Di cosa parliamo: la v69 aggiunge 31 foto di locali presi dai loro siti ufficiali (ristoranti con foto: 111 su 169, ne mancano 58; Intorno: 107 su 110). Scelte: 1 · pubblico la v69 adesso e intanto cerco foto per i 58 che mancano (guide come Michelin, Time Out, Le Fooding, segnate «non ufficiale») · 2 · non pubblico, prima cerco anche quelle. Consiglio 1.
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)

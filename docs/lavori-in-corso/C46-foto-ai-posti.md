@@ -28,3 +28,11 @@ Mario 11/12 22:02 (risposta alla DOMANDA 1 della Controllo r1):
 - **Fatto (11/12 ~23:00)**: copertine nella pagina (82 ristoranti, 105 posti), link al video nelle didascalie, `scarica_foto` ora torna True; prove 57/57 e 36/36; foto 6 a Mario; DOMANDA 2 🛑 = ok a pubblicare v68 + kit 76.
 
 - **Pubblicata (Controllo r2, 11/12 ~23:00)**: v68 con PR 70 (squash 1aba07f), insieme al kit 76. Sito: versione.json = 68, novità visibile; prima pubblicazione fallita per errore 500 di GitHub, rilanciata: verde. Resta: Mario guarda la v68 sul telefono.
+
+Mario 12/12 04:28 (con 7 foto in `archivio/2026-12-12-foto-mancanti/`):
+> Che strano, mancano ancora tantissime foto.
+- Causa: dopo la v68, 87 ristoranti su 169 senza foto (né Commons né YouTube buoni). Non l'avevo detto (ERRORI 12/12).
+- **Fatto (Controllo r2, 12/12 ~05:00)**: foto del locale dai **siti ufficiali** (og:image e prime immagini della pagina), scelte a vista solo sala o facciata: 29 ristoranti + 2 posti (fo-guang-shan, gentle-monster-marais) in `research_notes/ristoranti/foto-siti-12-12.json`. Didascalia «foto dal sito ufficiale · dominio» col link al sito (`yl` ora è il link intero, anche per YouTube). Ristoranti con foto 111/169, Intorno 107/110. Prove verdi (96 VERO), v69 nella pagina, foto 1-2 in archivio.
+- Scartati: siti con solo piatti, loghi, disegni o persone; TheFork 403; 10 ristoranti senza sito.
+- Mancano ancora: 58 ristoranti; Intorno: debeaulieu-noel, home-maison-des-fetes, mercatino-natale-val-deurope.
+- **Prossimo**: DOMANDA 1 🛑 (pubblico v69 sì/no); poi foto dalle guide (Michelin, Time Out, Le Fooding) per i 58, segnate «non ufficiale».

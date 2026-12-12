@@ -31,6 +31,9 @@ _YT = os.path.join(DIR, 'foto-youtube-11-12.json')
 YT_R = ({v['n']: {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['canale'], 'licenza': 'YouTube'}
          for v in json.load(open(_YT, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_YT) else {})
 CUCINE = ['tradizionale', 'carne', 'pesce', 'sushi', 'orientale', 'aperitivo', 'dolci', 'strada']
+_SI = os.path.join(DIR, 'foto-siti-12-12.json')  # C46 (Mario 12/12): foto del locale dal suo sito ufficiale
+SITI_R = ({v['n']: {'url': v['url'], 'pagina': v['pagina'], 'cosa': 'foto dal sito ufficiale', 'autore': v['sito']}
+           for v in json.load(open(_SI, encoding='utf-8')) if v['tipo'] == 'mangiare'} if os.path.exists(_SI) else {})
 
 
 def corto(t, n):
@@ -142,6 +145,8 @@ def foto(dati, scarica):
         f = FOTO_R.get(d['n'])
         if not f and d['n'] in YT_R:  # C46: copertina YouTube del locale (Mario 11/12 22:02)
             f = YT_R[d['n']]
+        if not f and d['n'] in SITI_R:
+            f = SITI_R[d['n']]
         if not f:
             continue
         x = {'id': slug(d['n']), 'img': f}
@@ -152,8 +157,8 @@ def foto(dati, scarica):
         if (cartella / f"{x['id']}.webp").exists():
             d['img'] = f"foto/mangiare/{x['id']}.webp"
             d['cr'] = re.sub(r'[<>"&]', '', ' · '.join(t for t in (f.get('cosa'), f.get('autore'), f.get('licenza')) if t))[:120]
-            if f.get('yt'):
-                d['yl'] = f['yt']
+            if f.get('yt') or f.get('pagina'):
+                d['yl'] = 'https://www.youtube.com/watch?v=' + f['yt'] if f.get('yt') else f['pagina']
 
 
 def assaggia(dati):

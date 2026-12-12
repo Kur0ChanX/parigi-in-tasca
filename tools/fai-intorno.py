@@ -29,11 +29,27 @@ FOTO = RADICE / 'dicembre' / 'foto' / 'intorno'
 # del locale, la copertina di un video YouTube sul posto, scelta a vista (tipo, id, yt, titolo, canale)
 _YT = RADICE / 'research_notes' / 'ristoranti' / 'foto-youtube-11-12.json'
 YOUTUBE = json.loads(_YT.read_text(encoding='utf-8')) if _YT.exists() else []
+# C46 (Mario 12/12 04:28 «mancano ancora tantissime foto»): per chi non ha foto libera né video, la foto del locale
+# presa dal suo sito ufficiale (o comunicato ufficiale), scelta a vista: tipo, n o id, url, pagina, sito
+_SI = RADICE / 'research_notes' / 'ristoranti' / 'foto-siti-12-12.json'
+SITI = json.loads(_SI.read_text(encoding='utf-8')) if _SI.exists() else []
 
 
 def img_youtube(v):
     """Il campo `img` di una copertina YouTube: si scarica come le altre, la didascalia dice da dove viene."""
     return {'yt': v['yt'], 'cosa': 'copertina del video', 'autore': v['canale'], 'licenza': 'YouTube'}
+
+
+def img_sito(v):
+    """Il campo `img` di una foto presa dal sito ufficiale del posto: la didascalia porta al sito."""
+    return {'url': v['url'], 'pagina': v['pagina'], 'cosa': 'foto dal sito ufficiale', 'autore': v['sito']}
+
+
+def link_foto(img):
+    """Dove porta la didascalia della foto: il video YouTube o la pagina del sito ufficiale (vuoto per Commons)."""
+    if img.get('yt'):
+        return 'https://www.youtube.com/watch?v=' + img['yt']
+    return img.get('pagina') or ''
 # Nome del programma per Wikimedia (lo chiede: senza, risponde 429). Niente intestazioni da browser.
 UA = 'ParigiInTascaGuide/1.0 (personal travel guide)'
 CATEGORIE = {'vedere', 'fare', 'natale', 'negozi'}
@@ -83,7 +99,7 @@ def scarica_foto(x, cartella=None):
     if dest.exists():
         return True
     img = x.get('img') or {}
-    if not img.get('file') and not img.get('yt'):
+    if not img.get('file') and not img.get('yt') and not img.get('url'):
         return False
     from PIL import Image  # solo qui: il resto dello strumento gira anche senza
     q = urllib.parse.urlencode({'action': 'query', 'titles': img.get('file', ''), 'prop': 'imageinfo',
@@ -109,6 +125,8 @@ def scarica_foto(x, cartella=None):
             buf = io.BytesIO()
             im.save(buf, 'PNG')
             dati = buf.getvalue()
+        elif img.get('url'):  # foto dal sito ufficiale del posto
+            dati = prendi(img['url'])
         else:
             pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
             info = next(iter(pagine.values())).get('imageinfo')
@@ -132,7 +150,6 @@ def scarica_foto(x, cartella=None):
     im.save(dest, 'WEBP', quality=55, method=6)
     time.sleep(1)
     return True  # prima mancava: la foto appena scaricata entrava nella pagina solo al giro dopo
-    return True
 
 
 def compatti(posti, con_foto):
@@ -149,8 +166,8 @@ def compatti(posti, con_foto):
             c['img'] = f"foto/intorno/{x['id']}.webp"
             # «cosa» (C46): foto d'esempio quando il posto stesso non ha foto libere (es. «esempio: casette di un mercatino»)
             c['cr'] = ' · '.join(t for t in (img.get('cosa'), img.get('autore'), img.get('licenza')) if t)
-            if img.get('yt'):
-                c['yl'] = img['yt']
+            if link_foto(img):
+                c['yl'] = link_foto(img)
         out.append(c)
     return out
 
@@ -168,6 +185,10 @@ def main():
     for x in posti:
         if not x.get('img') and x['id'] in yt:
             x['img'] = img_youtube(yt[x['id']])
+    si = {v['id']: v for v in SITI if v['tipo'] == 'intorno'}
+    for x in posti:
+        if not x.get('img') and x['id'] in si:
+            x['img'] = img_sito(si[x['id']])
     con_foto = {x['id'] for x in posti if (FOTO / f"{x['id']}.webp").exists()}
     if not controlla:
         for x in posti:
