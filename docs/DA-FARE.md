@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 12/12 · 🔎 · 🟩 Controllo r3 · C46 · guarda la v73 sul telefono (chiudi e riapri la guida): in «✨ Intorno a te» non c'è più «Cerca qui»; sposti la mappa col dito e la lista segue il centro (cerchietto rosso), i punti non spariscono; «📍 Io» torna su di te · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v72 sul telefono (chiudi e riapri la guida): in «Mangiare» 159 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)

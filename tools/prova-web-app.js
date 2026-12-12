@@ -230,6 +230,15 @@ const sw = (p) => p.waitForFunction(() => navigator.serviceWorker.controller, nu
     ok('C45: lontani da Parigi i punti restano anche al secondo segnale del GPS', g1 > 4 && g2 > 4); if (!(g1 > 4 && g2 > 4)) console.log({ g1, g2 });
     await qg.evaluate(() => window.__gps({ coords: { latitude: 48.8546, longitude: 2.3477 } })); await qg.waitForTimeout(800);
     ok('C45: arrivati a Parigi la mappa segue il GPS', await qg.evaluate(() => document.getElementById('intSub').textContent === 'Da dove siete adesso' && document.querySelectorAll('.int-pin').length > 4));
+    // C46 (Mario 12/12 09:04): «non si vede di nuovo nulla… togliere cerca qui… non riesco a cercare nella mappa»: dopo «Cerca qui» lontano dai posti 0 punti e 0 righe
+    const st = () => qg.evaluate(() => ({ qui: !!document.getElementById('intQui'), pin: document.querySelectorAll('.int-pin:not(.ev)').length, righe: document.querySelectorAll('.int-row').length, sub: document.getElementById('intSub').textContent, cerchio: document.querySelector('.int-map').classList.contains('qui') }));
+    const trascina = async (n) => { const r = await qg.locator('#intMap').boundingBox(); for (let i = 0; i < n; i++) { await qg.mouse.move(r.x + r.width - 30, r.y + r.height / 2); await qg.mouse.down(); await qg.mouse.move(r.x + 30, r.y + r.height / 2 + 20, { steps: 10 }); await qg.mouse.up(); await qg.waitForTimeout(700); } };
+    const s0 = await st(); await trascina(2); const s1 = await st(); await trascina(8); const s2 = await st();
+    ok('C46: niente tasto «Cerca qui»', !s0.qui);
+    ok('C46: spostata la mappa col dito la lista segue il centro, col cerchietto', s1.sub.startsWith('Dal centro della mappa') && s1.cerchio && s1.righe > 0); if (!(s1.sub.startsWith('Dal centro') && s1.righe > 0)) console.log(s1);
+    ok('C46: anche lontano dai posti la mappa non resta vuota (punti e lista)', s2.pin >= s0.pin && s2.pin > 30 && s2.righe > 0); if (!(s2.pin >= s0.pin && s2.pin > 30 && s2.righe > 0)) console.log(s0, s2);
+    await qg.click('#intIo'); await qg.waitForTimeout(800); const s3 = await st();
+    ok('C46: «📍 Io» riporta su di voi e toglie il cerchietto', s3.sub === 'Da dove siete adesso' && !s3.cerchio && s3.righe > 0); if (s3.cerchio) console.log(s3);
     await cg.close(); }
   ok('nessun errore nella pagina', errs.length === 0); if (errs.length) console.log(errs);
   await b.close(); server.kill(); fs.unlinkSync(path.join(DIR, 'parigi-in-tasca')); fs.rmdirSync(DIR);

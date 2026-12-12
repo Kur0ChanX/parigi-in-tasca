@@ -49,3 +49,9 @@ Mario 12/12 (dopo la DOMANDA 2 sui 40 senza foto):
 - Scelte 27 in corso: `scratchpad/scelte27.json` (indice ristorante → indice foto in og27.json), fogli 0-2 guardati.
 - **v72 in prova**: 17 foto in più dai 27 (scelte in `scratchpad/scelte27.json`), ristoranti con foto 159/169; restano 10 (Didon? no: vedi elenco con lo script dei mancanti). Prossimo: prove, PR, sito.
 - **v72 online (PR 74)**: 159/169. Restano 10 (elenco in DA-FARE).
+
+Mario 12/12 09:04:
+> non si vede di nuovo nulla risolvi dalla radice e fai togliere cerca qui che non si toglie più e non riesco a cercare nella mappa
+- Misura sul sito vero (v72, telefono simulato in Italia): «Mangiare» 20/20 foto caricate; «Intorno a te» 54 punti all'apertura, **0 punti e 0 righe** dopo «Cerca qui» lontano dai posti; spostando la mappa niente di nuovo.
+- Causa: la mappa disegnava solo i posti vicini al punto (1–4 km); «📍 Io» senza posizione (GPS negato) non toglieva il 🎯.
+- **v73 in prova**: via «Cerca qui» e 🎯; sulla mappa tutti i posti del filtro; spostata col dito, la lista segue il centro (cerchietto rosso); niente entro 4 km → i 8 più vicini; «Io» torna sempre. Prova C46 in `tools/prova-web-app.js`. Prove locali verdi (web app 61 VERO).
