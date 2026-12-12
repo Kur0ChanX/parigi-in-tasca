@@ -40,3 +40,8 @@ Mario 12/12 04:28 (con 7 foto in `archivio/2026-12-12-foto-mancanti/`):
 - **v69 online (12/12)**: PR 71, sito verificato. In corso: un aiutante cerca pagine di guide (Michelin, Le Fooding, Time Out, Paris je t’aime) per i 58 ristoranti senza foto → `scratchpad/guide58.json` (elenco in `scratchpad/mancano58.json`). **Prossimo**: `og.py` su quelle pagine, fogli a vista, scegliere solo sala o facciata, aggiungere a `foto-siti-12-12.json` con «non ufficiale» nella didascalia, v70.
 
 - **v70 (12/12)**: guide trovate da un aiutante (55 su 58); a vista tenute 18 foto di sala o facciata (Time Out, Le Fooding, rankeat, ecc.), didascalia «foto da una guida (non ufficiale)». Ristoranti con foto 129/169, ne mancano 40 (siti e guide hanno solo piatti o loghi). Prove verdi 96 VERO. Foto 3 in archivio.
+
+Mario 12/12 (dopo la DOMANDA 2 sui 40 senza foto):
+> Guarda, mi sembra impossibile che nei ristoranti, che oltretutto sono ristoranti tra virgolette imperdibili, tu non riesci a trovare una foto del locale che non puoi mettere. Mi sembra assurdo.
+- DOMANDA 2 superata (Mario vuole la foto del locale, non ripieghi). Google Maps e RestaurantGuru bloccano i programmi.
+- **v71**: per i 40, tutte le immagini (fino a 14) di sito + pagine delle guide + 2 ricerche YouTube; scartate le immagini ripetute fra più locali; tenute 13 (sala o facciata). Ristoranti con foto 142/169, ne mancano 27. Fallita: Saigon Sandwich (link non era un'immagine).

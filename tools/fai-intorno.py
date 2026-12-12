@@ -125,8 +125,8 @@ def scarica_foto(x, cartella=None):
             buf = io.BytesIO()
             im.save(buf, 'PNG')
             dati = buf.getvalue()
-        elif img.get('url'):  # foto dal sito ufficiale del posto
-            dati = prendi(img['url'])
+        elif img.get('url'):  # foto dal sito del posto o da una guida: alcuni siti rifiutano i programmi senza nome da browser
+            dati = urllib.request.urlopen(urllib.request.Request(img['url'], headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Safari/604.1'}), timeout=30).read()
         else:
             pagine = json.loads(prendi('https://commons.wikimedia.org/w/api.php?' + q))['query']['pages']
             info = next(iter(pagine.values())).get('imageinfo')
