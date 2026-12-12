@@ -1,0 +1,219 @@
+[
+ {
+  "tipo": "mangiare",
+  "n": "L'Atelier Roulière",
+  "url": "https://www.atelier-rouliere.fr/wp-content/uploads/2024/01/IMG_5033.jpeg",
+  "pagina": "https://www.atelier-rouliere.fr/",
+  "sito": "atelier-rouliere.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "La Méditerranée",
+  "url": "https://static.wixstatic.com/media/c5ce53_0895431059b44ddfb4e1f6ea33ecacc3~mv2.jpg/v1/fill/w_2500,h_1666,al_c/c5ce53_0895431059b44ddfb4e1f6ea33ecacc3~mv2.jpg",
+  "pagina": "https://www.la-mediterranee.com/",
+  "sito": "la-mediterranee.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Tsukizi",
+  "url": "https://kobofamily.com/img/T0.jpg",
+  "pagina": "https://kobofamily.com/tsukizi",
+  "sito": "kobofamily.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Blueberry Maki Bar",
+  "url": "https://www.blueberrymakibar.com/assets/0c5377b6ceb9bc3506396931d5b80b44.jpg",
+  "pagina": "https://www.blueberrymakibar.com/",
+  "sito": "blueberrymakibar.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Chez Fernand Christine",
+  "url": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/74a64abe-2dcc-4075-b2b4-4068eb6ce681/id-preview-282f7fa3--203d3536-4914-426d-ac93-f38da5bdbec9.lovable.app-1776673046276.png",
+  "pagina": "https://www.restaurantchezfernand.fr/",
+  "sito": "restaurantchezfernand.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Clover Grill",
+  "url": "https://images.squarespace-cdn.com/content/v1/6093fe458c37b128c4af4189/1664964967000-0GTAM2T6K8FXUC0DAN2Z/Devanture+%282%29+%40Supkroll.jpg",
+  "pagina": "https://xn--jeanfranoispiege-jpb.com/clover-grill",
+  "sito": "jeanfrançoispiege.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Relais de l'Entrecôte Saint-Honoré",
+  "url": "https://media.davaicustomerproject.dev/lerelaismedia/media/terrasse_du_relais_montparnasse-1752590234514.jpg?prefix=media",
+  "pagina": "https://www.relaisdelentrecote.com/fr/adresses",
+  "sito": "relaisdelentrecote.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Marius et Janette",
+  "url": "https://mariusetjanette-paris.com/wp-content/uploads/2022/02/MJ_carte-epicurienne.jpg",
+  "pagina": "https://mariusetjanette-paris.com/",
+  "sito": "mariusetjanette-paris.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Saku Vendôme",
+  "url": "https://kobofamily.com/img/K-omakase.jpg",
+  "pagina": "https://kobofamily.com/saku",
+  "sito": "kobofamily.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Severo",
+  "url": "https://images.squarespace-cdn.com/content/v1/60183bbde1e9e2519c77ba8f/1612206763215-8D3S7JTFSXO8SVC5KRSV/boeuf_34126.jpg",
+  "pagina": "https://www.lesevero.com/",
+  "sito": "lesevero.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Hando Marais",
+  "url": "https://images.squarespace-cdn.com/content/v1/63401f278e74636cef8f5251/64a3437f-e806-4779-b541-5004be3b9c1c/WhatsApp+Image+2025-01-24+at+15.24.18.jpeg",
+  "pagina": "https://www.hando-paris.com/marais",
+  "sito": "hando-paris.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Jinchan Yokocho",
+  "url": "https://jinchangroup.com/assets_user/restaurants/assets/opt-restaurant-yokocho.webp",
+  "pagina": "https://jinchangroup.com/restaurant/yokocho?lang=fr",
+  "sito": "jinchangroup.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Grande Brasserie",
+  "url": "https://www.grandebrasserie.fr/_astro/salle-fresque-paysage.BTfyBX_Q_ZP7Qdm.jpeg",
+  "pagina": "https://www.grandebrasserie.fr/",
+  "sito": "grandebrasserie.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Augustin Marchand d'Vins",
+  "url": "https://images.squarespace-cdn.com/content/v1/605b91af9e27ed4cf7c57230/16e5e4a3-9270-4bba-b82d-a080f494fbc7/exterieur.jpeg",
+  "pagina": "https://augustinmarchand.com/",
+  "sito": "augustinmarchand.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "La Compagnie St Germain (ex Compagnie des Vins Surnaturels)",
+  "url": "https://cdn.prod.website-files.com/6932dc91bcf2019d2c1c5686/6a353f60c71d7a486690a055_experimental-group-hotel-compagnie-st-germain-desktop.webp",
+  "pagina": "https://www.experimentalgroup.com/paris/la-compagnie-st-germain",
+  "sito": "experimentalgroup.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Terraza Mikuna – Le Chalet (rooftop BHV)",
+  "url": "https://framerusercontent.com/images/q4t2VLsL5vmdd59mtCJcnZgOVaY.webp?width=1448&height=946",
+  "pagina": "https://mikunaparis.com/",
+  "sito": "mikunaparis.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Breizh Café Le Marais",
+  "url": "https://images.squarespace-cdn.com/content/v1/619f05c41ec5d21532f581fb/e89296b1-aa7b-474a-b6fd-33f9a1d7c693/09_28_2021+Breizh+Caf%C3%A9+Paris0260_2500.jpg",
+  "pagina": "https://www.breizhcafe.com/le-marais",
+  "sito": "breizhcafe.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Tapisserie",
+  "url": "https://images.squarespace-cdn.com/content/v1/5fc90c4876e06b737b32eca5/bd86757b-624c-4da7-8c02-ec1206126f5c/IMG_0151.jpg",
+  "pagina": "https://www.tapisserie-patisserie.fr/horaires-o-sommes-nous",
+  "sito": "tapisserie-patisserie.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Maison Boissier (Galerie Vivienne)",
+  "url": "https://maison-boissier.com/cdn/shop/files/Victor_Bellot__MAISON_BOISSIER_GALERIE_VIVIENNE_copie.jpg?v=1760531741&width=1500",
+  "pagina": "https://maison-boissier.com/pages/nous-trouver",
+  "sito": "maison-boissier.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Miam-Miam Cool",
+  "url": "https://www.miammiamcool.fr/wp-content/uploads/2025/12/2025-09-08.webp",
+  "pagina": "https://www.miammiamcool.fr/",
+  "sito": "miammiamcool.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Royal China",
+  "url": "https://firebasestorage.googleapis.com/v0/b/cdn.we-eats.com/o/restaurants%2Fxx5ALp9Oz3SuFUhNvKV4%2FwebsiteImages%2FrestoImages%2F7a31d88b-7c2a-4264-83c9-c52b0eb9767c?alt=media&token=f4fb828d-2860-4f80-acfc-413aecf4e2f5",
+  "pagina": "http://leroyalchinaparis.fr/",
+  "sito": "leroyalchinaparis.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Steam Bar",
+  "url": "https://static.wixstatic.com/media/9439fc_6e6a93955f494fb1b9f9aae210fe5c2b~mv2.jpg/v1/fill/w_2500,h_1154,al_c/9439fc_6e6a93955f494fb1b9f9aae210fe5c2b~mv2.jpg",
+  "pagina": "https://www.steambar.fr/",
+  "sito": "steambar.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Soon Grill (Marais)",
+  "url": "https://soon-grill.com/marais/wp-content/uploads/sites/2/2020/04/AccueilMarais.jpg",
+  "pagina": "https://soon-grill.com/marais",
+  "sito": "soon-grill.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Marché de Noël de Saint-Germain-des-Prés",
+  "url": "https://cdn.paris.fr/paris/2026/11/17/huge-d867a04de7d2f7c577705c8e4e17ebf2.jpg",
+  "pagina": "https://mairie06.paris.fr/pages/avant-noel-les-marches-de-l-avent-illuminent-le-6e-37246",
+  "sito": "mairie06.paris.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Solo Pizza Napoletana",
+  "url": "https://solopizzanapoletana.fr/wp-content/themes/zekario/assets/img/about.jpg",
+  "pagina": "https://solopizzanapoletana.fr/",
+  "sito": "solopizzanapoletana.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "La Table de Chessy",
+  "url": "https://v2cdn0.centralappstatic.com/image/resize/1240x932_cover_f213f10ac3934641905649a49650cd9d.webp?w=1200",
+  "pagina": "https://latabledechessy.com/fr",
+  "sito": "latabledechessy.com"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Auberge Saint Nicolas",
+  "url": "https://irp.cdn-website.com/dac9c739/dms3rep/multi/opt/gal09-396w.jpg",
+  "pagina": "https://www.aubergesaintnicolas.fr/",
+  "sito": "aubergesaintnicolas.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Le Cercle",
+  "url": "http://www.brasserielecercle.fr/images/intro/intro-interieur.jpg",
+  "pagina": "http://www.brasserielecercle.fr/",
+  "sito": "brasserielecercle.fr"
+ },
+ {
+  "tipo": "mangiare",
+  "n": "Crêperie Le Menh'ir",
+  "url": "https://creperie-lemenhir.fr/wp-content/uploads/2025/08/restaurant-le-menhir.webp",
+  "pagina": "https://creperie-lemenhir.fr/creperie-serris/",
+  "sito": "creperie-lemenhir.fr"
+ },
+ {
+  "tipo": "intorno",
+  "id": "fo-guang-shan",
+  "url": "https://www.tourisme-seine-et-marne.fr/wp-content/uploads/apidae/8213012_fr.jpeg",
+  "pagina": "https://www.tourisme-seine-et-marne.fr/visiter-decouvrir/5547945-temple-fo-guang-shan/",
+  "sito": "tourisme-seine-et-marne.fr"
+ },
+ {
+  "tipo": "intorno",
+  "id": "gentle-monster-marais",
+  "url": "https://prcdn.freetls.fastly.net/release_image/137182/52/137182-52-d35cc4de1f61e6116ed2c9a88570e12d-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "pagina": "https://prtimes.jp/main/html/rd/p/000000052.000137182.html",
+  "sito": "prtimes.jp"
+ }
+]

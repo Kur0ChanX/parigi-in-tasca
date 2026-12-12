@@ -4,11 +4,12 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v67 · 🟩 Controllo 48 · 11/12 17:04 · punti Intorno restano (PR 69; prove locali verdi)
+🚀 Online: v68 · 🟩 Controllo r2 · 11/12 23:02 · foto locali veri (PR 70; prove locali verdi)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)
 - 11/12 · 🟨 Controllo 47 · guarda la v65 sul telefono (/dicembre/, numerino «v65»; se c'è ancora v64: toccalo → «Aggiorna»): tasto ✨ in basso a destra «Intorno a te», mappa, filtri, scheda di un posto; in Mangiare le schede vicino a Saint-Michel dicono «metro 4 chiusa fino al 19/12» · 👁 Lo vedi: toccando ✨ · prova: foto dal telefono
@@ -24,9 +25,7 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
-- 🟩 Controllo r2 · C46 · pubblico la v68 (Mario 11/12 22:45 «1» alla DOMANDA 2: copertine YouTube + kit 76 su main); prove locali, PR, squash · 👁 Lo vedi: sul sito, /dicembre/, novità v68 «Foto dei locali veri» e le foto in «Mangiare» e «Intorno a te» · prova: `dicembre/versione.json` sul sito = 68
-- 🟩 Controllo r1 · kit 76 installato sul ramo (11/12, commit 4c45b65, prove 51/51; le Preferenze v43 Mario le ha già in claude.ai); va su main con la v68 · 👁 Lo vedi: una chat aperta a mano da main nasce col kit 76 (titolo «r1», si comprime da sola) · prova: `docs/kit-progetto/VERSIONE` su main = «Kit 76»
-- 🟩 Controllo 48 · C46 (Mario 21:25: NIENTE foto d'esempio di piatti o bicchieri, solo foto del LOCALE vero; DOMANDA 1 = 2) foto a tutti i posti di «Intorno a te» e «Mangiare» (Mario 11/12 17:24; `docs/lavori-in-corso/C46-foto-ai-posti.md`); la v68 è pronta: la pubblico quando Mario dà l'ok (DOMANDA 1) · 👁 Lo vedi: nella v68, «✨ Intorno a te» e «Mangiare», ogni posto con la sua foto · prova: dopo le prove ti mando le foto da guardare prima di pubblicare
+- 🟩 Controllo r2 · C46 · foto per i 58 ristoranti e 3 posti ancora senza (Mario 12/12 «11» = DOMANDA 1 → 1: v69 pubblicata, poi le guide Michelin, Time Out, Le Fooding segnate «non ufficiale») · 👁 Lo vedi: in «Mangiare» quasi ogni scheda con la foto della sala o della facciata · prova: conto «X su 169» e foto a Mario
 - 🐞 · 🟩 Controllo 48 · C45 «Intorno a te»: in Italia i punti sparivano al 2° segnale GPS (video di Mario 11/12 16:49, `archivio/2026-12-11-intorno-punti/`); corretto nella v67, prova C45 · 👁 Lo vedi: sul telefono, «✨ Intorno a te» da casa: i posti restano su Parigi · prova: Mario lo guarda
 - 🐞 · 🟩 Controllo 42 · tappe: icona 3 px più bassa del titolo e titoli oro piccoli dalla v57 (causa: classe «tt» usata anche per «Da assaggiare»); online con la v60 (scarto 0 su 21 tappe) · 👁 Lo vedi: /dicembre/ v60, tappe di Domenica: icona e titolo in riga, titoli bianchi
 - C44 «Intorno a te» (Controllo 46): tasto ✨, mappa dei posti vicini, filtri, scheda con foto; ricerca dei posti con 4 aiutanti; v65 pronta e provata: la pubblico appena rispondi «1» alla DOMANDA 1, in circa mezz'ora sul telefono (entro sabato 12 ore 18) · 👁 Lo vedi: /dicembre/ tasto ✨ sopra la barra (v65) · prova: foto dal telefono

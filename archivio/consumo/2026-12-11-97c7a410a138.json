@@ -2,9 +2,9 @@
 "account": "cba507",
 "sessione": "97c7a410a138",
 "giorno": "2026-12-11",
-"turni": 4,
-"peso": 1052102,
-"uscita": 24064,
+"turni": 6,
+"peso": 1381776,
+"uscita": 32916,
 "contesto_max": 293877,
 "anomalie": [
 "4 uscite di strumento enormi (570 KB la più grande): leggere a pezzi (grep -n, sed -n)",
@@ -14,10 +14,12 @@
 "Stop 7 · Domanda a Mario poco chiara": 2,
 "Stop 5 · Notifica non letta (in coda": 1,
 "Stop 3 · Consegne non su GitHub (C226,": 1,
-"Stop 10 · Promessa a Mario senza voce": 1,
+"Stop 10 · Promessa a Mario senza voce": 2,
 "Stop 16 · There are untracked files in": 1,
-"Stop 11 · 📮 3 righe di oggi": 2,
-"Stop 11 · 📮 2 righe di oggi": 1
+"Stop 11 · 📮 3 righe di oggi": 4,
+"Stop 11 · 📮 2 righe di oggi": 1,
+"Stop 16 · There are uncommitted changes in": 1,
+"Stop 8 · Segno delle domande nel titolo": 1
 },
 "esempi_blocchi": {
 "Stop 7 · Domanda a Mario poco chiara": [
@@ -31,36 +33,44 @@
 "21:31 · Consegne non su GitHub (C226, blocco 1/3): docs/ERRORI.md fuori dal commit. Fai commit e push adesso (`git push -u origin claude/parigi-ramo-definitivo`), controlla `git rev-parse HEAD origin/claude/p"
 ],
 "Stop 10 · Promessa a Mario senza voce": [
-"21:39 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Il kit va sul sito insieme alla v68: lo pubblico con lei, così non si fa un passaggio in più.». Nella sua voce (o in una nuova) scrivi «👁 Lo v"
+"21:39 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Il kit va sul sito insieme alla v68: lo pubblico con lei, così non si fa un passaggio in più.». Nella sua voce (o in una nuova) scrivi «👁 Lo v",
+"22:47 · Promessa a Mario senza voce 👁 in docs/DA-FARE.md (C331): «Appena verdi pubblico.». Nella sua voce (o in una nuova) scrivi «👁 Lo vedi: <dove la vede Mario> · prova: <foto o lettura dei dati veri>», com"
 ],
 "Stop 16 · There are untracked files in": [
 "21:39 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
 ],
 "Stop 11 · 📮 3 righe di oggi": [
-"21:39 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 1: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
-"22:18 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 2: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+"22:18 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 2: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"22:47 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟨 Controllo r1 · DOMANDA 2: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"23:02 · 📮 3 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e ») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
 ],
 "Stop 11 · 📮 2 righe di oggi": [
 "22:04 · 📮 2 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, num») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+],
+"Stop 16 · There are uncommitted changes in": [
+"22:47 · There are uncommitted changes in the repository. Please commit and push these changes to the remote branch."
+],
+"Stop 8 · Segno delle domande nel titolo": [
+"23:02 · Segno delle domande nel titolo «🟨 🗼 Controllo r2 ❓1 · v68 online» (era «🟨 🗼 Controllo r2 · v68 online»; C454, « ❓N»): rinomina SOLO col titolo «🟨 🗼 Controllo r2 ❓1 · v68 online» (set_session_title). N"
 ]
 },
 "remota": "01Rwcxc5fM26",
 "aiutanti": 0,
-"strumenti": 34,
+"strumenti": 61,
 "bilancia": 2,
 "motori": {
-"opus": 1052102
+"opus": 1381776
 },
 "grezzi": {
 "opus": [
-62,
-8703190,
-49121,
+117,
+11388563,
+62578,
 0,
-24064
+32916
 ]
 },
-"costo": 2.6151,
+"costo": 3.4371,
 "avvio": {
 "peso": 674432,
 "costo": 1.6428064000000002,
