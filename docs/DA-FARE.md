@@ -4,12 +4,12 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v70 · 🟩 Controllo r2 · 12/12 05:22 · foto dalle guide (PR 72; prove locali verdi)
+🚀 Online: v71 · 🟩 Controllo r2 · 12/12 08:49 · 142 foto locali (PR 73; prove locali verdi)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
-- 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v70 sul telefono (chiudi e riapri la guida): in «Mangiare» 129 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
+- 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v71 sul telefono (chiudi e riapri la guida): in «Mangiare» 142 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)
