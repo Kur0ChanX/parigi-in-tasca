@@ -2,33 +2,37 @@
 "account": "cba507",
 "sessione": "97c7a410a138",
 "giorno": "2026-12-12",
-"turni": 4,
-"peso": 1250299,
-"uscita": 31584,
-"contesto_max": 226043,
+"turni": 10,
+"peso": 2478617,
+"uscita": 56374,
+"contesto_max": 293218,
 "anomalie": [
 "4 uscite di strumento enormi (664 KB la più grande): leggere a pezzi (grep -n, sed -n)",
 "avvio pesante: 174k token dopo le letture d'avvio (tetto 130k)",
 "9 uscite di strumento enormi (665 KB la più grande): leggere a pezzi (grep -n, sed -n)",
-"avvio pesante: 223k token dopo le letture d'avvio (tetto 130k)"
+"avvio pesante: 223k token dopo le letture d'avvio (tetto 130k)",
+"8 uscite di strumento enormi (277 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 259k token dopo le letture d'avvio (tetto 130k)",
+"8 uscite di strumento enormi (296 KB la più grande): leggere a pezzi (grep -n, sed -n)",
+"avvio pesante: 293k token dopo le letture d'avvio (tetto 130k)"
 ],
 "remota": "01Rwcxc5fM26",
-"aiutanti": 1,
-"strumenti": 58,
+"aiutanti": 2,
+"strumenti": 108,
 "motori": {
-"opus": 1250299
+"opus": 2478617
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-101,
-10175679,
-59768,
+180,
+20476151,
+119162,
 0,
-31584
+56374
 ]
 },
-"costo": 3.1454,
+"costo": 6.1767,
 "avvio": {
 "peso": 558255,
 "costo": 1.4444503999999998,
@@ -43,24 +47,33 @@
 ]
 },
 "blocchi": {
-"Stop 11 · 📮 1 righe di oggi": 2,
+"Stop 11 · 📮 1 righe di oggi": 4,
 "Stop 4 · Messaggio per Mario in inglese": 1,
-"Stop 8 · Il turno finisce con una": 1,
-"Stop 11 · 📮 2 righe di oggi": 1
+"Stop 8 · Il turno finisce con una": 3,
+"Stop 11 · 📮 2 righe di oggi": 5,
+"Stop 16 · There are untracked files in": 1
 },
 "esempi_blocchi": {
 "Stop 11 · 📮 1 righe di oggi": [
-"04:41 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🛑 · ❓ · 🟩 Controllo r2 · DOMANDA 1: foto `archivio/2026-12-1») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
-"05:11 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r2 · C46 · guarda la v69 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+"05:11 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r2 · C46 · guarda la v69 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"08:50 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r2 · C46 · guarda la v71 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"09:02 · 📮 1 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r2 · C46 · guarda la v72 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
 ],
 "Stop 4 · Messaggio per Mario in inglese": [
 "05:10 · Messaggio per Mario in inglese (E139): riscrivilo tutto in italiano, frasi corte. Codice, comandi e nomi tecnici possono restare come sono."
 ],
 "Stop 8 · Il turno finisce con una": [
-"05:11 · Il turno finisce con una domanda o un passo a mano per Mario (titolo adesso «🟩 🗼 Controllo r2 · pubblico v69»): rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo mes"
+"05:11 · Il turno finisce con una domanda o un passo a mano per Mario (titolo adesso «🟩 🗼 Controllo r2 · pubblico v69»): rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo mes",
+"08:50 · Il turno finisce con una domanda o un passo a mano per Mario (titolo adesso «»): rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Ma",
+"09:23 · Il turno finisce con una domanda o un passo a mano per Mario (titolo adesso «»): rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo messaggio ti fermi ad aspettare Ma"
 ],
 "Stop 11 · 📮 2 righe di oggi": [
-"05:23 · 📮 2 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «❓ · 🟩 Controllo r2 · DOMANDA 2: foto `archivio/2026-12-12-fo») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+"09:25 · 📮 2 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r3 · C46 · guarda la v73 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"09:29 · 📮 2 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r3 · C46 · guarda la v73 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari",
+"09:31 · 📮 2 righe di oggi in «## 0. Aspetta Mario» senza «📮 B<n>» (la prima: «🔎 · 🟩 Controllo r3 · C46 · guarda la v73 sul telefono (chiud») (C572, Kit 75): per ognuna la scheda nella pagina «Da fare per Mari"
+],
+"Stop 16 · There are untracked files in": [
+"09:23 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
 ]
 }
 }
