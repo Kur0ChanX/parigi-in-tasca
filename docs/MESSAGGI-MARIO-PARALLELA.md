@@ -3,9 +3,6 @@
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
 ## 2026-12-10 00:39 · 01Rwcxc5igh1
-Secondo te che cosa posso migliorare nell'app? Dammi dei consigli di perfezionamento, insomma, come posso migliorarla? L'app.
-
-## 2026-12-10 00:39 · 01Rwcxc5igh1
 Sì, la verità anche, per esempio, i tasti di sotto non rispecchiano il template moderno.
 
 ## 2026-12-10 00:42 · 01Rwcxc5igh1
@@ -121,3 +118,6 @@ Che strano, mancano ancora tantissime foto.
 
 ## 2026-12-12 08:38 · 01Rwcxc5fM26
 Guarda, mi sembra impossibile che nei ristoranti, che oltretutto sono ristoranti tra virgolette imperdibili, tu non riesci a trovare una foto del locale che non puoi mettere. Mi sembra assurdo.
+
+## 2026-12-12 09:04 · 01Rwcxc5fM26
+non si vede di nuovo nulla risolvi dalla radice e fai togliere cerca qui che non si toglie più e non riesco a cercare nella mappa
