@@ -2,12 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-09 23:56 · 01Rwcxc5de5S
-1 poi publica
-
-## 2026-12-10 00:03 · 01Rwcxc5de5S
-Mi crea un po' di confusione nelle finestre in trasparenza che vedo dietro i fiocchi di neve, e la neve e le facce di Jack. Se non riusciamo a nasconderle un po', quando passano dietro le schede, le tolgo tutte. Le facce e i fiocchi di neve.
-
 ## 2026-12-10 00:22 · 01Rwcxc5igh1
 oro
 
@@ -121,3 +115,9 @@ No, le foto da locandina che trovi su YouTube se cerchi il posto, ecco. Niente d
 
 ## 2026-12-11 22:45 · 01Rwcxc5fM26
 1
+
+## 2026-12-11 22:49 · 01Rwcxc5fM26
+ok, pubblica
+
+## 2026-12-12 04:28 · 01Rwcxc5fM26
+Che strano, mancano ancora tantissime foto.
