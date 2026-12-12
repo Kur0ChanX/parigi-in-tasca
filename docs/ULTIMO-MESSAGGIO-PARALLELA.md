@@ -1,3 +1,3 @@
-# Ultimo messaggio di Mario (12/12/2026 08:38 ora italiana)
+# Ultimo messaggio di Mario (12/12/2026 09:04 ora italiana)
 
-Guarda, mi sembra impossibile che nei ristoranti, che oltretutto sono ristoranti tra virgolette imperdibili, tu non riesci a trovare una foto del locale che non puoi mettere. Mi sembra assurdo.
+non si vede di nuovo nulla risolvi dalla radice e fai togliere cerca qui che non si toglie più e non riesco a cercare nella mappa
