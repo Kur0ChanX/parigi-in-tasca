@@ -545,7 +545,7 @@ nav.bar a.on i::before{content:"";position:absolute;left:50%;top:50%;width:46px;
 <script>
 /* ═══════════ DATI ═══════════ */
 const VERSIONI=[
- {v:72,d:'12/12',n:['📷 Altre 17 foto di locali: ora 159 ristoranti su 169 hanno la foto della sala o della facciata.']},{v:71,d:'12/12',n:['📷 Altre 13 foto di locali: ora quasi tutti i ristoranti hanno la foto della sala o della facciata.']},{v:70,d:'12/12',n:['📷 Altre 18 foto di locali prese dalle guide (Time Out, Le Fooding e altre), segnate «non ufficiale».']},{v:69,d:'12/12',n:['📷 Altre 31 foto di locali, prese dai loro siti ufficiali: tocca la didascalia per aprire il sito.']},{v:68,d:'11/12',n:['📷 Foto dei locali veri in «Intorno a te» e «Mangiare»; dove manca, la copertina di un video YouTube del posto, col link.']},
+ {v:73,d:'12/12',n:['🗺️ «Intorno a te»: via «Cerca qui». Sposti la mappa col dito e la lista segue il centro (lo segna un cerchietto rosso).','📍 Sulla mappa ora si vedono tutti i posti, anche lontani: non resta mai vuota. «📍 Io» la riporta sempre su di voi.']},{v:72,d:'12/12',n:['📷 Altre 17 foto di locali: ora 159 ristoranti su 169 hanno la foto della sala o della facciata.']},{v:71,d:'12/12',n:['📷 Altre 13 foto di locali: ora quasi tutti i ristoranti hanno la foto della sala o della facciata.']},{v:70,d:'12/12',n:['📷 Altre 18 foto di locali prese dalle guide (Time Out, Le Fooding e altre), segnate «non ufficiale».']},{v:69,d:'12/12',n:['📷 Altre 31 foto di locali, prese dai loro siti ufficiali: tocca la didascalia per aprire il sito.']},{v:68,d:'11/12',n:['📷 Foto dei locali veri in «Intorno a te» e «Mangiare»; dove manca, la copertina di un video YouTube del posto, col link.']},
 {v:67,d:'11/12',n:['🗺️ «Intorno a te»: lontani da Parigi i posti restano sulla mappa e non spariscono più.']},
 {v:66,d:'11/12',n:['🧹 Via la banda vuota in alto: scorrendo, la pagina usa tutto lo schermo.']},{v:65,d:'11/12',n:['✨ Tasto tondo in basso a destra, «Intorno a te»: la mappa delle cose belle vicine a voi.','📷 Tocca un posto: foto, perché merita, orari dei giorni del viaggio, prezzo e «Portami» a piedi.','🔎 Filtri: da non perdere, chicche e novità, da vedere, da fare, Natale, negozi e mercati, ristoranti.','🎯 Tieni premuto un punto della mappa per vedere cosa c\'è lì intorno.','📅 Con internet, gli eventi del giorno dal sito ufficiale del Comune di Parigi.','🚇 Mangiare: vicino a Saint-Michel la metro 4 non si ferma fino al 19/12; le schede dicono RER B/C o Odéon.']},
 {v:64,d:'10/12',n:['🧚 Polvere di Trilli: a ogni tocco escono stelline d\'oro.','👋 Saluti: aprendo una sezione un personaggio entra e saluta; Malefica e Jack a corpo intero.','🏰 Conto alla rovescia per Disneyland in Adesso, con la parata.','🎆 Fuochi sul castello nella sezione Disney, e tutta la sera nei giorni Disney.','✍️ Titoli con scritte natalizie. In Info si può spegnere la neve che cade.']},
@@ -1050,7 +1050,7 @@ addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})(
 
 <!-- ✨ INTORNO A TE (C44, Mario 10/12: «io clicco dove siamo… mi fa vedere cosa c'è vicino… immagine con la descrizione»).
      Tasto tondo sempre presente (sopra la barra, a destra; al passaggio dello scorrimento si fa trasparente per non coprire)
-     → mappa a tutto schermo: tu (GPS) o il punto scelto (tieni premuto sulla mappa, o «Cerca qui»), intorno i posti belli,
+     → mappa a tutto schermo: tu (GPS) o il centro della mappa quando la sposti col dito (C46, Mario 12/12: «Cerca qui» tolto), sulla mappa tutti i posti,
      filtri, lista per distanza, scheda con foto. Dati: INTORNO (tools/fai-intorno.py, fatti dalle pagine ufficiali),
      i ristoranti di MANGIARE, e con internet gli eventi del giorno dal Comune di Parigi (open data «Que faire à Paris»). -->
 <style>
@@ -1117,7 +1117,8 @@ addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})(
 .int-pin.ev{border-color:#e8322a}
 .int-pin.sel{transform:scale(1.3);border-color:#e8322a;z-index:1000}
 .int-me{width:18px;height:18px;border-radius:50%;background:#2f7bff;border:3px solid #fff;box-shadow:0 0 0 6px rgb(47 123 255 / .25)}
-.int-qui{font-size:28px;line-height:1;filter:drop-shadow(0 2px 3px rgb(0 0 0 / .5))}
+/* C46: spostata la mappa, un cerchietto al centro dice da dove misuro le distanze; sparisce con «📍 Io» */
+.int-map.qui::after{content:'';position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border:2.5px solid #e8322a;border-radius:50%;box-shadow:0 0 0 2px #fff,0 2px 6px rgb(0 0 0 / .4);z-index:450;pointer-events:none}
 @media (prefers-reduced-motion:reduce){#intBtn,#intBolla{transition:none}}
 </style>
 <button type="button" id="intBtn" aria-label="Cosa c'è intorno: mappa dei posti belli vicini" title="Cosa c'è intorno"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 7.5l2.6 6 6 2.5-6 2.5-2.6 6-2.6-6-6-2.5 6-2.5z" fill="#F4C35A"/><circle cx="16" cy="16" r="1.8" fill="#0F183D"/></svg></button>
@@ -1126,7 +1127,7 @@ addEventListener('hashchange',()=>setTimeout(entra,80));setTimeout(entra,700)})(
  <div class="int-top"><button type="button" class="int-x" id="intChiudi" aria-label="Chiudi la mappa">✕</button><div><h2 id="intTit">✨ Intorno a te</h2><p id="intSub">Cerco dove siete…</p></div></div>
  <div class="int-chips" id="intChips" role="group" aria-label="Cosa mostrare"></div>
  <div class="int-map"><!-- data-allinea="libero": i segni vicini si sovrappongono sulla mappa (voluto, come in ogni mappa); misurati da soli sono tutti al centro (10/12) --><div id="intMap" data-allinea="libero" role="region" aria-label="Mappa dei posti vicini"></div><div class="int-wait" id="intWait">Mappa in arrivo…</div>
-  <div class="int-mt"><button type="button" id="intIo">📍 Io</button><button type="button" id="intQui">🎯 Cerca qui</button></div></div>
+  <div class="int-mt"><button type="button" id="intIo">📍 Io</button></div></div>
  <div class="int-panel" id="intPanel"></div>
 </div>
 <script>
@@ -1148,14 +1149,14 @@ const portami=(to,from)=>`https://www.google.com/maps/dir/?api=1${from?`&origin=
 /* tutti i posti: curati + ristoranti (a Parigi solo quelli aperti domenica 13: lì siete solo quel giorno) */
 const POSTI=INTORNO.map(x=>({...x,k:'c',p:[x.la,x.lo]})).concat((typeof MANGIARE!=='undefined'?MANGIARE:[]).filter(r=>r.ve||r.d13).map((r,i)=>({k:'m',id:'m'+i,n:r.n,cat:'mangiare',tag:[r.top?'imperdibile':'',r.ni?'chicca':''].filter(Boolean),z:r.z,p:[r.la,r.lo],img:r.img,cr:r.cr,yl:r.yl,r})));
 let ev=[],evChiave='',evStato='';
-let mp=null,strato=null,meMk=null,quiMk=null,io=null,punto=null,manuale=false,filtro='tutto',sel=null,watch=null,mk={};
+let mp=null,strato=null,meMk=null,trascino=false,io=null,punto=null,manuale=false,filtro='tutto',sel=null,watch=null,mk={};
 /* «Tutto» senza riempire la mappa: posti curati, ristoranti da non perdere o chicche, eventi belli (Natale, concerti, spettacoli, mercati) */
 const BELLO=/no[eë]l|christmas|march[ée]|concert|festival|spectacle|illumin|lumi[eè]re|gourmand|nuit|enfants/i;
 const tiene=x=>filtro==='tutto'?(x.k==='c'||(x.k==='m'?(x.tag||[]).length>0:BELLO.test(x.n+' '+(x.tg||'')))):filtro==='top'?(x.tag||[]).includes('imperdibile'):filtro==='chicche'?(x.tag||[]).some(t=>t==='chicca'||t==='novita'):x.cat===filtro;
 const tuttiOra=()=>POSTI.concat(ev);
-/* posti vicini al punto: entro 1 km; se sono meno di 8, si allarga a 2 e poi 4 km */
+/* posti vicini al punto: entro 1 km; se sono meno di 8, si allarga a 2 e poi 4 km; niente entro 4 km → i 8 più vicini (r=0), la lista non resta mai vuota */
 const vicini=()=>{if(!punto)return{r:0,l:[]};let ne=0;const a=tuttiOra().filter(tiene).map(x=>({x,m:dm(punto,x.p)})).sort((a,b)=>a.m-b.m).filter(o=>filtro!=='tutto'||o.x.k!=='e'||++ne<=8);
- for(const r of[1000,2000,4000]){const l=a.filter(o=>o.m<=r);if(l.length>=8||r===4000)return{r,l:l.slice(0,filtro==='tutto'?60:80)}}};
+ for(const r of[1000,2000,4000]){const l=a.filter(o=>o.m<=r);if(l.length>=8)return{r,l:l.slice(0,filtro==='tutto'?60:80)};if(r===4000)return l.length?{r,l}:{r:0,l:a.slice(0,8)}}};
 
 const chips=()=>{const t=tuttiOra();$i('intChips').innerHTML=FILTRI.filter(([k])=>k!=='eventi'||ev.length||evStato).map(([k,l])=>{const f0=filtro;filtro=k;const n=t.filter(tiene).length;filtro=f0;return`<button type="button" data-f="${k}" class="${k===filtro?'on':''}" aria-pressed="${k===filtro}">${l}${k==='tutto'||(k==='eventi'&&!ev.length)?'':`<b>${n}</b>`}</button>`}).join('');
  $i('intChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{filtro=b.dataset.f;sel=null;chips();disegna(true)})};
@@ -1166,8 +1167,8 @@ const fotoMini=x=>x.img?`<span class="int-th"><img src="${E(x.img)}" alt="" load
 const riga1=x=>x.k==='m'?`${x.r.st} · ${x.r.f}`:x.k==='e'?(x.luogo||'Evento del giorno'):(x.d||'').split('. ')[0];
 
 const lista=()=>{if(box.classList.contains('sk')){box.classList.remove('sk');if(mp)setTimeout(()=>mp.invalidateSize(),50)}const P=$i('intPanel'),{r,l}=vicini();
- const lontano=io&&!manuale&&fuoriZona(io),dove=manuale?'dal punto scelto':lontano?'dal centro':'da voi';
- P.innerHTML=`<p class="int-hint">${lontano?`📍 Siete lontani dalle zone della guida: vi mostro ${zonaBase()===PARIGI?'il centro di Parigi':'la zona di Disneyland'}. `:''}${l.length?`<b>${l.length} posti</b> entro ${mt(r)} ${dove}, dal più vicino.`:'Qui intorno non ho posti di questo tipo.'} Tieni premuto un punto della mappa per guardare lì intorno.</p>`+
+ const lontano=io&&!manuale&&fuoriZona(io),dove=manuale?'dal centro della mappa':lontano?'dal centro':'da voi';
+ P.innerHTML=`<p class="int-hint">${lontano?`📍 Siete lontani dalle zone della guida: vi mostro ${zonaBase()===PARIGI?'il centro di Parigi':'la zona di Disneyland'}. `:''}${!l.length?'Non ho posti di questo tipo.':r?`<b>${l.length} posti</b> entro ${mt(r)} ${dove}, dal più vicino.`:`Niente entro 4 km ${dove}: ecco i <b>${l.length} posti più vicini</b>.`} Sposta la mappa col dito: la lista segue il centro.</p>`+
   l.map(({x,m})=>`<button type="button" class="int-row${sel===x?' sel':''}" data-id="${E(x.id)}">${fotoMini(x)}<span class="int-tx"><b>${em(x)} ${E(x.n)}</b><span class="int-s">${E(riga1(x))}</span>${badge(x)}</span><span class="int-m">${mt(m)}<br>${mn(m)} min</span></button>`).join('')+
   (filtro==='eventi'||filtro==='tutto'?`<p class="int-hint" style="margin-top:12px">${evStato}</p>`:'');
  P.querySelectorAll('.int-row').forEach(b=>b.onclick=()=>{const x=tuttiOra().find(y=>y.id===b.dataset.id);if(x)scheda(x)})};
@@ -1190,16 +1191,21 @@ const scheda=x=>{sel=x;segna();if(!box.classList.contains('sk')){box.classList.a
  if(mp&&!mp.getBounds().pad(-.1).contains(x.p))mp.panTo(x.p)};
 
 const ico=x=>L.divIcon({className:'',html:`<div class="int-pin${x.k==='m'?' m':''}${x.k==='e'?' ev':''}${(x.tag||[]).includes('imperdibile')?' imp':''}${sel===x?' sel':''}">${em(x)}</div>`,iconSize:x.k==='m'?[24,24]:[32,32],iconAnchor:x.k==='m'?[12,12]:[16,16]});
-const segna=()=>{Object.values(mk).forEach(o=>o.m.setIcon(ico(o.x)))};
+/* evidenzia il posto scelto: cambio solo il segno di prima e quello nuovo, non tutti */
+let giaSel=null;const segna=()=>{[giaSel,sel].forEach(x=>{if(x&&mk[x.id])mk[x.id].m.setIcon(ico(x))});giaSel=sel};
 /* con una scheda aperta si rifanno solo i segni sulla mappa: la scheda resta (es. quando arrivano gli eventi) */
-const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
- const{l}=vicini();l.forEach(({x})=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}});
+/* C46 (Mario 12/12 «non si vede nulla»): sulla mappa TUTTI i posti del filtro, anche lontani (prima solo i vicini al punto: spostandosi, mappa vuota); gli eventi solo quelli in lista */
+let firma='';/* i segni si rifanno solo se cambiano (filtro, eventi): spostando la mappa sono gli stessi, così non scatta sui telefoni lenti */
+const disegna=(adatta)=>{if(!sel)lista();if(!mp)return;
+ const{l}=vicini(),inL=new Set(l.map(o=>o.x)),vis=tuttiOra().filter(x=>tiene(x)&&(x.k!=='e'||inL.has(x))),f=filtro+'|'+vis.map(x=>x.id).join();
+ if(f!==firma){firma=f;giaSel=sel;if(strato)mp.removeLayer(strato);strato=L.layerGroup().addTo(mp);mk={};
+  vis.forEach(x=>{const m=L.marker(x.p,{icon:ico(x),title:x.n,keyboard:false,zIndexOffset:x.k==='m'?0:500}).addTo(strato);m.on('click',()=>scheda(x));mk[x.id]={m,x}})}else segna();
  /* il punto resta al centro: allargo la vista ai 12 posti più vicini e al loro riflesso */
  if(adatta&&punto){const b=L.latLngBounds([punto]);l.slice(0,12).forEach(({x})=>{b.extend(x.p);b.extend([2*punto[0]-x.p[0],2*punto[1]-x.p[1]])});mp.fitBounds(b,{padding:[24,24],maxZoom:16})}};
 
-const mettiPunto=(p,man)=>{punto=p;manuale=man;sel=null;
- if(mp){if(quiMk){mp.removeLayer(quiMk);quiMk=null}if(man)quiMk=L.marker(p,{icon:L.divIcon({className:'',html:'<div class="int-qui">🎯</div>',iconSize:[28,28],iconAnchor:[14,26]}),interactive:false}).addTo(mp)}
- $i('intSub').textContent=man?'Dal punto che hai scelto · tocca «📍 Io» per tornare a te':io&&!fuoriZona(io)?'Da dove siete adesso':io?'Siete lontani: vi mostro la zona del giorno':'Posizione non disponibile: centro della zona';
+const scrittaQui=()=>{$i('intMap').parentNode.classList.toggle('qui',manuale)};
+const mettiPunto=(p,man)=>{punto=p;manuale=man;sel=null;scrittaQui();
+ $i('intSub').textContent=man?'Dal centro della mappa · tocca «📍 Io» per tornare a te':io&&!fuoriZona(io)?'Da dove siete adesso':io?'Siete lontani: vi mostro la zona del giorno':'Posizione non disponibile: centro della zona';
  caricaEventi();disegna(true)};
 
 /* eventi del giorno dal Comune di Parigi: solo con internet, solo a Parigi, solo quelli che hanno davvero una data quel giorno */
@@ -1224,8 +1230,12 @@ const mappaInt=()=>{if(mp){mp.invalidateSize();return Promise.resolve()}
   mp=L.map('intMap',{zoomControl:false,attributionControl:false,maxBounds:[[48.5,1.9],[49.1,3.2]],minZoom:9,maxZoom:18,center:punto||PARIGI,zoom:15});
   L.tileLayer('https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/png',{crossOrigin:'anonymous',maxZoom:18,maxNativeZoom:18}).addTo(mp);
   L.control.zoom({position:'topright'}).addTo(mp);L.control.attribution({prefix:false}).addAttribution('© IGN Plan · Leaflet').addTo(mp);
-  mp.on('contextmenu',e=>mettiPunto([e.latlng.lat,e.latlng.lng],true));
+  /* C46: spostata la mappa col dito, la lista segue il centro (niente tasto «Cerca qui»); tenere premuto porta lì il centro */
+  mp.on('dragstart',()=>{trascino=true});mp.on('moveend',()=>{if(trascino){trascino=false;seguiMappa(mp.getCenter())}});
+  mp.on('contextmenu',e=>{mp.panTo(e.latlng);seguiMappa(e.latlng)});
   if(io)mettiMe();if(punto)mettiPunto(punto,manuale)}).catch(()=>{const w=$i('intWait');if(w)w.textContent='Mappa non disponibile senza rete: qui sotto la lista dei posti vicini. (Per averla senza rete: Info → «📥 Mappa senza rete».)'})};
+const seguiMappa=c=>{const p=[c.lat,c.lng];if(punto&&dm(punto,p)<60)return;punto=p;manuale=true;scrittaQui();
+ $i('intSub').textContent='Dal centro della mappa · tocca «📍 Io» per tornare a te';caricaEventi();disegna(false)};
 const mettiMe=()=>{if(!mp||!io)return;if(!meMk)meMk=L.marker(io,{icon:L.divIcon({className:'',html:'<div class="int-me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),interactive:false,zIndexOffset:900}).addTo(mp);else meMk.setLatLng(io)};
 
 const zonaBase=()=>oggi()==='2026-12-13'?PARIGI:VDE;
@@ -1237,7 +1247,7 @@ const cercaMe=()=>{if(!('geolocation' in navigator)){if(!punto)mettiPunto(zonaBa
    if(manuale)return;if(fuoriZona(io)){if(primo||!punto)mettiPunto(zonaBase(),false);return}
    if(primo||!punto||dm(punto,io)>150)mettiPunto(io,false)},
   e=>{navigator.geolocation.clearWatch(watch);watch=null;if(!punto)mettiPunto(zonaBase(),false);
-   $i('intSub').textContent=e.code===1?'Posizione non consentita: vi mostro il centro della zona. Tieni premuto sulla mappa per scegliere un punto.':'Posizione non trovata: vi mostro il centro della zona.'},
+   $i('intSub').textContent=e.code===1?'Posizione non consentita: vi mostro il centro della zona. Sposta la mappa col dito per guardare altrove.':'Posizione non trovata: vi mostro il centro della zona.'},
   {enableHighAccuracy:true,maximumAge:15000,timeout:15000})};
 
 let primaApertura=true;
@@ -1252,8 +1262,7 @@ const chiudi=(daIndietro)=>{if(box.hidden)return;box.hidden=true;document.docume
 btn.onclick=apri;$i('intChiudi').onclick=()=>chiudi(false);
 addEventListener('popstate',()=>chiudi(true));
 addEventListener('keydown',e=>{if(e.key==='Escape')chiudi(false)});
-$i('intIo').onclick=()=>{if(io){const fuori=fuoriZona(io);mettiPunto(fuori?zonaBase():io,false);if(mp&&meMk&&!fuori)mp.flyTo(io,16)}else{cercaMe();$i('intSub').textContent='📡 Cerco dove siete…'}};
-$i('intQui').onclick=()=>{if(mp){const c=mp.getCenter();mettiPunto([c.lat,c.lng],true)}};
+$i('intIo').onclick=()=>{if(io){const fuori=fuoriZona(io);mettiPunto(fuori?zonaBase():io,false);if(mp&&meMk&&!fuori)mp.flyTo(io,16)}else{mettiPunto(zonaBase(),false);cercaMe();$i('intSub').textContent='📡 Cerco dove siete…'}};
 
 /* il tasto sta sopra la barra in basso (ne misuro l'altezza) e si fa trasparente mentre si scorre, per non coprire i testi */
 const misura=()=>{const n=document.querySelector('nav.bar');if(n){const r=n.getBoundingClientRect();document.documentElement.style.setProperty('--int-b',Math.round(innerHeight-r.top+10)+'px')}};

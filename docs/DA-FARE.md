@@ -4,12 +4,13 @@
 |---|---|---|---|
 
 ## Nastro delle versioni
-🚀 Online: v71 · 🟩 Controllo r2 · 12/12 08:49 · 142 foto locali (PR 73; prove locali verdi)
+🚀 Online: v72 · 🟩 Controllo r2 · 12/12 09:02 · 159 foto locali (PR 74; prove locali verdi)
 🧪 In prova: nessuna
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
-- 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v71 sul telefono (chiudi e riapri la guida): in «Mangiare» 142 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
+- 12/12 · 🔎 · 🟩 Controllo r3 · C46 · guarda la v73 sul telefono (chiudi e riapri la guida): in «✨ Intorno a te» non c'è più «Cerca qui»; sposti la mappa col dito e la lista segue il centro (cerchietto rosso), i punti non spariscono; «📍 Io» torna su di te · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
+- 12/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v72 sul telefono (chiudi e riapri la guida): in «Mangiare» 159 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 10/12 · 🟨 Controllo 43 · guarda la v61 sul telefono (/dicembre/, numerino «v61»; se c'è ancora v60: toccalo → «Aggiorna»): fiocchi e facce di Jack non si vedono più attraverso schede, tasti e barre; vanno bene così o li togliamo? Icona Lumière: se resta la vecchia, tienila premuta → Rimuovi, poi dal link in Chrome ⋮ → «Aggiungi a schermata Home» (C34)
 - 11/12 · 🟨 Controllo 48 · guarda la v67 sul telefono (/dicembre/, numerino «v67»; se c'è ancora v66: toccalo → «Aggiorna»): niente banda vuota in alto e in «✨ Intorno a te» da casa i posti restano su Parigi (DOMANDA 1 = «va bene», PR 68)
@@ -26,7 +27,8 @@
 - 21/11 · ❓ · 🟢 Principale 13 · DOMANDA 6: la luna nuova (più luminosa, più piccola, con il bagliore, anche nella testata) ti piace? 📌 Di cosa parliamo: la luna a forma di Topolino nell'icona, nell'anteprima del link e nella testata della pagina, già online dalle 19:33 come chiesto («pubblica»); serve per chiudere il lavoro o ritoccarla: 1 · sì, va bene così · 2 · ritocca (cosa: colore, grandezza, bagliore, posto). Consiglio: 1. Foto e video `archivio/2026-11-21-luna-viva/1-icona-confronto.jpg`, `2-testata-confronto.jpg`, `3-anteprima-link.jpg`, `4-testata-luna-video.mp4` (mandati ~19:37).
 
 ## 1. Claude da solo
-- 🟩 Controllo r2 · C46 · v71: 142 ristoranti su 169 con la foto del locale (Mario 12/12 «mi sembra assurdo» che non si trovi: ricerca più a fondo, tutte le immagini delle pagine + YouTube); ne restano 27 e 3 posti di Intorno · 👁 Lo vedi: in «Mangiare» quasi ogni scheda con la sala o la facciata · prova: conto «X su 169» e foto a Mario
+- 🔴 · 🟩 Controllo r3 · pagina «Da fare per Mario» (https://claude.ai/artifact/VKEQsDXECH91eVxZmdEhHy) inaccessibile da questo account (ArtifactData get 12/12 09:25: «no such artifact … or no access»): le righe del 12/12 in «0. Aspetta Mario» restano senza «📮 B<n>»; l'hook `foto-chieste.py` lo ricorda a ogni fine turno. Riprovo alla prossima sessione o a un nuovo accesso.
+- 🟩 Controllo r2 · C46 · v72: 159 ristoranti su 169 con la foto del locale; restano 10 (Sushibar by Goma, Mắm From Hanoï, Bonjour Vietnam, Foodi Jia-Ba-Buay, Chantira, Nino Sandwichs & Caffè, La Droguerie, Saigon Sandwich, PHO 14 Val d'Europe, Les Intouchables) e 3 posti di Intorno (Debeaulieu, Maison des Fêtes, mercatino Val d'Europe): trovate solo foto di piatti, insegne o di un'altra sede · 👁 Lo vedi: in «Mangiare» · prova: conto «X su 169»
 - 🐞 · 🟩 Controllo 48 · C45 «Intorno a te»: in Italia i punti sparivano al 2° segnale GPS (video di Mario 11/12 16:49, `archivio/2026-12-11-intorno-punti/`); corretto nella v67, prova C45 · 👁 Lo vedi: sul telefono, «✨ Intorno a te» da casa: i posti restano su Parigi · prova: Mario lo guarda
 - 🐞 · 🟩 Controllo 42 · tappe: icona 3 px più bassa del titolo e titoli oro piccoli dalla v57 (causa: classe «tt» usata anche per «Da assaggiare»); online con la v60 (scarto 0 su 21 tappe) · 👁 Lo vedi: /dicembre/ v60, tappe di Domenica: icona e titolo in riga, titoli bianchi
 - C44 «Intorno a te» (Controllo 46): tasto ✨, mappa dei posti vicini, filtri, scheda con foto; ricerca dei posti con 4 aiutanti; v65 pronta e provata: la pubblico appena rispondi «1» alla DOMANDA 1, in circa mezz'ora sul telefono (entro sabato 12 ore 18) · 👁 Lo vedi: /dicembre/ tasto ✨ sopra la barra (v65) · prova: foto dal telefono
