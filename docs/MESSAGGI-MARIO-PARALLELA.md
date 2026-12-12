@@ -2,9 +2,6 @@
 
 Scritto da `.claude/hooks/scorta.py` (C291): arriva nel ramo unendo la scorta. Non si modifica a mano.
 
-## 2026-12-10 00:27 · 01Rwcxc5igh1
-Anche nei tasti, quelli trasparenti, falli dietro, non farli vedere i fiocchi di neve e le facce. Se no mi rovina la lettura.
-
 ## 2026-12-10 00:39 · 01Rwcxc5igh1
 Secondo te che cosa posso migliorare nell'app? Dammi dei consigli di perfezionamento, insomma, come posso migliorarla? L'app.
 
@@ -121,3 +118,6 @@ Che strano, mancano ancora tantissime foto.
 
 ## 2026-12-12 05:09 · 01Rwcxc5fM26
 11
+
+## 2026-12-12 08:38 · 01Rwcxc5fM26
+Guarda, mi sembra impossibile che nei ristoranti, che oltretutto sono ristoranti tra virgolette imperdibili, tu non riesci a trovare una foto del locale che non puoi mettere. Mi sembra assurdo.
