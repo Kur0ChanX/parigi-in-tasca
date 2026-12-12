@@ -1,3 +1,3 @@
-# Ultima risposta di Claude (12/12/2026 05:23 ora italiana)
+# Ultima risposta di Claude (12/12/2026 09:29 ora italiana)
 
-Nessuna scheda 📮: la pagina «Da fare per Mario» da questo account risulta ancora «non trovata».
+Ho scritto in «Da fare» che la pagina delle schede non si apre da questo account. Aspetto la prova della mappa.
