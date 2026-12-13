@@ -2,9 +2,9 @@
 "account": "cba507",
 "sessione": "97c7a410a138",
 "giorno": "2026-12-12",
-"turni": 11,
-"peso": 2590095,
-"uscita": 59402,
+"turni": 12,
+"peso": 3106828,
+"uscita": 69281,
 "contesto_max": 293218,
 "anomalie": [
 "4 uscite di strumento enormi (664 KB la più grande): leggere a pezzi (grep -n, sed -n)",
@@ -14,25 +14,26 @@
 "8 uscite di strumento enormi (277 KB la più grande): leggere a pezzi (grep -n, sed -n)",
 "avvio pesante: 259k token dopo le letture d'avvio (tetto 130k)",
 "8 uscite di strumento enormi (296 KB la più grande): leggere a pezzi (grep -n, sed -n)",
-"avvio pesante: 293k token dopo le letture d'avvio (tetto 130k)"
+"avvio pesante: 293k token dopo le letture d'avvio (tetto 130k)",
+"1 uscite di strumento enormi (202 KB la più grande): leggere a pezzi (grep -n, sed -n)"
 ],
 "remota": "01Rwcxc5fM26",
 "aiutanti": 2,
-"strumenti": 113,
+"strumenti": 129,
 "motori": {
-"opus": 2590095
+"opus": 3106828
 },
 "bilancia": 2,
 "grezzi": {
 "opus": [
-191,
-21387013,
-123355,
+217,
+24012486,
+287167,
 0,
-59402
+69281
 ]
 },
-"costo": 6.453,
+"costo": 8.4863,
 "avvio": {
 "peso": 558255,
 "costo": 1.4444503999999998,
@@ -75,5 +76,15 @@
 "Stop 16 · There are untracked files in": [
 "09:23 · There are untracked files in the repository. Please commit and push these changes to the remote branch."
 ]
-}
+},
+"costo_fredde": 1.1975,
+"memoria_scaduta": 1,
+"ricreati": 149682,
+"fredde": [
+[
+192,
+862,
+0
+]
+]
 }
