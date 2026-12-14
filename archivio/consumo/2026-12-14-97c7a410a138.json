@@ -1,0 +1,22 @@
+{
+"account": "cba507",
+"sessione": "97c7a410a138",
+"giorno": "2026-12-14",
+"turni": 1,
+"peso": 0,
+"uscita": 0,
+"contesto_max": 231968,
+"anomalie": [],
+"blocchi": {
+"Stop 8 · Titolo giallo in questo turno": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Titolo giallo in questo turno": [
+"21:41 · Titolo giallo in questo turno (titolo adesso «🟨 🗼 Controllo r3 · guarda v73»): scrivi in docs/DA-FARE.md, sezione «## 0. Aspetta Mario» in cima, una riga per ogni cosa che aspetta Mario («- 14/12 · <s"
+]
+},
+"remota": "01Rwcxc5fM26",
+"aiutanti": 0,
+"strumenti": 0,
+"bilancia": 2
+}
