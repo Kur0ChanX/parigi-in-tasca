@@ -1,0 +1,45 @@
+{
+"account": "108763",
+"sessione": "c532938fb7e0",
+"giorno": "2026-12-16",
+"turni": 1,
+"peso": 192680,
+"uscita": 1606,
+"contesto_max": 121035,
+"anomalie": [],
+"remota": "01WTjqUuQ1QS",
+"aiutanti": 0,
+"strumenti": 4,
+"motori": {
+"sonnet": 192680
+},
+"bilancia": 2,
+"grezzi": {
+"sonnet": [
+8,
+333510,
+121033,
+0,
+1606
+]
+},
+"costo": 0.5336,
+"costo_fredde": 0.4232,
+"memoria_scaduta": 1,
+"ricreati": 105792,
+"fredde": [
+[
+105,
+8943,
+0
+]
+],
+"blocchi": {
+"Stop 7 · Posto da aprire senza collegamento": 1
+},
+"esempi_blocchi": {
+"Stop 7 · Posto da aprire senza collegamento": [
+"19:00 · Posto da aprire senza collegamento (kit 55, E562; Mario 27/11: «mandami il collegamento sempre, in tutti i progetti»): «2. Prima di uscire apri la mail e l'app di Volotea. Controlla se il vo». Su quel"
+]
+}
+}
