@@ -9,6 +9,7 @@
 ⏳ Dopo: nessuna (ultima versione nuova sabato 12 entro le 18)
 
 ## 0. Aspetta Mario
+- 25/12 · ❓ · 🟡 Principale r1 · DOMANDA 1: chiudo i controlli v73 e v72 con le tue risposte («Va bene», «Vanno bene») riferite da un'altra chat? 📌 Di cosa parliamo: due schede «guarda sul telefono» (mappa «Intorno a te» e foto dei ristoranti) ancora aperte; senza il tuo sì non le chiudo. 1 · sì, chiudile (consiglio) · 2 · no, le chiudo io dalla pagina Stato Avanzamento Progetti
 - 14/12 · 🔎 · 🟨 Controllo r3 📮 B1 · C46 · guarda la v73 sul telefono (chiudi e riapri la guida): in «✨ Intorno a te» non c'è più «Cerca qui»; sposti la mappa col dito e la lista segue il centro (cerchietto rosso), i punti non spariscono; «📍 Io» torna su di te · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 14/12 · 🔎 · 🟨 Controllo r2 📮 B2 · C46 · guarda la v72 sul telefono (chiudi e riapri la guida): in «Mangiare» 159 ristoranti su 169 con la foto; le nuove dicono «foto dal sito ufficiale» o «foto da una guida (non ufficiale)» · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
 - 11/12 · 🔎 · 🟩 Controllo r2 · C46 · guarda la v68 sul telefono (chiudi e riapri la guida): in «Mangiare» e «Intorno a te» foto dei locali veri o copertine YouTube col link · 👁 Lo vedi: /dicembre/ · prova: tua foto o «ok»
