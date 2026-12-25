@@ -1,0 +1,49 @@
+{
+"account": "108763",
+"sessione": "c532938fb7e0",
+"giorno": "2026-12-25",
+"turni": 2,
+"peso": 401631,
+"uscita": 5017,
+"contesto_max": 158674,
+"anomalie": [],
+"remota": "01WTjqUuQ1QS",
+"aiutanti": 0,
+"strumenti": 12,
+"motori": {
+"sonnet": 401631
+},
+"bilancia": 2,
+"grezzi": {
+"sonnet": [
+26,
+1781798,
+158672,
+0,
+5017
+]
+},
+"costo": 0.8631,
+"costo_fredde": 0.5213,
+"memoria_scaduta": 1,
+"ricreati": 130337,
+"fredde": [
+[
+130,
+12013,
+0
+]
+],
+"blocchi": {
+"Stop 8 · Il turno finisce con una": 1,
+"Stop 7 · Domanda a Mario poco chiara": 1
+},
+"esempi_blocchi": {
+"Stop 8 · Il turno finisce con una": [
+"03:19 · Il turno finisce con una domanda o un passo a mano per Mario (titolo adesso «🟢 🗼 Principale 24 · attesa chiave»): rinomina la sessione (set_session_title): col giallo della tua catena se dopo questo m"
+],
+"Stop 7 · Domanda a Mario poco chiara": [
+"03:19 · Domanda a Mario poco chiara («❓ **DOMANDE** Le due schede (guarda v73 e v72 sul telefono) », C233, E145): manca la riga «📌 Di cosa parliamo:» (cos'è, dove si vede, perché serve adesso); mancano le sce"
+]
+}
+}
